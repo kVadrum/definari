@@ -1,0 +1,13 @@
+# Local-only files (never committed)
+.claude/
+CLAUDE.md
+STATE.md
+SPEC.md
+SPEC*.md
+0[0-9]-*.md
+adrs/
+
+# Dependencies / build / OS
+node_modules/
+.DS_Store
+*.log

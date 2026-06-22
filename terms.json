@@ -1,0 +1,446 @@
+[
+  {
+    "term": "agent",
+    "definition": "an AI system that pursues a goal over multiple steps, choosing actions (often tool calls) and reacting to results.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "agent memory",
+    "definition": "mechanisms that let an agent persist and recall information across steps or sessions.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "agentic",
+    "definition": "describing software where the model drives a loop of decisions and actions, rather than a single prompt-to-answer exchange.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "AI safety",
+    "definition": "the field concerned with making advanced AI systems reliable, controllable, and beneficial.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "alignment",
+    "definition": "the work of making a model's behavior match human intent and values.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "artificial intelligence (AI)",
+    "definition": "systems that perform tasks normally associated with human intelligence: perception, reasoning, language, decision-making.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "attention",
+    "definition": "the mechanism that lets a model weigh which other tokens matter for the current one; the transformer's central operation.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "autonomy level",
+    "definition": "how much an agent does unattended, from suggestion-only to fully self-directed.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "autoregressive",
+    "definition": "generating one token at a time, each conditioned on all the tokens before it.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "benchmark / eval",
+    "definition": "a standardized test or custom suite measuring capability, quality, or regression.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "bias",
+    "definition": "systematic skew in outputs that reflects skew in training data or design choices.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "chain-of-thought (CoT)",
+    "definition": "prompting or training a model to reason step by step before answering, which lifts performance on hard problems.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "chunking",
+    "definition": "splitting documents into passages sized for embedding and retrieval.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "context window",
+    "definition": "the maximum tokens a model can consider at once (prompt plus output). Larger windows hold more, but attention can still thin out.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "deep learning",
+    "definition": "ML using many-layered neural networks; the approach behind modern vision, speech, and language systems.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "distillation",
+    "definition": "training a smaller \"student\" model to imitate a larger \"teacher,\" keeping much of its ability at lower cost.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "DPO (direct preference optimization)",
+    "definition": "aligning a model straight from preference pairs, without a separate reward model.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "embedding",
+    "definition": "a vector of numbers representing the meaning of text or an image, so similar items sit close together.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "fine-tuning",
+    "definition": "further training a pretrained model on task- or domain-specific data to specialize it.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "foundation model",
+    "definition": "a large model pretrained on broad data, then adapted to many downstream tasks.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "frontier model",
+    "definition": "the largest, most capable models at the current edge of the field.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "function / tool calling",
+    "definition": "a model emitting a structured request to invoke an external tool, then using the returned result.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "GPU / TPU / accelerator",
+    "definition": "specialized chips for the massively parallel matrix math that training and inference demand.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "gradient descent / backpropagation",
+    "definition": "the learning loop: measure error, propagate it backward through the network, nudge weights to reduce it.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "grounding",
+    "definition": "tying a model's output to verifiable sources or data to reduce fabrication.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "guardrails",
+    "definition": "filters and rules that constrain what a model can accept as input or produce as output.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "hallucination",
+    "definition": "a fluent but false or unsupported output; a central reliability problem in generative AI.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "human-in-the-loop",
+    "definition": "keeping a person in the decision path to approve, correct, or steer an autonomous system.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "in-context learning",
+    "definition": "a model adapting to a task purely from examples in the prompt, with no change to its weights.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "instruction tuning",
+    "definition": "fine-tuning on instruction-and-response pairs so a model follows directions well.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "interpretability",
+    "definition": "research into understanding what a model has learned and why it behaves as it does.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "jailbreak",
+    "definition": "a prompt crafted to bypass a model's safety constraints.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "large language model (LLM)",
+    "definition": "a neural network trained on vast text to predict the next token; the engine behind modern chat assistants.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "LoRA / PEFT",
+    "definition": "parameter-efficient fine-tuning: adapt a model by training small added weights instead of all of them.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "machine learning (ML)",
+    "definition": "building systems that improve at a task by learning patterns from data instead of following hand-written rules.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "mixture of experts (MoE)",
+    "definition": "an architecture that routes each token to a few specialized sub-networks, growing capacity without growing per-token compute.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "Model Context Protocol (MCP)",
+    "definition": "an open standard for connecting AI applications to external tools and data through a common interface.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "multi-agent system",
+    "definition": "several specialized agents collaborating, e.g. a planner, workers, and a critic.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "multimodal",
+    "definition": "models that handle several input and output types — text, image, audio, video — within one system.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "nearest-neighbor search (kNN / ANN)",
+    "definition": "retrieving the closest vectors to a query; approximate (ANN) trades exactness for speed at scale.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "neural network",
+    "definition": "a model of interconnected \"neurons\" (weighted sums plus nonlinearities) that learns to map inputs to outputs.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "on-device / edge AI",
+    "definition": "running models locally on phones, laptops, or sensors instead of the cloud, for privacy and latency.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "orchestration",
+    "definition": "the control layer that coordinates steps, tools, and models toward a task.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "parameters / weights",
+    "definition": "the numbers a model learns during training; modern models have billions. The weights *are* what the model knows.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "perplexity",
+    "definition": "a measure of how well a model predicts text; lower is better.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "pretraining",
+    "definition": "the initial, expensive self-supervised pass over a huge corpus that gives a model its general capability.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "prompt",
+    "definition": "the input text and context given to a model to elicit a response.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "prompt engineering",
+    "definition": "crafting prompts and surrounding context to get useful, correct outputs reliably.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "prompt injection",
+    "definition": "an attack where malicious input text overrides a model's intended instructions.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "quantization",
+    "definition": "shrinking a model by storing weights at lower numeric precision, trading a little accuracy for speed and memory.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "ReAct",
+    "definition": "an agent pattern that interleaves reasoning (\"thought\") with actions and observations.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "reasoning model / test-time compute",
+    "definition": "models that spend extra computation at inference to \"think\" through harder problems.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "red-teaming",
+    "definition": "adversarially probing a model to surface harmful or failure behaviors before release.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "reranking",
+    "definition": "a second-pass model that reorders retrieved candidates by relevance.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "retrieval-augmented generation (RAG)",
+    "definition": "fetching relevant documents at query time and feeding them to the model so answers are grounded in real sources.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "reward model",
+    "definition": "a model that scores outputs by predicted human preference; the signal RLHF optimizes against.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "RLAIF / constitutional AI",
+    "definition": "using AI-generated feedback (against a set of written principles) alongside or instead of human labels.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "RLHF",
+    "definition": "Reinforcement Learning from Human Feedback: aligning a model to human preferences through a learned reward signal.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "semantic search",
+    "definition": "finding results by meaning (via embeddings) rather than exact keyword match.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "structured output",
+    "definition": "constraining a model to emit valid JSON or a schema so results are machine-usable.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "supervised / unsupervised / self-supervised",
+    "definition": "learning from labeled data / from unlabeled structure / from labels the data generates about itself (how LLMs pretrain).",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "synthetic data",
+    "definition": "model-generated data used to augment or replace human-collected training sets.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "system prompt",
+    "definition": "a stable instruction set that frames a model's role and rules for a conversation.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "temperature",
+    "definition": "a sampling control: low values make output focused and repeatable, high values make it diverse and creative.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "tensor",
+    "definition": "a multi-dimensional array of numbers; the core data structure neural networks compute over.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "token",
+    "definition": "the unit an LLM reads and writes: a word-piece, roughly ¾ of an English word. Usage, limits, and cost are counted in tokens.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "tokenizer",
+    "definition": "the component that splits text into tokens and back; models tokenize differently.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "tool use",
+    "definition": "an agent calling external functions — search, code execution, APIs — to act beyond generating text.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "top-p / top-k sampling",
+    "definition": "strategies for picking the next token from the probability distribution (nucleus cutoff / fixed-count cutoff).",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "training vs inference",
+    "definition": "training adjusts weights from data; inference runs the trained model to produce outputs. Training is far costlier.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "transformer",
+    "definition": "the neural architecture (2017, \"Attention Is All You Need\") underlying nearly all modern LLMs.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "vector database",
+    "definition": "a store optimized for similarity search over embeddings; the backbone of RAG.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "world model",
+    "definition": "a system that learns an internal simulation of an environment to predict outcomes and plan.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "zero-shot / few-shot",
+    "definition": "asking with no examples / with a handful of in-prompt examples to steer behavior.",
+    "category": "Prompting & generation",
+    "scope": null
+  }
+]
