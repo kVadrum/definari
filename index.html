@@ -10,8 +10,8 @@
     />
     <link rel="canonical" href="https://definari.com/" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
-    <meta name="theme-color" content="#6d28d9" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#131120" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f2eee6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0c17" media="(prefers-color-scheme: dark)" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Definari" />
@@ -21,15 +21,27 @@
       property="og:description"
       content="A plain-language, vendor-neutral glossary of AI, agentic engineering, and frontier technology."
     />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:image" content="https://definari.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Definari — define the frontier" />
+    <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Definari — define the frontier" />
     <meta
       name="twitter:description"
       content="A plain-language, vendor-neutral glossary of AI, agentic engineering, and frontier technology."
     />
+    <meta name="twitter:image" content="https://definari.com/og.png" />
 
     <!-- The full glossary as flat text, for agents that would rather not run our JS. -->
     <link rel="alternate" type="text/plain" href="./llms.txt" title="Definari as plain text for LLMs" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,0..100,0..1;1,9..144,300..800,0..100,0..1&family=IBM+Plex+Mono:wght@400;500&display=swap"
+    />
 
     <script type="application/ld+json">
       {
@@ -49,33 +61,66 @@
     <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
-    <header class="site">
-      <h1><em>Definari</em></h1>
-      <p class="tagline">
-        Clear definitions for the frontier of technology — plain-language and
-        vendor-neutral. Starting with AI &amp; agentic engineering, growing
-        toward the bleeding edge.
-      </p>
-    </header>
+    <a class="skip" href="#entries">Skip to the entries</a>
 
-    <div class="controls">
-      <input
-        id="search"
-        type="search"
-        placeholder="Search terms and definitions…"
-        autocomplete="off"
-        autofocus
-      />
-      <div id="cats" class="cats"></div>
-      <p id="count" class="count"></p>
+    <div class="sheet">
+      <header class="masthead">
+        <h1 class="wordmark">Definari</h1>
+
+        <!-- The masthead is set as an entry in its own glossary. -->
+        <p class="etym">
+          <span class="ipa">/deː.fiˈnaː.ri/</span>
+          <span class="pos">v.</span>
+          <span class="gloss">
+            from Latin <i>dēfīnīre</i> — to set bounds to a thing; to say where
+            it ends, and so what it is.
+          </span>
+        </p>
+
+        <p class="deck">
+          A plain-language, vendor-neutral glossary of artificial intelligence,
+          agentic engineering, and frontier technology. Written for people
+          learning the field — and for the agents reading along.
+        </p>
+      </header>
+
+      <div class="controls">
+        <div class="controls__inner">
+          <form class="find" role="search" onsubmit="return false">
+            <label class="find__label" for="search">Find</label>
+            <input
+              id="search"
+              type="search"
+              placeholder="a term, or a word inside a definition…"
+              autocomplete="off"
+              spellcheck="false"
+            />
+            <kbd class="find__key" aria-hidden="true">/</kbd>
+          </form>
+          <nav id="cats" class="cats" aria-label="Filter by category"></nav>
+        </div>
+      </div>
+
+      <div class="body">
+        <nav id="rail" class="rail" aria-label="Sections"></nav>
+        <main id="entries" tabindex="-1"></main>
+      </div>
+
+      <footer class="colophon">
+        <p class="colophon__meta" id="count"></p>
+        <p class="colophon__note">
+          A living document — terms are added as the field moves. Definitions
+          describe the field, not any one vendor.
+        </p>
+        <p class="colophon__legal">
+          Text licensed
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY&nbsp;4.0</a>
+          · also served as <a href="./llms.txt">plain text</a> for machines ·
+          KeMeK Network © 2026
+        </p>
+      </footer>
     </div>
 
-    <main id="results"></main>
-
-    <footer class="site">
-      Definari · clear definitions for frontier technology · a public, open work
-      in progress.
-    </footer>
     <script src="./app.js" type="module"></script>
   </body>
 </html>

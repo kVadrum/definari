@@ -25,9 +25,17 @@ somewhere other than localhost.
 - `terms.json` — `{ term, definition, category, scope }[]`; what the page loads.
 - `llms.txt` — the whole glossary as flat text, for agents and LLMs.
 - `index.html` / `styles.css` / `app.js` — the page (live search + category filter).
+- `scripts/og-card.html` — source for `og.png`, the social preview card.
 
 To **add terms**: edit `data/glossary.md`, re-run `npm run build`. Never edit
 `terms.json` or `llms.txt` by hand — both are generated.
+
+The page is set in Fraunces and IBM Plex Mono, loaded from Google Fonts — the
+only external request it makes. Everything else is served from this repo, and
+the type falls back to a local serif stack if the request never lands.
+
+Press `/` to jump to the search box, `Esc` to clear it. Every entry has its own
+anchor, so a definition can be linked directly.
 
 ## Status
 
