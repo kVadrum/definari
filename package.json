@@ -1,11 +1,11 @@
 {
   "name": "definari",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "Definari — a public, vendor-neutral glossary of AI, agentic engineering, and frontier-technology terms.",
   "scripts": {
     "build": "node scripts/build-terms.mjs",
-    "dev": "python3 -m http.server 5196 --bind 127.0.0.1"
+    "dev": "python3 -m http.server 5196 --bind ${DEFINARI_HOST:-127.0.0.1}"
   }
 }

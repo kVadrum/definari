@@ -1,4 +1,4 @@
-// Argot — vanilla, no build. Fetches terms.json, filters live.
+// Definari — vanilla, no build. Fetches terms.json, filters live.
 const results = document.getElementById('results');
 const searchEl = document.getElementById('search');
 const catsEl = document.getElementById('cats');
