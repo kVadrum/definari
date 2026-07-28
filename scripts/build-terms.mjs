@@ -26,10 +26,11 @@ const DASH = '[—–-]';
 let section = 'General';
 let group = null;
 const terms = [];
-// Section order as authored in the glossary ("1 · AI foundations" first). Terms
-// sort alphabetically *within* a section, so consumers that derive the category
-// list from terms.json order get the glossary's order rather than whatever the
-// global alphabetical sort happened to surface first.
+// Section order as authored in the glossary, and the order llms.txt iterates.
+// Registered when a term lands (see push), never when a heading is seen: a term
+// defined before the first '## ' keeps the default category, and registering on
+// the heading left that category out of this list — dropping those terms from
+// llms.txt while they still appeared in terms.json.
 const sections = [];
 
 const push = (term, def, scopeHint) => {
@@ -37,6 +38,7 @@ const push = (term, def, scopeHint) => {
   const t = clean(term);
   const definition = clean(d);
   if (!t || !definition) return;
+  if (!sections.includes(section)) sections.push(section);
   terms.push({ term: t, definition, category: section, scope: scope || scopeHint || group || null });
 };
 
@@ -47,7 +49,6 @@ for (const raw of md.split('\n')) {
   let m;
   if ((m = line.match(/^##\s+(.+)$/))) {
     section = m[1].replace(/^\d+\s*·\s*/, '').trim();
-    if (!sections.includes(section)) sections.push(section);
     group = null;
     continue;
   }

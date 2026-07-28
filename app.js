@@ -204,12 +204,16 @@ function renderRail() {
 }
 
 // Sections come and go as the list is filtered; dim the ones with nothing in
-// them so the rail always describes what is actually on screen.
+// them so the rail always describes what is actually on screen. pointer-events
+// alone only stops the mouse — an anchor keeps its place in the tab order, so
+// the keyboard has to be taken out of the link explicitly too.
 function updateRail(present) {
   for (const a of railEl.children) {
     const has = present.has(a.dataset.cat);
     a.style.opacity = has ? '' : '0.32';
     a.style.pointerEvents = has ? '' : 'none';
+    a.tabIndex = has ? 0 : -1;
+    a.setAttribute('aria-disabled', String(!has));
   }
 }
 
@@ -232,8 +236,16 @@ function observeSections() {
 // fragment scroll, which honours scroll-padding-top and parks the heading just
 // below the sticky bar. Centring them instead fought that landing.
 function flashTarget() {
-  const id = decodeURIComponent(location.hash.slice(1));
-  if (!id) return;
+  const raw = location.hash.slice(1);
+  if (!raw) return;
+  // A hand-typed or truncated hash can carry a half-written escape ("#%E0%A4%A"),
+  // and decodeURIComponent throws URIError on those rather than returning null.
+  let id;
+  try {
+    id = decodeURIComponent(raw);
+  } catch {
+    return;
+  }
   const el = document.getElementById(id);
   if (!el?.classList.contains('entry')) return;
   for (const p of results.querySelectorAll('.is-target')) p.classList.remove('is-target');
@@ -246,7 +258,11 @@ searchEl.addEventListener('input', (e) => {
   render();
 });
 
-// A lookup tool should be usable from the keyboard without reaching for a mouse.
+// Enter in a single-input form would otherwise submit and reload the page,
+// throwing away the filter. Bound here rather than as an inline onsubmit so the
+// page carries no inline handlers and stays servable under a strict CSP.
+document.getElementById('find').addEventListener('submit', (e) => e.preventDefault());
+
 addEventListener('keydown', (e) => {
   const typing = /^(INPUT|TEXTAREA)$/.test(e.target.tagName);
   if (e.key === '/' && !typing && !e.metaKey && !e.ctrlKey) {

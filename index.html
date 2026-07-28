@@ -86,7 +86,7 @@
 
       <div class="controls">
         <div class="controls__inner">
-          <form class="find" role="search" onsubmit="return false">
+          <form class="find" id="find" role="search">
             <label class="find__label" for="search">Find</label>
             <input
               id="search"
@@ -107,7 +107,7 @@
       </div>
 
       <footer class="colophon">
-        <p class="colophon__meta" id="count"></p>
+        <p class="colophon__meta" id="count" role="status" aria-live="polite"></p>
         <p class="colophon__note">
           A living document — terms are added as the field moves. Definitions
           describe the field, not any one vendor.
