@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Definari">
+  <rect width="64" height="64" rx="14" fill="#6d28d9" />
+  <path
+    fill="#ffffff"
+    fill-rule="evenodd"
+    d="M16 14 H30 A18 18 0 0 1 30 50 H16 Z M24 22 V42 H30 A10 10 0 0 0 30 22 Z"
+  />
+</svg>

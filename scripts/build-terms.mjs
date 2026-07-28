@@ -1,6 +1,6 @@
-// Ingest pipeline: parse data/glossary.md (prose) -> terms.json (structured).
-// Tolerant by design — the glossary is hand-written markdown. Re-run after
-// editing the glossary or adding terms:  npm run build
+// Ingest pipeline: parse data/glossary.md (prose) -> terms.json (structured)
+// + llms.txt (flat text for agents). Tolerant by design — the glossary is
+// hand-written markdown. Re-run after editing it:  npm run build
 import { readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
@@ -26,6 +26,11 @@ const DASH = '[—–-]';
 let section = 'General';
 let group = null;
 const terms = [];
+// Section order as authored in the glossary ("1 · AI foundations" first). Terms
+// sort alphabetically *within* a section, so consumers that derive the category
+// list from terms.json order get the glossary's order rather than whatever the
+// global alphabetical sort happened to surface first.
+const sections = [];
 
 const push = (term, def, scopeHint) => {
   const { def: d, scope } = splitScope(def);
@@ -42,6 +47,7 @@ for (const raw of md.split('\n')) {
   let m;
   if ((m = line.match(/^##\s+(.+)$/))) {
     section = m[1].replace(/^\d+\s*·\s*/, '').trim();
+    if (!sections.includes(section)) sections.push(section);
     group = null;
     continue;
   }
@@ -75,9 +81,34 @@ for (const raw of md.split('\n')) {
   }
 }
 
-terms.sort((a, b) => a.term.toLowerCase().localeCompare(b.term.toLowerCase()));
+const byName = (a, b) => a.term.toLowerCase().localeCompare(b.term.toLowerCase());
+terms.sort((a, b) => sections.indexOf(a.category) - sections.indexOf(b.category) || byName(a, b));
 writeFileSync(join(root, 'terms.json'), JSON.stringify(terms, null, 2) + '\n');
 
-const cats = [...new Set(terms.map((t) => t.category))];
-console.log(`parsed ${terms.length} terms across ${cats.length} categories:`);
-for (const c of cats) console.log(`  ${terms.filter((t) => t.category === c).length}  ${c}`);
+// llms.txt — the whole glossary as flat text. Small enough (~10KB) to serve
+// complete rather than as an index, so an agent needs exactly one fetch.
+const inSection = (c) => terms.filter((t) => t.category === c);
+const llms = [
+  '# Definari',
+  '',
+  `> A plain-language, vendor-neutral glossary of AI, agentic engineering, and frontier technology — ${terms.length} terms across ${sections.length} categories. "Define the frontier."`,
+  '',
+  'Definitions aim to be short, correct, and jargon-light, and to describe the',
+  'field rather than any one vendor. This file is generated from the glossary',
+  'source and contains every term in full — no further fetches needed.',
+  '',
+  'Content licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).',
+  'Attribution: "Definari by KeMeK Network — https://definari.com".',
+  '',
+  ...sections.flatMap((c) => [
+    `## ${c}`,
+    '',
+    ...inSection(c).map((t) => `- **${t.term}**${t.scope ? ` (${t.scope})` : ''}: ${t.definition}`),
+    '',
+  ]),
+].join('\n');
+writeFileSync(join(root, 'llms.txt'), llms);
+
+console.log(`parsed ${terms.length} terms across ${sections.length} categories:`);
+for (const c of sections) console.log(`  ${String(inSection(c).length).padStart(3)}  ${c}`);
+console.log('wrote terms.json, llms.txt');

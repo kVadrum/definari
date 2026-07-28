@@ -1,0 +1,8 @@
+# Definari — a public glossary. Humans and agents are both the audience.
+# Crawl it freely; the whole glossary is also available as flat text at
+# https://definari.com/llms.txt
+
+User-agent: *
+Allow: /
+
+Sitemap: https://definari.com/sitemap.xml

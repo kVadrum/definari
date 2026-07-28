@@ -1,0 +1,105 @@
+# Definari
+
+> A plain-language, vendor-neutral glossary of AI, agentic engineering, and frontier technology — 74 terms across 7 categories. "Define the frontier."
+
+Definitions aim to be short, correct, and jargon-light, and to describe the
+field rather than any one vendor. This file is generated from the glossary
+source and contains every term in full — no further fetches needed.
+
+Content licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Attribution: "Definari by KeMeK Network — https://definari.com".
+
+## AI foundations
+
+- **artificial intelligence (AI)**: systems that perform tasks normally associated with human intelligence: perception, reasoning, language, decision-making.
+- **deep learning**: ML using many-layered neural networks; the approach behind modern vision, speech, and language systems.
+- **GPU / TPU / accelerator**: specialized chips for the massively parallel matrix math that training and inference demand.
+- **gradient descent / backpropagation**: the learning loop: measure error, propagate it backward through the network, nudge weights to reduce it.
+- **machine learning (ML)**: building systems that improve at a task by learning patterns from data instead of following hand-written rules.
+- **neural network**: a model of interconnected "neurons" (weighted sums plus nonlinearities) that learns to map inputs to outputs.
+- **parameters / weights**: the numbers a model learns during training; modern models have billions. The weights *are* what the model knows.
+- **supervised / unsupervised / self-supervised**: learning from labeled data / from unlabeled structure / from labels the data generates about itself (how LLMs pretrain).
+- **tensor**: a multi-dimensional array of numbers; the core data structure neural networks compute over.
+- **training vs inference**: training adjusts weights from data; inference runs the trained model to produce outputs. Training is far costlier.
+
+## Large language models
+
+- **attention**: the mechanism that lets a model weigh which other tokens matter for the current one; the transformer's central operation.
+- **autoregressive**: generating one token at a time, each conditioned on all the tokens before it.
+- **context window**: the maximum tokens a model can consider at once (prompt plus output). Larger windows hold more, but attention can still thin out.
+- **distillation**: training a smaller "student" model to imitate a larger "teacher," keeping much of its ability at lower cost.
+- **foundation model**: a large model pretrained on broad data, then adapted to many downstream tasks.
+- **large language model (LLM)**: a neural network trained on vast text to predict the next token; the engine behind modern chat assistants.
+- **mixture of experts (MoE)**: an architecture that routes each token to a few specialized sub-networks, growing capacity without growing per-token compute.
+- **perplexity**: a measure of how well a model predicts text; lower is better.
+- **pretraining**: the initial, expensive self-supervised pass over a huge corpus that gives a model its general capability.
+- **quantization**: shrinking a model by storing weights at lower numeric precision, trading a little accuracy for speed and memory.
+- **temperature**: a sampling control: low values make output focused and repeatable, high values make it diverse and creative.
+- **token**: the unit an LLM reads and writes: a word-piece, roughly ¾ of an English word. Usage, limits, and cost are counted in tokens.
+- **tokenizer**: the component that splits text into tokens and back; models tokenize differently.
+- **top-p / top-k sampling**: strategies for picking the next token from the probability distribution (nucleus cutoff / fixed-count cutoff).
+- **transformer**: the neural architecture (2017, "Attention Is All You Need") underlying nearly all modern LLMs.
+
+## Prompting & generation
+
+- **chain-of-thought (CoT)**: prompting or training a model to reason step by step before answering, which lifts performance on hard problems.
+- **function / tool calling**: a model emitting a structured request to invoke an external tool, then using the returned result.
+- **grounding**: tying a model's output to verifiable sources or data to reduce fabrication.
+- **hallucination**: a fluent but false or unsupported output; a central reliability problem in generative AI.
+- **in-context learning**: a model adapting to a task purely from examples in the prompt, with no change to its weights.
+- **prompt**: the input text and context given to a model to elicit a response.
+- **prompt engineering**: crafting prompts and surrounding context to get useful, correct outputs reliably.
+- **retrieval-augmented generation (RAG)**: fetching relevant documents at query time and feeding them to the model so answers are grounded in real sources.
+- **structured output**: constraining a model to emit valid JSON or a schema so results are machine-usable.
+- **system prompt**: a stable instruction set that frames a model's role and rules for a conversation.
+- **zero-shot / few-shot**: asking with no examples / with a handful of in-prompt examples to steer behavior.
+
+## Agents & agentic systems
+
+- **agent**: an AI system that pursues a goal over multiple steps, choosing actions (often tool calls) and reacting to results.
+- **agent memory**: mechanisms that let an agent persist and recall information across steps or sessions.
+- **agentic**: describing software where the model drives a loop of decisions and actions, rather than a single prompt-to-answer exchange.
+- **autonomy level**: how much an agent does unattended, from suggestion-only to fully self-directed.
+- **human-in-the-loop**: keeping a person in the decision path to approve, correct, or steer an autonomous system.
+- **Model Context Protocol (MCP)**: an open standard for connecting AI applications to external tools and data through a common interface.
+- **multi-agent system**: several specialized agents collaborating, e.g. a planner, workers, and a critic.
+- **orchestration**: the control layer that coordinates steps, tools, and models toward a task.
+- **ReAct**: an agent pattern that interleaves reasoning ("thought") with actions and observations.
+- **tool use**: an agent calling external functions — search, code execution, APIs — to act beyond generating text.
+
+## Training, tuning & alignment
+
+- **alignment**: the work of making a model's behavior match human intent and values.
+- **DPO (direct preference optimization)**: aligning a model straight from preference pairs, without a separate reward model.
+- **fine-tuning**: further training a pretrained model on task- or domain-specific data to specialize it.
+- **instruction tuning**: fine-tuning on instruction-and-response pairs so a model follows directions well.
+- **LoRA / PEFT**: parameter-efficient fine-tuning: adapt a model by training small added weights instead of all of them.
+- **red-teaming**: adversarially probing a model to surface harmful or failure behaviors before release.
+- **reward model**: a model that scores outputs by predicted human preference; the signal RLHF optimizes against.
+- **RLAIF / constitutional AI**: using AI-generated feedback (against a set of written principles) alongside or instead of human labels.
+- **RLHF**: Reinforcement Learning from Human Feedback: aligning a model to human preferences through a learned reward signal.
+- **synthetic data**: model-generated data used to augment or replace human-collected training sets.
+
+## Retrieval, evaluation & safety
+
+- **benchmark / eval**: a standardized test or custom suite measuring capability, quality, or regression.
+- **bias**: systematic skew in outputs that reflects skew in training data or design choices.
+- **chunking**: splitting documents into passages sized for embedding and retrieval.
+- **embedding**: a vector of numbers representing the meaning of text or an image, so similar items sit close together.
+- **guardrails**: filters and rules that constrain what a model can accept as input or produce as output.
+- **interpretability**: research into understanding what a model has learned and why it behaves as it does.
+- **jailbreak**: a prompt crafted to bypass a model's safety constraints.
+- **nearest-neighbor search (kNN / ANN)**: retrieving the closest vectors to a query; approximate (ANN) trades exactness for speed at scale.
+- **prompt injection**: an attack where malicious input text overrides a model's intended instructions.
+- **reranking**: a second-pass model that reorders retrieved candidates by relevance.
+- **semantic search**: finding results by meaning (via embeddings) rather than exact keyword match.
+- **vector database**: a store optimized for similarity search over embeddings; the backbone of RAG.
+
+## Frontier (growing)
+
+- **AI safety**: the field concerned with making advanced AI systems reliable, controllable, and beneficial.
+- **frontier model**: the largest, most capable models at the current edge of the field.
+- **multimodal**: models that handle several input and output types — text, image, audio, video — within one system.
+- **on-device / edge AI**: running models locally on phones, laptops, or sensors instead of the cloud, for privacy and latency.
+- **reasoning model / test-time compute**: models that spend extra computation at inference to "think" through harder problems.
+- **world model**: a system that learns an internal simulation of an environment to predict outcomes and plan.

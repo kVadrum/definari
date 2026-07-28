@@ -9,5 +9,6 @@ adrs/
 
 # Dependencies / build / OS
 node_modules/
+.playwright-mcp/
 .DS_Store
 *.log
