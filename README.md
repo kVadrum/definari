@@ -39,11 +39,11 @@ anchor, so a definition can be linked directly.
 
 ## Status
 
-- **v0.1.0** — 74 terms across 7 categories, covering the AI and
-  agentic-engineering core. The "Frontier" section is deliberately thin, stubbed
-  for the planned expansion into broader bleeding-edge tech and science.
-- Next: a designed interface, a richer schema (examples, cross-links, sources),
-  and a wider term set.
+- 74 terms across 7 categories, covering the AI and agentic-engineering core.
+  The "Frontier" section is deliberately thin, stubbed for the planned expansion
+  into broader bleeding-edge tech and science. (`package.json` carries the
+  version — this section deliberately doesn't restate it.)
+- Next: a richer schema (examples, cross-links, sources) and a wider term set.
 
 ## License
 
