@@ -2,11 +2,8 @@
 // + llms.txt (flat text for agents). Tolerant by design — the glossary is
 // hand-written markdown. Re-run after editing it:  npm run build
 import { readFileSync, writeFileSync } from 'node:fs';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
-
-const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-const md = readFileSync(join(root, 'data', 'glossary.md'), 'utf8');
 
 const clean = (s) =>
   s
@@ -23,93 +20,113 @@ const splitScope = (def) => {
 };
 
 const DASH = '[—–-]';
-let section = 'General';
-let group = null;
-const terms = [];
-// Section order as authored in the glossary, and the order llms.txt iterates.
-// Registered when a term lands (see push), never when a heading is seen: a term
-// defined before the first '## ' keeps the default category, and registering on
-// the heading left that category out of this list — dropping those terms from
-// llms.txt while they still appeared in terms.json.
-const sections = [];
 
-const push = (term, def, scopeHint) => {
-  const { def: d, scope } = splitScope(def);
-  const t = clean(term);
-  const definition = clean(d);
-  if (!t || !definition) return;
-  if (!sections.includes(section)) sections.push(section);
-  terms.push({ term: t, definition, category: section, scope: scope || scopeHint || group || null });
-};
+const inSection = (terms, c) => terms.filter((t) => t.category === c);
 
-for (const raw of md.split('\n')) {
-  const line = raw.trim();
-  if (!line) continue;
+// Exported for the test suite — terms.json and the public llms.txt are both
+// generated from this, so its behavior is pinned by scripts/build-terms.test.mjs
+// rather than only by whatever happens to be committed.
+export function parseGlossary(md) {
+  let section = 'General';
+  let group = null;
+  const terms = [];
+  // Section order as authored in the glossary, and the order llms.txt iterates.
+  // Registered when a term lands (see push), never when a heading is seen: a term
+  // defined before the first '## ' keeps the default category, and registering on
+  // the heading left that category out of this list — dropping those terms from
+  // llms.txt while they still appeared in terms.json.
+  const sections = [];
 
-  let m;
-  if ((m = line.match(/^##\s+(.+)$/))) {
-    section = m[1].replace(/^\d+\s*·\s*/, '').trim();
-    group = null;
-    continue;
-  }
-  if (line.startsWith('#')) continue;
-  if (line.startsWith('>')) continue; // blockquote notes
+  const push = (term, def, scopeHint) => {
+    const { def: d, scope } = splitScope(def);
+    const t = clean(term);
+    const definition = clean(d);
+    if (!t || !definition) return;
+    if (!sections.includes(section)) sections.push(section);
+    terms.push({ term: t, definition, category: section, scope: scope || scopeHint || group || null });
+  };
 
-  if ((m = line.match(new RegExp(`^[-*]\\s+\\*\\*(.+?)\\*\\*\\s+${DASH}\\s+(.+)$`)))) {
-    push(m[1], m[2]);
-    continue;
-  }
-  if ((m = line.match(new RegExp(`^\\*\\*(.+?)\\*\\*\\s+${DASH}\\s+(.+)$`)))) {
-    if (m[2].includes('**')) {
-      group = clean(m[1]);
-      for (const part of m[2].split(' · ')) {
-        let pm;
-        if ((pm = part.match(/^\*\*(.+?)\*\*\s*\((.+)\)\.?$/))) push(pm[1], pm[2], group);
-        else if ((pm = part.match(new RegExp(`^\\*\\*(.+?)\\*\\*\\s+${DASH}\\s+(.+)$`)))) push(pm[1], pm[2], group);
-      }
+  for (const raw of md.split('\n')) {
+    const line = raw.trim();
+    if (!line) continue;
+
+    let m;
+    if ((m = line.match(/^##\s+(.+)$/))) {
+      section = m[1].replace(/^\d+\s*·\s*/, '').trim();
+      group = null;
       continue;
     }
-    push(m[1], m[2]);
-    continue;
+    if (line.startsWith('#')) continue;
+    if (line.startsWith('>')) continue; // blockquote notes
+
+    if ((m = line.match(new RegExp(`^[-*]\\s+\\*\\*(.+?)\\*\\*\\s+${DASH}\\s+(.+)$`)))) {
+      push(m[1], m[2]);
+      continue;
+    }
+    if ((m = line.match(new RegExp(`^\\*\\*(.+?)\\*\\*\\s+${DASH}\\s+(.+)$`)))) {
+      if (m[2].includes('**')) {
+        group = clean(m[1]);
+        for (const part of m[2].split(' · ')) {
+          let pm;
+          if ((pm = part.match(/^\*\*(.+?)\*\*\s*\((.+)\)\.?$/))) push(pm[1], pm[2], group);
+          else if ((pm = part.match(new RegExp(`^\\*\\*(.+?)\\*\\*\\s+${DASH}\\s+(.+)$`)))) push(pm[1], pm[2], group);
+        }
+        continue;
+      }
+      push(m[1], m[2]);
+      continue;
+    }
+    if ((m = line.match(/^\*\*(.+?)\*\*\s*\(.+\)\s*$/))) {
+      group = clean(m[1]);
+      continue;
+    }
+    if ((m = line.match(/^\*\*(.+?)\*\*\s*$/))) {
+      group = clean(m[1]);
+      continue;
+    }
   }
-  if ((m = line.match(/^\*\*(.+?)\*\*\s*\(.+\)\s*$/))) {
-    group = clean(m[1]);
-    continue;
-  }
-  if ((m = line.match(/^\*\*(.+?)\*\*\s*$/))) {
-    group = clean(m[1]);
-    continue;
-  }
+
+  const byName = (a, b) => a.term.toLowerCase().localeCompare(b.term.toLowerCase());
+  terms.sort((a, b) => sections.indexOf(a.category) - sections.indexOf(b.category) || byName(a, b));
+  return { terms, sections };
 }
 
-const byName = (a, b) => a.term.toLowerCase().localeCompare(b.term.toLowerCase());
-terms.sort((a, b) => sections.indexOf(a.category) - sections.indexOf(b.category) || byName(a, b));
-writeFileSync(join(root, 'terms.json'), JSON.stringify(terms, null, 2) + '\n');
+export const serializeTerms = (terms) => JSON.stringify(terms, null, 2) + '\n';
 
 // llms.txt — the whole glossary as flat text. Small enough (~10KB) to serve
 // complete rather than as an index, so an agent needs exactly one fetch.
-const inSection = (c) => terms.filter((t) => t.category === c);
-const llms = [
-  '# Definari',
-  '',
-  `> A plain-language, vendor-neutral glossary of AI, agentic engineering, and frontier technology — ${terms.length} terms across ${sections.length} categories. "Define the frontier."`,
-  '',
-  'Definitions aim to be short, correct, and jargon-light, and to describe the',
-  'field rather than any one vendor. This file is generated from the glossary',
-  'source and contains every term in full — no further fetches needed.',
-  '',
-  'Content licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).',
-  'Attribution: "Definari by KeMeK Network — https://definari.com".',
-  '',
-  ...sections.flatMap((c) => [
-    `## ${c}`,
+export const renderLlms = (terms, sections) =>
+  [
+    '# Definari',
     '',
-    ...inSection(c).map((t) => `- **${t.term}**${t.scope ? ` (${t.scope})` : ''}: ${t.definition}`),
+    `> A plain-language, vendor-neutral glossary of AI, agentic engineering, and frontier technology — ${terms.length} terms across ${sections.length} categories. "Define the frontier."`,
     '',
-  ]),
-].join('\n');
-writeFileSync(join(root, 'llms.txt'), llms);
+    'Definitions aim to be short, correct, and jargon-light, and to describe the',
+    'field rather than any one vendor. This file is generated from the glossary',
+    'source and contains every term in full — no further fetches needed.',
+    '',
+    'Content licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).',
+    'Attribution: "Definari by KeMeK Network — https://definari.com".',
+    '',
+    ...sections.flatMap((c) => [
+      `## ${c}`,
+      '',
+      ...inSection(terms, c).map((t) => `- **${t.term}**${t.scope ? ` (${t.scope})` : ''}: ${t.definition}`),
+      '',
+    ]),
+  ].join('\n');
 
-console.log(`parsed ${terms.length} terms across ${sections.length} categories:`);
-for (const c of sections) console.log(`  ${String(inSection(c).length).padStart(3)}  ${c}`);
-console.log('wrote terms.json, llms.txt');
+function build() {
+  const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+  const { terms, sections } = parseGlossary(readFileSync(join(root, 'data', 'glossary.md'), 'utf8'));
+  writeFileSync(join(root, 'terms.json'), serializeTerms(terms));
+  writeFileSync(join(root, 'llms.txt'), renderLlms(terms, sections));
+
+  console.log(`parsed ${terms.length} terms across ${sections.length} categories:`);
+  for (const c of sections) console.log(`  ${String(inSection(terms, c).length).padStart(3)}  ${c}`);
+  console.log('wrote terms.json, llms.txt');
+}
+
+// Only write files when run as a script; importing this module (the tests do)
+// must stay side-effect free.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) build();
