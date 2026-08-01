@@ -49,6 +49,11 @@ function hasSeparator(s) {
 // legitimate `**a** - x · **b** - y` form reads as zero terms written.
 const SUB_ENTRY = /\*\*[^*]+\*\*\s*[(—–-]/g;
 
+// Spliced into the drift cases rather than pasted: a literal non-breaking space is
+// invisible in the source, so the case testing drift would read identically to the
+// case testing the real separator — and a later editor could not tell them apart.
+const NBSP = String.fromCharCode(160);
+
 // `**a** (x) · **b** (y)` — build-terms.mjs expands this shape into one term per
 // part, but only on its non-bullet branch. The tell is a ` · ` list with any
 // bold-led item: requiring EVERY item bold-led misses the half-converted line,
@@ -134,8 +139,19 @@ function lostEntries(md) {
     if (bullet) {
       // The parser expands `**a** (x) · **b** (y)` only on its unbulleted branch;
       // behind a marker the same text collapses into one term named after the first.
-      const n = compactParts(def);
-      if (n) problems.push(`${at}  (compact line behind a bullet marker — all ${n} parts collapse into one term)`);
+      //
+      // Counted off the sub-entries WRITTEN as well as off the ` · ` split, because
+      // the split alone cannot see a drifted separator: an NBSP or a comma leaves
+      // one part, `compactParts` returns 0, and `got` is 1 because the bullet did
+      // parse — so both signals read clean and the branch stays silent on the
+      // compound fault, which is the one that loses the MOST terms. Neither count
+      // subsumes the other (a trailing plain part lifts the split above the written
+      // count), so the larger wins. The cost is the same aggressiveness the
+      // unbulleted branch already accepts: a definition that merely quotes two bold
+      // words before dashes reads as a collapsed list. A reword is cheaper than a
+      // silently dropped entry.
+      const n = Math.max(compactParts(def), (def.match(SUB_ENTRY) || []).length);
+      if (n > 1) problems.push(`${at}  (compact line behind a bullet marker — all ${n} parts collapse into one term)`);
       else if (got === 0) problems.push(`${at}  (bullet parsed to nothing)`);
       return;
     }
@@ -204,10 +220,19 @@ test('the drop detector catches each shape that loses a term', () => {
     // Separator drift: the count still matches, so only the written-vs-reachable
     // check sees it. The NBSP case is indistinguishable by eye.
     ['compact parts joined by a comma', '**proj** — **a** (x), **b** (y)', 'terms written'],
-    ['compact parts joined by a non-breaking space', '**proj** — **a** (x) · **b** (y)', 'terms written'],
+    ['compact parts joined by a non-breaking space', '**proj** — **a** (x)' + NBSP + '·' + NBSP + '**b** (y)', 'terms written'],
     ['aside on a compact line', '**proj** (the thing) — **a** (x) · **b** (y)', 'no parser branch'],
     ['compact line behind a bullet marker', '- **proj** — **a** (x) · **b** (y)', 'behind a bullet marker'],
     ['compact line behind a bullet, one part not bold-led', '- **proj** — **a** (x) · and also **b** (y)', 'behind a bullet marker'],
+    // Both faults at once — behind a marker AND with a drifted separator. Each is
+    // caught alone, and until the branch counted written sub-entries they cancelled:
+    // the split saw one part so the compact check stood down, and the bullet did
+    // parse so the parsed-to-nothing check stood down too.
+    ['compact behind a bullet, separator drifted to a comma', '- **proj** — **a** (x), **b** (y)', 'behind a bullet marker'],
+    ['compact behind a bullet, separator drifted to a non-breaking space', '- **proj** — **a** (x)' + NBSP + '· **b** (y)', 'behind a bullet marker'],
+    // A plain trailing part keeps the ` · ` split above the written-sub-entry count,
+    // so the split must stay in the comparison rather than be replaced by it.
+    ['compact behind a bullet, trailing part with no bold at all', '- **proj** — **a** (x) · and some prose', 'behind a bullet marker'],
     ['compact part that is not bold-led', '**proj** — **a** (x) · and also **b** (y)', 'expected 2 term(s), parsed 1'],
     ['unbulleted entry using a colon instead of a dash', '**t**: def.', 'no parser branch'],
     ['two bold terms inside one compact part', '**proj** — **a**, **b** (x) · **c** (y)', 'several bold terms'],

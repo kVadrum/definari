@@ -1,0 +1,25 @@
+# The suite pins the glossary parser, and terms.json / llms.txt are committed
+# artifacts generated from it — so a push that edits data/glossary.md without
+# re-running `npm run build` is a real failure this catches, not just a lint.
+name: ci
+
+on:
+  push:
+    branches: [dev]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          # Matches the development runtime. No cache: key and no `npm ci` —
+          # the project has zero dependencies and therefore no lockfile.
+          node-version: '24'
+      - run: npm test
