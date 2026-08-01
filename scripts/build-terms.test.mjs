@@ -27,52 +27,221 @@ test('committed llms.txt matches a fresh render', () => {
   assert.equal(renderLlms(terms, sections), readFileSync(join(root, 'llms.txt'), 'utf8'));
 });
 
-test('every entry-shaped line in the glossary actually parses', () => {
-  // Neither artifact test above can catch a DROPPED entry: a line the parser
-  // skips is absent from both sides of every comparison, so they stay green
-  // while the term silently never reaches the site or llms.txt.
-  //
-  // In another glossary built on the same parser, exactly this hid two
-  // losses — one for eight months. Both shapes are checked, because both lose
-  // terms silently: a bullet that yields nothing, and a compact project line
-  // whose parts are matched individually, so one malformed part vanishes while
-  // its siblings still parse.
+// A separator outside every `(...)` group divides a term from its definition; the
+// same character inside one is prose in an aside that owes no term. Depth is what
+// tells them apart: without it every line whose parenthetical happens to contain
+// an em dash would read as a lost entry. A colon counts because `**term**: def` is
+// a natural thing to write and the parser drops it whole.
+function hasSeparator(s) {
+  let depth = 0;
+  for (let k = 0; k < s.length; k++) {
+    const c = s[k];
+    if (c === '(') depth++;
+    else if (c === ')') depth = Math.max(0, depth - 1);
+    else if (depth === 0 && (c === '—' || c === '–' || c === ':' || (c === '-' && s[k - 1] === ' ' && s[k + 1] === ' '))) return true;
+  }
+  return false;
+}
+
+// The bold span that opens a sub-entry: `**term** (` or `**term** —`. Counting
+// these is how separator drift is caught, so the trailing class must hold every
+// divider the parser's own part regexes accept — the ASCII hyphen included, or the
+// legitimate `**a** - x · **b** - y` form reads as zero terms written.
+const SUB_ENTRY = /\*\*[^*]+\*\*\s*[(—–-]/g;
+
+// `**a** (x) · **b** (y)` — build-terms.mjs expands this shape into one term per
+// part, but only on its non-bullet branch. The tell is a ` · ` list with any
+// bold-led item: requiring EVERY item bold-led misses the half-converted line,
+// while dropping the multi-item requirement would flag a lone entry that merely
+// contrasts two bold things in its definition.
+function compactParts(def) {
+  const parts = def.split(' · ');
+  const boldLed = parts.filter((p) => p.trim().startsWith('**')).length;
+  return parts.length > 1 && boldLed >= 1 ? parts.length : 0;
+}
+
+// The parser's part-term capture, mirrored so the interior-bold mangle described
+// at the entry-level check below can be caught inside a compact part too.
+const PART_TERM = /^\*\*(.+?)\*\*\s*[(—–-]/;
+
+// Finds entries the parser loses. The two artifact tests above cannot see a
+// DROPPED entry: a line the parser skips is absent from both sides of each
+// comparison, so they stay green while the term silently never reaches the site
+// or llms.txt. In another glossary built on the same parser, exactly this hid
+// two losses — one for eight months.
+//
+// The load-bearing constraint: this must decide "was that meant to be an entry?"
+// WITHOUT reusing the parser's own entry regexes. Asking those only ever returns
+// the answer the parser already gave, so every line they reject — precisely the
+// lost ones — would read as prose and the gate would be a tautology. Two
+// independent intent markers are used instead: a bullet marker, and a separator
+// dash outside every paren group.
+function lostEntries(md) {
   const problems = [];
 
-  glossary().split('\n').forEach((raw, i) => {
-    const line = raw.trim();
-    if (!line || line.startsWith('#') || line.startsWith('>')) return; // parser skips these
-    const at = `L${i + 1}: ${line.slice(0, 80)}`;
-    const got = parseGlossary(line).terms.length;
+  md.split('\n').forEach((raw, i) => {
+    const shown = raw.trim();
+    // `>`, `+` and `1.` are markers build-terms.mjs knows nothing about, so a term
+    // written behind one is dropped whole. Strip them before classifying, so a line
+    // is judged on what it says rather than on a marker the parser cannot see.
+    const line = shown.replace(/^(?:[>+]\s*|\d+\.\s+)+/, '');
+    const at = `L${i + 1}: ${shown.slice(0, 80)}`;
+    // Intent is read off the stripped line, but the yield must be measured on the
+    // real one — stripping a marker the parser chokes on would otherwise hand back
+    // the terms it never actually produced.
+    const got = parseGlossary(shown).terms.length;
+    // Marker set tracks the parser's own `[-*]` — a `*` bullet is a real entry
+    // there, so a detector that only knew `-` would skip what it must catch.
+    const bulleted = /^[-*]\s+/.test(line);
+    const bullet = /^[-*]\s+\*\*/.test(line);
 
-    // Bullet marker set tracks the parser's own `[-*]`.
-    if (/^[-*]\s+\*\*/.test(line)) {
-      if (got === 0) problems.push(`${at}  (bullet parsed to nothing)`);
+    // Every bullet in this glossary is an entry (74 of 74), so a bullet that opens
+    // no bold term is a forgotten `**` rather than prose. That is the likeliest
+    // authoring slip here, and the parser drops the line whole.
+    if (bulleted && !bullet) {
+      problems.push(`${at}  (bullet with no bold term — wrap the term in **)`);
       return;
     }
 
-    const entry = line.match(/^\*\*(.+?)\*\*\s+[—–-]\s+(.+)$/);
-    if (!entry) return; // prose and headers — not entry-shaped
-    const want = entry[2].includes('**')
-      ? entry[2].split(' · ').filter((p) => p.trim().startsWith('**')).length
-      : 1;
-    if (got !== want) problems.push(`${at}  (expected ${want} term(s), parsed ${got})`);
+    // A bullet marker declares entry intent on its own. An unbulleted line needs a
+    // positive signal, because most `**`-leading lines in the file owe no term —
+    // prose lead-ins and bold subheaders.
+    if (!bullet) {
+      const lead = line.match(/^\*\*(.+?)\*\*/);
+      // A term is not a sentence, so a bold span closing on sentence punctuation is
+      // a prose lead-in (`**Living doc.** Append, don't rewrite — …`) even when the
+      // sentence after it happens to contain a dash.
+      if (!lead || /[.!?]$/.test(lead[1])) return;
+      if (!hasSeparator(line.slice(lead[0].length))) return;
+    }
+
+    const entry = line.match(/^(?:[-*]\s+)?\*\*(.+?)\*\*\s+[—–-]\s+(.+)$/);
+    if (!entry) {
+      problems.push(`${at}  (entry-shaped but matched no parser branch — put the term directly before the — or –)`);
+      return;
+    }
+    const [, term, def] = entry;
+
+    // The term capture is non-greedy but still backtracks across interior bold, so
+    // `**a**, **b** — def` yields ONE term literally named "a, b" and the rest are
+    // never terms at all. The branch above steers you into this, since "put the
+    // term directly before the dash" is exactly how a flagged aside gets reworded.
+    if (term.includes('**')) {
+      problems.push(`${at}  (several bold terms share one definition — give each its own line)`);
+      return;
+    }
+
+    if (bullet) {
+      // The parser expands `**a** (x) · **b** (y)` only on its unbulleted branch;
+      // behind a marker the same text collapses into one term named after the first.
+      const n = compactParts(def);
+      if (n) problems.push(`${at}  (compact line behind a bullet marker — all ${n} parts collapse into one term)`);
+      else if (got === 0) problems.push(`${at}  (bullet parsed to nothing)`);
+      return;
+    }
+
+    if (!def.includes('**')) {
+      if (got !== 1) problems.push(`${at}  (expected 1 term, parsed ${got})`);
+      return;
+    }
+
+    // Compact line. Every ` · ` part is matched on its own, so a part the parser
+    // cannot match is discarded outright rather than folded into a sibling's
+    // definition — every part owes a term, bold-led or not.
+    const parts = def.split(' · ');
+    if (got !== parts.length) {
+      problems.push(`${at}  (expected ${parts.length} term(s), parsed ${got})`);
+      return;
+    }
+    if (parts.some((p) => PART_TERM.exec(p)?.[1].includes('**'))) {
+      problems.push(`${at}  (several bold terms share one definition — give each its own line)`);
+      return;
+    }
+    // Counts alone cannot see separator DRIFT: put a non-breaking space, a bullet
+    // or a comma where ` · ` belongs and the greedy `(...)` capture swallows every
+    // sibling into the first part's definition while the count still matches. An
+    // NBSP is the dangerous one — it is visually identical to the real separator.
+    const written = (def.match(SUB_ENTRY) || []).length;
+    if (written !== parts.length) {
+      problems.push(`${at}  (${written} terms written, ${parts.length} reachable — parts must be separated by " · ")`);
+    }
   });
 
-  assert.deepEqual(problems, [], 'glossary entries lost by the parser — reword so each term is followed directly by — or –');
+  return problems;
+}
+
+test('every entry-shaped line in the glossary actually parses', () => {
+  assert.deepEqual(lostEntries(glossary()), [], 'glossary entries the parser loses — each line above says how');
 });
 
-test('the drop shapes that defeated the parser are detected, not swallowed', () => {
-  // Guards the guard: if a future parser change made these parse, the test above
-  // would go quiet for the right reason — but if the DETECTOR ever stopped
-  // recognising them as entry-shaped, it would go quiet for the wrong one.
-  const aside = '- **term** (a.k.a. alias) — definition.';
-  const trailing = '**proj** — **subterm** (definition) trailing prose · **other** (second)';
+// The two tests below pin the DETECTOR itself. Without them the gate is only ever
+// exercised against a glossary it already passes — green forever, and silent about
+// every shape it cannot see.
+test('the drop detector catches each shape that loses a term', () => {
+  // Each case pins the REASON, not just that something was flagged. A bare count
+  // lets a narrowed detector keep passing by reporting the right number of problems
+  // for the wrong cause — which is how the `*` bullet marker and the en-dash
+  // separator were both silently droppable while this test stayed green.
+  for (const [why, line, expected] of [
+    ['bullet with an aside before the dash', '- **t** (a.k.a. x) — def.', 'no parser branch'],
+    ['bullet with a balanced aside', '- **t** (a.k.a. **x**) — def.', 'no parser branch'],
+    ['bullet using a colon instead of a dash', '- **t**: def.', 'no parser branch'],
+    ['bullet with no space after the dash', '- **t** —def.', 'no parser branch'],
+    ['star bullet with an aside before the dash', '* **t** (a.k.a. x) — def.', 'no parser branch'],
+    ['bullet with the bold forgotten', '- t — def.', 'bullet with no bold term'],
+    ['bullet whose definition is only a bracket tag', '- **t** — [something]', 'bullet parsed to nothing'],
+    ['unbulleted entry with an aside before the dash', '**t** (a.k.a. x) — def.', 'no parser branch'],
+    ['unbulleted entry with an en-dash separator', '**t** (a.k.a. x) – def.', 'no parser branch'],
+    ['unbulleted entry with a hyphen separator', '**t** (a.k.a. x) - def.', 'no parser branch'],
+    ['unbulleted entry with no space after the dash', '**t** —def.', 'no parser branch'],
+    ['several bold terms sharing one definition', '- **a**, **b** — def.', 'several bold terms'],
+    ['a term written behind a blockquote marker', '> - **t** — def.', 'bullet parsed to nothing'],
+    ['a term written behind a plus marker', '+ **t** — def.', 'expected 1 term, parsed 0'],
+    ['a term written behind an ordered-list marker', '1. **t** — def.', 'expected 1 term, parsed 0'],
+    // `includes("**")` sends this down the compact branch, where the lone part is
+    // not bold-led, so nothing is pushed and the whole entry disappears.
+    ['unbulleted entry whose definition merely contains bold', '**t** — see **elsewhere** for this.', 'expected 1 term(s), parsed 0'],
+    // Separator drift: the count still matches, so only the written-vs-reachable
+    // check sees it. The NBSP case is indistinguishable by eye.
+    ['compact parts joined by a comma', '**proj** — **a** (x), **b** (y)', 'terms written'],
+    ['compact parts joined by a non-breaking space', '**proj** — **a** (x) · **b** (y)', 'terms written'],
+    ['aside on a compact line', '**proj** (the thing) — **a** (x) · **b** (y)', 'no parser branch'],
+    ['compact line behind a bullet marker', '- **proj** — **a** (x) · **b** (y)', 'behind a bullet marker'],
+    ['compact line behind a bullet, one part not bold-led', '- **proj** — **a** (x) · and also **b** (y)', 'behind a bullet marker'],
+    ['compact part that is not bold-led', '**proj** — **a** (x) · and also **b** (y)', 'expected 2 term(s), parsed 1'],
+    ['unbulleted entry using a colon instead of a dash', '**t**: def.', 'no parser branch'],
+    ['two bold terms inside one compact part', '**proj** — **a**, **b** (x) · **c** (y)', 'several bold terms'],
+  ]) {
+    const found = lostEntries(line);
+    assert.equal(found.length, 1, `detector missed: ${why} — ${line}`);
+    assert.ok(found[0].includes(expected), `wrong reason for ${why}: got "${found[0]}", wanted "${expected}"`);
+  }
+});
 
-  assert.equal(parseGlossary(aside).terms.length, 0, 'aside-before-dash should still drop');
-  assert.match(aside.trim(), /^[-*]\s+\*\*/, 'detector must see it as an entry-shaped bullet');
-
-  assert.equal(parseGlossary(trailing).terms.length, 1, 'one part parses, one is lost');
-  const parts = trailing.match(/^\*\*(.+?)\*\*\s+[—–-]\s+(.+)$/)[2].split(' · ');
-  assert.equal(parts.filter((p) => p.trim().startsWith('**')).length, 2, 'detector must expect 2');
+test('the drop detector stays quiet on lines that owe no term', () => {
+  // Widening the detector is only safe while this holds: the real glossary carries
+  // prose, blockquote notes, headings and a rule line, and none of them owe a term.
+  for (const line of [
+    '# DEFINARI',
+    '## 7 · Frontier (growing)',
+    '---',
+    'A plain-language, vendor-neutral glossary of the language of frontier',
+    'technology — **starting with AI and agentic engineering**, growing outward to',
+    'Definitions aim to be short, correct, and jargon-light. A living resource —',
+    '> Starts with AI; this section will broaden into bleeding-edge computing,',
+    '*Definari · clear definitions for the frontier of technology · a public work.*',
+    '- **t** — a normal entry.',
+    '- **top-p / top-k sampling** — nucleus cutoff / fixed-count cutoff.',
+    '- **t** — a normal entry that ends with a tag. [something]',
+    '**proj** — **a** (x) · **b** (y)',
+    // Dash-separated compact parts are a shape the parser genuinely supports, so
+    // the written-vs-parts count must accept the ASCII hyphen as a divider too.
+    '**proj** — **a** - x · **b** - y',
+    // Prose lead-ins may carry a dash in the sentence that follows the bold span.
+    '**Bold lead.** A sentence — with a dash in it.',
+    '> **Bold lead.** A sentence — with a dash in it.',
+    '**Runtimes / frameworks**',
+  ]) {
+    assert.deepEqual(lostEntries(line), [], `false positive on: ${line}`);
+  }
 });

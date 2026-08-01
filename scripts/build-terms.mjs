@@ -1,7 +1,7 @@
 // Ingest pipeline: parse data/glossary.md (prose) -> terms.json (structured)
 // + llms.txt (flat text for agents). Tolerant by design — the glossary is
 // hand-written markdown. Re-run after editing it:  npm run build
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
 
@@ -128,5 +128,9 @@ function build() {
 }
 
 // Only write files when run as a script; importing this module (the tests do)
-// must stay side-effect free.
-if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) build();
+// must stay side-effect free. argv[1] keeps the path as typed while
+// import.meta.url is already symlink-resolved, so the two are compared after
+// realpath — otherwise invoking the build through a symlink matches nothing,
+// writes nothing, and still exits 0, which reads exactly like a successful build.
+const entry = process.argv[1] && existsSync(process.argv[1]) ? realpathSync(process.argv[1]) : null;
+if (entry && import.meta.url === pathToFileURL(entry).href) build();
