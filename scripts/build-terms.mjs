@@ -13,6 +13,25 @@ const clean = (s) =>
     .replace(/\s+/g, ' ')
     .trim();
 
+// A see-also list is a trailing bracket group on a definition:
+//   - **RAG** — retrieval-augmented generation. [see: Embedding, Vector database]
+// It must be stripped BEFORE splitScope runs. splitScope accepts any trailing
+// bracket group, so a list left in place is consumed whole — targets and all —
+// and reported as the scope. The list may sit on either side of the scope tag,
+// so both orders match: the second branch stops the match at the see group's
+// closing bracket (lookahead) and lets the tag survive for splitScope to find.
+const splitSeeAlso = (def) => {
+  let m = def.match(/\s*\[see:\s*([^\]]*)\]\s*$/i);
+  if (!m) m = def.match(/\s*\[see:\s*([^\]]*)\](?=\s*\[(?:scope:\s*)?[^\]]+\]\s*$)/i);
+  if (!m) return { def: def.trim(), seeAlso: null };
+  return {
+    def: (def.slice(0, m.index) + def.slice(m.index + m[0].length)).trim(),
+    // Targets as authored, trimmed only — the gate reports names verbatim,
+    // and a cleaned name would not match what is written in the glossary.
+    seeAlso: m[1].split(',').map((s) => s.trim()),
+  };
+};
+
 const splitScope = (def) => {
   const m = def.match(/\s*\[(?:scope:\s*)?([^\]]+)\]\s*$/);
   if (!m) return { def: def.trim(), scope: null };
@@ -38,12 +57,20 @@ export function parseGlossary(md) {
   const sections = [];
 
   const push = (term, def, scopeHint) => {
-    const { def: d, scope } = splitScope(def);
+    // See-also first, scope second — extraction order is the mechanism, since
+    // the two groups may appear in either order on the line.
+    const { def: stripped, seeAlso } = splitSeeAlso(def);
+    const { def: d, scope } = splitScope(stripped);
     const t = clean(term);
     const definition = clean(d);
     if (!t || !definition) return;
     if (!sections.includes(section)) sections.push(section);
-    terms.push({ term: t, definition, category: section, scope: scope || scopeHint || group || null });
+    const entry = { term: t, definition, category: section, scope: scope || scopeHint || group || null };
+    // Attached only when a list was authored — an absent key, not an empty
+    // array, is what keeps terms.json and llms.txt byte-identical while no
+    // term uses the syntax.
+    if (seeAlso) entry.seeAlso = seeAlso;
+    terms.push(entry);
   };
 
   for (const raw of md.split('\n')) {
@@ -112,6 +139,52 @@ export function findDuplicateTerms(terms) {
     .sort((a, b) => a.term.localeCompare(b.term));
 }
 
+// Third authoring gate: a cross-reference pointing at a term that does not
+// exist is a broken link on the public glossary, and the parser carries
+// targets through faithfully, so nothing else would report it. A target
+// resolves through the SAME normalisation a headword got on the way in —
+// `clean`, then case-folded — so "[see: embedding]" and "[see: **Embedding**]"
+// both reach a term written "Embedding". The names REPORTED are as authored: the messages exist
+// to be searched for in data/glossary.md, and a folded name does not match
+// what is written there.
+export function findBrokenCrossRefs(terms) {
+  const names = new Set(terms.map((t) => t.term.trim().toLowerCase()));
+  const problems = [];
+  for (const { term, seeAlso } of terms) {
+    if (!seeAlso) continue;
+    const seen = new Set();
+    for (const authored of seeAlso) {
+      const target = authored.trim();
+      // Matched through `clean` because that is what a TERM is stored as — the
+      // parser cleans every headword on the way in, so comparing a raw target
+      // against a cleaned name compares unlike things and reports "unresolved"
+      // for a term that plainly exists. `[see: **RAG**]` is the shape that bites:
+      // definitions bold their terms everywhere else in this glossary, so it is
+      // the natural thing to write.
+      const key = clean(target).toLowerCase();
+      // A blank target folds to "" and matches no term, so an empty list or a
+      // bare comma reports as unresolved rather than being silently skipped.
+      if (!names.has(key)) {
+        problems.push({ term: term.trim(), target, kind: 'unresolved' });
+        continue;
+      }
+      if (key === term.trim().toLowerCase()) {
+        problems.push({ term: term.trim(), target, kind: 'self' });
+        continue;
+      }
+      // Only healthy targets enter `seen`, so the duplicate fault fires on
+      // repeats of a resolvable target; a broken one repeated just reports
+      // its own fault again.
+      if (seen.has(key)) {
+        problems.push({ term: term.trim(), target, kind: 'duplicate' });
+        continue;
+      }
+      seen.add(key);
+    }
+  }
+  return problems;
+}
+
 export const serializeTerms = (terms) => JSON.stringify(terms, null, 2) + '\n';
 
 // llms.txt — the whole glossary as flat text. Small enough (~10KB) to serve
@@ -132,7 +205,7 @@ export const renderLlms = (terms, sections) =>
     ...sections.flatMap((c) => [
       `## ${c}`,
       '',
-      ...inSection(terms, c).map((t) => `- **${t.term}**${t.scope ? ` (${t.scope})` : ''}: ${t.definition}`),
+      ...inSection(terms, c).map((t) => `- **${t.term}**${t.scope ? ` (${t.scope})` : ''}: ${t.definition}${t.seeAlso ? ` See also: ${t.seeAlso.join(', ')}.` : ''}`),
       '',
     ]),
   ].join('\n');
@@ -149,6 +222,17 @@ function build() {
   if (duplicates.length) {
     for (const { term, count } of duplicates) {
       console.error(`duplicate term: ${term} (${count} entries)`);
+    }
+    process.exitCode = 1;
+    return;
+  }
+
+  // Same refusal shape, same reasoning: a build that wrote anyway would
+  // publish broken links, so fail before writing anything.
+  const broken = findBrokenCrossRefs(terms);
+  if (broken.length) {
+    for (const { kind, term, target } of broken) {
+      console.error(`${kind} cross-reference: ${term}${kind === 'self' ? '' : ` -> "${target}"`}`);
     }
     process.exitCode = 1;
     return;

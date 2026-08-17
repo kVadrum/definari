@@ -9,7 +9,7 @@ import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
-import { findDuplicateTerms, parseGlossary, serializeTerms, renderLlms } from './build-terms.mjs';
+import { findBrokenCrossRefs, findDuplicateTerms, parseGlossary, serializeTerms, renderLlms } from './build-terms.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const glossary = () => readFileSync(join(root, 'data', 'glossary.md'), 'utf8');
@@ -374,4 +374,91 @@ test('the build refuses to write when a term is defined twice', () => {
   assert.equal(run.status, 1, `expected a clean refusal, got status=${run.status} stderr=${run.stderr}`);
   assert.match(run.stderr, /duplicate term: Alpha \(2 entries\)/);
   assert.ok(!run.wrote, 'wrote artifacts anyway — the ambiguity is baked into terms.json and llms.txt');
+});
+
+// ── see-also cross-references ────────────────────────────────────────────────
+// A dangling cross-reference is a broken link on a public glossary, and the
+// parser carries targets through faithfully, so no earlier gate sees it.
+
+// Two terms to point at, so a reference can be resolvable or not by choice
+// rather than by accident of the fixture having nothing in it.
+const refs = (body) => parseGlossary(`## S\n${body}\n- **Embedding** — a vector.`).terms;
+const ragIn = (body) => refs(body).find((t) => t.term === 'RAG');
+
+test('a see-also group is extracted whichever side of the scope tag it sits on', () => {
+  // The load-bearing case. `splitScope` matches ANY trailing bracket group, so a
+  // see-also list left in place is swallowed whole and reported as the scope —
+  // silently, since a scope of "see: Embedding" is a perfectly valid string. That
+  // makes extraction ORDER the mechanism, and these cases are what pin it. The
+  // legacy bare tag is here too: it predates this syntax and must keep working.
+  for (const [why, line, expected] of [
+    ['see alone', '- **RAG** — g. [see: Embedding]', { scope: null, seeAlso: ['Embedding'] }],
+    ['see then scope', '- **RAG** — g. [see: Embedding] [scope: ir]', { scope: 'ir', seeAlso: ['Embedding'] }],
+    ['scope then see', '- **RAG** — g. [scope: ir] [see: Embedding]', { scope: 'ir', seeAlso: ['Embedding'] }],
+    ['scope alone', '- **RAG** — g. [scope: ir]', { scope: 'ir', seeAlso: undefined }],
+    ['legacy bare tag', '- **RAG** — g. [something]', { scope: 'something', seeAlso: undefined }],
+  ]) {
+    const t = ragIn(line);
+    assert.equal(t.definition, 'g.', `${why}: bracket groups must leave the definition`);
+    assert.equal(t.scope, expected.scope, why);
+    assert.deepEqual(t.seeAlso, expected.seeAlso, why);
+  }
+});
+
+test('a term with no cross-references carries no seeAlso key at all', () => {
+  // Not cosmetic: an absent key rather than an empty array is the whole reason
+  // terms.json and llms.txt stay byte-identical while the glossary uses none of
+  // this. Emitting `seeAlso: []` would rewrite all 74 entries on the next build.
+  assert.ok(!('seeAlso' in ragIn('- **RAG** — g.')), 'empty seeAlso must be omitted, not emitted');
+});
+
+test('findBrokenCrossRefs flags every broken shape', () => {
+  for (const [why, body, expected] of [
+    ['a target no term defines', '- **RAG** — g. [see: Vectore database]', [{ term: 'RAG', target: 'Vectore database', kind: 'unresolved' }]],
+    ['a term pointing at itself', '- **RAG** — g. [see: RAG]', [{ term: 'RAG', target: 'RAG', kind: 'self' }]],
+    ['the same target twice', '- **RAG** — g. [see: Embedding, Embedding]', [{ term: 'RAG', target: 'Embedding', kind: 'duplicate' }]],
+    // A bare comma and an empty group both fold to "", which matches no term.
+    // Reported rather than skipped: silently dropping it hides the typo.
+    ['a blank target between commas', '- **RAG** — g. [see: Embedding, , Embedding]', [{ term: 'RAG', target: '', kind: 'unresolved' }, { term: 'RAG', target: 'Embedding', kind: 'duplicate' }]],
+    ['an entirely empty group', '- **RAG** — g. [see: ]', [{ term: 'RAG', target: '', kind: 'unresolved' }]],
+    // Duplicate wins over unresolved here because the mixed spellings resolve to
+    // one term — which only holds while targets are matched through `clean`.
+    ['one target written two ways', '- **RAG** — g. [see: Embedding, **embedding**]', [{ term: 'RAG', target: '**embedding**', kind: 'duplicate' }]],
+  ]) {
+    assert.deepEqual(findBrokenCrossRefs(refs(body)), expected, why);
+  }
+});
+
+test('findBrokenCrossRefs stays quiet on references that resolve', () => {
+  // The counter-pressure. A target is matched through the same `clean` + fold a
+  // HEADWORD got on the way in, because comparing a raw target against a cleaned
+  // name compares unlike things — and definitions bold their terms everywhere
+  // else here, so `[see: **Embedding**]` is the natural thing to write.
+  for (const [why, body] of [
+    ['an exact match', '- **RAG** — g. [see: Embedding]'],
+    ['a lower-cased target', '- **RAG** — g. [see: embedding]'],
+    ['a bold-wrapped target', '- **RAG** — g. [see: **Embedding**]'],
+    ['a code-ticked target', '- **RAG** — g. [see: `Embedding`]'],
+    ['a padded target', '- **RAG** — g. [see:   Embedding  ]'],
+    ['no cross-references at all', '- **RAG** — g.'],
+    ['a legacy bare tag, which is a scope and not a reference', '- **RAG** — g. [something]'],
+  ]) {
+    assert.deepEqual(findBrokenCrossRefs(refs(body)), [], `false positive on ${why}`);
+  }
+});
+
+test('llms.txt renders cross-references, and renders nothing when there are none', () => {
+  const { terms, sections } = parseGlossary('## S\n- **RAG** — g. [see: Embedding, Vector]\n- **Embedding** — v.\n- **Vector** — v.');
+  const lines = renderLlms(terms, sections).split('\n').filter((l) => l.startsWith('- **'));
+  assert.ok(lines.includes('- **RAG**: g. See also: Embedding, Vector.'), lines.join('\n'));
+  assert.ok(lines.includes('- **Embedding**: v.'), 'a term without references must gain no trailing marker');
+});
+
+test('the build refuses to write when a cross-reference is broken', () => {
+  // Same reason the duplicate gate is spawned rather than called: the refusal
+  // lives in build(), which CI never runs.
+  const run = runBuild(`${FIXTURE}- **Gamma** — the third letter. [see: Delta]\n`);
+  assert.equal(run.status, 1, `expected a clean refusal, got status=${run.status} stderr=${run.stderr}`);
+  assert.match(run.stderr, /unresolved cross-reference: Gamma -> "Delta"/);
+  assert.ok(!run.wrote, 'wrote artifacts anyway — a broken link is now baked into llms.txt');
 });
