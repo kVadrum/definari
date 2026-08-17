@@ -91,6 +91,27 @@ export function parseGlossary(md) {
   return { terms, sections };
 }
 
+// The drop detector in the test suite catches entries the parser loses; this
+// catches the mirror failure — the same term defined twice. The parser happily
+// emits both, downstream consumers let the later one win, and nothing reports it.
+// Comparison keys on the trimmed, case-folded term so "Agent" and " agent " are
+// the same entry — but the term REPORTED is the first spelling encountered, not
+// the fold. The only thing anyone does with this message is go find the term in
+// data/glossary.md, and a lower-cased headword does not match what is written
+// there, so folding the output costs the reader the one search that resolves it.
+export function findDuplicateTerms(terms) {
+  const seen = new Map();
+  for (const { term } of terms) {
+    const key = term.trim().toLowerCase();
+    const hit = seen.get(key);
+    if (hit) hit.count++;
+    else seen.set(key, { term: term.trim(), count: 1 });
+  }
+  return [...seen.values()]
+    .filter(({ count }) => count > 1)
+    .sort((a, b) => a.term.localeCompare(b.term));
+}
+
 export const serializeTerms = (terms) => JSON.stringify(terms, null, 2) + '\n';
 
 // llms.txt — the whole glossary as flat text. Small enough (~10KB) to serve
@@ -119,6 +140,20 @@ export const renderLlms = (terms, sections) =>
 function build() {
   const root = join(dirname(fileURLToPath(import.meta.url)), '..');
   const { terms, sections } = parseGlossary(readFileSync(join(root, 'data', 'glossary.md'), 'utf8'));
+
+  // Fail before writing anything: regenerating the artifacts from a glossary
+  // that defines one term twice would bake the ambiguity into both outputs.
+  // exitCode rather than process.exit so the stderr lines flush — a piped
+  // stderr (CI) is asynchronous on POSIX and exit() can truncate it.
+  const duplicates = findDuplicateTerms(terms);
+  if (duplicates.length) {
+    for (const { term, count } of duplicates) {
+      console.error(`duplicate term: ${term} (${count} entries)`);
+    }
+    process.exitCode = 1;
+    return;
+  }
+
   writeFileSync(join(root, 'terms.json'), serializeTerms(terms));
   writeFileSync(join(root, 'llms.txt'), renderLlms(terms, sections));
 

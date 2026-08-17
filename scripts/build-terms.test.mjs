@@ -3,11 +3,13 @@
 // straight to definari.com with no human in the loop.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 
-import { parseGlossary, serializeTerms, renderLlms } from './build-terms.mjs';
+import { findDuplicateTerms, parseGlossary, serializeTerms, renderLlms } from './build-terms.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const glossary = () => readFileSync(join(root, 'data', 'glossary.md'), 'utf8');
@@ -269,4 +271,107 @@ test('the drop detector stays quiet on lines that owe no term', () => {
   ]) {
     assert.deepEqual(lostEntries(line), [], `false positive on: ${line}`);
   }
+});
+
+// ── duplicate terms — the drop detector's mirror ─────────────────────────────
+// The detector above catches entries the parser LOSES. These catch the opposite:
+// the same term defined twice. Both artifact tests stay green through it, because
+// a duplicate appears identically on both sides of each comparison — terms.json
+// simply carries two objects and the later definition wins wherever a consumer
+// keys by term.
+
+const asTerms = (names) => names.map((term) => ({ term }));
+
+test('findDuplicateTerms flags every shape of repeat', () => {
+  // Cases pin the reported term and count, not merely that something was flagged:
+  // a detector narrowed to exact string equality would still return the right
+  // NUMBER of problems on the first case while missing every one below it.
+  //
+  // The reported spelling is pinned for the same reason. Comparison folds case,
+  // so it would be natural to report the fold — and then the message names a term
+  // that does not appear in data/glossary.md, defeating the only search the
+  // reader is going to run. Each case below spells the expectation as authored.
+  for (const [why, names, expected] of [
+    ['an exact repeat', ['Agent', 'Agent'], [{ term: 'Agent', count: 2 }]],
+    ['a repeat differing only in case', ['Agent', 'agent'], [{ term: 'Agent', count: 2 }]],
+    ['a repeat differing only in surrounding space', ['Agent', ' Agent '], [{ term: 'Agent', count: 2 }]],
+    ['three definitions of one term', ['RAG', 'rag', 'Rag'], [{ term: 'RAG', count: 3 }]],
+    ['an all-caps term reported as written rather than folded', ['LLM', 'llm'], [{ term: 'LLM', count: 2 }]],
+    [
+      'two duplicated terms, reported alphabetically rather than in encounter order',
+      ['Zeta', 'zeta', 'Alpha', 'alpha'],
+      [{ term: 'Alpha', count: 2 }, { term: 'Zeta', count: 2 }],
+    ],
+  ]) {
+    assert.deepEqual(findDuplicateTerms(asTerms(names)), expected, why);
+  }
+});
+
+test('findDuplicateTerms stays quiet when no term repeats', () => {
+  // The counter-pressure on the case-folding above: fold too hard — on punctuation,
+  // or on a prefix — and legitimately distinct headwords start reporting as one.
+  for (const [why, names] of [
+    ['an empty glossary', []],
+    ['a lone term', ['Agent']],
+    ['distinct terms sharing a stem', ['Agent', 'Agentic', 'Agency']],
+    ['a term that is a prefix of another', ['top-p', 'top-p / top-k sampling']],
+    ['terms differing only by punctuation', ['fine-tuning', 'fine tuning']],
+  ]) {
+    assert.deepEqual(findDuplicateTerms(asTerms(names)), [], `false positive on ${why}`);
+  }
+});
+
+test('the committed glossary defines no term twice', () => {
+  const { terms } = parseGlossary(glossary());
+  assert.deepEqual(findDuplicateTerms(terms), [], 'terms defined more than once — the later definition wins downstream');
+});
+
+// Running the real script against fixture content is the only way to reach the
+// build-time branch: build() is not exported, and it derives its root from its own
+// location, so the fixture must sit beside a COPY. A symlink resolves back to the
+// real scripts/ — the entry guard is written against realpath — and would rewrite
+// the committed artifacts from a two-term glossary.
+function runBuild(glossaryText) {
+  const dir = mkdtempSync(join(tmpdir(), 'definari-build-'));
+  try {
+    mkdirSync(join(dir, 'data'));
+    mkdirSync(join(dir, 'scripts'));
+    copyFileSync(join(root, 'scripts', 'build-terms.mjs'), join(dir, 'scripts', 'build-terms.mjs'));
+    writeFileSync(join(dir, 'data', 'glossary.md'), glossaryText);
+    // Timeout because `node --test` imposes none: a script that hangs would hang
+    // CI rather than fail it, and a gate that can hang is worse than one that is
+    // merely wrong — nobody reads a run that never ends.
+    const run = spawnSync(process.execPath, [join(dir, 'scripts', 'build-terms.mjs')], { encoding: 'utf8', timeout: 30_000 });
+    return { ...run, wrote: existsSync(join(dir, 'terms.json')) || existsSync(join(dir, 'llms.txt')) };
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+const FIXTURE = ['## Letters', '', '- **Alpha** — the first letter.', '- **Beta** — the second letter.', ''].join('\n');
+
+test('the build writes its artifacts when no term repeats', () => {
+  // Positive control for the test below, and the reason it is worth its runtime:
+  // a fixture tree broken for ANY unrelated reason — a copy that did not land, a
+  // path that does not resolve — exits non-zero and writes nothing, which is
+  // exactly what the duplicate test asserts. Without this, that test passes while
+  // proving nothing about duplicates.
+  const run = runBuild(FIXTURE);
+  assert.equal(run.status, 0, `clean build failed: ${run.stderr}`);
+  assert.ok(run.wrote, 'clean build wrote no artifacts');
+});
+
+test('the build refuses to write when a term is defined twice', () => {
+  // CI runs `npm test`, never `npm run build`, so without this the duplicate gate
+  // ships unexercised. The indirect signal is not a substitute: a stale artifact
+  // does eventually redden the two comparisons at the top of this file, but it
+  // reports "artifact out of date" and sends the reader to `npm run build` rather
+  // than to the duplicated term.
+  const run = runBuild(`${FIXTURE}- **alpha** — a second, conflicting definition.\n`);
+  // `status === 1`, not `!== 0`: a process killed by a signal reports status null,
+  // which is `!== 0` and would read as a correct refusal. The interesting failures
+  // here — a hang hitting the timeout, an OOM — all arrive as null.
+  assert.equal(run.status, 1, `expected a clean refusal, got status=${run.status} stderr=${run.stderr}`);
+  assert.match(run.stderr, /duplicate term: Alpha \(2 entries\)/);
+  assert.ok(!run.wrote, 'wrote artifacts anyway — the ambiguity is baked into terms.json and llms.txt');
 });
