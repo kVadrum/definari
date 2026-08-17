@@ -268,6 +268,16 @@ test('the drop detector stays quiet on lines that owe no term', () => {
     '**Bold lead.** A sentence — with a dash in it.',
     '> **Bold lead.** A sentence — with a dash in it.',
     '**Runtimes / frameworks**',
+    // See-also groups postdate this detector, and the real glossary uses none —
+    // so without these the first authored cross-reference is the first time the
+    // two features meet, in a commit about content rather than about parsing.
+    // The colon inside `[see: …]` is the hazard: `hasSeparator` counts depth on
+    // parentheses only, so a bracket group cannot hide one from it.
+    '- **t** — a normal entry. [see: Other]',
+    '- **t** — a normal entry. [see: Other, Another]',
+    '- **t** — a normal entry. [see: Other] [scope: x]',
+    '- **t** — a normal entry. [scope: x] [see: Other]',
+    '**t** — an unbulleted entry. [see: Other]',
   ]) {
     assert.deepEqual(lostEntries(line), [], `false positive on: ${line}`);
   }
