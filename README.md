@@ -1,60 +1,76 @@
 # Definari
 
-A plain-language, vendor-neutral glossary of **the language of frontier
-technology** — starting with AI and agentic engineering, growing toward the
-bleeding edge of computing and science. Built for humans learning the field and
-for the agents reading along.
+**[definari.com](https://definari.com)** is a plain-language, vendor-neutral glossary of the language of frontier technology, starting with AI and agentic engineering.
+It is written for people learning the field and for the agents reading along.
 
-**Public resource.** Nothing here is specific to any one shop's internal tools —
-just the terms of the art.
+Definitions are short, correct and jargon-light, and they describe the field rather than any one company's product.
+The glossary grows as the field moves.
 
-## Run
+## Use the glossary
+
+- **Read it** at [definari.com](https://definari.com).
+  Search filters as you type, the chips filter by category, and every entry has its own anchor so a definition can be linked directly.
+  Press `/` to jump to the search box and `Esc` to clear it.
+- **Feed it to an agent:** [`/llms.txt`](https://definari.com/llms.txt) is the whole glossary as one plain-text file, so a single fetch is enough.
+- **Use the data:** [`/terms.json`](https://definari.com/terms.json) is an array of `{ term, definition, category, scope }`, where `scope` is a short qualifier or `null`.
+
+The definitions are licensed CC BY 4.0, so you may reuse them with attribution (see [License](#license)).
+
+## Run it locally
+
+Needs Node (CI runs 24) and Python 3.
+There are no dependencies to install.
 
 ```sh
 npm run build      # data/glossary.md  ->  public/terms.json + public/llms.txt
 npm run dev        # serves public/ on http://localhost:5196
+npm test           # the parser and artifact checks, via node:test
 ```
 
-Set `DEFINARI_HOST` to bind the dev server somewhere other than localhost.
+Set `DEFINARI_HOST` to bind the dev server to an address other than localhost.
 
-## Shape
+## Add or change a term
 
-- `data/glossary.md` — the prose source of truth (hand-written).
-- `scripts/build-terms.mjs` — tolerant parser; markdown → structured `terms.json`.
-- `public/` — everything the site serves, and nothing else:
-  - `terms.json` — `{ term, definition, category, scope }[]`; what the page loads.
-  - `llms.txt` — the whole glossary as flat text, for agents and LLMs.
-  - `index.html` / `styles.css` / `app.js` — the page (live search + category filter).
-- `scripts/og-card.html` — source for `public/og.png`, the social preview card.
-- `wrangler.jsonc` — deploys `public/` as a Cloudflare Workers static-assets site.
+Edit `data/glossary.md`, then run `npm run build`.
+Never edit `terms.json` or `llms.txt` by hand, because both are generated.
+The test suite compares the committed files against a fresh build, so a glossary edit pushed without a rebuild fails CI rather than shipping a stale page.
 
-To **add terms**: edit `data/glossary.md`, re-run `npm run build`. Never edit
-`terms.json` or `llms.txt` by hand — both are generated.
+## How it is built
 
-The page is set in Fraunces and IBM Plex Mono, loaded from Google Fonts — the
-only external request it makes. Everything else is served from this repo, and
-the type falls back to a local serif stack if the request never lands.
+- `data/glossary.md` is the source of truth, written by hand.
+- `scripts/build-terms.mjs` parses it into `terms.json` and `llms.txt`.
+  It refuses to build when a term is defined twice, and the tests catch entry-shaped lines it would otherwise skip without a word.
+- `public/` is everything the site serves, and nothing else is served:
+  - `index.html`, `styles.css` and `app.js` make up the page, which renders `terms.json` in the browser.
+  - `fonts/` holds the Fraunces and IBM Plex Mono subsets, self-hosted.
+  - `_headers` sets the response headers, including a strict Content-Security-Policy.
+  - `robots.txt`, `sitemap.xml` and `og.png` (the social card) complete the set.
+- `scripts/og-card.html` is the source for `public/og.png`.
+- `wrangler.jsonc` deploys `public/` as a Cloudflare Workers static-assets site.
 
-Press `/` to jump to the search box, `Esc` to clear it. Every entry has its own
-anchor, so a definition can be linked directly.
+The page makes no request to any other origin: no web-font service and no analytics.
+
+## Deploy
+
+A push to `main` deploys through Cloudflare's Git integration, which serves `public/` exactly as committed.
+To roll back, revert the change on `main`, or roll back to an earlier version from the Worker's Deployments page in the Cloudflare dashboard.
 
 ## Status
 
 - 74 terms across 7 categories, covering the AI and agentic-engineering core.
-  The "Frontier" section is deliberately thin, stubbed for the planned expansion
-  into broader bleeding-edge tech and science. (`package.json` carries the
-  version — this section deliberately doesn't restate it.)
-- Next: a richer schema (examples, cross-links, sources) and a wider term set.
+  The "Frontier" section is deliberately thin, ready for the expansion into wider computing and science.
+- Next: a richer schema (examples, cross-links and sources) and a wider set of terms.
+
+`package.json` carries the version, so this section does not repeat it.
 
 ## License
 
 This repository is dual-licensed:
 
-- **Code** (HTML, CSS, JavaScript, build scripts, configuration) — [MIT](./LICENSE).
-- **Content** (the definitions in `data/glossary.md`, and `terms.json` /
-  `llms.txt` generated from it) —
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Trademarks** — the "Definari" name and the "define the frontier" wordmark
-  are not licensed. See [`LICENSE`](./LICENSE) for the trademark note.
+- **Code** (HTML, CSS, JavaScript, build scripts, configuration): [MIT](./LICENSE).
+- **Content** (the definitions in `data/glossary.md`, the `terms.json` and `llms.txt` generated from them, and the site's prose): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Fonts** (Fraunces and IBM Plex Mono in `public/fonts/`): the [SIL Open Font License 1.1](https://openfontlicense.org), with each licence beside the files.
+- **Names and logos:** the "Definari" name and wordmark, the "define the frontier" tagline, and the favicon and social-card artwork are not licensed; all rights reserved.
+  See [`LICENSE`](./LICENSE).
 
 KeMeK Network © 2026.

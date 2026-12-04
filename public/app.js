@@ -58,6 +58,13 @@ function highlight(text, q) {
     return frag;
   }
   const hay = norm(text);
+  // Positions found in the lowercased copy are applied to the original, which
+  // only lines up while lowercasing keeps the length. "İ" does not (it becomes
+  // two code units), so draw no marks rather than draw them in the wrong place.
+  if (hay.length !== text.length) {
+    frag.append(text);
+    return frag;
+  }
   let from = 0;
   for (;;) {
     const at = hay.indexOf(q, from);
@@ -247,8 +254,9 @@ try {
 
   const used = new Set();
   for (const t of terms) {
-    let id = slugify(t.term) || 'term';
-    while (used.has(id)) id += '-2';
+    const base = slugify(t.term) || 'term';
+    let id = base;
+    for (let n = 2; used.has(id); n++) id = `${base}-${n}`;
     used.add(id);
     t.id = id;
   }
@@ -260,8 +268,10 @@ try {
   flashTarget();
   firstPaint = false;
 } catch (err) {
-  results.replaceChildren(
-    el('p', 'empty', 'Couldn’t load terms.json — run ', el('code', '', 'npm run build'), ' to generate it from the glossary.')
-  );
+  // A visitor cannot fix a failed fetch, but the whole glossary is also one
+  // static text file — point there rather than at a dead end.
+  const plain = el('a', '', 'read it as plain text');
+  plain.href = './llms.txt';
+  results.replaceChildren(el('p', 'empty', 'The glossary didn’t load. Reload the page, or ', plain, '.'));
   console.error(err);
 }

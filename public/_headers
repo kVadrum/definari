@@ -1,5 +1,22 @@
 # Cloudflare Workers static-assets response headers. Parsed, never served.
-# Font files carry their upstream version in the name, so a change ships under
-# a new path and an old one can be cached for good.
+
+# The page loads nothing from any other origin — fonts are self-hosted, the
+# script and data are same-origin — so the policy can be this strict. Its one
+# allowance is img-src data:, for the paper-grain SVG in styles.css. The
+# inline JSON-LD block is data, not script, so it needs no exception. Anything
+# a CDN tries to inject (an analytics beacon, say) is refused, which is the
+# point.
+/*
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+
+# Cached for good, so a file here must never change under its existing name:
+# a changed file ships under a new one. Google's subsets carry the upstream
+# version (-v38); the hand-cut macrons file needs a new name if it is ever
+# re-cut with other glyphs, or returning visitors keep the old cut for a year.
 /fonts/*
   Cache-Control: public, max-age=31536000, immutable

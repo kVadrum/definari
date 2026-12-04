@@ -4,8 +4,8 @@ This repository is dual-licensed.
   * Content (the glossary definitions and other prose) is licensed under the
     Creative Commons Attribution 4.0 International License (CC BY 4.0):
     https://creativecommons.org/licenses/by/4.0/legalcode
-  * Trademarks (the project's name and logo) are NOT licensed. See the
-    "Trademarks" note at the end of this file.
+  * Names and logos (the project's name and logo) are NOT licensed. See
+    the "Names and logos" note at the end of this file.
   * The web fonts in public/fonts/ are third-party works under the SIL Open
     Font License 1.1, not under either license above. See "Fonts" below.
 
@@ -13,17 +13,19 @@ What is code, what is content
 -----------------------------
 
 Code (MIT):
-  * index.html, styles.css, app.js
-  * scripts/ (the build/ingest pipeline)
-  * package.json and other build configuration
+  * public/index.html, public/styles.css, public/app.js, public/_headers
+  * scripts/ (the build/ingest pipeline and its tests)
+  * package.json, wrangler.jsonc, .github/ and other build configuration
 
 Content (CC BY 4.0):
   * data/glossary.md — the definitions, and the source of truth for them
-  * terms.json and llms.txt — generated from data/glossary.md; same license
-  * README.md and the prose copy embedded in index.html
+  * public/terms.json and public/llms.txt — generated from data/glossary.md;
+    same license
+  * README.md and the prose copy embedded in public/index.html
 
-Trademarks (NOT licensed):
-  * the "Definari" name and the "define the frontier" wordmark
+Names and logos (NOT licensed):
+  * the "Definari" name and wordmark, and the "define the frontier" tagline
+  * public/favicon.svg and the social card public/og.png
 
 Fonts (SIL Open Font License 1.1 — third-party, NOT MIT or CC BY):
   * public/fonts/fraunces-*.woff2 — Fraunces, Copyright 2018 The Fraunces
@@ -76,10 +78,10 @@ Suggested attribution:
    licensed under CC BY 4.0."
 
 ================================================================
-Trademarks (NOT licensed)
+Names and logos (NOT licensed)
 ================================================================
 
-The "Definari" name and the "define the frontier" wordmark are trademarks of
-KeMeK Network. They are not covered by either of the licenses above. No rights
-to use the name or wordmark are granted by this repository. Independent forks
-must replace the brand name and wordmark with their own.
+The "Definari" name and wordmark, the "define the frontier" tagline, and the
+brand artwork in public/favicon.svg and public/og.png are not covered by
+either of the licenses above. KeMeK Network reserves all rights in them.
+Independent forks must replace the name and logo with their own.

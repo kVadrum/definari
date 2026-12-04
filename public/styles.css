@@ -366,8 +366,12 @@ a:hover {
     overflow-x: auto;
     overscroll-behavior-x: contain;
     scrollbar-width: none;
-    margin-inline: -1.5rem;
-    padding-inline: 1.5rem;
+    /* The scroller clips on both axes once it scrolls on one, so it needs
+       room for the 5px focus ring above and below each chip — padded, and
+       given back through the margin so the bar keeps its height. The wider
+       end padding lets the last chip scroll clear of the right-hand fade. */
+    margin: 0.35rem -1.5rem -0.35rem;
+    padding: 0.35rem 2.5rem 0.35rem 1.5rem;
     -webkit-mask-image: linear-gradient(to right, transparent, #000 1.25rem, #000 calc(100% - 2.5rem), transparent);
     mask-image: linear-gradient(to right, transparent, #000 1.25rem, #000 calc(100% - 2.5rem), transparent);
   }
@@ -590,12 +594,6 @@ mark {
   font-style: italic;
   font-size: 1.05rem;
 }
-.empty code {
-  font-family: var(--mono);
-  font-style: normal;
-  font-size: 0.85em;
-  color: var(--indigo);
-}
 
 /* ─────────────────────────────  colophon  ───────────────────────────── */
 
@@ -627,9 +625,9 @@ mark {
 
 /* ──────────────────────────────  motion  ────────────────────────────── */
 
-/* One orchestrated reveal on first paint. Re-renders during search settle
-   with a single quick fade instead — staggering 74 rows on every keystroke
-   would be noise, not delight. */
+/* One orchestrated reveal on first paint. Switching category settles with a
+   single quick fade instead; typing gets neither — a stagger or a fade
+   restarted on every keystroke would be noise, not delight. */
 @keyframes rise {
   from {
     opacity: 0;
