@@ -292,6 +292,10 @@ a:hover {
 #search::placeholder {
   color: var(--ink-faint);
   font-style: italic;
+  /* Firefox 131 and earlier (ESR 128 among them) fade every placeholder with
+     opacity: 0.54. Later versions dim its color instead, which the color above
+     already overrides. */
+  opacity: 1;
 }
 #search:focus {
   outline: none;
