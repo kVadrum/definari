@@ -13,7 +13,6 @@ const countEl = document.getElementById('count');
 let terms = [];
 let categories = [];
 let activeCat = 'All';
-let query = '';
 let firstPaint = true;
 let observer = null;
 
@@ -29,15 +28,29 @@ const slugify = (s) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 
-const matches = (t) => {
+// The rail links at these ids, so the section and its link must build them
+// the same way — a mismatch fails silently, as a link that scrolls nowhere.
+const sectionId = (c) => `section-${slugify(c)}`;
+
+// Text goes in through append(), which makes Text nodes: the same guarantee as
+// textContent, so nothing passed here is ever parsed as markup.
+const el = (tag, className, ...kids) => {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  node.append(...kids);
+  return node;
+};
+
+// `q` is the query already lowercased, once per render rather than per term.
+const matches = (t, q) => {
   if (activeCat !== 'All' && t.category !== activeCat) return false;
-  if (!query) return true;
-  const q = norm(query);
+  if (!q) return true;
   return norm(t.term).includes(q) || norm(t.definition).includes(q) || norm(t.scope).includes(q);
 };
 
-// Wraps every occurrence of the query in <mark>, building real text nodes so
-// the definition text is never parsed as HTML.
+// Wraps every occurrence of the lowercased query `q` in <mark>, building real
+// text nodes so the definition text is never parsed as HTML. The empty-query
+// guard is load-bearing: indexOf('') matches at every position, forever.
 function highlight(text, q) {
   const frag = document.createDocumentFragment();
   if (!q) {
@@ -45,56 +58,38 @@ function highlight(text, q) {
     return frag;
   }
   const hay = norm(text);
-  const needle = norm(q);
   let from = 0;
   for (;;) {
-    const at = hay.indexOf(needle, from);
+    const at = hay.indexOf(q, from);
     if (at === -1) break;
     if (at > from) frag.append(text.slice(from, at));
-    const m = document.createElement('mark');
-    m.textContent = text.slice(at, at + needle.length);
-    frag.append(m);
-    from = at + needle.length;
+    frag.append(el('mark', '', text.slice(at, at + q.length)));
+    from = at + q.length;
   }
   if (from < text.length) frag.append(text.slice(from));
   return frag;
 }
 
-function entryNode(t, i) {
-  const row = document.createElement('div');
-  row.className = 'entry';
+function entryNode(t, i, q) {
+  const row = el('div', 'entry');
   row.id = t.id;
   row.style.setProperty('--i', Math.min(i, 24));
 
-  const dt = document.createElement('dt');
-  const head = document.createElement('span');
-  head.className = 'headword';
-  head.append(highlight(t.term, query));
-  dt.append(head);
+  const dt = el('dt', '', el('span', 'headword', highlight(t.term, q)));
+  if (t.scope) dt.append(el('span', 'scope', t.scope));
 
-  if (t.scope) {
-    const b = document.createElement('span');
-    b.className = 'scope';
-    b.textContent = t.scope;
-    dt.append(b);
-  }
-
-  const anchor = document.createElement('a');
-  anchor.className = 'anchor';
+  const anchor = el('a', 'anchor', '#');
   anchor.href = `#${t.id}`;
-  anchor.textContent = '#';
   anchor.setAttribute('aria-label', `Link to “${t.term}”`);
   dt.append(anchor);
 
-  const dd = document.createElement('dd');
-  dd.append(highlight(t.definition, query));
-
-  row.append(dt, dd);
+  row.append(dt, el('dd', '', highlight(t.definition, q)));
   return row;
 }
 
 function render() {
-  const visible = terms.filter(matches);
+  const q = norm(searchEl.value);
+  const visible = terms.filter((t) => matches(t, q));
 
   countEl.textContent =
     visible.length === terms.length
@@ -103,13 +98,10 @@ function render() {
 
   results.replaceChildren();
   results.classList.toggle('is-first-paint', firstPaint);
+  updateRail(new Set(visible.map((t) => t.category)));
 
   if (!visible.length) {
-    const p = document.createElement('p');
-    p.className = 'empty';
-    p.textContent = 'No entry matches that. Try a broader word, or clear the filter.';
-    results.append(p);
-    updateRail(new Set());
+    results.append(el('p', 'empty', 'No entry matches that. Try a broader word, or clear the filter.'));
     return;
   }
 
@@ -124,55 +116,41 @@ function render() {
     const list = groups.get(cat);
     if (!list?.length) continue;
 
-    const sec = document.createElement('section');
-    sec.className = 'group';
-    sec.id = `section-${slugify(cat)}`;
+    const head = el(
+      'h2',
+      'group__head',
+      el('span', 'group__n', numeral(ci)),
+      el('span', '', cat),
+      el('span', 'group__count', String(list.length))
+    );
+    const dl = el('dl');
+    for (const t of list) dl.append(entryNode(t, n++, q));
+
+    const sec = el('section', 'group', head, dl);
+    sec.id = sectionId(cat);
     sec.dataset.cat = cat;
-
-    const h = document.createElement('h2');
-    h.className = 'group__head';
-    const num = document.createElement('span');
-    num.className = 'group__n';
-    num.textContent = numeral(ci);
-    const name = document.createElement('span');
-    name.textContent = cat;
-    const cnt = document.createElement('span');
-    cnt.className = 'group__count';
-    cnt.textContent = `${list.length}`;
-    h.append(num, name, cnt);
-
-    const dl = document.createElement('dl');
-    for (const t of list) dl.append(entryNode(t, n++));
-
-    sec.append(h, dl);
     results.append(sec);
   }
 
-  updateRail(new Set(groups.keys()));
   observeSections();
 }
 
+// Built once. A click only moves aria-pressed: rebuilding the chips would
+// destroy the button that was just pressed and drop keyboard focus to <body>.
 function renderCats() {
-  catsEl.replaceChildren();
   const counts = new Map();
   for (const t of terms) counts.set(t.category, (counts.get(t.category) || 0) + 1);
 
   for (const c of ['All', ...categories]) {
-    const btn = document.createElement('button');
+    const count = c === 'All' ? terms.length : counts.get(c);
+    const btn = el('button', 'chip', shortLabel(c), el('span', 'chip__n', String(count)));
     btn.type = 'button';
-    btn.className = 'chip';
-    btn.setAttribute('aria-pressed', String(c === activeCat));
     btn.title = c;
-    btn.append(c === 'All' ? 'All' : shortLabel(c));
-
-    const n = document.createElement('span');
-    n.className = 'chip__n';
-    n.textContent = c === 'All' ? terms.length : counts.get(c);
-    btn.append(n);
+    btn.setAttribute('aria-pressed', String(c === activeCat));
 
     btn.addEventListener('click', () => {
       activeCat = c;
-      renderCats();
+      for (const b of catsEl.children) b.setAttribute('aria-pressed', String(b === btn));
       render();
       results.classList.remove('is-refiltering');
       void results.offsetWidth; // restart the fade
@@ -183,22 +161,10 @@ function renderCats() {
 }
 
 function renderRail() {
-  railEl.replaceChildren();
   for (const [i, c] of categories.entries()) {
-    const a = document.createElement('a');
-    a.className = 'rail__item';
-    a.href = `#section-${slugify(c)}`;
+    const a = el('a', 'rail__item', el('span', 'rail__n', numeral(i)), el('span', 'rail__name', c));
+    a.href = `#${sectionId(c)}`;
     a.dataset.cat = c;
-
-    const n = document.createElement('span');
-    n.className = 'rail__n';
-    n.textContent = numeral(i);
-
-    const name = document.createElement('span');
-    name.className = 'rail__name';
-    name.textContent = c;
-
-    a.append(n, name);
     railEl.append(a);
   }
 }
@@ -246,17 +212,14 @@ function flashTarget() {
   } catch {
     return;
   }
-  const el = document.getElementById(id);
-  if (!el?.classList.contains('entry')) return;
+  const target = document.getElementById(id);
+  if (!target?.classList.contains('entry')) return;
   for (const p of results.querySelectorAll('.is-target')) p.classList.remove('is-target');
-  el.classList.add('is-target');
-  el.scrollIntoView({ block: 'center', behavior: firstPaint ? 'auto' : 'smooth' });
+  target.classList.add('is-target');
+  target.scrollIntoView({ block: 'center', behavior: firstPaint ? 'auto' : 'smooth' });
 }
 
-searchEl.addEventListener('input', (e) => {
-  query = e.target.value;
-  render();
-});
+searchEl.addEventListener('input', render);
 
 // Enter in a single-input form would otherwise submit and reload the page,
 // throwing away the filter. Bound here rather than as an inline onsubmit so the
@@ -271,7 +234,6 @@ addEventListener('keydown', (e) => {
     searchEl.select();
   } else if (e.key === 'Escape' && typing) {
     searchEl.value = '';
-    query = '';
     render();
     searchEl.blur();
   }
@@ -299,12 +261,8 @@ try {
   flashTarget();
   firstPaint = false;
 } catch (err) {
-  const p = document.createElement('p');
-  p.className = 'empty';
-  p.append('Couldn’t load terms.json — run ');
-  const code = document.createElement('code');
-  code.textContent = 'npm run build';
-  p.append(code, ' to generate it from the glossary.');
-  results.replaceChildren(p);
+  results.replaceChildren(
+    el('p', 'empty', 'Couldn’t load terms.json — run ', el('code', '', 'npm run build'), ' to generate it from the glossary.')
+  );
   console.error(err);
 }
