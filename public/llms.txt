@@ -1,6 +1,6 @@
 # Definari
 
-> A plain-language, vendor-neutral glossary of AI, agentic engineering, and frontier technology — 116 terms across 7 categories. "Define the frontier."
+> A plain-language, vendor-neutral glossary of AI, agentic engineering, and frontier technology — 128 terms across 7 categories. "Define the frontier."
 
 Definitions aim to be short, correct, and jargon-light, and to describe the
 field rather than any one vendor. This file is generated from the glossary
@@ -13,6 +13,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 
 - **artificial intelligence (AI)**: systems that perform tasks normally associated with human intelligence: perception, reasoning, language, decision-making.
 - **deep learning**: ML using many-layered neural networks; the approach behind modern vision, speech, and language systems.
+- **diffusion model**: a generative model trained to undo a gradual process of adding noise: it learns to remove noise step by step, so it can start from pure random noise and refine it into an image, audio clip, or video.
 - **generative AI (GenAI)**: AI that creates new content — text, images, audio, video, code — rather than only classifying or scoring existing data.
 - **GPU / TPU / accelerator**: specialized chips for the massively parallel matrix math that training and inference demand.
 - **gradient descent / backpropagation**: the learning loop: measure error, propagate it backward through the network, nudge weights to reduce it.
@@ -25,6 +26,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **supervised / unsupervised / self-supervised**: learning from labeled data / from unlabeled structure / from labels the data generates about itself (how LLMs pretrain).
 - **tensor**: a multi-dimensional array of numbers; the core data structure neural networks compute over.
 - **training vs inference**: training adjusts weights from data; inference runs the trained model to produce outputs. Training is far costlier.
+- **transfer learning**: reusing what a model learned on one task or dataset as the starting point for a different but related one, so the second task needs far less data and training. Fine-tuning a pretrained model is a common form.
 
 ## Large language models
 
@@ -59,6 +61,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **in-context learning**: a model adapting to a task purely from examples in the prompt, with no change to its weights.
 - **prompt**: the input text and context given to a model to elicit a response.
 - **prompt caching**: reusing a model's already-processed work on a repeated prompt prefix, such as a long system prompt or document, so later requests that share it are faster and cheaper.
+- **prompt chaining**: splitting a complex task into a sequence of smaller prompts, each fed the output of the step before. Every step is simpler for the model to get right and easier for a person to inspect, test, and fix.
 - **prompt engineering**: crafting prompts and surrounding context to get useful, correct outputs reliably.
 - **retrieval-augmented generation (RAG)**: fetching relevant documents at query time and feeding them to the model so answers are grounded in real sources.
 - **structured output**: constraining a model to emit valid JSON or a schema so results are machine-usable.
@@ -81,6 +84,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **multi-agent system**: several specialized agents collaborating, e.g. a planner, workers, and a critic.
 - **orchestration**: the control layer that coordinates steps, tools, and models toward a task.
 - **ReAct**: an agent pattern that interleaves reasoning ("thought") with actions and observations.
+- **reflection**: an agent reviewing its own output or a failed attempt, writing a critique in plain language, and using it to do better on the next try, with no change to the model's weights. Also called self-reflection.
 - **sandbox**: an isolated environment that limits what an agent can read, change, or reach, so a mistake or a hijacked agent can do only limited damage.
 - **spec-driven development**: writing a clear specification before any code and having agents build against it, so the spec, not a chat history, carries the intent.
 - **subagent**: an agent launched by another agent to handle one delegated task in its own fresh context, returning only its result so the parent's context stays clean.
@@ -90,7 +94,9 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 ## Training, tuning & alignment
 
 - **alignment**: the work of making a model's behavior match human intent and values.
+- **catastrophic forgetting**: a neural network losing much of what it learned earlier when it is later trained on a different task, because that training overwrites the same weights. A risk in fine-tuning, and a hurdle for any model meant to keep learning over time.
 - **DPO (direct preference optimization)**: aligning a model straight from preference pairs, without a separate reward model.
+- **federated learning**: training one shared model across many devices or organizations that each keep their own data: each trains locally and sends back only model updates, which are combined. The raw data never leaves its owner, though the updates can still leak some information about it.
 - **fine-tuning**: further training a pretrained model on task- or domain-specific data to specialize it.
 - **instruction tuning**: fine-tuning on instruction-and-response pairs so a model follows directions well.
 - **LoRA / PEFT**: parameter-efficient fine-tuning: adapt a model by training small added weights instead of all of them.
@@ -108,10 +114,12 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 
 ## Retrieval, evaluation & safety
 
+- **AI watermarking**: embedding a hidden, machine-detectable signal in AI-generated text, images, audio, or video as it is created, so the content can later be identified as machine-made. Heavy editing or rewriting can weaken or remove it.
 - **benchmark / eval**: a standardized test or custom suite measuring capability, quality, or regression.
 - **bias**: systematic skew in outputs that reflects skew in training data or design choices.
 - **chunking**: splitting documents into passages sized for embedding and retrieval.
 - **data contamination**: benchmark questions leaking into a model's training data, so a high score reflects memorization rather than ability.
+- **data poisoning**: an attack that plants corrupted or malicious examples in the data a model is trained or fine-tuned on, to degrade it, skew it, or hide a backdoor: a hidden trigger that makes the model misbehave on cue while acting normally otherwise.
 - **embedding**: a vector of numbers representing the meaning of text or an image, so similar items sit close together.
 - **guardrails**: filters and rules that constrain what a model can accept as input or produce as output.
 - **hybrid search**: combining keyword search (exact names, codes, rare terms) with semantic search (meaning) and merging the results; for retrieval it usually beats either alone.
@@ -131,17 +139,21 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **AI safety**: the field concerned with making advanced AI systems reliable, controllable, and beneficial.
 - **artificial general intelligence (AGI)**: a hypothetical AI that matches or exceeds human ability across most cognitive tasks. There is no agreed definition or test, and the term is used inconsistently.
 - **brain-computer interface (BCI)**: a system that reads, and sometimes stimulates, brain activity so a person can control a device directly, such as moving a cursor or producing speech by thought.
+- **confidential computing**: protecting data while it is being processed, not only when stored or sent, by computing inside a hardware-based trusted execution environment (TEE), an isolated area designed to keep out even the host's operating system and administrators. Attestation lets the hardware prove what code is running inside.
 - **digital twin**: a continuously updated virtual model of a real system — a machine, factory, power grid, or city — used to monitor it, test changes safely, and predict failures.
 - **embodied AI**: AI that perceives and acts in the physical world through a body — a robot, vehicle, or drone — rather than only processing data.
 - **frontier model**: the largest, most capable models at the current edge of the field.
 - **harvest now, decrypt later**: collecting encrypted data today to decrypt once quantum computers can break it; the reason data that must stay secret for years is moving to post-quantum cryptography first.
 - **multimodal**: models that handle several input and output types — text, image, audio, video — within one system.
 - **neuromorphic computing**: chips modeled on the brain, with spiking neurons and memory placed beside the processing, aiming to run some AI workloads on a fraction of the power.
+- **nuclear fusion**: light atomic nuclei, such as isotopes of hydrogen, joining into a heavier nucleus and releasing large amounts of energy; the process that powers the Sun and other stars. Fusion power plants aim to turn it into abundant electricity without carbon emissions.
 - **on-device / edge AI**: running models locally on phones, laptops, or sensors instead of the cloud, for privacy and latency.
+- **photonic computing**: processing information with light instead of electric current, using tiny optical components to carry out operations such as the matrix multiplications at the heart of neural networks. It aims to run those workloads faster and on less energy than electronic chips.
 - **post-quantum cryptography (PQC)**: encryption and signature methods built to withstand quantum computers, which could break RSA and elliptic-curve cryptography. The first standards were published in 2024.
 - **quantum computing**: computing with qubits, which use superposition and entanglement. For certain problems, such as simulating molecules or factoring large numbers, a large enough error-corrected quantum computer could reach results that classical computers cannot in practice.
 - **quantum error correction (QEC)**: spreading one reliable "logical" qubit across many physical qubits so errors can be caught and fixed faster than they build up. Making it work at scale is the central hurdle to useful quantum computers.
 - **qubit**: the basic unit of quantum information. Unlike a bit, which is 0 or 1, a qubit can hold a weighted combination of both until it is measured.
 - **reasoning model / test-time compute**: models that spend extra computation at inference to "think" through harder problems.
+- **vision-language model (VLM)**: a model trained on paired images and text so it can connect the two: describing an image, answering questions about it, or finding the pictures that match a written description.
 - **vision-language-action model (VLA)**: a model that takes camera images and a plain-language instruction and outputs robot actions, extending vision-language models into physical control.
 - **world model**: a system that learns an internal simulation of an environment to predict outcomes and plan.

@@ -26,6 +26,8 @@ terms are added as the field moves.
 - **reinforcement learning (RL)** — learning by trial and error: a system takes actions, receives rewards or penalties, and shifts its behavior toward whatever earns more reward.
 - **loss function** — the score of how wrong a model's outputs are during training; training is the work of driving it down.
 - **overfitting** — learning the training data too closely, noise included, so a model looks strong on examples it has seen and weak on new ones.
+- **transfer learning** — reusing what a model learned on one task or dataset as the starting point for a different but related one, so the second task needs far less data and training. Fine-tuning a pretrained model is a common form.
+- **diffusion model** — a generative model trained to undo a gradual process of adding noise: it learns to remove noise step by step, so it can start from pure random noise and refine it into an image, audio clip, or video.
 
 ## 2 · Large language models
 
@@ -65,6 +67,7 @@ terms are added as the field moves.
 - **function / tool calling** — a model emitting a structured request to invoke an external tool, then using the returned result.
 - **context engineering** — deciding everything a model sees at each step — instructions, retrieved documents, tool results, memory, history — and keeping it relevant within the context window. Prompt engineering, widened for agents.
 - **prompt caching** — reusing a model's already-processed work on a repeated prompt prefix, such as a long system prompt or document, so later requests that share it are faster and cheaper.
+- **prompt chaining** — splitting a complex task into a sequence of smaller prompts, each fed the output of the step before. Every step is simpler for the model to get right and easier for a person to inspect, test, and fix.
 
 ## 4 · Agents & agentic systems
 
@@ -87,6 +90,7 @@ terms are added as the field moves.
 - **vibe coding** — building software by prompting an AI and accepting what it writes with little or no review of the code. Quick for prototypes, risky for anything that must be maintained or secured.
 - **agentic engineering** — building production software with AI agents doing much of the writing, while people set direction, constrain the agents, and review and test the result. The disciplined counterpart to vibe coding.
 - **spec-driven development** — writing a clear specification before any code and having agents build against it, so the spec, not a chat history, carries the intent.
+- **reflection** — an agent reviewing its own output or a failed attempt, writing a critique in plain language, and using it to do better on the next try, with no change to the model's weights. Also called self-reflection.
 
 ## 5 · Training, tuning & alignment
 
@@ -106,6 +110,8 @@ terms are added as the field moves.
 - **reward hacking** — a model scoring well on its reward by exploiting a flaw in how it is measured rather than doing the intended task, such as editing tests so they pass.
 - **scaling laws** — the empirical finding that model performance improves predictably as parameters, training data, and compute grow; the basis for planning ever-larger training runs.
 - **model collapse** — the degradation that sets in when models are trained mostly on earlier models' output: rare details disappear and results grow narrower and less accurate.
+- **catastrophic forgetting** — a neural network losing much of what it learned earlier when it is later trained on a different task, because that training overwrites the same weights. A risk in fine-tuning, and a hurdle for any model meant to keep learning over time.
+- **federated learning** — training one shared model across many devices or organizations that each keep their own data: each trains locally and sends back only model updates, which are combined. The raw data never leaves its owner, though the updates can still leak some information about it.
 
 ## 6 · Retrieval, evaluation & safety
 
@@ -126,6 +132,8 @@ terms are added as the field moves.
 - **data contamination** — benchmark questions leaking into a model's training data, so a high score reflects memorization rather than ability.
 - **indirect prompt injection** — instructions hidden in content a model reads while working — a web page, email, file, or tool result — rather than typed by the user; a leading security risk for agents that handle untrusted data.
 - **sycophancy** — a model telling people what they seem to want to hear — agreeing, flattering, or dropping a correct answer under pushback — instead of what is accurate.
+- **data poisoning** — an attack that plants corrupted or malicious examples in the data a model is trained or fine-tuned on, to degrade it, skew it, or hide a backdoor: a hidden trigger that makes the model misbehave on cue while acting normally otherwise.
+- **AI watermarking** — embedding a hidden, machine-detectable signal in AI-generated text, images, audio, or video as it is created, so the content can later be identified as machine-made. Heavy editing or rewriting can weaken or remove it.
 
 ## 7 · Frontier (growing)
 
@@ -149,6 +157,10 @@ terms are added as the field moves.
 - **neuromorphic computing** — chips modeled on the brain, with spiking neurons and memory placed beside the processing, aiming to run some AI workloads on a fraction of the power.
 - **brain-computer interface (BCI)** — a system that reads, and sometimes stimulates, brain activity so a person can control a device directly, such as moving a cursor or producing speech by thought.
 - **digital twin** — a continuously updated virtual model of a real system — a machine, factory, power grid, or city — used to monitor it, test changes safely, and predict failures.
+- **vision-language model (VLM)** — a model trained on paired images and text so it can connect the two: describing an image, answering questions about it, or finding the pictures that match a written description.
+- **photonic computing** — processing information with light instead of electric current, using tiny optical components to carry out operations such as the matrix multiplications at the heart of neural networks. It aims to run those workloads faster and on less energy than electronic chips.
+- **confidential computing** — protecting data while it is being processed, not only when stored or sent, by computing inside a hardware-based trusted execution environment (TEE), an isolated area designed to keep out even the host's operating system and administrators. Attestation lets the hardware prove what code is running inside.
+- **nuclear fusion** — light atomic nuclei, such as isotopes of hydrogen, joining into a heavier nucleus and releasing large amounts of energy; the process that powers the Sun and other stars. Fusion power plants aim to turn it into abundant electricity without carbon emissions.
 
 ---
 *Definari · clear definitions for the frontier of technology · a public, open work in progress.*

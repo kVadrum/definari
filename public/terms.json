@@ -12,6 +12,12 @@
     "scope": null
   },
   {
+    "term": "diffusion model",
+    "definition": "a generative model trained to undo a gradual process of adding noise: it learns to remove noise step by step, so it can start from pure random noise and refine it into an image, audio clip, or video.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "generative AI (GenAI)",
     "definition": "AI that creates new content — text, images, audio, video, code — rather than only classifying or scoring existing data.",
     "category": "AI foundations",
@@ -80,6 +86,12 @@
   {
     "term": "training vs inference",
     "definition": "training adjusts weights from data; inference runs the trained model to produce outputs. Training is far costlier.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "transfer learning",
+    "definition": "reusing what a model learned on one task or dataset as the starting point for a different but related one, so the second task needs far less data and training. Fine-tuning a pretrained model is a common form.",
     "category": "AI foundations",
     "scope": null
   },
@@ -252,6 +264,12 @@
     "scope": null
   },
   {
+    "term": "prompt chaining",
+    "definition": "splitting a complex task into a sequence of smaller prompts, each fed the output of the step before. Every step is simpler for the model to get right and easier for a person to inspect, test, and fix.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
     "term": "prompt engineering",
     "definition": "crafting prompts and surrounding context to get useful, correct outputs reliably.",
     "category": "Prompting & generation",
@@ -366,6 +384,12 @@
     "scope": null
   },
   {
+    "term": "reflection",
+    "definition": "an agent reviewing its own output or a failed attempt, writing a critique in plain language, and using it to do better on the next try, with no change to the model's weights. Also called self-reflection.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
     "term": "sandbox",
     "definition": "an isolated environment that limits what an agent can read, change, or reach, so a mistake or a hijacked agent can do only limited damage.",
     "category": "Agents & agentic systems",
@@ -402,8 +426,20 @@
     "scope": null
   },
   {
+    "term": "catastrophic forgetting",
+    "definition": "a neural network losing much of what it learned earlier when it is later trained on a different task, because that training overwrites the same weights. A risk in fine-tuning, and a hurdle for any model meant to keep learning over time.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
     "term": "DPO (direct preference optimization)",
     "definition": "aligning a model straight from preference pairs, without a separate reward model.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "federated learning",
+    "definition": "training one shared model across many devices or organizations that each keep their own data: each trains locally and sends back only model updates, which are combined. The raw data never leaves its owner, though the updates can still leak some information about it.",
     "category": "Training, tuning & alignment",
     "scope": null
   },
@@ -492,6 +528,12 @@
     "scope": null
   },
   {
+    "term": "AI watermarking",
+    "definition": "embedding a hidden, machine-detectable signal in AI-generated text, images, audio, or video as it is created, so the content can later be identified as machine-made. Heavy editing or rewriting can weaken or remove it.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
     "term": "benchmark / eval",
     "definition": "a standardized test or custom suite measuring capability, quality, or regression.",
     "category": "Retrieval, evaluation & safety",
@@ -512,6 +554,12 @@
   {
     "term": "data contamination",
     "definition": "benchmark questions leaking into a model's training data, so a high score reflects memorization rather than ability.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "data poisoning",
+    "definition": "an attack that plants corrupted or malicious examples in the data a model is trained or fine-tuned on, to degrade it, skew it, or hide a backdoor: a hidden trigger that makes the model misbehave on cue while acting normally otherwise.",
     "category": "Retrieval, evaluation & safety",
     "scope": null
   },
@@ -612,6 +660,12 @@
     "scope": null
   },
   {
+    "term": "confidential computing",
+    "definition": "protecting data while it is being processed, not only when stored or sent, by computing inside a hardware-based trusted execution environment (TEE), an isolated area designed to keep out even the host's operating system and administrators. Attestation lets the hardware prove what code is running inside.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
     "term": "digital twin",
     "definition": "a continuously updated virtual model of a real system — a machine, factory, power grid, or city — used to monitor it, test changes safely, and predict failures.",
     "category": "Frontier (growing)",
@@ -648,8 +702,20 @@
     "scope": null
   },
   {
+    "term": "nuclear fusion",
+    "definition": "light atomic nuclei, such as isotopes of hydrogen, joining into a heavier nucleus and releasing large amounts of energy; the process that powers the Sun and other stars. Fusion power plants aim to turn it into abundant electricity without carbon emissions.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
     "term": "on-device / edge AI",
     "definition": "running models locally on phones, laptops, or sensors instead of the cloud, for privacy and latency.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "photonic computing",
+    "definition": "processing information with light instead of electric current, using tiny optical components to carry out operations such as the matrix multiplications at the heart of neural networks. It aims to run those workloads faster and on less energy than electronic chips.",
     "category": "Frontier (growing)",
     "scope": null
   },
@@ -680,6 +746,12 @@
   {
     "term": "reasoning model / test-time compute",
     "definition": "models that spend extra computation at inference to \"think\" through harder problems.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "vision-language model (VLM)",
+    "definition": "a model trained on paired images and text so it can connect the two: describing an image, answering questions about it, or finding the pictures that match a written description.",
     "category": "Frontier (growing)",
     "scope": null
   },
