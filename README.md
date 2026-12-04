@@ -60,11 +60,12 @@ To roll back, revert the change on `main`, or roll back to an earlier version fr
 
 ## Status
 
-- 116 terms across 7 categories, covering the AI and agentic-engineering core.
-  The "Frontier" section has begun to reach past AI, into quantum computing, robotics and neurotechnology.
-- Next: a richer schema (examples, cross-links and sources) and a wider set of terms.
+- Seven categories, covering the AI and agentic-engineering core.
+  The "Frontier" section reaches past AI, into quantum computing, robotics and neurotechnology.
+- New terms are added most weeks.
+- Next: a richer schema (examples, cross-links and sources).
 
-`package.json` carries the version, so this section does not repeat it.
+`package.json` carries the version and the site's footer carries the live term count, so this section repeats neither.
 
 ## License
 
