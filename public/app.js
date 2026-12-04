@@ -4,6 +4,11 @@
 // prose from a markdown file, and a glossary that grows by editing text
 // should never be one stray character away from injecting markup.
 
+// The version the colophon shows. The page has no build step to read
+// package.json, so this mirrors it, and scripts/version.test.mjs fails any
+// push where the two disagree.
+const VERSION = '1.1.0';
+
 const results = document.getElementById('entries');
 const searchEl = document.getElementById('search');
 const catsEl = document.getElementById('cats');
@@ -246,6 +251,12 @@ addEventListener('keydown', (e) => {
 });
 
 addEventListener('hashchange', flashTarget);
+
+// Filled before the fetch, so the colophon names the release even when the
+// glossary fails to load. The span stays hidden without JS rather than show a
+// bare "· v".
+document.getElementById('version').textContent = VERSION;
+document.getElementById('edition').hidden = false;
 
 try {
   const res = await fetch('./terms.json');
