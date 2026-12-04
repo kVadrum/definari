@@ -11,21 +11,22 @@ just the terms of the art.
 ## Run
 
 ```sh
-npm run build      # data/glossary.md  ->  terms.json + llms.txt
-npm run dev        # serves on http://localhost:5196
+npm run build      # data/glossary.md  ->  public/terms.json + public/llms.txt
+npm run dev        # serves public/ on http://localhost:5196
 ```
 
-Or open `index.html` after a build. Set `DEFINARI_HOST` to bind the dev server
-somewhere other than localhost.
+Set `DEFINARI_HOST` to bind the dev server somewhere other than localhost.
 
 ## Shape
 
 - `data/glossary.md` — the prose source of truth (hand-written).
 - `scripts/build-terms.mjs` — tolerant parser; markdown → structured `terms.json`.
-- `terms.json` — `{ term, definition, category, scope }[]`; what the page loads.
-- `llms.txt` — the whole glossary as flat text, for agents and LLMs.
-- `index.html` / `styles.css` / `app.js` — the page (live search + category filter).
-- `scripts/og-card.html` — source for `og.png`, the social preview card.
+- `public/` — everything the site serves, and nothing else:
+  - `terms.json` — `{ term, definition, category, scope }[]`; what the page loads.
+  - `llms.txt` — the whole glossary as flat text, for agents and LLMs.
+  - `index.html` / `styles.css` / `app.js` — the page (live search + category filter).
+- `scripts/og-card.html` — source for `public/og.png`, the social preview card.
+- `wrangler.jsonc` — deploys `public/` as a Cloudflare Workers static-assets site.
 
 To **add terms**: edit `data/glossary.md`, re-run `npm run build`. Never edit
 `terms.json` or `llms.txt` by hand — both are generated.

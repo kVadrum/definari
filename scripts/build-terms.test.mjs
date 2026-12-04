@@ -19,14 +19,14 @@ test('committed terms.json matches a fresh parse of data/glossary.md', () => {
   // Failure means either terms.json was edited directly, or the glossary changed
   // without running `npm run build`.
   const { terms } = parseGlossary(glossary());
-  assert.equal(serializeTerms(terms), readFileSync(join(root, 'terms.json'), 'utf8'));
+  assert.equal(serializeTerms(terms), readFileSync(join(root, 'public', 'terms.json'), 'utf8'));
 });
 
 test('committed llms.txt matches a fresh render', () => {
   // llms.txt is served complete to agents, so a stale one is a wrong answer
   // published under our name — not merely an out-of-date file.
   const { terms, sections } = parseGlossary(glossary());
-  assert.equal(renderLlms(terms, sections), readFileSync(join(root, 'llms.txt'), 'utf8'));
+  assert.equal(renderLlms(terms, sections), readFileSync(join(root, 'public', 'llms.txt'), 'utf8'));
 });
 
 // A separator outside every `(...)` group divides a term from its definition; the
@@ -346,13 +346,14 @@ function runBuild(glossaryText) {
   try {
     mkdirSync(join(dir, 'data'));
     mkdirSync(join(dir, 'scripts'));
+    mkdirSync(join(dir, 'public'));
     copyFileSync(join(root, 'scripts', 'build-terms.mjs'), join(dir, 'scripts', 'build-terms.mjs'));
     writeFileSync(join(dir, 'data', 'glossary.md'), glossaryText);
     // Timeout because `node --test` imposes none: a script that hangs would hang
     // CI rather than fail it, and a gate that can hang is worse than one that is
     // merely wrong — nobody reads a run that never ends.
     const run = spawnSync(process.execPath, [join(dir, 'scripts', 'build-terms.mjs')], { encoding: 'utf8', timeout: 30_000 });
-    return { ...run, wrote: existsSync(join(dir, 'terms.json')) || existsSync(join(dir, 'llms.txt')) };
+    return { ...run, wrote: existsSync(join(dir, 'public', 'terms.json')) || existsSync(join(dir, 'public', 'llms.txt')) };
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }

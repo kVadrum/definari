@@ -1,5 +1,5 @@
-// Ingest pipeline: parse data/glossary.md (prose) -> terms.json (structured)
-// + llms.txt (flat text for agents). Tolerant by design — the glossary is
+// Ingest pipeline: parse data/glossary.md (prose) -> public/terms.json
+// (structured) + public/llms.txt (flat text for agents). Tolerant by design — the glossary is
 // hand-written markdown. Re-run after editing it:  npm run build
 import { existsSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -238,12 +238,12 @@ function build() {
     return;
   }
 
-  writeFileSync(join(root, 'terms.json'), serializeTerms(terms));
-  writeFileSync(join(root, 'llms.txt'), renderLlms(terms, sections));
+  writeFileSync(join(root, 'public', 'terms.json'), serializeTerms(terms));
+  writeFileSync(join(root, 'public', 'llms.txt'), renderLlms(terms, sections));
 
   console.log(`parsed ${terms.length} terms across ${sections.length} categories:`);
   for (const c of sections) console.log(`  ${String(inSection(terms, c).length).padStart(3)}  ${c}`);
-  console.log('wrote terms.json, llms.txt');
+  console.log('wrote public/terms.json, public/llms.txt');
 }
 
 // Only write files when run as a script; importing this module (the tests do)
