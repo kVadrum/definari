@@ -655,13 +655,13 @@
   },
   {
     "term": "post-quantum cryptography (PQC)",
-    "definition": "encryption and signature methods built to withstand future quantum computers, which could break today's widely used RSA and elliptic-curve schemes. The first standards were published in 2024, and migration is under way.",
+    "definition": "encryption and signature methods built to withstand quantum computers, which could break RSA and elliptic-curve cryptography. The first standards were published in 2024.",
     "category": "Frontier (growing)",
     "scope": null
   },
   {
     "term": "quantum computing",
-    "definition": "computing with qubits, which use superposition and entanglement. For certain problems, such as simulating molecules or factoring large numbers, it promises results out of practical reach for classical computers; today's machines are still too small and error-prone to deliver them.",
+    "definition": "computing with qubits, which use superposition and entanglement. For certain problems, such as simulating molecules or factoring large numbers, a large enough error-corrected quantum computer could reach results that classical computers cannot in practice.",
     "category": "Frontier (growing)",
     "scope": null
   },

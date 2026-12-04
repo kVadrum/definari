@@ -138,8 +138,8 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **multimodal**: models that handle several input and output types — text, image, audio, video — within one system.
 - **neuromorphic computing**: chips modeled on the brain, with spiking neurons and memory placed beside the processing, aiming to run some AI workloads on a fraction of the power.
 - **on-device / edge AI**: running models locally on phones, laptops, or sensors instead of the cloud, for privacy and latency.
-- **post-quantum cryptography (PQC)**: encryption and signature methods built to withstand future quantum computers, which could break today's widely used RSA and elliptic-curve schemes. The first standards were published in 2024, and migration is under way.
-- **quantum computing**: computing with qubits, which use superposition and entanglement. For certain problems, such as simulating molecules or factoring large numbers, it promises results out of practical reach for classical computers; today's machines are still too small and error-prone to deliver them.
+- **post-quantum cryptography (PQC)**: encryption and signature methods built to withstand quantum computers, which could break RSA and elliptic-curve cryptography. The first standards were published in 2024.
+- **quantum computing**: computing with qubits, which use superposition and entanglement. For certain problems, such as simulating molecules or factoring large numbers, a large enough error-corrected quantum computer could reach results that classical computers cannot in practice.
 - **quantum error correction (QEC)**: spreading one reliable "logical" qubit across many physical qubits so errors can be caught and fixed faster than they build up. Making it work at scale is the central hurdle to useful quantum computers.
 - **qubit**: the basic unit of quantum information. Unlike a bit, which is 0 or 1, a qubit can hold a weighted combination of both until it is measured.
 - **reasoning model / test-time compute**: models that spend extra computation at inference to "think" through harder problems.
