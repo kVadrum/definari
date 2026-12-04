@@ -48,7 +48,10 @@ The test suite compares the committed files against a fresh build, so a glossary
 - `scripts/og-card.html` is the source for `public/og.png`.
 - `wrangler.jsonc` deploys `public/` as a Cloudflare Workers static-assets site.
 
-The page makes no request to any other origin: no web-font service and no analytics.
+The page's own files make no request to any other origin, and there is no web-font service.
+The one script from elsewhere is Cloudflare Web Analytics, which Cloudflare adds to the page when it serves it.
+It sets no cookies, stores nothing in the browser, and reports page views to the site's own origin.
+The policy in `_headers` admits that script and nothing else.
 
 ## Deploy
 

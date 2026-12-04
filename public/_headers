@@ -1,13 +1,17 @@
 # Cloudflare Workers static-assets response headers. Parsed, never served.
 
-# The page loads nothing from any other origin — fonts are self-hosted, the
-# script and data are same-origin — so the policy can be this strict. Its one
-# allowance is img-src data:, for the paper-grain SVG in styles.css. The
-# inline JSON-LD block is data, not script, so it needs no exception. Anything
-# a CDN tries to inject (an analytics beacon, say) is refused, which is the
-# point.
+# The page's own files are all same-origin: fonts are self-hosted, and the
+# script and data come from this site. The policy makes two allowances.
+# img-src data: is for the paper-grain SVG in styles.css. script-src admits
+# Cloudflare Web Analytics, whose beacon Cloudflare inserts into the HTML it
+# serves to browsers, so it is in no file here. The tag it inserts names a
+# beacon version, and a versioned beacon reports to this site's own
+# /cdn-cgi/rum, so connect-src stays 'self'. A tag without a version (the
+# hand-pasted snippet) would report to cloudflareinsights.com and need a
+# connect-src entry too. The inline JSON-LD block is data, not script, so it
+# needs no exception. Anything else a CDN tries to inject is refused.
 /*
-  Content-Security-Policy: default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
   Strict-Transport-Security: max-age=31536000
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
