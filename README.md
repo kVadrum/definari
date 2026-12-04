@@ -45,7 +45,7 @@ The test suite compares the committed files against a fresh build, so a glossary
   - `fonts/` holds the Fraunces and IBM Plex Mono subsets, self-hosted.
   - `_headers` sets the response headers, including a strict Content-Security-Policy.
   - `robots.txt`, `sitemap.xml` and `og.png` (the social card) complete the set.
-- `scripts/og-card.html` is the source for both social cards: `public/og.png`, the site's link preview, and `.github/social-preview.png`, the repository's.
+- `scripts/og-card.html` is the source for `public/og.png`, the social card for both the site and the repository.
 - `wrangler.jsonc` deploys `public/` as a Cloudflare Workers static-assets site.
 
 The page's own files make no request to any other origin, and there is no web-font service.
