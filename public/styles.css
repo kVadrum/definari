@@ -68,6 +68,8 @@
   --paper-raised: #f9f6f0;
   --ink: #16152b;
   --ink-soft: #45425e;
+  /* Already near the 4.5:1 floor for small text (5.3:1 here, 5.0:1 dark), so
+     never fade text drawn in it: at 0.65 opacity it measured 2.7:1. */
   --ink-faint: #625f78;
   --rule: #d8d2c4;
   --rule-soft: #e7e2d7;
@@ -290,7 +292,8 @@ a:hover {
 #search::placeholder {
   color: var(--ink-faint);
   font-style: italic;
-  opacity: 0.75;
+  /* Set, not omitted: Firefox's own stylesheet fades placeholders. */
+  opacity: 1;
 }
 #search:focus {
   outline: none;
@@ -353,7 +356,6 @@ a:hover {
   font-size: 0.62rem;
   vertical-align: super;
   margin-left: 0.22em;
-  opacity: 0.65;
 }
 
 /* Below tablet width the chips would wrap to four lines and the sticky bar
@@ -441,7 +443,6 @@ a:hover {
   font-family: var(--mono);
   font-size: 0.66rem;
   letter-spacing: 0.05em;
-  opacity: 0.8;
 }
 .rail__name {
   font-size: 0.83rem;

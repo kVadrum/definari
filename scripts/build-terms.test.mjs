@@ -458,6 +458,16 @@ test('findBrokenCrossRefs stays quiet on references that resolve', () => {
   }
 });
 
+test('llms.txt passes the checks Lighthouse runs on it', () => {
+  // Both patterns are copied from Lighthouse's own audit
+  // (core/audits/agentic/llms-txt.js): an H1 and at least one Markdown link.
+  // Nothing else here would notice the file losing either.
+  const { terms, sections } = parseGlossary(glossary());
+  const out = renderLlms(terms, sections);
+  assert.match(out, /^[^\S\r\n]*#[^\S\r\n]+.+/m, 'no H1');
+  assert.match(out, /\[[^[\]\r\n]+\]\([^)\r\n]+\)/, 'no Markdown link');
+});
+
 test('llms.txt renders cross-references, and renders nothing when there are none', () => {
   const { terms, sections } = parseGlossary('## S\n- **RAG** — g. [see: Embedding, Vector]\n- **Embedding** — v.\n- **Vector** — v.');
   const lines = renderLlms(terms, sections).split('\n').filter((l) => l.startsWith('- **'));

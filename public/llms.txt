@@ -6,7 +6,7 @@ Definitions aim to be short, correct, and jargon-light, and to describe the
 field rather than any one vendor. This file is generated from the glossary
 source and contains every term in full — no further fetches needed.
 
-Content licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Content licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 Attribution: "Definari by KeMeK Network — https://definari.com".
 
 ## AI foundations

@@ -199,7 +199,9 @@ export const renderLlms = (terms, sections) =>
     'field rather than any one vendor. This file is generated from the glossary',
     'source and contains every term in full — no further fetches needed.',
     '',
-    'Content licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).',
+    // A Markdown link, not a bare URL: the llms.txt spec is a list of links, and
+    // Lighthouse fails a file with no `[text](url)` in it at all.
+    'Content licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).',
     'Attribution: "Definari by KeMeK Network — https://definari.com".',
     '',
     ...sections.flatMap((c) => [
