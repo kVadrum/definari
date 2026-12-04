@@ -91,7 +91,7 @@
   },
   {
     "term": "transfer learning",
-    "definition": "reusing what a model learned on one task or dataset as the starting point for a different but related one, so the second task needs far less data and training. Fine-tuning a pretrained model is a common form.",
+    "definition": "reusing what a model learned on one task or dataset as the starting point for a different but related one, so the second task needs less data of its own. Fine-tuning a pretrained model is a common form.",
     "category": "AI foundations",
     "scope": null
   },
@@ -265,7 +265,7 @@
   },
   {
     "term": "prompt chaining",
-    "definition": "splitting a complex task into a sequence of smaller prompts, each fed the output of the step before. Every step is simpler for the model to get right and easier for a person to inspect, test, and fix.",
+    "definition": "splitting a complex task into a sequence of smaller prompts, each fed the output of the step before. Each step can be easier for the model to get right, and for a person to inspect, test, and fix.",
     "category": "Prompting & generation",
     "scope": null
   },
@@ -385,7 +385,7 @@
   },
   {
     "term": "reflection",
-    "definition": "an agent reviewing its own output or a failed attempt, writing a critique in plain language, and using it to do better on the next try, with no change to the model's weights. Also called self-reflection.",
+    "definition": "an agent reviewing its own output or a failed attempt, writing a critique in plain language, and using it to guide the next try, with no change to the model's weights. Also called self-reflection.",
     "category": "Agents & agentic systems",
     "scope": null
   },
@@ -703,7 +703,7 @@
   },
   {
     "term": "nuclear fusion",
-    "definition": "light atomic nuclei, such as isotopes of hydrogen, joining into a heavier nucleus and releasing large amounts of energy; the process that powers the Sun and other stars. Fusion power plants aim to turn it into abundant electricity without carbon emissions.",
+    "definition": "light atomic nuclei, such as isotopes of hydrogen, joining into a heavier nucleus and releasing large amounts of energy; the process that powers the Sun and other stars. Fusion power plants aim to turn it into electricity.",
     "category": "Frontier (growing)",
     "scope": null
   },

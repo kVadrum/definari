@@ -26,7 +26,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **supervised / unsupervised / self-supervised**: learning from labeled data / from unlabeled structure / from labels the data generates about itself (how LLMs pretrain).
 - **tensor**: a multi-dimensional array of numbers; the core data structure neural networks compute over.
 - **training vs inference**: training adjusts weights from data; inference runs the trained model to produce outputs. Training is far costlier.
-- **transfer learning**: reusing what a model learned on one task or dataset as the starting point for a different but related one, so the second task needs far less data and training. Fine-tuning a pretrained model is a common form.
+- **transfer learning**: reusing what a model learned on one task or dataset as the starting point for a different but related one, so the second task needs less data of its own. Fine-tuning a pretrained model is a common form.
 
 ## Large language models
 
@@ -61,7 +61,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **in-context learning**: a model adapting to a task purely from examples in the prompt, with no change to its weights.
 - **prompt**: the input text and context given to a model to elicit a response.
 - **prompt caching**: reusing a model's already-processed work on a repeated prompt prefix, such as a long system prompt or document, so later requests that share it are faster and cheaper.
-- **prompt chaining**: splitting a complex task into a sequence of smaller prompts, each fed the output of the step before. Every step is simpler for the model to get right and easier for a person to inspect, test, and fix.
+- **prompt chaining**: splitting a complex task into a sequence of smaller prompts, each fed the output of the step before. Each step can be easier for the model to get right, and for a person to inspect, test, and fix.
 - **prompt engineering**: crafting prompts and surrounding context to get useful, correct outputs reliably.
 - **retrieval-augmented generation (RAG)**: fetching relevant documents at query time and feeding them to the model so answers are grounded in real sources.
 - **structured output**: constraining a model to emit valid JSON or a schema so results are machine-usable.
@@ -84,7 +84,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **multi-agent system**: several specialized agents collaborating, e.g. a planner, workers, and a critic.
 - **orchestration**: the control layer that coordinates steps, tools, and models toward a task.
 - **ReAct**: an agent pattern that interleaves reasoning ("thought") with actions and observations.
-- **reflection**: an agent reviewing its own output or a failed attempt, writing a critique in plain language, and using it to do better on the next try, with no change to the model's weights. Also called self-reflection.
+- **reflection**: an agent reviewing its own output or a failed attempt, writing a critique in plain language, and using it to guide the next try, with no change to the model's weights. Also called self-reflection.
 - **sandbox**: an isolated environment that limits what an agent can read, change, or reach, so a mistake or a hijacked agent can do only limited damage.
 - **spec-driven development**: writing a clear specification before any code and having agents build against it, so the spec, not a chat history, carries the intent.
 - **subagent**: an agent launched by another agent to handle one delegated task in its own fresh context, returning only its result so the parent's context stays clean.
@@ -146,7 +146,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **harvest now, decrypt later**: collecting encrypted data today to decrypt once quantum computers can break it; the reason data that must stay secret for years is moving to post-quantum cryptography first.
 - **multimodal**: models that handle several input and output types — text, image, audio, video — within one system.
 - **neuromorphic computing**: chips modeled on the brain, with spiking neurons and memory placed beside the processing, aiming to run some AI workloads on a fraction of the power.
-- **nuclear fusion**: light atomic nuclei, such as isotopes of hydrogen, joining into a heavier nucleus and releasing large amounts of energy; the process that powers the Sun and other stars. Fusion power plants aim to turn it into abundant electricity without carbon emissions.
+- **nuclear fusion**: light atomic nuclei, such as isotopes of hydrogen, joining into a heavier nucleus and releasing large amounts of energy; the process that powers the Sun and other stars. Fusion power plants aim to turn it into electricity.
 - **on-device / edge AI**: running models locally on phones, laptops, or sensors instead of the cloud, for privacy and latency.
 - **photonic computing**: processing information with light instead of electric current, using tiny optical components to carry out operations such as the matrix multiplications at the heart of neural networks. It aims to run those workloads faster and on less energy than electronic chips.
 - **post-quantum cryptography (PQC)**: encryption and signature methods built to withstand quantum computers, which could break RSA and elliptic-curve cryptography. The first standards were published in 2024.
