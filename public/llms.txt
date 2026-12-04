@@ -21,7 +21,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **machine learning (ML)**: building systems that improve at a task by learning patterns from data instead of following hand-written rules.
 - **neural network**: a model of interconnected "neurons" (weighted sums plus nonlinearities) that learns to map inputs to outputs.
 - **overfitting**: learning the training data too closely, noise included, so a model looks strong on examples it has seen and weak on new ones.
-- **parameters / weights**: the numbers a model learns during training; modern models have billions. The weights *are* what the model knows.
+- **parameters / weights**: the numbers a model learns during training; a model's size is usually counted in them. The weights *are* what the model knows.
 - **reinforcement learning (RL)**: learning by trial and error: a system takes actions, receives rewards or penalties, and shifts its behavior toward whatever earns more reward.
 - **supervised / unsupervised / self-supervised**: learning from labeled data / from unlabeled structure / from labels the data generates about itself (how LLMs pretrain).
 - **tensor**: a multi-dimensional array of numbers; the core data structure neural networks compute over.
@@ -123,7 +123,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **embedding**: a vector of numbers representing the meaning of text or an image, so similar items sit close together.
 - **guardrails**: filters and rules that constrain what a model can accept as input or produce as output.
 - **hybrid search**: combining keyword search (exact names, codes, rare terms) with semantic search (meaning) and merging the results; for retrieval it usually beats either alone.
-- **indirect prompt injection**: instructions hidden in content a model reads while working — a web page, email, file, or tool result — rather than typed by the user; a leading security risk for agents that handle untrusted data.
+- **indirect prompt injection**: instructions hidden in content a model reads while working — a web page, email, file, or tool result — rather than typed by the user. Any agent that reads untrusted data is exposed to it.
 - **interpretability**: research into understanding what a model has learned and why it behaves as it does.
 - **jailbreak**: a prompt crafted to bypass a model's safety constraints.
 - **LLM-as-a-judge**: using a language model to grade outputs against a rubric. It scales where human review can't, but brings biases of its own, such as favoring longer answers or the first option shown.
@@ -151,7 +151,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **photonic computing**: processing information with light instead of electric current, using tiny optical components to carry out operations such as the matrix multiplications at the heart of neural networks. It aims to run those workloads faster and on less energy than electronic chips.
 - **post-quantum cryptography (PQC)**: encryption and signature methods built to withstand quantum computers, which could break RSA and elliptic-curve cryptography. The first standards were published in 2024.
 - **quantum computing**: computing with qubits, which use superposition and entanglement. For certain problems, such as simulating molecules or factoring large numbers, a large enough error-corrected quantum computer could reach results that classical computers cannot in practice.
-- **quantum error correction (QEC)**: spreading one reliable "logical" qubit across many physical qubits so errors can be caught and fixed faster than they build up. Making it work at scale is the central hurdle to useful quantum computers.
+- **quantum error correction (QEC)**: spreading one reliable "logical" qubit across many physical qubits so errors can be caught and fixed faster than they build up. Large, reliable quantum computers depend on making it work at scale.
 - **qubit**: the basic unit of quantum information. Unlike a bit, which is 0 or 1, a qubit can hold a weighted combination of both until it is measured.
 - **reasoning model / test-time compute**: models that spend extra computation at inference to "think" through harder problems.
 - **vision-language model (VLM)**: a model trained on paired images and text so it can connect the two: describing an image, answering questions about it, or finding the pictures that match a written description.

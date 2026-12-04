@@ -16,7 +16,7 @@ terms are added as the field moves.
 - **machine learning (ML)** — building systems that improve at a task by learning patterns from data instead of following hand-written rules.
 - **deep learning** — ML using many-layered neural networks; the approach behind modern vision, speech, and language systems.
 - **neural network** — a model of interconnected "neurons" (weighted sums plus nonlinearities) that learns to map inputs to outputs.
-- **parameters / weights** — the numbers a model learns during training; modern models have billions. The weights *are* what the model knows.
+- **parameters / weights** — the numbers a model learns during training; a model's size is usually counted in them. The weights *are* what the model knows.
 - **training vs inference** — training adjusts weights from data; inference runs the trained model to produce outputs. Training is far costlier.
 - **gradient descent / backpropagation** — the learning loop: measure error, propagate it backward through the network, nudge weights to reduce it.
 - **tensor** — a multi-dimensional array of numbers; the core data structure neural networks compute over.
@@ -130,15 +130,15 @@ terms are added as the field moves.
 - **hybrid search** — combining keyword search (exact names, codes, rare terms) with semantic search (meaning) and merging the results; for retrieval it usually beats either alone.
 - **LLM-as-a-judge** — using a language model to grade outputs against a rubric. It scales where human review can't, but brings biases of its own, such as favoring longer answers or the first option shown.
 - **data contamination** — benchmark questions leaking into a model's training data, so a high score reflects memorization rather than ability.
-- **indirect prompt injection** — instructions hidden in content a model reads while working — a web page, email, file, or tool result — rather than typed by the user; a leading security risk for agents that handle untrusted data.
+- **indirect prompt injection** — instructions hidden in content a model reads while working — a web page, email, file, or tool result — rather than typed by the user. Any agent that reads untrusted data is exposed to it.
 - **sycophancy** — a model telling people what they seem to want to hear — agreeing, flattering, or dropping a correct answer under pushback — instead of what is accurate.
 - **data poisoning** — an attack that plants corrupted or malicious examples in the data a model is trained or fine-tuned on, to degrade it, skew it, or hide a backdoor: a hidden trigger that makes the model misbehave on cue while acting normally otherwise.
 - **AI watermarking** — embedding a hidden, machine-detectable signal in AI-generated text, images, audio, or video as it is created, so the content can later be identified as machine-made. Heavy editing or rewriting can weaken or remove it.
 
 ## 7 · Frontier (growing)
 
-> AI's leading edge, now widening into quantum computing, robotics, and
-> neurotechnology; more of computing, science, and engineering to come.
+> The edge of AI and the fields beside it: quantum computing, robotics,
+> neurotechnology, computing hardware, energy, and computer security.
 
 - **multimodal** — models that handle several input and output types — text, image, audio, video — within one system.
 - **reasoning model / test-time compute** — models that spend extra computation at inference to "think" through harder problems.
@@ -151,7 +151,7 @@ terms are added as the field moves.
 - **vision-language-action model (VLA)** — a model that takes camera images and a plain-language instruction and outputs robot actions, extending vision-language models into physical control.
 - **quantum computing** — computing with qubits, which use superposition and entanglement. For certain problems, such as simulating molecules or factoring large numbers, a large enough error-corrected quantum computer could reach results that classical computers cannot in practice.
 - **qubit** — the basic unit of quantum information. Unlike a bit, which is 0 or 1, a qubit can hold a weighted combination of both until it is measured.
-- **quantum error correction (QEC)** — spreading one reliable "logical" qubit across many physical qubits so errors can be caught and fixed faster than they build up. Making it work at scale is the central hurdle to useful quantum computers.
+- **quantum error correction (QEC)** — spreading one reliable "logical" qubit across many physical qubits so errors can be caught and fixed faster than they build up. Large, reliable quantum computers depend on making it work at scale.
 - **post-quantum cryptography (PQC)** — encryption and signature methods built to withstand quantum computers, which could break RSA and elliptic-curve cryptography. The first standards were published in 2024.
 - **harvest now, decrypt later** — collecting encrypted data today to decrypt once quantum computers can break it; the reason data that must stay secret for years is moving to post-quantum cryptography first.
 - **neuromorphic computing** — chips modeled on the brain, with spiking neurons and memory placed beside the processing, aiming to run some AI workloads on a fraction of the power.
