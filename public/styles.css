@@ -7,6 +7,62 @@
    monospace carries the machine-facing layer: counts, section numerals,
    scope tags. Ink on paper in light, ink on plate in dark. */
 
+/* Self-hosted type (SIL OFL 1.1; licences beside the files in fonts/), so the
+   page makes no third-party request at all. Each file is a subset exactly as
+   Google Fonts serves it, version in the name so it can be cached forever.
+
+   - The italic is requested with SOFT and WONK pinned to 0. Only the roman
+     wordmark uses those axes, and pinning them halves the file (150 KB → 82 KB).
+   - Only the latin subset ships. The masthead's ē and ī come from a 4 KB
+     file cut to just those two glyphs, instead of the 105 KB latin-ext one.
+     Anything else outside latin falls back through the stack.
+   - IBM Plex Mono has no IPA stress or length marks (ˈ ː) in any subset, so
+     the pronunciation's two marks always come from the fallback monospace. */
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("./fonts/fraunces-roman-latin-v38.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("./fonts/fraunces-roman-macrons-v38.woff2") format("woff2");
+  unicode-range: U+0113, U+012B;
+}
+
+@font-face {
+  font-family: "Fraunces";
+  font-style: italic;
+  font-weight: 300 800;
+  font-display: swap;
+  src: url("./fonts/fraunces-italic-latin-v38.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("./fonts/plex-mono-400-latin-v23.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "IBM Plex Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("./fonts/plex-mono-500-latin-v23.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
   --paper: #f2eee6;
   --paper-raised: #f9f6f0;
@@ -393,6 +449,12 @@ a:hover {
 
 main {
   padding: 0 0 5rem;
+}
+/* Until the script fills it, <main> is empty and the colophon paints near the
+   top of the screen, only to be pushed off it when the entries land. That was
+   the page's largest layout shift (0.77 CLS). Hold the space while empty. */
+main:empty {
+  min-height: 100vh;
 }
 
 .group {

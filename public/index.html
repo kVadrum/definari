@@ -36,12 +36,13 @@
     <!-- The full glossary as flat text, for agents that would rather not run our JS. -->
     <link rel="alternate" type="text/plain" href="./llms.txt" title="Definari as plain text for LLMs" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,0..100,0..1;1,9..144,300..800,0..100,0..1&family=IBM+Plex+Mono:wght@400;500&display=swap"
-    />
+    <!-- Everything above the fold needs these, and the stylesheet would only
+         discover them after it parses. crossorigin is required even same-origin:
+         fonts and fetch() are CORS requests, and a mismatch downloads twice. -->
+    <link rel="preload" href="./fonts/fraunces-roman-latin-v38.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/fraunces-italic-latin-v38.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/plex-mono-400-latin-v23.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./terms.json" as="fetch" crossorigin />
 
     <script type="application/ld+json">
       {

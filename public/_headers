@@ -1,0 +1,5 @@
+# Cloudflare Workers static-assets response headers. Parsed, never served.
+# Font files carry their upstream version in the name, so a change ships under
+# a new path and an old one can be cached for good.
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
