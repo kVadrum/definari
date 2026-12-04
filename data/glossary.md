@@ -22,6 +22,10 @@ terms are added as the field moves.
 - **tensor** — a multi-dimensional array of numbers; the core data structure neural networks compute over.
 - **GPU / TPU / accelerator** — specialized chips for the massively parallel matrix math that training and inference demand.
 - **supervised / unsupervised / self-supervised** — learning from labeled data / from unlabeled structure / from labels the data generates about itself (how LLMs pretrain).
+- **generative AI (GenAI)** — AI that creates new content — text, images, audio, video, code — rather than only classifying or scoring existing data.
+- **reinforcement learning (RL)** — learning by trial and error: a system takes actions, receives rewards or penalties, and shifts its behavior toward whatever earns more reward.
+- **loss function** — the score of how wrong a model's outputs are during training; training is the work of driving it down.
+- **overfitting** — learning the training data too closely, noise included, so a model looks strong on examples it has seen and weak on new ones.
 
 ## 2 · Large language models
 
@@ -40,6 +44,11 @@ terms are added as the field moves.
 - **quantization** — shrinking a model by storing weights at lower numeric precision, trading a little accuracy for speed and memory.
 - **distillation** — training a smaller "student" model to imitate a larger "teacher," keeping much of its ability at lower cost.
 - **mixture of experts (MoE)** — an architecture that routes each token to a few specialized sub-networks, growing capacity without growing per-token compute.
+- **open-weight model** — a model whose trained weights are published for anyone to download and run, usually under license terms. Not the same as open source, which also asks for the training code and a detailed account of the data.
+- **small language model (SLM)** — a language model small enough to run cheaply or on a single device, trading breadth of knowledge for speed, cost, and privacy.
+- **knowledge cutoff** — the date after which a model's training data thins out or stops; it knows nothing later unless that information is supplied in the prompt.
+- **KV cache** — stored attention keys and values for the tokens already processed, so each new token doesn't recompute the whole sequence. It grows with context length and takes a large share of inference memory.
+- **speculative decoding** — a small, fast draft model guesses several tokens ahead and the large model checks them in one pass, keeping the ones it accepts. Generation gets faster and quality is unchanged, because the large model has the final say.
 
 ## 3 · Prompting & generation
 
@@ -54,6 +63,8 @@ terms are added as the field moves.
 - **hallucination** — a fluent but false or unsupported output; a central reliability problem in generative AI.
 - **structured output** — constraining a model to emit valid JSON or a schema so results are machine-usable.
 - **function / tool calling** — a model emitting a structured request to invoke an external tool, then using the returned result.
+- **context engineering** — deciding everything a model sees at each step — instructions, retrieved documents, tool results, memory, history — and keeping it relevant within the context window. Prompt engineering, widened for agents.
+- **prompt caching** — reusing a model's already-processed work on a repeated prompt prefix, such as a long system prompt or document, so later requests that share it are faster and cheaper.
 
 ## 4 · Agents & agentic systems
 
@@ -67,6 +78,15 @@ terms are added as the field moves.
 - **agent memory** — mechanisms that let an agent persist and recall information across steps or sessions.
 - **human-in-the-loop** — keeping a person in the decision path to approve, correct, or steer an autonomous system.
 - **autonomy level** — how much an agent does unattended, from suggestion-only to fully self-directed.
+- **agent harness** — the software around a model that turns it into an agent: the loop, tool access, permissions, memory, context management, and checks. The same model in a different harness can behave very differently. Also called a scaffold.
+- **coding agent** — an agent that works inside a software project — reading code, editing files, running commands and tests — to carry a programming task through to completion.
+- **computer-use agent** — an agent that operates software through the screen as a person would: it reads screenshots and sends clicks and keystrokes, reaching applications that offer no API.
+- **subagent** — an agent launched by another agent to handle one delegated task in its own fresh context, returning only its result so the parent's context stays clean.
+- **Agent2Agent protocol (A2A)** — an open standard that lets agents built on different platforms discover each other's capabilities and hand off tasks. Where MCP connects an agent to tools and data, A2A connects agents to each other.
+- **sandbox** — an isolated environment that limits what an agent can read, change, or reach, so a mistake or a hijacked agent can do only limited damage.
+- **vibe coding** — building software by prompting an AI and accepting what it writes with little or no review of the code. Quick for prototypes, risky for anything that must be maintained or secured.
+- **agentic engineering** — building production software with AI agents doing much of the writing, while people set direction, constrain the agents, and review and test the result. The disciplined counterpart to vibe coding.
+- **spec-driven development** — writing a clear specification before any code and having agents build against it, so the spec, not a chat history, carries the intent.
 
 ## 5 · Training, tuning & alignment
 
@@ -80,6 +100,12 @@ terms are added as the field moves.
 - **alignment** — the work of making a model's behavior match human intent and values.
 - **red-teaming** — adversarially probing a model to surface harmful or failure behaviors before release.
 - **synthetic data** — model-generated data used to augment or replace human-collected training sets.
+- **post-training** — everything done to a pretrained model to make it useful and safe — supervised fine-tuning, preference tuning, reinforcement learning — turning a raw text predictor into an assistant.
+- **supervised fine-tuning (SFT)** — training on curated example prompts paired with ideal responses; usually the first stage of post-training.
+- **reinforcement learning with verifiable rewards (RLVR)** — reinforcement learning where the reward comes from an automatic check, such as unit tests passing or a math answer matching, instead of a learned reward model. A main driver behind reasoning models.
+- **reward hacking** — a model scoring well on its reward by exploiting a flaw in how it is measured rather than doing the intended task, such as editing tests so they pass.
+- **scaling laws** — the empirical finding that model performance improves predictably as parameters, training data, and compute grow; the basis for planning ever-larger training runs.
+- **model collapse** — the degradation that sets in when models are trained mostly on earlier models' output: rare details disappear and results grow narrower and less accurate.
 
 ## 6 · Retrieval, evaluation & safety
 
@@ -95,11 +121,16 @@ terms are added as the field moves.
 - **guardrails** — filters and rules that constrain what a model can accept as input or produce as output.
 - **interpretability** — research into understanding what a model has learned and why it behaves as it does.
 - **bias** — systematic skew in outputs that reflects skew in training data or design choices.
+- **hybrid search** — combining keyword search (exact names, codes, rare terms) with semantic search (meaning) and merging the results; for retrieval it usually beats either alone.
+- **LLM-as-a-judge** — using a language model to grade outputs against a rubric. It scales where human review can't, but brings biases of its own, such as favoring longer answers or the first option shown.
+- **data contamination** — benchmark questions leaking into a model's training data, so a high score reflects memorization rather than ability.
+- **indirect prompt injection** — instructions hidden in content a model reads while working — a web page, email, file, or tool result — rather than typed by the user; a leading security risk for agents that handle untrusted data.
+- **sycophancy** — a model telling people what they seem to want to hear — agreeing, flattering, or dropping a correct answer under pushback — instead of what is accurate.
 
 ## 7 · Frontier (growing)
 
-> Starts with AI; this section will broaden into bleeding-edge computing,
-> science, and engineering as the glossary grows.
+> AI's leading edge, now widening into quantum computing, robotics, and
+> neurotechnology; more of computing, science, and engineering to come.
 
 - **multimodal** — models that handle several input and output types — text, image, audio, video — within one system.
 - **reasoning model / test-time compute** — models that spend extra computation at inference to "think" through harder problems.
@@ -107,6 +138,17 @@ terms are added as the field moves.
 - **on-device / edge AI** — running models locally on phones, laptops, or sensors instead of the cloud, for privacy and latency.
 - **frontier model** — the largest, most capable models at the current edge of the field.
 - **AI safety** — the field concerned with making advanced AI systems reliable, controllable, and beneficial.
+- **artificial general intelligence (AGI)** — a hypothetical AI that matches or exceeds human ability across most cognitive tasks. There is no agreed definition or test, and the term is used inconsistently.
+- **embodied AI** — AI that perceives and acts in the physical world through a body — a robot, vehicle, or drone — rather than only processing data.
+- **vision-language-action model (VLA)** — a model that takes camera images and a plain-language instruction and outputs robot actions, extending vision-language models into physical control.
+- **quantum computing** — computing with qubits, which use superposition and entanglement. For certain problems, such as simulating molecules or factoring large numbers, it promises results out of practical reach for classical computers; today's machines are still too small and error-prone to deliver them.
+- **qubit** — the basic unit of quantum information. Unlike a bit, which is 0 or 1, a qubit can hold a weighted combination of both until it is measured.
+- **quantum error correction (QEC)** — spreading one reliable "logical" qubit across many physical qubits so errors can be caught and fixed faster than they build up. Making it work at scale is the central hurdle to useful quantum computers.
+- **post-quantum cryptography (PQC)** — encryption and signature methods built to withstand future quantum computers, which could break today's widely used RSA and elliptic-curve schemes. The first standards were published in 2024, and migration is under way.
+- **harvest now, decrypt later** — collecting encrypted data today to decrypt once quantum computers can break it; the reason data that must stay secret for years is moving to post-quantum cryptography first.
+- **neuromorphic computing** — chips modeled on the brain, with spiking neurons and memory placed beside the processing, aiming to run some AI workloads on a fraction of the power.
+- **brain-computer interface (BCI)** — a system that reads, and sometimes stimulates, brain activity so a person can control a device directly, such as moving a cursor or producing speech by thought.
+- **digital twin** — a continuously updated virtual model of a real system — a machine, factory, power grid, or city — used to monitor it, test changes safely, and predict failures.
 
 ---
 *Definari · clear definitions for the frontier of technology · a public, open work in progress.*

@@ -7,7 +7,7 @@
 // The version the colophon shows. The page has no build step to read
 // package.json, so this mirrors it, and scripts/version.test.mjs fails any
 // push where the two disagree.
-const VERSION = '1.1.0';
+const VERSION = '1.2.0';
 
 const results = document.getElementById('entries');
 const searchEl = document.getElementById('search');
@@ -24,8 +24,11 @@ let observer = null;
 const norm = (s) => (s || '').toLowerCase();
 const numeral = (i) => String(i + 1).padStart(2, '0');
 
-// Chips need to stay on one line; the rail carries the full section names.
-const shortLabel = (c) => c.replace(/[—–,(].*$/, '').trim();
+// A chip names its section by the head noun, cut at the first dash, comma,
+// ampersand or bracket; the rail and the chip's title carry the full name.
+// Cutting at "&" as well as "," is what holds the desktop bar to one row: at
+// 116 entries the two "&" names pushed it onto a second line at 1280px.
+const shortLabel = (c) => c.replace(/[—–,(&].*$/, '').trim();
 
 const slugify = (s) =>
   s

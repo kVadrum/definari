@@ -102,7 +102,7 @@ function lostEntries(md) {
     const bulleted = /^[-*]\s+/.test(line);
     const bullet = /^[-*]\s+\*\*/.test(line);
 
-    // Every bullet in this glossary is an entry (74 of 74), so a bullet that opens
+    // Every bullet in this glossary is an entry, so a bullet that opens
     // no bold term is a forgotten `**` rather than prose. That is the likeliest
     // authoring slip here, and the parser drops the line whole.
     if (bulleted && !bullet) {
@@ -419,7 +419,7 @@ test('a see-also group is extracted whichever side of the scope tag it sits on',
 test('a term with no cross-references carries no seeAlso key at all', () => {
   // Not cosmetic: an absent key rather than an empty array is the whole reason
   // terms.json and llms.txt stay byte-identical while the glossary uses none of
-  // this. Emitting `seeAlso: []` would rewrite all 74 entries on the next build.
+  // this. Emitting `seeAlso: []` would rewrite every entry on the next build.
   assert.ok(!('seeAlso' in ragIn('- **RAG** — g.')), 'empty seeAlso must be omitted, not emitted');
 });
 

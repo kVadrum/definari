@@ -12,6 +12,12 @@
     "scope": null
   },
   {
+    "term": "generative AI (GenAI)",
+    "definition": "AI that creates new content — text, images, audio, video, code — rather than only classifying or scoring existing data.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "GPU / TPU / accelerator",
     "definition": "specialized chips for the massively parallel matrix math that training and inference demand.",
     "category": "AI foundations",
@@ -20,6 +26,12 @@
   {
     "term": "gradient descent / backpropagation",
     "definition": "the learning loop: measure error, propagate it backward through the network, nudge weights to reduce it.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "loss function",
+    "definition": "the score of how wrong a model's outputs are during training; training is the work of driving it down.",
     "category": "AI foundations",
     "scope": null
   },
@@ -36,8 +48,20 @@
     "scope": null
   },
   {
+    "term": "overfitting",
+    "definition": "learning the training data too closely, noise included, so a model looks strong on examples it has seen and weak on new ones.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "parameters / weights",
     "definition": "the numbers a model learns during training; modern models have billions. The weights *are* what the model knows.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "reinforcement learning (RL)",
+    "definition": "learning by trial and error: a system takes actions, receives rewards or penalties, and shifts its behavior toward whatever earns more reward.",
     "category": "AI foundations",
     "scope": null
   },
@@ -90,6 +114,18 @@
     "scope": null
   },
   {
+    "term": "knowledge cutoff",
+    "definition": "the date after which a model's training data thins out or stops; it knows nothing later unless that information is supplied in the prompt.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "KV cache",
+    "definition": "stored attention keys and values for the tokens already processed, so each new token doesn't recompute the whole sequence. It grows with context length and takes a large share of inference memory.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
     "term": "large language model (LLM)",
     "definition": "a neural network trained on vast text to predict the next token; the engine behind modern chat assistants.",
     "category": "Large language models",
@@ -98,6 +134,12 @@
   {
     "term": "mixture of experts (MoE)",
     "definition": "an architecture that routes each token to a few specialized sub-networks, growing capacity without growing per-token compute.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "open-weight model",
+    "definition": "a model whose trained weights are published for anyone to download and run, usually under license terms. Not the same as open source, which also asks for the training code and a detailed account of the data.",
     "category": "Large language models",
     "scope": null
   },
@@ -116,6 +158,18 @@
   {
     "term": "quantization",
     "definition": "shrinking a model by storing weights at lower numeric precision, trading a little accuracy for speed and memory.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "small language model (SLM)",
+    "definition": "a language model small enough to run cheaply or on a single device, trading breadth of knowledge for speed, cost, and privacy.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "speculative decoding",
+    "definition": "a small, fast draft model guesses several tokens ahead and the large model checks them in one pass, keeping the ones it accepts. Generation gets faster and quality is unchanged, because the large model has the final say.",
     "category": "Large language models",
     "scope": null
   },
@@ -156,6 +210,12 @@
     "scope": null
   },
   {
+    "term": "context engineering",
+    "definition": "deciding everything a model sees at each step — instructions, retrieved documents, tool results, memory, history — and keeping it relevant within the context window. Prompt engineering, widened for agents.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
     "term": "function / tool calling",
     "definition": "a model emitting a structured request to invoke an external tool, then using the returned result.",
     "category": "Prompting & generation",
@@ -182,6 +242,12 @@
   {
     "term": "prompt",
     "definition": "the input text and context given to a model to elicit a response.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "prompt caching",
+    "definition": "reusing a model's already-processed work on a repeated prompt prefix, such as a long system prompt or document, so later requests that share it are faster and cheaper.",
     "category": "Prompting & generation",
     "scope": null
   },
@@ -222,8 +288,20 @@
     "scope": null
   },
   {
+    "term": "agent harness",
+    "definition": "the software around a model that turns it into an agent: the loop, tool access, permissions, memory, context management, and checks. The same model in a different harness can behave very differently. Also called a scaffold.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
     "term": "agent memory",
     "definition": "mechanisms that let an agent persist and recall information across steps or sessions.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "Agent2Agent protocol (A2A)",
+    "definition": "an open standard that lets agents built on different platforms discover each other's capabilities and hand off tasks. Where MCP connects an agent to tools and data, A2A connects agents to each other.",
     "category": "Agents & agentic systems",
     "scope": null
   },
@@ -234,8 +312,26 @@
     "scope": null
   },
   {
+    "term": "agentic engineering",
+    "definition": "building production software with AI agents doing much of the writing, while people set direction, constrain the agents, and review and test the result. The disciplined counterpart to vibe coding.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
     "term": "autonomy level",
     "definition": "how much an agent does unattended, from suggestion-only to fully self-directed.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "coding agent",
+    "definition": "an agent that works inside a software project — reading code, editing files, running commands and tests — to carry a programming task through to completion.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "computer-use agent",
+    "definition": "an agent that operates software through the screen as a person would: it reads screenshots and sends clicks and keystrokes, reaching applications that offer no API.",
     "category": "Agents & agentic systems",
     "scope": null
   },
@@ -270,8 +366,32 @@
     "scope": null
   },
   {
+    "term": "sandbox",
+    "definition": "an isolated environment that limits what an agent can read, change, or reach, so a mistake or a hijacked agent can do only limited damage.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "spec-driven development",
+    "definition": "writing a clear specification before any code and having agents build against it, so the spec, not a chat history, carries the intent.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "subagent",
+    "definition": "an agent launched by another agent to handle one delegated task in its own fresh context, returning only its result so the parent's context stays clean.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
     "term": "tool use",
     "definition": "an agent calling external functions — search, code execution, APIs — to act beyond generating text.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "vibe coding",
+    "definition": "building software by prompting an AI and accepting what it writes with little or no review of the code. Quick for prototypes, risky for anything that must be maintained or secured.",
     "category": "Agents & agentic systems",
     "scope": null
   },
@@ -306,8 +426,32 @@
     "scope": null
   },
   {
+    "term": "model collapse",
+    "definition": "the degradation that sets in when models are trained mostly on earlier models' output: rare details disappear and results grow narrower and less accurate.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "post-training",
+    "definition": "everything done to a pretrained model to make it useful and safe — supervised fine-tuning, preference tuning, reinforcement learning — turning a raw text predictor into an assistant.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
     "term": "red-teaming",
     "definition": "adversarially probing a model to surface harmful or failure behaviors before release.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "reinforcement learning with verifiable rewards (RLVR)",
+    "definition": "reinforcement learning where the reward comes from an automatic check, such as unit tests passing or a math answer matching, instead of a learned reward model. A main driver behind reasoning models.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "reward hacking",
+    "definition": "a model scoring well on its reward by exploiting a flaw in how it is measured rather than doing the intended task, such as editing tests so they pass.",
     "category": "Training, tuning & alignment",
     "scope": null
   },
@@ -326,6 +470,18 @@
   {
     "term": "RLHF",
     "definition": "Reinforcement Learning from Human Feedback: aligning a model to human preferences through a learned reward signal.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "scaling laws",
+    "definition": "the empirical finding that model performance improves predictably as parameters, training data, and compute grow; the basis for planning ever-larger training runs.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "supervised fine-tuning (SFT)",
+    "definition": "training on curated example prompts paired with ideal responses; usually the first stage of post-training.",
     "category": "Training, tuning & alignment",
     "scope": null
   },
@@ -354,6 +510,12 @@
     "scope": null
   },
   {
+    "term": "data contamination",
+    "definition": "benchmark questions leaking into a model's training data, so a high score reflects memorization rather than ability.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
     "term": "embedding",
     "definition": "a vector of numbers representing the meaning of text or an image, so similar items sit close together.",
     "category": "Retrieval, evaluation & safety",
@@ -366,6 +528,18 @@
     "scope": null
   },
   {
+    "term": "hybrid search",
+    "definition": "combining keyword search (exact names, codes, rare terms) with semantic search (meaning) and merging the results; for retrieval it usually beats either alone.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "indirect prompt injection",
+    "definition": "instructions hidden in content a model reads while working — a web page, email, file, or tool result — rather than typed by the user; a leading security risk for agents that handle untrusted data.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
     "term": "interpretability",
     "definition": "research into understanding what a model has learned and why it behaves as it does.",
     "category": "Retrieval, evaluation & safety",
@@ -374,6 +548,12 @@
   {
     "term": "jailbreak",
     "definition": "a prompt crafted to bypass a model's safety constraints.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "LLM-as-a-judge",
+    "definition": "using a language model to grade outputs against a rubric. It scales where human review can't, but brings biases of its own, such as favoring longer answers or the first option shown.",
     "category": "Retrieval, evaluation & safety",
     "scope": null
   },
@@ -402,6 +582,12 @@
     "scope": null
   },
   {
+    "term": "sycophancy",
+    "definition": "a model telling people what they seem to want to hear — agreeing, flattering, or dropping a correct answer under pushback — instead of what is accurate.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
     "term": "vector database",
     "definition": "a store optimized for similarity search over embeddings; the backbone of RAG.",
     "category": "Retrieval, evaluation & safety",
@@ -414,8 +600,38 @@
     "scope": null
   },
   {
+    "term": "artificial general intelligence (AGI)",
+    "definition": "a hypothetical AI that matches or exceeds human ability across most cognitive tasks. There is no agreed definition or test, and the term is used inconsistently.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "brain-computer interface (BCI)",
+    "definition": "a system that reads, and sometimes stimulates, brain activity so a person can control a device directly, such as moving a cursor or producing speech by thought.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "digital twin",
+    "definition": "a continuously updated virtual model of a real system — a machine, factory, power grid, or city — used to monitor it, test changes safely, and predict failures.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "embodied AI",
+    "definition": "AI that perceives and acts in the physical world through a body — a robot, vehicle, or drone — rather than only processing data.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
     "term": "frontier model",
     "definition": "the largest, most capable models at the current edge of the field.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "harvest now, decrypt later",
+    "definition": "collecting encrypted data today to decrypt once quantum computers can break it; the reason data that must stay secret for years is moving to post-quantum cryptography first.",
     "category": "Frontier (growing)",
     "scope": null
   },
@@ -426,14 +642,50 @@
     "scope": null
   },
   {
+    "term": "neuromorphic computing",
+    "definition": "chips modeled on the brain, with spiking neurons and memory placed beside the processing, aiming to run some AI workloads on a fraction of the power.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
     "term": "on-device / edge AI",
     "definition": "running models locally on phones, laptops, or sensors instead of the cloud, for privacy and latency.",
     "category": "Frontier (growing)",
     "scope": null
   },
   {
+    "term": "post-quantum cryptography (PQC)",
+    "definition": "encryption and signature methods built to withstand future quantum computers, which could break today's widely used RSA and elliptic-curve schemes. The first standards were published in 2024, and migration is under way.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "quantum computing",
+    "definition": "computing with qubits, which use superposition and entanglement. For certain problems, such as simulating molecules or factoring large numbers, it promises results out of practical reach for classical computers; today's machines are still too small and error-prone to deliver them.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "quantum error correction (QEC)",
+    "definition": "spreading one reliable \"logical\" qubit across many physical qubits so errors can be caught and fixed faster than they build up. Making it work at scale is the central hurdle to useful quantum computers.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "qubit",
+    "definition": "the basic unit of quantum information. Unlike a bit, which is 0 or 1, a qubit can hold a weighted combination of both until it is measured.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
     "term": "reasoning model / test-time compute",
     "definition": "models that spend extra computation at inference to \"think\" through harder problems.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "vision-language-action model (VLA)",
+    "definition": "a model that takes camera images and a plain-language instruction and outputs robot actions, extending vision-language models into physical control.",
     "category": "Frontier (growing)",
     "scope": null
   },
