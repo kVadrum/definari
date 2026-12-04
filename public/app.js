@@ -7,7 +7,7 @@
 // The version the colophon shows. The page has no build step to read
 // package.json, so this mirrors it, and scripts/version.test.mjs fails any
 // push where the two disagree.
-const VERSION = '1.2.7';
+const VERSION = '1.2.8';
 
 const results = document.getElementById('entries');
 const searchEl = document.getElementById('search');

@@ -10,13 +10,13 @@
   fonts loaded, and screenshot it. Then map every pixel, without dithering, to
   the nearest entry of a palette built from this file's own custom properties:
   --paper, plus an 8-step ramp from --paper to each of --ink, --ink-soft,
-  --ink-faint and --indigo. Each token then survives exactly, and only
+  --ink-faint, --indigo and --rule. Each token then survives exactly, and only
   anti-aliasing is approximated (invisible at 4x zoom).
 
   Do not use a population-weighted quantizer (median cut, k-means) instead: it
   merges small populations, and the indigo accent is only a few hundred pixels.
-  A 32-colour median cut moved --indigo to #2f58a0, which is how the card
-  shipped until v1.2.7.
+  A 32-colour median cut moved the light card's indigo to #2f58a0 (how it
+  shipped until v1.2.7), and on this dark palette turns --ink-faint brown.
 
   The card carries no term count, on purpose: the glossary grows weekly, and a
   count here goes stale within a week.
@@ -35,10 +35,12 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..800,0..100,0..1;1,9..144,300..800,0..100,0..1&family=IBM+Plex+Mono:wght@400;500&display=swap"
     />
     <style>
-      /* The site's light palette (ink on paper). Values mirror styles.css. */
+      /* The site's dark palette (ink on plate); values mirror styles.css.
+         --rule is lifted from the site's #272442, which vanishes once a
+         platform scales the card down to thumbnail width. */
       :root {
-        --paper: #f2eee6; --ink: #16152b; --ink-soft: #45425e;
-        --ink-faint: #625f78; --indigo: #2f2b9e;
+        --paper: #0d0c17; --ink: #ebe6dc; --ink-soft: #a8a3bb;
+        --ink-faint: #837e9c; --indigo: #9d95ff; --rule: #4a4670;
       }
 
       * { box-sizing: border-box; margin: 0; }
@@ -90,7 +92,7 @@
         display: flex;
         align-items: baseline;
         justify-content: space-between;
-        border-top: 1px solid var(--ink);
+        border-top: 1px solid var(--rule);
         padding-top: 18px;
         font-family: "IBM Plex Mono", monospace;
         font-size: 20px;
