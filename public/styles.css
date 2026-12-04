@@ -292,8 +292,6 @@ a:hover {
 #search::placeholder {
   color: var(--ink-faint);
   font-style: italic;
-  /* Set, not omitted: Firefox's own stylesheet fades placeholders. */
-  opacity: 1;
 }
 #search:focus {
   outline: none;
