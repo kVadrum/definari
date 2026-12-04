@@ -170,14 +170,13 @@ function renderRail() {
 }
 
 // Sections come and go as the list is filtered; dim the ones with nothing in
-// them so the rail always describes what is actually on screen. pointer-events
-// alone only stops the mouse — an anchor keeps its place in the tab order, so
-// the keyboard has to be taken out of the link explicitly too.
+// them so the rail always describes what is actually on screen. The dimming
+// and pointer-events live in CSS on [aria-disabled] — but pointer-events only
+// stops the mouse, and an anchor keeps its place in the tab order, so the
+// keyboard has to be taken out of the link explicitly here.
 function updateRail(present) {
   for (const a of railEl.children) {
     const has = present.has(a.dataset.cat);
-    a.style.opacity = has ? '' : '0.32';
-    a.style.pointerEvents = has ? '' : 'none';
     a.tabIndex = has ? 0 : -1;
     a.setAttribute('aria-disabled', String(!has));
   }

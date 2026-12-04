@@ -132,7 +132,8 @@ a:hover {
 /* ─────────────────────────────  masthead  ───────────────────────────── */
 
 .masthead {
-  padding: 5rem 0 2.75rem;
+  /* Tighter on a phone, so the first entry starts above the fold. */
+  padding: clamp(3rem, 9vw, 5rem) 0 clamp(2rem, 5vw, 2.75rem);
   border-bottom: 1px solid var(--rule);
 }
 
@@ -228,6 +229,7 @@ a:hover {
   font-family: var(--serif);
   font-size: 1.25rem;
   line-height: 1.3;
+  text-overflow: ellipsis;
 }
 #search::placeholder {
   color: var(--ink-faint);
@@ -252,6 +254,17 @@ a:hover {
 }
 .find:focus-within .find__key {
   opacity: 0;
+}
+/* The shortcut needs a keyboard; on a touch screen the hint is noise. */
+@media (hover: none) {
+  .find__key {
+    display: none;
+  }
+}
+@media (max-width: 30rem) {
+  #search {
+    font-size: 1.1rem; /* still above 16px, so iOS does not zoom on focus */
+  }
 }
 
 .cats {
@@ -285,6 +298,31 @@ a:hover {
   vertical-align: super;
   margin-left: 0.22em;
   opacity: 0.65;
+}
+
+/* Below tablet width the chips would wrap to four lines and the sticky bar
+   would swallow a quarter of the screen — and outgrow scroll-padding-top, so
+   anchor jumps landed underneath it. One row that scrolls sideways instead,
+   bled to the screen edges, with the far edge fading to say there is more. */
+@media (max-width: 47.99rem) {
+  .cats {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+    margin-inline: -1.5rem;
+    padding-inline: 1.5rem;
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 1.25rem, #000 calc(100% - 2.5rem), transparent);
+    mask-image: linear-gradient(to right, transparent, #000 1.25rem, #000 calc(100% - 2.5rem), transparent);
+  }
+  .cats::-webkit-scrollbar {
+    display: none;
+  }
+  .chip {
+    flex: none;
+    white-space: nowrap;
+    padding-block: 0.45rem 0.3rem;
+  }
 }
 
 /* ───────────────────────────  body + rail  ──────────────────────────── */
@@ -324,7 +362,13 @@ a:hover {
   border-left: 2px solid transparent;
   padding-left: 0.7rem;
   margin-left: -0.7rem;
-  transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
+  transition: color 0.2s var(--ease), border-color 0.2s var(--ease), opacity 0.2s var(--ease);
+}
+/* A section the current filter has emptied. The script owns the state (and
+   takes the link out of the tab order); how it looks lives here. */
+.rail__item[aria-disabled="true"] {
+  opacity: 0.32;
+  pointer-events: none;
 }
 .rail__item:hover {
   color: var(--ink);
