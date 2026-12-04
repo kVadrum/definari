@@ -58,6 +58,18 @@ The policy in `_headers` admits that script and nothing else.
 A push to `main` deploys through Cloudflare's Git integration, which serves `public/` exactly as committed.
 To roll back, revert the change on `main`, or roll back to an earlier version from the Worker's Deployments page in the Cloudflare dashboard.
 
+## Performance
+
+Lighthouse 13.6 on definari.com, measured 2026-12-04 at v1.2.13:
+
+| | Performance | Accessibility | Best Practices | SEO | Agentic Browsing |
+|---|---|---|---|---|---|
+| Mobile | 98 | 100 | 100 | 100 | 3/3 |
+| Desktop | 100 | 100 | 100 | 100 | 3/3 |
+
+Largest Contentful Paint is 1.5 s on mobile and 0.4 s on desktop, Total Blocking Time is 0 on both, and Cumulative Layout Shift is 0 and 0.01.
+To measure it again, open [PageSpeed Insights](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Fdefinari.com%2F).
+
 ## Status
 
 - Seven categories, covering the AI and agentic-engineering core.
