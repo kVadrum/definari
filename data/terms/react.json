@@ -1,0 +1,16 @@
+{
+  "term": "ReAct",
+  "aliases": [],
+  "scope": null,
+  "section": "agents",
+  "subsection": "agent-loop",
+  "status": null,
+  "definition": "an agent pattern that interleaves reasoning (\"thought\") with actions and observations.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

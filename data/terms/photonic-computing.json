@@ -1,0 +1,16 @@
+{
+  "term": "photonic computing",
+  "aliases": [],
+  "scope": null,
+  "section": "frontier",
+  "subsection": "computing-paradigms",
+  "status": null,
+  "definition": "processing information with light instead of electric current, using tiny optical components to carry out operations such as the matrix multiplications at the heart of neural networks. It aims to run those workloads faster and on less energy than electronic chips.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

@@ -1,0 +1,35 @@
+{
+  "term": "Adam optimizer",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "an optimization algorithm for training models that gives each weight its own adaptive step size, computed from running averages of its past gradients and of their squares. The name comes from adaptive moment estimation.",
+  "note": null,
+  "origin": "Kingma & Ba, 2014",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1412.6980",
+      "title": "Adam: A Method for Stochastic Optimization",
+      "publisher": "arXiv (Kingma & Ba)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_optimization/adam.html",
+      "title": "Dive into Deep Learning, 9.5 Adam and AdamW",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,0 +1,55 @@
+{
+  "term": "electroencephalography",
+  "aliases": [
+    "EEG"
+  ],
+  "scope": null,
+  "section": "neurotechnology",
+  "subsection": "recording-imaging",
+  "status": "established",
+  "definition": "recording the brain's electrical activity through electrodes placed on the scalp, which pick up voltage changes produced by large groups of neurons firing together. It is noninvasive.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://medlineplus.gov/ency/article/003931.htm",
+      "title": "EEG (medical encyclopedia)",
+      "publisher": "MedlinePlus, U.S. National Library of Medicine (content by A.D.A.M.)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30721678%20AND%20SRC:MED&resultType=core&format=json",
+      "title": "Electroencephalography (Current Biology primer)",
+      "publisher": "Biasiucci, Franceschiello, Murray, 2019; abstract via Europe PMC record",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://technav.ieee.org/topic/electroencephalography/",
+      "title": "Electroencephalography",
+      "publisher": "IEEE Technology Navigator",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.00997",
+      "title": "A Survey on Brain-Computer Interaction",
+      "publisher": "arXiv (Sambana, Mishra, 2022)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "imitation learning",
+  "aliases": [],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "learning to act like an expert from demonstrations of what the expert did, rather than from a reward signal, usually either by copying its actions directly, as in behavior cloning, or by inferring the reward it was pursuing.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs237b/pdfs/lecture/cs237b_lecture_12.pdf",
+      "title": "Chapter 10: Imitation Learning (course notes)",
+      "publisher": "Stanford University, CS237B Principles of Robot Autonomy II",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1811.06711",
+      "title": "An Algorithmic Perspective on Imitation Learning (Osa, Pajarinen, Neumann, Bagnell, Abbeel, Peters), Foundations and Trends in Robotics, 2018",
+      "publisher": "arXiv / Foundations and Trends in Robotics",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

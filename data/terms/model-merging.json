@@ -1,0 +1,35 @@
+{
+  "term": "model merging",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "combining several trained models, usually sharing one architecture, into a single model by operating directly on their weights, such as averaging them. It aims to unite their abilities without the original training data or costly retraining.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2111.09832",
+      "title": "Merging Models with Fisher-Weighted Averaging (Matena, Raffel), 2021",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.07666",
+      "title": "Model Merging in LLMs, MLLMs, and Beyond: Methods, Theories, Applications and Opportunities (Yang, Shen, Guo, Wang, Cao, Zhang, Tao), 2024",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

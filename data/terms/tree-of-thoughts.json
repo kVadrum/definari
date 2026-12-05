@@ -1,0 +1,37 @@
+{
+  "term": "tree of thoughts",
+  "aliases": [
+    "ToT"
+  ],
+  "scope": null,
+  "section": "prompting",
+  "subsection": "techniques",
+  "status": "established",
+  "definition": "a problem-solving method for language models that explores several reasoning paths as a branching tree, with the model judging its own intermediate steps and looking ahead or backtracking when needed, instead of following one chain of thought.",
+  "note": null,
+  "origin": "Yao et al., 2023",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2305.10601",
+      "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+      "publisher": "arXiv (Yao, Yu, Zhao, Shafran, Griffiths, Cao, Narasimhan)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2406.06608",
+      "title": "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques",
+      "publisher": "arXiv (Schulhoff et al.)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

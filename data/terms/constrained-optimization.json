@@ -1,0 +1,35 @@
+{
+  "term": "constrained optimization",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "finding the values of variables that minimize or maximize an objective function while meeting explicit conditions on those variables, called constraints, which can range from simple bounds to systems of equations and inequalities.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "title": "Convex Optimization (Boyd and Vandenberghe), sec. 4.1.1 Basic terminology",
+      "publisher": "Cambridge University Press; free PDF hosted by the author at Stanford University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://neos-guide.org/guide/types/",
+      "title": "NEOS Guide: Types of Optimization Problems (Constrained Optimization)",
+      "publisher": "NEOS Guide, University of Wisconsin–Madison (Wisconsin Institute for Discovery)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

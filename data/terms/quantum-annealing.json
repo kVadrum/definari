@@ -1,0 +1,35 @@
+{
+  "term": "quantum annealing",
+  "aliases": [],
+  "scope": null,
+  "section": "quantum-computing",
+  "subsection": "qubits-hardware",
+  "status": "established",
+  "definition": "a method for optimization problems that encodes the solution as the lowest-energy state of a quantum system, then slowly reduces the quantum fluctuations that let it hop between states, so it can settle into that solution.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/cond-mat/9804280",
+      "title": "Quantum annealing in the transverse Ising model",
+      "publisher": "arXiv; Physical Review E 58, 5355 (Kadowaki, Nishimori, 1998)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/0801.2193",
+      "title": "Quantum Annealing and Analog Quantum Computation",
+      "publisher": "arXiv; Reviews of Modern Physics 80, 1061 (Das, Chakrabarti, 2008)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

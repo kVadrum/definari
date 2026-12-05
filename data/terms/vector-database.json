@@ -1,0 +1,16 @@
+{
+  "term": "vector database",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "search-indexing",
+  "status": null,
+  "definition": "a store optimized for similarity search over embeddings; the backbone of RAG.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

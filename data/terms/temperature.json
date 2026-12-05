@@ -1,0 +1,16 @@
+{
+  "term": "temperature",
+  "aliases": [],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "context-decoding",
+  "status": null,
+  "definition": "a sampling control: low values make output focused and repeatable, high values make it diverse and creative.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

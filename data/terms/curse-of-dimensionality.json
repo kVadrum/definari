@@ -1,0 +1,35 @@
+{
+  "term": "curse of dimensionality",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the difficulties that arise as data gains more dimensions, or features: the data needed to learn can grow exponentially with the dimension, and points tend to lie far apart at similar distances, undermining methods that rely on the closest examples.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "title": "Understanding Machine Learning: From Theory to Algorithms (Shalev-Shwartz and Ben-David), sec. 19.2.2 The 'Curse of Dimensionality'",
+      "publisher": "Cambridge University Press; author-hosted PDF, The Hebrew University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote02_kNN.html",
+      "title": "Lecture 2: k-nearest neighbors / Curse of Dimensionality (CS4780/5780, Fall 2018)",
+      "publisher": "Cornell University",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

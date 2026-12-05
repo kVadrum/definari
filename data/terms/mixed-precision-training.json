@@ -1,0 +1,35 @@
+{
+  "term": "mixed-precision training",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "training a model with much of the arithmetic and storage in a lower-precision number format, such as 16-bit floating point, while keeping precision-sensitive parts, like a master copy of the weights, at 32-bit. It saves memory and can speed training.",
+  "note": null,
+  "origin": "Micikevicius et al., 2017 (ICLR 2018)",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1710.03740",
+      "title": "Mixed Precision Training (Micikevicius, Narang, Alben, Diamos, Elsen, Garcia, Ginsburg, Houston, Kuchaiev, Venkatesh, Wu), ICLR 2018",
+      "publisher": "arXiv / ICLR",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.15/amp.html",
+      "title": "Automatic Mixed Precision package - torch.amp",
+      "publisher": "PyTorch documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

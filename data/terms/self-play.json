@@ -1,0 +1,44 @@
+{
+  "term": "self-play",
+  "aliases": [],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "multi-agent",
+  "status": "established",
+  "definition": "a training method in which an agent learns by playing against copies or earlier versions of itself, so it can learn without human opponents or recorded games.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/psych209/Readings/SuttonBartoIPRLBook2ndEd.pdf",
+      "title": "Reinforcement Learning: An Introduction, second edition draft (Sutton and Barto, 2014-2015), Exercise 1.1 'Self-Play' and the TD-Gammon case study",
+      "publisher": "MIT Press textbook (draft hosted on a Stanford course page)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.01072",
+      "title": "A Survey on Self-play Methods in Reinforcement Learning (Zhang et al., 2024)",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.01815",
+      "title": "Mastering Chess and Shogi by Self-Play with a General Reinforcement Learning Algorithm (Silver et al., 2017)",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,0 +1,16 @@
+{
+  "term": "red-teaming",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "red-teaming",
+  "status": null,
+  "definition": "adversarially probing a model to surface harmful or failure behaviors before release.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

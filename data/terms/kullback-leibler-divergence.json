@@ -1,0 +1,46 @@
+{
+  "term": "Kullback–Leibler divergence",
+  "aliases": [
+    "KL divergence"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a measure of how one probability distribution differs from another: the average extra cost of encoding outcomes with the second when they actually follow the first. Also called relative entropy, it is never negative and is not symmetric.",
+  "note": null,
+  "origin": "Kullback and Leibler, 1951",
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html",
+      "title": "Dive into Deep Learning, appendix: Entropy, Cross-Entropy, and KL Divergence (sec. 25.1.2.1)",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.asc.ohio-state.edu/schuler.77/courses/5523/5523LN06infothy.pdf",
+      "title": "CSE 5523: Lecture Notes 6, Information Theory (sec. 6.3)",
+      "publisher": "The Ohio State University (course notes)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cmu.edu/~aarti/Class/10704_Fall16/lec2.pdf",
+      "title": "10-704: Information Processing and Learning, Lecture 2 (Fall 2016)",
+      "publisher": "Carnegie Mellon University (lecturer Aarti Singh)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,0 +1,53 @@
+{
+  "term": "random forest",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "ensembles",
+  "status": "established",
+  "definition": "a model made of many decision trees, each trained on a random sample of the data and choosing each split from a random subset of features, whose predictions are combined by voting or averaging.",
+  "note": null,
+  "origin": "Breiman, 2001",
+  "sources": [
+    {
+      "url": "https://www.stat.berkeley.edu/~breiman/randomforest2001.pdf",
+      "title": "Random Forests (author's copy, January 2001; published in Machine Learning 45(1), 5-32, 2001)",
+      "publisher": "Leo Breiman, Statistics Department, University of California, Berkeley",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "title": "Ensembles: Gradient boosting, random forests, bagging, voting, stacking (scikit-learn User Guide)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/df",
+      "title": "Machine Learning Glossary: Decision Forests",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://introml.mit.edu/notes/dev/non_parametric.html",
+      "title": "10 Non-parametric Models (6.390 Intro to Machine Learning lecture notes)",
+      "publisher": "MIT",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

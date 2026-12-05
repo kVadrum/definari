@@ -1,0 +1,44 @@
+{
+  "term": "hyperparameter",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "a setting chosen before training that controls how a model learns, such as the learning rate or how strongly to apply regularization, as opposed to the parameters the model learns from data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://introml.mit.edu/notes/dev/regression.html",
+      "title": "2 Regression (6.390 Intro to Machine Learning lecture notes)",
+      "publisher": "MIT",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/fundamentals",
+      "title": "Machine Learning Glossary: ML Fundamentals",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+      "title": "Cross-validation: evaluating estimator performance (scikit-learn User Guide)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

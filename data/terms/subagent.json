@@ -1,0 +1,16 @@
+{
+  "term": "subagent",
+  "aliases": [],
+  "scope": null,
+  "section": "agents",
+  "subsection": "multi-agent-systems",
+  "status": null,
+  "definition": "an agent launched by another agent to handle one delegated task in its own fresh context, returning only its result so the parent's context stays clean.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

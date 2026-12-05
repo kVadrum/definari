@@ -1,0 +1,16 @@
+{
+  "term": "post-training",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "fine-tuning",
+  "status": null,
+  "definition": "everything done to a pretrained model to make it useful and safe — supervised fine-tuning, preference tuning, reinforcement learning — turning a raw text predictor into an assistant.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

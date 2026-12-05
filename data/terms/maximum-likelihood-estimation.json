@@ -1,0 +1,46 @@
+{
+  "term": "maximum likelihood estimation",
+  "aliases": [
+    "MLE"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a method for estimating a statistical model's parameters by choosing the values under which the observed data are most probable. In regression, minimizing squared error is equivalent to it when the errors are assumed to be normally distributed.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/apr/section4/apr412.htm",
+      "title": "8.4.1.2 Maximum likelihood estimation, NIST/SEMATECH e-Handbook of Statistical Methods",
+      "publisher": "NIST",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/maximum-likelihood.html",
+      "title": "24.6 Maximum Likelihood, Dive into Deep Learning",
+      "publisher": "Zhang, Lipton, Li, Smola (Dive into Deep Learning)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes (Tengyu Ma and Andrew Ng)",
+      "publisher": "Stanford University",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

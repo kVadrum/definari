@@ -1,0 +1,16 @@
+{
+  "term": "data contamination",
+  "aliases": [],
+  "scope": null,
+  "section": "data",
+  "subsection": "quality-leakage",
+  "status": null,
+  "definition": "benchmark questions leaking into a model's training data, so a high score reflects memorization rather than ability.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

@@ -1,0 +1,37 @@
+{
+  "term": "time to first token",
+  "aliases": [
+    "TTFT"
+  ],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "serving",
+  "status": "established",
+  "definition": "the delay between sending a request to a language model and receiving the first token of its reply, which includes the time spent processing the prompt. Interactive uses such as chatbots aim to keep it low.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://github.com/mlcommons/inference_policies/blob/master/inference_rules.adoc",
+      "title": "MLPerf Inference Rules",
+      "publisher": "MLCommons",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.09670",
+      "title": "DistServe: Disaggregating Prefill and Decoding for Goodput-optimized Large Language Model Serving (Zhong et al.)",
+      "publisher": "arXiv / OSDI 2024 (Peking University, StepFun, UC San Diego)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

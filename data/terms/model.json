@@ -1,0 +1,35 @@
+{
+  "term": "model",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "in machine learning, a mathematical function, with adjustable parameters set by training on data, that turns inputs into outputs such as predictions. The word also names the trained artifact itself: its structure plus its learned parameter values.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Introduction, Dive into Deep Learning",
+      "publisher": "Zhang, Lipton, Li, Smola (Dive into Deep Learning)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/fundamentals",
+      "title": "Machine Learning Glossary: ML Fundamentals, entry 'model'",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

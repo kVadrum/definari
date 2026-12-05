@@ -1,0 +1,37 @@
+{
+  "term": "generative adversarial network",
+  "aliases": [
+    "GAN"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "a generative model made of two networks trained against each other: a generator that produces synthetic samples and a discriminator that tries to tell them from real data. Each improves by trying to beat the other.",
+  "note": null,
+  "origin": "Goodfellow et al., 2014",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1406.2661",
+      "title": "Generative Adversarial Networks",
+      "publisher": "arXiv (Goodfellow, Pouget-Abadie, Mirza, Xu, Warde-Farley, Ozair, Courville, Bengio)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_generative-adversarial-networks/gan.html",
+      "title": "Dive into Deep Learning, 16.1 Generative Adversarial Networks",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

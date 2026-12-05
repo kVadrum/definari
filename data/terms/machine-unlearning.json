@@ -1,0 +1,35 @@
+{
+  "term": "machine unlearning",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "privacy-techniques",
+  "status": "established",
+  "definition": "removing the influence of specific training data from a trained model, so it behaves as if that data had never been used, ideally faster than retraining from scratch. It serves privacy requests and the removal of poisoned or incorrect data.",
+  "note": null,
+  "origin": "Cao and Yang, 2015 (IEEE Symposium on Security and Privacy)",
+  "sources": [
+    {
+      "url": "https://www.cs.columbia.edu/~junfeng/papers/unlearning-sp15.pdf",
+      "title": "Towards Making Systems Forget with Machine Unlearning (Yinzhi Cao, Junfeng Yang, Columbia University)",
+      "publisher": "IEEE Symposium on Security and Privacy 2015 (author-hosted PDF)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.03817",
+      "title": "Machine Unlearning (Bourtoule, Chandrasekaran, Choquette-Choo, Jia, Travers, Zhang, Lie, Papernot), IEEE S&P 2021",
+      "publisher": "arXiv / IEEE S&P",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

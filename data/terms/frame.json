@@ -1,0 +1,35 @@
+{
+  "term": "frame",
+  "aliases": [],
+  "scope": "knowledge representation",
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "in knowledge representation, a data structure describing a stereotyped object or situation, such as a living room or a birthday party, with slots for its parts and attributes that are filled with specific values or with defaults.",
+  "note": null,
+  "origin": "Minsky, 'A Framework for Representing Knowledge', MIT AI Memo 306, 1974",
+  "sources": [
+    {
+      "url": "https://dspace.mit.edu/entities/publication/0eca0164-cb5f-42de-8c86-43f54b23306d",
+      "title": "A Framework for Representing Knowledge (AIM-306), abstract",
+      "publisher": "DSpace@MIT (Marvin Minsky, MIT AI Laboratory, 1974)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.rochester.edu/users/faculty/schubert/444/lecture-notes/lecture11.pdf",
+      "title": "CSC 244/444 Lecture Notes: Frames (Oct. 25, 2023)",
+      "publisher": "University of Rochester",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

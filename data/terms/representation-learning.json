@@ -1,0 +1,35 @@
+{
+  "term": "representation learning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "learning, from data, how to represent it, for example as feature vectors, so that useful information is easier to extract when building classifiers or other predictors, with less reliance on features designed by hand.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes (Tengyu Ma and Andrew Ng)",
+      "publisher": "Stanford University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1206.5538",
+      "title": "Representation Learning: A Review and New Perspectives (Yoshua Bengio, Aaron Courville, Pascal Vincent)",
+      "publisher": "arXiv (U. Montreal)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

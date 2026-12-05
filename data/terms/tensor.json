@@ -1,0 +1,16 @@
+{
+  "term": "tensor",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": null,
+  "definition": "a multi-dimensional array of numbers; the core data structure neural networks compute over.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

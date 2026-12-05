@@ -1,0 +1,16 @@
+{
+  "term": "alignment",
+  "aliases": [],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "alignment-concepts",
+  "status": null,
+  "definition": "the work of making a model's behavior match human intent and values.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

@@ -1,0 +1,44 @@
+{
+  "term": "adversarial example",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "adversarial-ml",
+  "status": "established",
+  "definition": "an input altered with a small, deliberately chosen change, often too slight for a person to notice, that makes a model produce a wrong output, such as an image classifier mislabeling a picture that looks unchanged.",
+  "note": null,
+  "origin": "term coined by Szegedy et al., 2013",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1312.6199",
+      "title": "Intriguing properties of neural networks (Szegedy, Zaremba, Sutskever, Bruna, Erhan, Goodfellow, Fergus), ICLR 2014",
+      "publisher": "arXiv / ICLR",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.06083",
+      "title": "Towards Deep Learning Models Resistant to Adversarial Attacks (Madry, Makelov, Schmidt, Tsipras, Vladu), ICLR 2018",
+      "publisher": "arXiv / ICLR",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "NIST AI 100-2 E2025, Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations, section 'Evasion Attacks' [NISTAML.022]",
+      "publisher": "National Institute of Standards and Technology",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

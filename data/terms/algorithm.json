@@ -1,0 +1,35 @@
+{
+  "term": "algorithm",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a computable set of steps for solving a problem or achieving a desired result, such as sorting a list, suited to being carried out by a computer.",
+  "note": null,
+  "origin": "the word comes from the name of the Persian author al-Khowârizmî, whose book of arithmetic rules dates from about 825",
+  "sources": [
+    {
+      "url": "https://xlinux.nist.gov/dads/HTML/algorithm.html",
+      "title": "Dictionary of Algorithms and Data Structures: algorithm",
+      "publisher": "U.S. National Institute of Standards and Technology (ed. Paul E. Black)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://algs4.cs.princeton.edu/10fundamentals/",
+      "title": "Algorithms, 4th Edition, Chapter 1 Fundamentals (overview)",
+      "publisher": "Robert Sedgewick and Kevin Wayne, Princeton University",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

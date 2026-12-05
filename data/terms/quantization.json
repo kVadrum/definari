@@ -1,0 +1,16 @@
+{
+  "term": "quantization",
+  "aliases": [],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "compression",
+  "status": null,
+  "definition": "shrinking a model by storing weights at lower numeric precision, trading a little accuracy for speed and memory.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

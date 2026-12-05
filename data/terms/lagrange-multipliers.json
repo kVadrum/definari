@@ -1,0 +1,35 @@
+{
+  "term": "Lagrange multipliers",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "variables, one per constraint, used when optimizing a function subject to constraints: the constraints are added to the function as a weighted sum, forming the Lagrangian, and each multiplier is a weight setting how heavily breaking its constraint is penalized.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "title": "Convex Optimization (Boyd and Vandenberghe), sec. 5.1.1 The Lagrangian",
+      "publisher": "Cambridge University Press; free PDF hosted by the author at Stanford University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.mit.edu/~gfarina/2025/67220s25_L08_lagrangian_duality/L08.pdf",
+      "title": "MIT 6.7220/15.084 Nonlinear Optimization, Lecture 8: Lagrangian duality (Spring 2025)",
+      "publisher": "Massachusetts Institute of Technology (instructor Gabriele Farina)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

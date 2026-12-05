@@ -1,0 +1,37 @@
+{
+  "term": "principal component analysis",
+  "aliases": [
+    "PCA"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "unsupervised-methods",
+  "status": "established",
+  "definition": "a method for describing data with fewer dimensions: it finds the directions along which the data varies most, called principal components, each at right angles to the others, and describes each point by its position along the first few.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/decomposition.html",
+      "title": "Decomposing signals in components (scikit-learn User Guide), section Exact PCA",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4780/2022sp/notes/LectureNotes05.html",
+      "title": "Principal Component Analysis (CS 4/5780 lecture notes, Spring 2022)",
+      "publisher": "Cornell University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

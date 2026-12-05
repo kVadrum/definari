@@ -1,0 +1,35 @@
+{
+  "term": "pass@k",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "metrics",
+  "status": "established",
+  "definition": "a measure for code generation: the model produces k candidate programs per problem, a problem counts as solved if any of them passes its automated unit tests, and the score is the share of problems solved.",
+  "note": null,
+  "origin": "used by Kulal et al. (2019, SPoC); Chen et al. (2021) introduced an unbiased way to estimate it",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2107.03374",
+      "title": "Evaluating Large Language Models Trained on Code (Chen et al., 2021)",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2406.00515",
+      "title": "A Survey on Large Language Models for Code Generation (Jiang et al.)",
+      "publisher": "arXiv (HKUST / NAVER Cloud)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

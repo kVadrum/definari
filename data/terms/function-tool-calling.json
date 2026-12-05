@@ -1,0 +1,16 @@
+{
+  "term": "function / tool calling",
+  "aliases": [],
+  "scope": null,
+  "section": "agents",
+  "subsection": "tool-use",
+  "status": null,
+  "definition": "a model emitting a structured request to invoke an external tool, then using the returned result.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

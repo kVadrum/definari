@@ -1,0 +1,46 @@
+{
+  "term": "state space model",
+  "aliases": [
+    "SSM"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "sequence-models",
+  "status": "established",
+  "definition": "a sequence model built on equations used in control theory: each input updates a hidden state that is read out as the output, with parameters learned from data. It offers an alternative to the transformer for long sequences.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2111.00396",
+      "title": "Efficiently Modeling Long Sequences with Structured State Spaces",
+      "publisher": "arXiv (Gu, Goel, Ré); ICLR 2022",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.09516",
+      "title": "State Space Model for New-Generation Network Alternative to Transformers: A Survey",
+      "publisher": "arXiv (Wang, Wang, Ding, Li, Wu, Rong, Kong, Huang, Li, Yang, Wang, Jiang, Li, Wang, Tian, Tang)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.00752",
+      "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+      "publisher": "arXiv (Gu & Dao)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

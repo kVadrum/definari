@@ -1,0 +1,35 @@
+{
+  "term": "BLEU",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "metrics",
+  "status": "established",
+  "definition": "a metric that scores machine-translated text by what share of its word sequences (n-grams) also appear in human reference translations, with a penalty for output that is too short. The name stands for Bilingual Evaluation Understudy.",
+  "note": null,
+  "origin": "Papineni, Roukos, Ward and Zhu (IBM), ACL 2002",
+  "sources": [
+    {
+      "url": "https://aclanthology.org/P02-1040.pdf",
+      "title": "BLEU: a Method for Automatic Evaluation of Machine Translation",
+      "publisher": "ACL Anthology (Proceedings of ACL 2002)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/13.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft), Ch. 13: Machine Translation (BLEU subsection)",
+      "publisher": "Jurafsky & Martin (Stanford University / University of Colorado), textbook",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

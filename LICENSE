@@ -18,9 +18,10 @@ Code (MIT):
   * package.json, wrangler.jsonc, .github/ and other build configuration
 
 Content (CC BY 4.0):
-  * data/glossary.md — the definitions, and the source of truth for them
-  * terms.json and llms.txt as served — generated from data/glossary.md at
-    deploy; same license
+  * data/ — the entries (data/terms/), sections and lists, and the source of
+    truth for them
+  * terms.json, llms.txt and legacy-anchors.json as served — generated from
+    data/ at deploy; same license
   * README.md and the prose copy embedded in site/index.html
 
 Names and logos (NOT licensed):

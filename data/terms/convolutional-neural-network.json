@@ -1,0 +1,37 @@
+{
+  "term": "convolutional neural network",
+  "aliases": [
+    "CNN"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "convolutional",
+  "status": "established",
+  "definition": "a neural network designed for image data, in which small learned filters slide across the input, each detecting a local pattern wherever it appears. Reusing the same filters everywhere keeps the number of weights small.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs231n.github.io/convolutional-networks/",
+      "title": "CS231n: Convolutional Neural Networks (ConvNets)",
+      "publisher": "Stanford University CS231n course notes",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_convolutional-neural-networks/index.html",
+      "title": "Dive into Deep Learning, Convolutional Neural Networks (chapter introduction)",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

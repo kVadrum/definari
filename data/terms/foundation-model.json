@@ -1,0 +1,16 @@
+{
+  "term": "foundation model",
+  "aliases": [],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "model-classes",
+  "status": null,
+  "definition": "a large model pretrained on broad data, then adapted to many downstream tasks.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

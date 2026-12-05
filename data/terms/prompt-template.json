@@ -1,0 +1,44 @@
+{
+  "term": "prompt template",
+  "aliases": [],
+  "scope": null,
+  "section": "prompting",
+  "subsection": "techniques",
+  "status": "established",
+  "definition": "a reusable prompt written with placeholders, such as a slot for a user's question or a document, that are filled in with specific values each time to produce the actual prompt sent to a model.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2202.01279",
+      "title": "PromptSource: An Integrated Development Environment and Repository for Natural Language Prompts",
+      "publisher": "arXiv / ACL 2022 System Demonstrations (Bach, Sanh, Yong, et al.)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2406.06608",
+      "title": "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques",
+      "publisher": "arXiv (Schulhoff et al.)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.13586",
+      "title": "Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing",
+      "publisher": "arXiv / ACM Computing Surveys (Liu, Yuan, Fu, Jiang, Hayashi, Neubig)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

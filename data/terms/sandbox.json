@@ -1,0 +1,16 @@
+{
+  "term": "sandbox",
+  "aliases": [],
+  "scope": null,
+  "section": "agentic-engineering",
+  "subsection": "guardrails",
+  "status": null,
+  "definition": "an isolated environment that limits what an agent can read, change, or reach, so a mistake or a hijacked agent can do only limited damage.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

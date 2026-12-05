@@ -1,0 +1,44 @@
+{
+  "term": "matrix calculus",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the extension of calculus to functions of vectors and matrices: rules for taking derivatives with respect to many variables at once, arranged as vectors and matrices. Neural networks are trained using such derivatives of a loss function.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/section/cs229-linalg.pdf",
+      "title": "Linear Algebra Review and Reference, section 4: Matrix Calculus (Zico Kolter, updated by Chuong Do)",
+      "publisher": "Stanford University, CS229",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.01528",
+      "title": "The Matrix Calculus You Need For Deep Learning (Terence Parr and Jeremy Howard, 2018)",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://explained.ai/matrix-calculus/",
+      "title": "The Matrix Calculus You Need For Deep Learning (author-hosted HTML)",
+      "publisher": "Terence Parr and Jeremy Howard",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,0 +1,16 @@
+{
+  "term": "grounding",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "retrieval-augmented-generation",
+  "status": null,
+  "definition": "tying a model's output to verifiable sources or data to reduce fabrication.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

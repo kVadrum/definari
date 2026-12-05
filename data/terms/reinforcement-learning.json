@@ -1,0 +1,18 @@
+{
+  "term": "reinforcement learning",
+  "aliases": [
+    "RL"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "fundamentals",
+  "status": null,
+  "definition": "learning by trial and error: a system takes actions, receives rewards or penalties, and shifts its behavior toward whatever earns more reward.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

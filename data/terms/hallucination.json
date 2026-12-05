@@ -1,0 +1,16 @@
+{
+  "term": "hallucination",
+  "aliases": [],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "failure-modes",
+  "status": null,
+  "definition": "a fluent but false or unsupported output; a central reliability problem in generative AI.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

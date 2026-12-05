@@ -1,0 +1,35 @@
+{
+  "term": "dropout",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "a training technique that randomly switches off a share of a neural network's neurons at each step, so they cannot depend too heavily on one another, which reduces overfitting. At inference, every neuron is used.",
+  "note": null,
+  "origin": "Srivastava, Hinton, Krizhevsky, Sutskever & Salakhutdinov, 2014",
+  "sources": [
+    {
+      "url": "https://jmlr.org/papers/v15/srivastava14a.html",
+      "title": "Dropout: A Simple Way to Prevent Neural Networks from Overfitting",
+      "publisher": "Journal of Machine Learning Research 15(56):1929-1958",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/dropout.html",
+      "title": "Dive into Deep Learning, Dropout",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

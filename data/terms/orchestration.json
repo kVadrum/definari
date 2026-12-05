@@ -1,0 +1,16 @@
+{
+  "term": "orchestration",
+  "aliases": [],
+  "scope": null,
+  "section": "agentic-engineering",
+  "subsection": "harnesses-orchestration",
+  "status": null,
+  "definition": "the control layer that coordinates steps, tools, and models toward a task.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

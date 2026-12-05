@@ -1,0 +1,554 @@
+[
+  {
+    "slug": "foundations",
+    "name": "Foundations",
+    "subsections": [
+      {
+        "slug": "core-concepts",
+        "name": "core concepts"
+      },
+      {
+        "slug": "learning-paradigms",
+        "name": "learning paradigms"
+      },
+      {
+        "slug": "probability-statistics",
+        "name": "probability & statistics"
+      },
+      {
+        "slug": "optimization",
+        "name": "optimization"
+      }
+    ]
+  },
+  {
+    "slug": "classical-ml",
+    "name": "Classical machine learning",
+    "subsections": [
+      {
+        "slug": "supervised-methods",
+        "name": "supervised methods"
+      },
+      {
+        "slug": "unsupervised-methods",
+        "name": "unsupervised methods"
+      },
+      {
+        "slug": "ensembles",
+        "name": "ensembles"
+      },
+      {
+        "slug": "probabilistic-models",
+        "name": "probabilistic models"
+      },
+      {
+        "slug": "features",
+        "name": "features"
+      }
+    ]
+  },
+  {
+    "slug": "neural-networks",
+    "name": "Neural networks & architectures",
+    "subsections": [
+      {
+        "slug": "building-blocks",
+        "name": "building blocks"
+      },
+      {
+        "slug": "convolutional",
+        "name": "convolutional"
+      },
+      {
+        "slug": "sequence-models",
+        "name": "sequence models"
+      },
+      {
+        "slug": "attention-transformers",
+        "name": "attention & transformers"
+      },
+      {
+        "slug": "generative-architectures",
+        "name": "generative architectures"
+      },
+      {
+        "slug": "graph-other",
+        "name": "graph & other"
+      }
+    ]
+  },
+  {
+    "slug": "reinforcement-learning",
+    "name": "Reinforcement learning",
+    "subsections": [
+      {
+        "slug": "fundamentals",
+        "name": "fundamentals"
+      },
+      {
+        "slug": "methods",
+        "name": "methods"
+      },
+      {
+        "slug": "exploration",
+        "name": "exploration"
+      },
+      {
+        "slug": "multi-agent",
+        "name": "multi-agent"
+      }
+    ]
+  },
+  {
+    "slug": "data",
+    "name": "Data",
+    "subsections": [
+      {
+        "slug": "datasets-splits",
+        "name": "datasets & splits"
+      },
+      {
+        "slug": "labeling",
+        "name": "labeling"
+      },
+      {
+        "slug": "augmentation-synthetic-data",
+        "name": "augmentation & synthetic data"
+      },
+      {
+        "slug": "quality-leakage",
+        "name": "quality & leakage"
+      },
+      {
+        "slug": "provenance",
+        "name": "provenance"
+      }
+    ]
+  },
+  {
+    "slug": "training",
+    "name": "Training & adaptation",
+    "subsections": [
+      {
+        "slug": "pretraining",
+        "name": "pretraining"
+      },
+      {
+        "slug": "fine-tuning",
+        "name": "fine-tuning"
+      },
+      {
+        "slug": "distillation",
+        "name": "distillation"
+      },
+      {
+        "slug": "learning-from-feedback",
+        "name": "learning from feedback"
+      },
+      {
+        "slug": "continual-learning",
+        "name": "continual learning"
+      },
+      {
+        "slug": "training-practice",
+        "name": "training practice"
+      }
+    ]
+  },
+  {
+    "slug": "language-models",
+    "name": "Language models",
+    "subsections": [
+      {
+        "slug": "tokens-embeddings",
+        "name": "tokens & embeddings"
+      },
+      {
+        "slug": "context-decoding",
+        "name": "context & decoding"
+      },
+      {
+        "slug": "model-classes",
+        "name": "model classes"
+      },
+      {
+        "slug": "reasoning",
+        "name": "reasoning"
+      },
+      {
+        "slug": "failure-modes",
+        "name": "failure modes"
+      }
+    ]
+  },
+  {
+    "slug": "multimodal",
+    "name": "Multimodal & generative media",
+    "subsections": [
+      {
+        "slug": "vision-language",
+        "name": "vision-language"
+      },
+      {
+        "slug": "image-video",
+        "name": "image & video"
+      },
+      {
+        "slug": "speech-audio",
+        "name": "speech & audio"
+      },
+      {
+        "slug": "world-models",
+        "name": "world models"
+      }
+    ]
+  },
+  {
+    "slug": "prompting",
+    "name": "Prompting & generation",
+    "subsections": [
+      {
+        "slug": "techniques",
+        "name": "techniques"
+      },
+      {
+        "slug": "structured-output",
+        "name": "structured output"
+      },
+      {
+        "slug": "context-engineering",
+        "name": "context engineering"
+      }
+    ]
+  },
+  {
+    "slug": "retrieval-memory",
+    "name": "Retrieval & memory",
+    "subsections": [
+      {
+        "slug": "search-indexing",
+        "name": "search & indexing"
+      },
+      {
+        "slug": "retrieval-augmented-generation",
+        "name": "retrieval-augmented generation"
+      },
+      {
+        "slug": "knowledge-graphs",
+        "name": "knowledge graphs"
+      },
+      {
+        "slug": "agent-memory",
+        "name": "agent memory"
+      }
+    ]
+  },
+  {
+    "slug": "agents",
+    "name": "Agents & agentic systems",
+    "subsections": [
+      {
+        "slug": "agent-loop",
+        "name": "the agent loop"
+      },
+      {
+        "slug": "planning",
+        "name": "planning"
+      },
+      {
+        "slug": "tool-use",
+        "name": "tool use"
+      },
+      {
+        "slug": "multi-agent-systems",
+        "name": "multi-agent systems"
+      },
+      {
+        "slug": "autonomy",
+        "name": "autonomy"
+      }
+    ]
+  },
+  {
+    "slug": "agentic-engineering",
+    "name": "Agentic engineering",
+    "subsections": [
+      {
+        "slug": "protocols",
+        "name": "protocols"
+      },
+      {
+        "slug": "harnesses-orchestration",
+        "name": "harnesses & orchestration"
+      },
+      {
+        "slug": "practice",
+        "name": "practice"
+      },
+      {
+        "slug": "observability",
+        "name": "observability"
+      },
+      {
+        "slug": "guardrails",
+        "name": "guardrails"
+      }
+    ]
+  },
+  {
+    "slug": "evaluation",
+    "name": "Evaluation & benchmarks",
+    "subsections": [
+      {
+        "slug": "metrics",
+        "name": "metrics"
+      },
+      {
+        "slug": "benchmark-design",
+        "name": "benchmark design"
+      },
+      {
+        "slug": "methods",
+        "name": "methods"
+      },
+      {
+        "slug": "statistical-practice",
+        "name": "statistical practice"
+      }
+    ]
+  },
+  {
+    "slug": "interpretability",
+    "name": "Interpretability",
+    "subsections": [
+      {
+        "slug": "mechanistic",
+        "name": "mechanistic"
+      },
+      {
+        "slug": "attribution",
+        "name": "attribution"
+      },
+      {
+        "slug": "probing",
+        "name": "probing"
+      },
+      {
+        "slug": "explainability",
+        "name": "explainability"
+      }
+    ]
+  },
+  {
+    "slug": "safety-alignment",
+    "name": "Safety & alignment",
+    "subsections": [
+      {
+        "slug": "alignment-concepts",
+        "name": "alignment concepts"
+      },
+      {
+        "slug": "risk",
+        "name": "risk"
+      },
+      {
+        "slug": "control",
+        "name": "control"
+      },
+      {
+        "slug": "safety-evaluation",
+        "name": "safety evaluation"
+      },
+      {
+        "slug": "advanced-ai-concepts",
+        "name": "advanced-AI concepts"
+      }
+    ]
+  },
+  {
+    "slug": "security-privacy",
+    "name": "Security & privacy",
+    "subsections": [
+      {
+        "slug": "adversarial-ml",
+        "name": "adversarial ML"
+      },
+      {
+        "slug": "llm-security",
+        "name": "LLM security"
+      },
+      {
+        "slug": "red-teaming",
+        "name": "red-teaming"
+      },
+      {
+        "slug": "defenses",
+        "name": "defenses"
+      },
+      {
+        "slug": "privacy-techniques",
+        "name": "privacy techniques"
+      }
+    ]
+  },
+  {
+    "slug": "infrastructure",
+    "name": "Inference & infrastructure",
+    "subsections": [
+      {
+        "slug": "serving",
+        "name": "serving"
+      },
+      {
+        "slug": "compression",
+        "name": "compression"
+      },
+      {
+        "slug": "hardware",
+        "name": "hardware"
+      },
+      {
+        "slug": "compute-scaling",
+        "name": "compute & scaling"
+      },
+      {
+        "slug": "on-device",
+        "name": "on-device"
+      },
+      {
+        "slug": "operations",
+        "name": "operations"
+      }
+    ]
+  },
+  {
+    "slug": "governance",
+    "name": "Governance, policy & society",
+    "subsections": [
+      {
+        "slug": "regulation",
+        "name": "regulation"
+      },
+      {
+        "slug": "standards",
+        "name": "standards"
+      },
+      {
+        "slug": "responsible-ai-fairness",
+        "name": "responsible AI & fairness"
+      },
+      {
+        "slug": "intellectual-property",
+        "name": "intellectual property"
+      },
+      {
+        "slug": "economics-labor",
+        "name": "economics & labor"
+      }
+    ]
+  },
+  {
+    "slug": "quantum-computing",
+    "name": "Quantum computing",
+    "subsections": [
+      {
+        "slug": "quantum-foundations",
+        "name": "quantum foundations"
+      },
+      {
+        "slug": "qubits-hardware",
+        "name": "qubits & hardware"
+      },
+      {
+        "slug": "quantum-algorithms",
+        "name": "algorithms"
+      },
+      {
+        "slug": "error-correction",
+        "name": "error correction & fault tolerance"
+      },
+      {
+        "slug": "communication-cryptography",
+        "name": "communication & cryptography"
+      },
+      {
+        "slug": "sensing-metrology",
+        "name": "sensing & metrology"
+      }
+    ]
+  },
+  {
+    "slug": "robotics",
+    "name": "Robotics & embodied AI",
+    "subsections": [
+      {
+        "slug": "kinematics-dynamics",
+        "name": "kinematics & dynamics"
+      },
+      {
+        "slug": "perception-estimation",
+        "name": "perception & state estimation"
+      },
+      {
+        "slug": "planning-control",
+        "name": "planning & control"
+      },
+      {
+        "slug": "manipulation-locomotion",
+        "name": "manipulation & locomotion"
+      },
+      {
+        "slug": "robot-learning",
+        "name": "robot learning"
+      },
+      {
+        "slug": "systems-applications",
+        "name": "systems & applications"
+      }
+    ]
+  },
+  {
+    "slug": "neurotechnology",
+    "name": "Neurotechnology",
+    "subsections": [
+      {
+        "slug": "neuroscience-basics",
+        "name": "neuroscience basics"
+      },
+      {
+        "slug": "recording-imaging",
+        "name": "recording & imaging"
+      },
+      {
+        "slug": "brain-computer-interfaces",
+        "name": "brain-computer interfaces"
+      },
+      {
+        "slug": "stimulation",
+        "name": "stimulation & neuromodulation"
+      },
+      {
+        "slug": "neural-decoding",
+        "name": "neural decoding"
+      },
+      {
+        "slug": "neuroethics",
+        "name": "neuroethics & policy"
+      }
+    ]
+  },
+  {
+    "slug": "frontier",
+    "name": "Frontier",
+    "subsections": [
+      {
+        "slug": "computing-paradigms",
+        "name": "computing paradigms"
+      },
+      {
+        "slug": "energy",
+        "name": "energy"
+      }
+    ]
+  }
+]

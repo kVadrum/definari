@@ -1,0 +1,16 @@
+{
+  "term": "embedding",
+  "aliases": [],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "tokens-embeddings",
+  "status": null,
+  "definition": "a vector of numbers representing the meaning of text or an image, so similar items sit close together.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

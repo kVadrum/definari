@@ -1,0 +1,44 @@
+{
+  "term": "logistic regression",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "supervised-methods",
+  "status": "established",
+  "definition": "a classification model that estimates the probability an input belongs to a class by passing a weighted sum of its features through the logistic, or sigmoid, function, which turns any number into a value between 0 and 1.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+      "title": "Linear Models (scikit-learn User Guide), section Logistic regression",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://introml.mit.edu/notes/dev/classification.html",
+      "title": "4 Classification (6.390 Intro to Machine Learning lecture notes)",
+      "publisher": "MIT",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/fundamentals",
+      "title": "Machine Learning Glossary: ML Fundamentals",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

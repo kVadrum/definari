@@ -1,0 +1,35 @@
+{
+  "term": "trapped-ion quantum computing",
+  "aliases": [],
+  "scope": null,
+  "section": "quantum-computing",
+  "subsection": "qubits-hardware",
+  "status": "established",
+  "definition": "an approach to quantum computing that stores each qubit in the internal energy states of a single charged atom (ion) held in a trap. Lasers or microwaves control the ions, whose shared motion links them for multi-qubit gates.",
+  "note": null,
+  "origin": "proposed by Cirac and Zoller, 1995",
+  "sources": [
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.74.4091",
+      "title": "Quantum Computations with Cold Trapped Ions",
+      "publisher": "Physical Review Letters 74, 4091 (Cirac, Zoller, 1995); official abstract page",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.04178",
+      "title": "Trapped-Ion Quantum Computing: Progress and Challenges",
+      "publisher": "arXiv; Applied Physics Reviews (Bruzewicz, Chiaverini, McConnell, Sage, 2019)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

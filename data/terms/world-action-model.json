@@ -1,0 +1,46 @@
+{
+  "term": "world action model",
+  "aliases": [
+    "WAM"
+  ],
+  "scope": null,
+  "section": "robotics",
+  "subsection": "robot-learning",
+  "status": "emerging",
+  "definition": "a model that controls a robot by predicting the future state of its surroundings, for example as video frames, and generating its actions from or alongside that prediction, rather than mapping observations directly to actions or only forecasting outcomes.",
+  "note": null,
+  "origin": "Ye et al. (NVIDIA), \"World Action Models are Zero-shot Policies\", arXiv, February 2026, which says \"We term this architecture a World Action Model (WAM)\" and applies the name to earlier models that pair future prediction with action generation",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2602.15922",
+      "title": "World Action Models are Zero-shot Policies",
+      "publisher": "arXiv (authors: NVIDIA)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.12090",
+      "title": "World Action Models: The Next Frontier in Embodied AI",
+      "publisher": "arXiv (authors: Fudan University; Shanghai Innovation Institute; National University of Singapore)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.00836",
+      "title": "From World Models to World Action Models: A Concise Tutorial for Robotics",
+      "publisher": "arXiv (authors: Southern University of Science and Technology; LimX Dynamics)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

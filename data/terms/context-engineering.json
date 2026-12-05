@@ -1,0 +1,16 @@
+{
+  "term": "context engineering",
+  "aliases": [],
+  "scope": null,
+  "section": "prompting",
+  "subsection": "context-engineering",
+  "status": null,
+  "definition": "deciding everything a model sees at each step — instructions, retrieved documents, tool results, memory, history — and keeping it relevant within the context window. Prompt engineering, widened for agents.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

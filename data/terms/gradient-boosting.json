@@ -1,0 +1,44 @@
+{
+  "term": "gradient boosting",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "ensembles",
+  "status": "established",
+  "definition": "a training method that builds a model by adding simple models, typically decision trees, one at a time, each fitted to reduce the remaining error, or loss, of the combination so far, in the manner of gradient descent.",
+  "note": null,
+  "origin": "Friedman, 2001",
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "title": "Ensembles: Gradient boosting, random forests, bagging, voting, stacking (scikit-learn User Guide)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote19.html",
+      "title": "19: Boosting (CS4780/5780 lecture notes, Fall 2018)",
+      "publisher": "Cornell University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/df",
+      "title": "Machine Learning Glossary: Decision Forests",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

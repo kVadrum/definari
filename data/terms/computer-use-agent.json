@@ -1,0 +1,16 @@
+{
+  "term": "computer-use agent",
+  "aliases": [],
+  "scope": null,
+  "section": "agents",
+  "subsection": "tool-use",
+  "status": null,
+  "definition": "an agent that operates software through the screen as a person would: it reads screenshots and sends clicks and keystrokes, reaching applications that offer no API.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

@@ -1,0 +1,18 @@
+{
+  "term": "vision-language model",
+  "aliases": [
+    "VLM"
+  ],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": "vision-language",
+  "status": null,
+  "definition": "a model trained on paired images and text so it can connect the two: describing an image, answering questions about it, or finding the pictures that match a written description.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

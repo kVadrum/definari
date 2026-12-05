@@ -1,0 +1,44 @@
+{
+  "term": "policy",
+  "aliases": [],
+  "scope": "reinforcement learning",
+  "section": "reinforcement-learning",
+  "subsection": "fundamentals",
+  "status": "established",
+  "definition": "the rule an agent follows to choose an action in each state, either picking one action per state or assigning a probability to each possible action. Reinforcement learning searches for one that maximizes long-run reward.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/solve.html",
+      "title": "4.2 Solving Markov Decision Processes",
+      "publisher": "UC Berkeley, CS 188 Introduction to Artificial Intelligence (course textbook)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+      "title": "Part 1: Key Concepts in RL",
+      "publisher": "Spinning Up in Deep RL (educational documentation)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/cs/9605103",
+      "title": "Reinforcement Learning: A Survey (Kaelbling, Littman, Moore), JAIR 1996",
+      "publisher": "Journal of Artificial Intelligence Research / arXiv",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

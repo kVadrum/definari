@@ -73,6 +73,10 @@
   --ink-faint: #625f78;
   --rule: #d8d2c4;
   --rule-soft: #e7e2d7;
+  /* A scroll thumb is a rule you can drag: a shade past the hairline, so it is
+     findable without competing with the type. Built from the theme's tokens, so
+     it follows the dark theme too. */
+  --thumb: color-mix(in srgb, var(--rule) 70%, var(--ink-faint));
   --indigo: #2f2b9e;
   --indigo-bright: #4f48d6;
   --indigo-tint: #e5e2f6;
@@ -328,13 +332,40 @@ a:hover {
   }
 }
 
+/* One row of chips at every width, scrolling sideways, bled to the bar's edges,
+   with the far edge fading to say there is more. Wrapped, the 22 sections took
+   three rows on a desktop and more below it, and the sticky bar outgrew
+   scroll-padding-top, so anchor jumps landed underneath it. */
 .cats {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 0.15rem 1.35rem;
-  margin-top: 0.7rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  /* The scroller clips on both axes once it scrolls on one, so it needs room
+     for the 5px focus ring above and below each chip — padded, and given back
+     through the margin so the bar keeps its height. The wider end padding lets
+     the last chip scroll clear of the right-hand fade. */
+  margin: 0.35rem -1.5rem -0.35rem;
+  padding: 0.35rem 2.5rem 0.35rem 1.5rem;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 1.25rem, #000 calc(100% - 2.5rem), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 1.25rem, #000 calc(100% - 2.5rem), transparent);
+}
+.cats::-webkit-scrollbar {
+  display: none;
+}
+/* A mouse cannot swipe, so where the pointer is a mouse the overflow shows as a
+   thin rule it can drag, instead of being taken over by the wheel. */
+@media (hover: hover) and (pointer: fine) {
+  .cats {
+    scrollbar-width: thin;
+    scrollbar-color: var(--thumb) transparent;
+  }
 }
 .chip {
+  flex: none;
+  white-space: nowrap;
   appearance: none;
   border: 0;
   background: none;
@@ -360,31 +391,9 @@ a:hover {
   margin-left: 0.22em;
 }
 
-/* Below tablet width the chips would wrap to four lines and the sticky bar
-   would swallow a quarter of the screen — and outgrow scroll-padding-top, so
-   anchor jumps landed underneath it. One row that scrolls sideways instead,
-   bled to the screen edges, with the far edge fading to say there is more. */
+/* Taller targets for a thumb. */
 @media (max-width: 47.99rem) {
-  .cats {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    overscroll-behavior-x: contain;
-    scrollbar-width: none;
-    /* The scroller clips on both axes once it scrolls on one, so it needs
-       room for the 5px focus ring above and below each chip — padded, and
-       given back through the margin so the bar keeps its height. The wider
-       end padding lets the last chip scroll clear of the right-hand fade. */
-    margin: 0.35rem -1.5rem -0.35rem;
-    padding: 0.35rem 2.5rem 0.35rem 1.5rem;
-    -webkit-mask-image: linear-gradient(to right, transparent, #000 1.25rem, #000 calc(100% - 2.5rem), transparent);
-    mask-image: linear-gradient(to right, transparent, #000 1.25rem, #000 calc(100% - 2.5rem), transparent);
-  }
-  .cats::-webkit-scrollbar {
-    display: none;
-  }
   .chip {
-    flex: none;
-    white-space: nowrap;
     padding-block: 0.45rem 0.3rem;
   }
 }
@@ -406,12 +415,26 @@ a:hover {
     grid-template-columns: var(--rail-w) minmax(0, 1fr);
     gap: 0 3.5rem;
   }
+  /* The index scrolls inside itself once the sections outgrow the window, so
+     the last of them stays reachable mid-page. It is padded out to the side and
+     given the room back, because a scroller clips the active rule and the focus
+     ring that hang to the left of each item. */
   .rail {
     display: block;
     position: sticky;
     top: 9rem;
     align-self: start;
-    padding-top: 3.4rem;
+    max-height: calc(100vh - 9rem);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: var(--thumb) transparent;
+    margin-inline: -0.9rem -0.4rem;
+    padding: 3.4rem 0.4rem 1.5rem 0.9rem;
+    /* Items scrolled past fade at the edges, as the chips do, rather than being
+       sliced off under the sticky bar. */
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 1.25rem, #000 calc(100% - 1.25rem), transparent);
+    mask-image: linear-gradient(to bottom, transparent, #000 1.25rem, #000 calc(100% - 1.25rem), transparent);
   }
 }
 
@@ -420,7 +443,7 @@ a:hover {
   grid-template-columns: 1.9rem minmax(0, 1fr);
   gap: 0.5rem;
   align-items: baseline;
-  padding: 0.36rem 0;
+  padding: 0.27rem 0;
   color: var(--ink-faint);
   text-decoration: none;
   border-left: 2px solid transparent;

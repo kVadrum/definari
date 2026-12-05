@@ -1,0 +1,53 @@
+{
+  "term": "soft robotics",
+  "aliases": [],
+  "scope": null,
+  "section": "robotics",
+  "subsection": "systems-applications",
+  "status": "established",
+  "definition": "the design, fabrication and control of robots built from flexible, deformable materials rather than rigid links and joints. Often inspired by nature, such robots aim to be more adaptable and safer than rigid ones.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://courses.ideate.cmu.edu/16-480/s2025/text/syllabus.html",
+      "title": "Syllabus: Creative Soft Robotics (16-480)",
+      "publisher": "Carnegie Mellon University (IDeATe course)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26017446%20AND%20SRC:MED&resultType=core&format=json",
+      "title": "Design, fabrication and control of soft robots (Nature 521, 467-475)",
+      "publisher": "Rus, Tolley, 2015; abstract via Europe PMC record (nature.com redirects to a login)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://technav.ieee.org/topic/soft-robotics/",
+      "title": "Soft Robotics",
+      "publisher": "IEEE Technology Navigator",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.19397",
+      "title": "A Survey on Soft Robot Adaptability: Implementations, Applications, and Prospects",
+      "publisher": "arXiv (Chen, Wu, Guan, et al., 2025)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "differential privacy",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "privacy-techniques",
+  "status": "established",
+  "definition": "a mathematical guarantee that an analysis's results are about as likely whether or not any one person's data is included, limiting what they reveal about anyone. It is usually achieved by adding random noise, at some cost in accuracy.",
+  "note": null,
+  "origin": "first defined in 2006",
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/800/226/final",
+      "title": "NIST SP 800-226, Guidelines for Evaluating Differential Privacy Guarantees (Near, Darais, Lefkovitz, Howarth), March 2025",
+      "publisher": "National Institute of Standards and Technology",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.cis.upenn.edu/~aaroth/Papers/privacybook.pdf",
+      "title": "The Algorithmic Foundations of Differential Privacy (Dwork, Roth), Foundations and Trends in Theoretical Computer Science 9(3-4), 2014",
+      "publisher": "Now Publishers (author-hosted PDF)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

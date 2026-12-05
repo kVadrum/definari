@@ -1,0 +1,18 @@
+{
+  "term": "quantum error correction",
+  "aliases": [
+    "QEC"
+  ],
+  "scope": null,
+  "section": "quantum-computing",
+  "subsection": "error-correction",
+  "status": null,
+  "definition": "spreading one reliable \"logical\" qubit across many physical qubits so errors can be caught and fixed faster than they build up. Large, reliable quantum computers depend on making it work at scale.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

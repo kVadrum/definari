@@ -1,0 +1,44 @@
+{
+  "term": "AI system",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "in AI policy and regulation, a machine-based system that, for explicit or implicit objectives, infers from the input it receives how to generate outputs, such as predictions, content, recommendations or decisions, that can influence physical or virtual environments.",
+  "note": null,
+  "origin": "OECD Recommendation on Artificial Intelligence; revised definition adopted 8 November 2023",
+  "sources": [
+    {
+      "url": "https://legalinstruments.oecd.org/api/print?ids=648&lang=en",
+      "title": "Recommendation of the Council on Artificial Intelligence (OECD/LEGAL/0449), section I definitions",
+      "publisher": "OECD",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-3",
+      "title": "AI Act, Article 3: Definitions, point (1)",
+      "publisher": "European Commission, AI Act Service Desk",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1",
+      "publisher": "U.S. National Institute of Standards and Technology",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,0 +1,16 @@
+{
+  "term": "speculative decoding",
+  "aliases": [],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "serving",
+  "status": null,
+  "definition": "a small, fast draft model guesses several tokens ahead and the large model checks them in one pass, keeping the ones it accepts. Generation gets faster and quality is unchanged, because the large model has the final say.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

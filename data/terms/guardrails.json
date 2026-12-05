@@ -1,0 +1,16 @@
+{
+  "term": "guardrails",
+  "aliases": [],
+  "scope": null,
+  "section": "agentic-engineering",
+  "subsection": "guardrails",
+  "status": null,
+  "definition": "filters and rules that constrain what a model can accept as input or produce as output.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

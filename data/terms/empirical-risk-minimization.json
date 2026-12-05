@@ -1,0 +1,37 @@
+{
+  "term": "empirical risk minimization",
+  "aliases": [
+    "ERM"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a learning principle that picks the model with the lowest average loss on the training data, its empirical risk, as a stand-in for its error on unseen data, which cannot be measured directly. Without care, it can overfit.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "title": "Understanding Machine Learning: From Theory to Algorithms (Shalev-Shwartz and Ben-David), sec. 2.2 Empirical Risk Minimization",
+      "publisher": "Cambridge University Press; author-hosted PDF, The Hebrew University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (entry 'empirical risk minimization (ERM)')",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

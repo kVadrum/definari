@@ -1,0 +1,35 @@
+{
+  "term": "autoencoder",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "a neural network trained to reproduce its own input: an encoder compresses each input into a smaller internal representation, and a decoder rebuilds the input from it. It learns useful representations of data without labels.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://introml.mit.edu/_static/fall24/LectureNotes/chapter_Autoencoders.pdf",
+      "title": "MIT 6.390 Introduction to Machine Learning, Chapter 10: Autoencoders (Fall 2024 lecture notes)",
+      "publisher": "Massachusetts Institute of Technology (course notes)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2201.03898",
+      "title": "An Introduction to Autoencoders",
+      "publisher": "arXiv (Umberto Michelucci, lecture notes)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

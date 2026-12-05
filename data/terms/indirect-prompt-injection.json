@@ -1,0 +1,16 @@
+{
+  "term": "indirect prompt injection",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "llm-security",
+  "status": null,
+  "definition": "instructions hidden in content a model reads while working — a web page, email, file, or tool result — rather than typed by the user. Any agent that reads untrusted data is exposed to it.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

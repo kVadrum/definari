@@ -1,0 +1,16 @@
+{
+  "term": "prompt",
+  "aliases": [],
+  "scope": null,
+  "section": "prompting",
+  "subsection": "techniques",
+  "status": null,
+  "definition": "the input text and context given to a model to elicit a response.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

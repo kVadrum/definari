@@ -1,0 +1,35 @@
+{
+  "term": "calibration",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "metrics",
+  "status": "established",
+  "definition": "in machine learning, how closely a model's stated confidence matches how often it is actually right: of the predictions a well-calibrated model makes with 80 percent confidence, about 80 percent are correct.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1706.04599",
+      "title": "On Calibration of Modern Neural Networks (Guo, Pleiss, Sun, Weinberger; ICML 2017)",
+      "publisher": "arXiv / ICML",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/calibration.html",
+      "title": "Probability calibration (user guide)",
+      "publisher": "scikit-learn documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

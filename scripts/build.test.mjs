@@ -1,19 +1,23 @@
-// Pins the deploy build against the real site: dist/ must be site/ byte for byte,
-// plus the two generated files and the version, and nothing else. Cloudflare
-// serves dist/ as-is, so anything this misses ships.
+// Pins the deploy build. The real-site tests hold dist/ to site/ byte for byte,
+// plus the generated files and the version, and nothing else: Cloudflare serves
+// dist/ as-is, so anything this misses ships. The spawned tests check each
+// refusal as Cloudflare sees it: exit 1, with nothing written.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { copyFileSync, existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { buildSite, GENERATED, VERSION_LINE } from './build.mjs';
-import { parseGlossary, renderLlms, serializeTerms } from './build-terms.mjs';
+import { canonical, loadStore, renderLlms, serializePublic, toPublic } from './terms.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const files = (dir) => readdirSync(dir, { recursive: true, withFileTypes: true })
   .filter((e) => e.isFile()).map((e) => relative(dir, join(e.parentPath, e.name))).sort();
+
+// ── the real site ────────────────────────────────────────────────────────────
 
 test('dist/ is site/ verbatim, plus the generated files and the version', () => {
   const out = join(mkdtempSync(join(tmpdir(), 'definari-dist-')), 'dist');
@@ -29,9 +33,16 @@ test('dist/ is site/ verbatim, plus the generated files and the version', () => 
     const { version } = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
     const app = readFileSync(join(root, 'site', 'app.js'), 'utf8');
     assert.equal(readFileSync(join(out, 'app.js'), 'utf8'), app.replace(VERSION_LINE, `const VERSION = '${version}';`));
-    const { terms, sections } = parseGlossary(readFileSync(join(root, 'data', 'glossary.md'), 'utf8'));
-    assert.equal(readFileSync(join(out, 'terms.json'), 'utf8'), serializeTerms(terms));
-    assert.equal(readFileSync(join(out, 'llms.txt'), 'utf8'), renderLlms(terms, sections));
+    const store = loadStore(root);
+    const rows = toPublic(store);
+    assert.equal(readFileSync(join(out, 'terms.json'), 'utf8'), serializePublic(rows));
+    assert.equal(readFileSync(join(out, 'llms.txt'), 'utf8'), renderLlms(rows, store.sections));
+    assert.ok(readFileSync(join(out, 'legacy-anchors.json')).equals(readFileSync(join(root, 'data', 'legacy-anchors.json'))));
+    // Files in = entries out. A term file's existence is the intent marker, read
+    // without the loader, so an entry the loader drops cannot hide here.
+    const termFiles = readdirSync(join(root, 'data', 'terms'));
+    assert.equal(JSON.parse(readFileSync(join(out, 'terms.json'), 'utf8')).length, termFiles.length,
+      'terms.json lost or gained an entry on the way from data/terms/');
   } finally {
     rmSync(dirname(out), { recursive: true, force: true });
   }
@@ -41,4 +52,100 @@ test('wrangler.jsonc serves the directory the build writes', () => {
   // Two files, one contract: pointing assets anywhere else serves a stale or empty site.
   const config = JSON.parse(readFileSync(join(root, 'wrangler.jsonc'), 'utf8').replace(/^\s*\/\/.*$/gm, ''));
   assert.equal(config.assets?.directory, './dist');
+});
+
+// ── refusals, spawned ────────────────────────────────────────────────────────
+
+// The build is SPAWNED, not imported, because what Cloudflare relies on is the
+// process outcome — exit 1, nothing written — and that lives in build.mjs's
+// main(), which nothing imports. The script derives its root from its own
+// location, so the fixture sits beside COPIES: a symlink resolves back to the
+// real scripts/ (the entry guard is written against realpath) and would rebuild
+// the real dist/ from the fixture.
+const SECTIONS = [{ slug: 'letters', name: 'Letters', subsections: [] }];
+const entry = (term, extra = {}) => ({
+  term, aliases: [], scope: null, section: 'letters', subsection: null, status: null, definition: `the letter ${term}.`,
+  note: null, origin: null, sources: [], related: [], distinct_from: [], added: '2026-06-22', verified: null, ...extra,
+});
+const CLEAN = { alpha: entry('alpha'), beta: entry('beta') };
+
+function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION__';\n", extra = {} } = {}) {
+  const dir = mkdtempSync(join(tmpdir(), 'definari-build-'));
+  try {
+    for (const d of ['data/terms', 'scripts', 'site']) mkdirSync(join(dir, d), { recursive: true });
+    for (const f of ['build.mjs', 'terms.mjs']) copyFileSync(join(root, 'scripts', f), join(dir, 'scripts', f));
+    writeFileSync(join(dir, 'package.json'), '{"version": "9.8.7"}\n');
+    writeFileSync(join(dir, 'site', 'app.js'), appJs);
+    writeFileSync(join(dir, 'data', 'sections.json'), JSON.stringify(SECTIONS));
+    writeFileSync(join(dir, 'data', 'legacy-anchors.json'), '{}\n');
+    const slugs = Object.keys(terms);
+    for (const [slug, e] of Object.entries(terms)) writeFileSync(join(dir, 'data', 'terms', `${slug}.json`), canonical(e));
+    for (const [name, text] of Object.entries(raw)) writeFileSync(join(dir, 'data', 'terms', name), text);
+    const unverified = slugs.filter((s) => terms[s].verified === null).sort();
+    writeFileSync(join(dir, 'data', 'unverified.txt'), unverified.map((s) => `${s}\n`).join(''));
+    for (const [f, text] of Object.entries(extra)) writeFileSync(join(dir, f), text);
+    // Timeout because `node --test` imposes none: a script that hangs would hang
+    // CI rather than fail it, and a gate that can hang is worse than one that is
+    // merely wrong — nobody reads a run that never ends.
+    const run = spawnSync(process.execPath, [join(dir, 'scripts', 'build.mjs')], { encoding: 'utf8', timeout: 30_000 });
+    // Read now: the finally below deletes the fixture tree.
+    const read = (f) => (existsSync(join(dir, 'dist', f)) ? readFileSync(join(dir, 'dist', f), 'utf8') : null);
+    const dist = Object.fromEntries(['app.js', ...GENERATED].map((f) => [f, read(f)]));
+    return { ...run, wrote: existsSync(join(dir, 'dist')) || existsSync(join(dir, 'dist.tmp')), dist };
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+const refused = (run, message) => {
+  assert.equal(run.status, 1, `expected a clean refusal, got status=${run.status} stderr=${run.stderr}`);
+  assert.match(run.stderr, message);
+  assert.ok(!run.wrote, 'wrote dist/ anyway');
+};
+
+test('the build writes its artifacts from a clean store', () => {
+  // Positive control for every refusal below: a fixture tree broken for ANY
+  // unrelated reason — a copy that did not land, a path that does not resolve —
+  // exits non-zero and writes nothing, which is exactly what they assert.
+  const run = runBuild();
+  assert.equal(run.status, 0, `clean build failed: ${run.stderr}`);
+  assert.equal(JSON.parse(run.dist['terms.json']).length, 2);
+  assert.match(run.dist['llms.txt'], /^- \*\*alpha\*\*: the letter alpha\.$/m);
+  assert.equal(run.dist['legacy-anchors.json'], '{}\n');
+});
+
+test('the build writes package.json\'s version into app.js', () => {
+  const run = runBuild({ appJs: "const A = 1;\nconst VERSION = '__VERSION__';\nconst B = 2;\n" });
+  assert.equal(run.status, 0, run.stderr);
+  assert.equal(run.dist['app.js'], "const A = 1;\nconst VERSION = '9.8.7';\nconst B = 2;\n");
+});
+
+test('the build refuses one sense in two files', () => {
+  // Invisible to any output comparison: a duplicate appears identically on both sides.
+  refused(runBuild({ terms: { ...CLEAN, policy: entry('policy', { scope: 'RL' }), 'policy-rl': entry('policy', { scope: 'RL' }) } }),
+    /duplicate term: policy \(RL\) is defined by both data\/terms\/policy-rl\.json and data\/terms\/policy\.json/);
+});
+
+test('the build refuses a link to an entry that does not exist', () => {
+  refused(runBuild({ terms: { ...CLEAN, gamma: entry('gamma', { related: ['delta'] }) } }),
+    /broken link: data\/terms\/gamma\.json related -> "delta"/);
+});
+
+test('the build refuses a term file that does not parse, rather than skipping it', () => {
+  // The silent-drop class the old Markdown parser had: a malformed entry must
+  // stop the build, never vanish from the site while everything stays green.
+  refused(runBuild({ raw: { 'gamma.json': '{"term": "gamma",' } }), /data\/terms\/gamma\.json: .*JSON/);
+});
+
+test('the build refuses a file in data/terms/ that is not an entry', () => {
+  refused(runBuild({ raw: { 'gamma.md': '# gamma\n' } }), /data\/terms\/gamma\.md: not a \.json file/);
+});
+
+test('the build refuses an app.js without the version placeholder', () => {
+  // A hard-coded version would build fine and show a stale release in the colophon.
+  refused(runBuild({ appJs: "const VERSION = '1.2.3';\n" }), /site\/app\.js has no `const VERSION = '__VERSION__';` line/);
+});
+
+test('the build refuses a generated file left in site/', () => {
+  refused(runBuild({ extra: { 'site/terms.json': '[]\n' } }), /site\/terms\.json exists, but the build generates it/);
 });

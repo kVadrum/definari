@@ -1,0 +1,16 @@
+{
+  "term": "model collapse",
+  "aliases": [],
+  "scope": null,
+  "section": "data",
+  "subsection": "augmentation-synthetic-data",
+  "status": null,
+  "definition": "the degradation that sets in when models are trained mostly on earlier models' output: rare details disappear and results grow narrower and less accurate.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

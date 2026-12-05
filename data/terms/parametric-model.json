@@ -1,0 +1,35 @@
+{
+  "term": "parametric model",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a model with a fixed, finite number of parameters: once they are fitted to the training data, they capture everything the model uses to make predictions, so the data itself need not be kept. Linear regression is an example.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes (Tengyu Ma and Andrew Ng)",
+      "publisher": "Stanford University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3538441/",
+      "title": "Bayesian non-parametrics and the probabilistic approach to modelling (Zoubin Ghahramani, 2013)",
+      "publisher": "Philosophical Transactions of the Royal Society A (open access, PubMed Central)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,0 +1,16 @@
+{
+  "term": "agentic",
+  "aliases": [],
+  "scope": null,
+  "section": "agents",
+  "subsection": "autonomy",
+  "status": null,
+  "definition": "describing software where the model drives a loop of decisions and actions, rather than a single prompt-to-answer exchange.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

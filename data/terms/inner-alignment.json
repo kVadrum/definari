@@ -1,0 +1,35 @@
+{
+  "term": "inner alignment",
+  "aliases": [],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "alignment-concepts",
+  "status": "contested",
+  "definition": "the problem of making the goal a trained AI system pursues match its training objective, rather than a proxy that fit training but diverges elsewhere. Usage varies; the narrow sense covers only models that are themselves optimizers.",
+  "note": null,
+  "origin": "Hubinger et al., 2019",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1906.01820",
+      "title": "Risks from Learned Optimization in Advanced Machine Learning Systems (Hubinger, van Merwijk, Mikulik, Skalse, Garrabrant), sections 1.2 and 3",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.19852",
+      "title": "AI Alignment: A Comprehensive Survey (Ji, Qiu, Chen, et al.), section 1.2.1, 'Comparison with Inner/Outer Decomposition'",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

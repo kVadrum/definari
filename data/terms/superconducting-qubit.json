@@ -1,0 +1,35 @@
+{
+  "term": "superconducting qubit",
+  "aliases": [],
+  "scope": null,
+  "section": "quantum-computing",
+  "subsection": "qubits-hardware",
+  "status": "established",
+  "definition": "a qubit made from a small, nanofabricated superconducting circuit that behaves like an artificial atom: a Josephson junction, a nonlinear circuit element, spaces its energy levels unevenly so two can serve as the qubit's states.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/cond-mat/9904003",
+      "title": "Coherent control of macroscopic quantum states in a single-Cooper-pair box",
+      "publisher": "arXiv; Nature, DOI 10.1038/19718 (Nakamura, Pashkin, Tsai, 1999)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.06560",
+      "title": "A Quantum Engineer's Guide to Superconducting Qubits",
+      "publisher": "arXiv; Applied Physics Reviews 6, 021318 (Krantz, Kjaergaard, Yan, Orlando, Gustavsson, Oliver, 2019)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

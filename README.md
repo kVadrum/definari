@@ -12,7 +12,9 @@ The glossary grows as the field moves.
   Search filters as you type, the chips filter by category, and every entry has its own anchor so a definition can be linked directly.
   Press `/` to jump to the search box and `Esc` to clear it.
 - **Feed it to an agent:** [`/llms.txt`](https://definari.com/llms.txt) is the whole glossary as one plain-text file, so a single fetch is enough.
-- **Use the data:** [`/terms.json`](https://definari.com/terms.json) is an array of `{ term, definition, category, scope }`, where `scope` is a short qualifier or `null`.
+- **Use the data:** [`/terms.json`](https://definari.com/terms.json) is an array with one object per entry.
+  `term`, `definition`, `category` (the section's name) and `scope` (a short qualifier, or `null`) come first.
+  The rest is each entry's full record, as described under [Add or change a term](#add-or-change-a-term), plus its `slug`.
 
 The definitions are licensed CC BY 4.0, so you may reuse them with attribution (see [License](#license)).
 
@@ -22,25 +24,65 @@ Needs Node (CI runs 24) and Python 3.
 There are no dependencies to install.
 
 ```sh
-npm run build      # site/ + data/glossary.md  ->  dist/ (the served site)
+npm run build      # site/ + data/  ->  dist/ (the served site)
 npm run dev        # builds, then serves dist/ on http://localhost:5196
-npm test           # the parser and build checks, via node:test
+npm run fmt        # rewrites the term files into canonical form
+npm test           # the store and build checks, via node:test
 ```
 
 Set `DEFINARI_HOST` to bind the dev server to an address other than localhost.
 
 ## Add or change a term
 
-Edit `data/glossary.md`, and run `npm run build` to check it.
-`terms.json` and `llms.txt` are generated at deploy and never committed, so a glossary edit is the whole change.
-The build refuses a glossary that defines a term twice or carries a broken cross-reference, and CI runs it on every push.
+Each entry is one JSON file, `data/terms/<slug>.json`, and the file name is the slug.
+The slug is the term's full name in lowercase ASCII, with hyphens: `retrieval-augmented generation` lives in `retrieval-augmented-generation.json`.
+`scripts/terms.mjs` holds the one rule (`slugify`), which spells out the symbols that carry meaning: `A* search` becomes `a-star-search`.
+A later sense of a word already defined adds its scope to the slug: `<slug>-<scope>.json`.
+
+```json
+{
+  "term": "retrieval-augmented generation",
+  "aliases": ["RAG"],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "retrieval-augmented-generation",
+  "status": "established",
+  "definition": "plain text, at most 40 words, whose first sentence stands alone.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    { "url": "https://…", "title": "…", "publisher": "…", "year": 2020,
+      "kind": "primary", "opened": "2026-12-10", "archived": null }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}
+```
+
+- `section` and `subsection` come from `data/sections.json`.
+- `status` is `established`, `emerging`, `contested` or `historical`.
+- A verified entry has at least two sources, one of them primary: the paper, standard or specification that defines the term.
+  The other is independent of it.
+- `related` and `distinct_from` hold the slugs of other entries.
+- Prose is plain text: no markup, no links, no line breaks.
+  Agents read these entries, so a definition must not be able to carry an instruction or a link.
+- Entries written before sources were stored are unverified: their `verified` is `null`, and `data/unverified.txt` lists them.
+  That list only shrinks.
+- Links from before entries had slugs keep working: `data/legacy-anchors.json` maps each old `#anchor` to its entry.
+
+Run `npm run fmt`, then `npm test`.
+The build refuses a store with any problem: a duplicate term or alias, a broken link, a malformed or misnamed file, or an entry that breaks the rules above.
+`terms.json` and `llms.txt` are generated at deploy and never committed, so the term files are the whole change, and CI runs the checks on every push.
 
 ## How it is built
 
-- `data/glossary.md` is the source of truth, written by hand.
-- `scripts/build-terms.mjs` parses it, and the tests catch entry-shaped lines it would otherwise skip without a word.
-- `scripts/build.mjs` writes `dist/`, the entire served site: `site/` copied as is, plus `terms.json` and `llms.txt` rendered from the glossary, plus the version from `package.json`.
-  It refuses to build when a term is defined twice.
+- `data/` is the source of truth: the term files, the sections, the unverified list and the legacy anchors.
+- `scripts/terms.mjs` reads and checks them.
+  Every file in `data/terms/` is either an entry or a reported problem, so the count of files equals the count of entries served.
+- `scripts/build.mjs` writes `dist/`, the entire served site: `site/` copied as is, plus `terms.json`, `llms.txt` and `legacy-anchors.json` rendered from `data/`, plus the version from `package.json`.
+  It writes nothing when the store has a problem.
 - `site/` holds the hand-written files:
   - `index.html`, `styles.css` and `app.js` make up the page, which renders `terms.json` in the browser.
   - `fonts/` holds the Fraunces and IBM Plex Mono subsets, self-hosted.
@@ -76,10 +118,9 @@ To measure it again, open [PageSpeed Insights](https://pagespeed.web.dev/analysi
 
 ## Status
 
-- Seven categories, covering the AI and agentic-engineering core.
-  The "Frontier" section reaches past AI, into quantum computing, robotics and neurotechnology.
-- New terms are added most weeks.
-- Next: a richer schema (examples, cross-links and sources).
+- Sections run from foundations to the frontier: machine learning, language models, agents and agentic engineering, evaluation, safety and security, infrastructure and governance, then quantum computing, robotics and neurotechnology.
+- New terms are added most days, each from two sources found and opened when it was written.
+- Next: a page for every term.
 
 `package.json` carries the version and the site's footer carries the live term count, so this section repeats neither.
 
@@ -88,7 +129,7 @@ To measure it again, open [PageSpeed Insights](https://pagespeed.web.dev/analysi
 This repository is dual-licensed:
 
 - **Code** (HTML, CSS, JavaScript, build scripts, configuration): [MIT](./LICENSE).
-- **Content** (the definitions in `data/glossary.md`, the `terms.json` and `llms.txt` generated from them, and the site's prose): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Content** (the entries in `data/terms/`, the `terms.json` and `llms.txt` generated from them, and the site's prose): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - **Fonts** (Fraunces and IBM Plex Mono in `site/fonts/`): the [SIL Open Font License 1.1](https://openfontlicense.org), with each licence beside the files.
 - **Names and logos:** the "Definari" name and wordmark, the "define the frontier" tagline, and the favicon and social-card artwork are not licensed; all rights reserved.
   See [`LICENSE`](./LICENSE).

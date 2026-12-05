@@ -1,0 +1,37 @@
+{
+  "term": "machine learning operations",
+  "aliases": [
+    "MLOps"
+  ],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "operations",
+  "status": "established",
+  "definition": "a set of practices for getting machine learning models into production and keeping them reliable there: versioning data and models, automating training and deployment, monitoring performance, and retraining as needed.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2205.02302",
+      "title": "Machine Learning Operations (MLOps): Overview, Definition, and Architecture",
+      "publisher": "arXiv (Kreuzberger, Kühl, Hirschl)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://hai.stanford.edu/ai-definitions/what-are-mlops",
+      "title": "What are MLOps?",
+      "publisher": "Stanford Institute for Human-Centered AI (AI definitions glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

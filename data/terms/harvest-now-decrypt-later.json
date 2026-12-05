@@ -1,0 +1,16 @@
+{
+  "term": "harvest now, decrypt later",
+  "aliases": [],
+  "scope": null,
+  "section": "quantum-computing",
+  "subsection": "communication-cryptography",
+  "status": null,
+  "definition": "collecting encrypted data today to decrypt once quantum computers can break it; the reason data that must stay secret for years is moving to post-quantum cryptography first.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

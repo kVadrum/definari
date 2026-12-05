@@ -1,0 +1,35 @@
+{
+  "term": "vector space",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a set of objects, called vectors, that can be added and multiplied by numbers, called scalars, with every result staying in the set and both operations following natural algebraic rules, such as addition giving the same answer in either order.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://linear.axler.net/LADR4e.pdf",
+      "title": "Linear Algebra Done Right, fourth edition (Sheldon Axler; open access, CC BY-NC 4.0)",
+      "publisher": "Sheldon Axler / Springer",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://jheffero.w3.uvm.edu/linearalgebra/book.pdf",
+      "title": "Linear Algebra, fourth edition, Definition 1.1 (Jim Hefferon)",
+      "publisher": "Jim Hefferon (free textbook)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

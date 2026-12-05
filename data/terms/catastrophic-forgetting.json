@@ -1,0 +1,16 @@
+{
+  "term": "catastrophic forgetting",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "continual-learning",
+  "status": null,
+  "definition": "a neural network losing much of what it learned earlier when it is later trained on a different task, because that training overwrites the same weights. A risk in fine-tuning, and a hurdle for any model meant to keep learning over time.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

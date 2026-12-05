@@ -1,0 +1,44 @@
+{
+  "term": "Q-learning",
+  "aliases": [],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "a reinforcement learning method that learns, by trial and error, how much long-run reward each action is worth in each state, with no model of the environment. It can learn the optimal policy even while taking suboptimal or random actions.",
+  "note": null,
+  "origin": "Watkins, 1989; convergence proof Watkins and Dayan, 1992",
+  "sources": [
+    {
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/rl/mfl.html",
+      "title": "5.3 Model-Free Learning (5.3.3 Q-Learning)",
+      "publisher": "UC Berkeley, CS 188 Introduction to Artificial Intelligence (course textbook)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/cs/9605103",
+      "title": "Reinforcement Learning: A Survey (Kaelbling, Littman, Moore), JAIR 1996",
+      "publisher": "Journal of Artificial Intelligence Research / arXiv",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://web.mit.edu/6.7920/www/lectures/lec_9.pdf",
+      "title": "Model-free Policy Learning (lecture 9)",
+      "publisher": "MIT 6.7920 Reinforcement Learning: Foundations and Methods",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

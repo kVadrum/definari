@@ -1,0 +1,16 @@
+{
+  "term": "in-context learning",
+  "aliases": [],
+  "scope": null,
+  "section": "prompting",
+  "subsection": "techniques",
+  "status": null,
+  "definition": "a model adapting to a task purely from examples in the prompt, with no change to its weights.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

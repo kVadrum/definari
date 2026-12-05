@@ -1,0 +1,16 @@
+{
+  "term": "overfitting",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": null,
+  "definition": "learning the training data too closely, noise included, so a model looks strong on examples it has seen and weak on new ones.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

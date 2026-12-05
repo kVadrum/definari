@@ -1,0 +1,44 @@
+{
+  "term": "pruning",
+  "aliases": [],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "compression",
+  "status": "established",
+  "definition": "shrinking a neural network by removing parameters judged unimportant, such as individual connections, so it needs less memory and computation. Retraining the remaining weights afterward can preserve accuracy.",
+  "note": null,
+  "origin": "removing unimportant weights was described in 'Optimal Brain Damage' (LeCun, Denker and Solla, 1989)",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1506.02626",
+      "title": "Learning both Weights and Connections for Efficient Neural Networks (Han, Pool, Tran, Dally; NIPS 2015)",
+      "publisher": "arXiv / NeurIPS",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2003.03033",
+      "title": "What is the State of Neural Network Pruning? (Blalock, Gonzalez Ortiz, Frankle, Guttag; MLSys 2020)",
+      "publisher": "arXiv / MLSys",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper/1989/hash/6c9882bbac1c7093bd25041881277658-Abstract.html",
+      "title": "Optimal Brain Damage (LeCun, Denker, Solla)",
+      "publisher": "NeurIPS proceedings (NIPS 1989)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

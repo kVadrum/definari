@@ -1,0 +1,37 @@
+{
+  "term": "byte-pair encoding",
+  "aliases": [
+    "BPE"
+  ],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "tokens-embeddings",
+  "status": "established",
+  "definition": "a method for building a tokenizer's vocabulary: starting from single characters, it repeatedly merges the most frequent adjacent pair of symbols into a single symbol, for a chosen number of merges. Rare words then split into known pieces.",
+  "note": null,
+  "origin": "Gage, 1994, as a compression algorithm; adapted to word segmentation by Sennrich, Haddow & Birch, 2015",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1508.07909",
+      "title": "Neural Machine Translation of Rare Words with Subword Units",
+      "publisher": "arXiv (Sennrich, Haddow, Birch); ACL 2016",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_natural-language-processing-pretraining/subword-embedding.html",
+      "title": "Dive into Deep Learning, Subword Embedding (Byte Pair Encoding)",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "residual connection",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "building-blocks",
+  "status": "established",
+  "definition": "a shortcut that adds the input of a block of layers directly to its output, so the block only has to learn a correction to it. It makes very deep networks easier to train.",
+  "note": null,
+  "origin": "He et al., 2015",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1512.03385",
+      "title": "Deep Residual Learning for Image Recognition",
+      "publisher": "arXiv (He, Zhang, Ren, Sun)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_convolutional-modern/resnet.html",
+      "title": "Dive into Deep Learning, Residual Networks (ResNet)",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

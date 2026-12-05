@@ -1,0 +1,16 @@
+{
+  "term": "instruction tuning",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "fine-tuning",
+  "status": null,
+  "definition": "fine-tuning on instruction-and-response pairs so a model follows directions well.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

@@ -1,0 +1,44 @@
+{
+  "term": "GraphRAG",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "retrieval-augmented-generation",
+  "status": "established",
+  "definition": "retrieval-augmented generation that retrieves from a graph of entities and their relationships, such as a knowledge graph built from the source documents, rather than from separate text passages alone, so answers can draw on connections across the material.",
+  "note": null,
+  "origin": "a GraphRAG approach was proposed by Edge et al. (Microsoft Research, 2024); that paper also cites a graph-database vendor's 'graph RAG' product, so these sources do not settle who coined the name",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2404.16130",
+      "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization (Edge et al.)",
+      "publisher": "arXiv (Microsoft Research)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.08921",
+      "title": "Graph Retrieval-Augmented Generation: A Survey (Peng et al.)",
+      "publisher": "arXiv (Peking University, Zhejiang University, Ant Group, Renmin University, Rutgers)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.00309",
+      "title": "Retrieval-Augmented Generation with Graphs (GraphRAG) (Han et al.)",
+      "publisher": "arXiv (Michigan State University and others)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

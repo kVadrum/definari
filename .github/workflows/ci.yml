@@ -1,6 +1,6 @@
 # Runs the deploy build as well as the suite: Cloudflare builds the site from
-# site/ and data/ at deploy, so a glossary that fails the build's gates (a
-# duplicate term, a broken cross-reference) should fail here first, not there.
+# site/ and data/ at deploy, so a term file that fails the build's gates (a
+# duplicate term, a broken link, a malformed entry) should fail here first, not there.
 name: ci
 
 on:

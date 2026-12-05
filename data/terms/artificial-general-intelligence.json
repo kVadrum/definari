@@ -1,0 +1,18 @@
+{
+  "term": "artificial general intelligence",
+  "aliases": [
+    "AGI"
+  ],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "advanced-ai-concepts",
+  "status": null,
+  "definition": "a hypothetical AI that matches or exceeds human ability across most cognitive tasks. There is no agreed definition or test, and the term is used inconsistently.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

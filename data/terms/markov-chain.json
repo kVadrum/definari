@@ -1,0 +1,35 @@
+{
+  "term": "Markov chain",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a random process that moves step by step among a set of states, where the probability of each move depends only on the current state, not on the states the process passed through before.",
+  "note": null,
+  "origin": "A. A. Markov began the study of this kind of process in 1907 (Grinstead and Snell)",
+  "sources": [
+    {
+      "url": "https://math.dartmouth.edu/~prob/prob/prob.pdf",
+      "title": "Grinstead and Snell's Introduction to Probability, Chapter 11: Markov Chains",
+      "publisher": "Charles M. Grinstead and J. Laurie Snell (AMS; free GNU FDL version, Dartmouth)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://xlinux.nist.gov/dads/HTML/markovchain.html",
+      "title": "Markov chain, Dictionary of Algorithms and Data Structures",
+      "publisher": "NIST (Paul E. Black, ed.)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

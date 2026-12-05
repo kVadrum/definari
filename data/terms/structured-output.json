@@ -1,0 +1,16 @@
+{
+  "term": "structured output",
+  "aliases": [],
+  "scope": null,
+  "section": "prompting",
+  "subsection": "structured-output",
+  "status": null,
+  "definition": "constraining a model to emit valid JSON or a schema so results are machine-usable.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

@@ -1,0 +1,16 @@
+{
+  "term": "RLAIF / constitutional AI",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "learning-from-feedback",
+  "status": null,
+  "definition": "using AI-generated feedback (against a set of written principles) alongside or instead of human labels.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

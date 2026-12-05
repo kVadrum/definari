@@ -1,0 +1,16 @@
+{
+  "term": "training vs inference",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": null,
+  "definition": "training adjusts weights from data; inference runs the trained model to produce outputs. Training is far costlier.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

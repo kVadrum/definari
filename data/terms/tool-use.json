@@ -1,0 +1,16 @@
+{
+  "term": "tool use",
+  "aliases": [],
+  "scope": null,
+  "section": "agents",
+  "subsection": "tool-use",
+  "status": null,
+  "definition": "an agent calling external functions — search, code execution, APIs — to act beyond generating text.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

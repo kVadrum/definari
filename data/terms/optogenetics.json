@@ -1,0 +1,35 @@
+{
+  "term": "optogenetics",
+  "aliases": [],
+  "scope": null,
+  "section": "neurotechnology",
+  "subsection": "stimulation",
+  "status": "established",
+  "definition": "a technique that makes chosen neurons respond to light by genetically engineering them to produce light-sensitive proteins (opsins), so researchers can switch their activity on or off with light, down to millisecond timing.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Millisecond-timescale%2C%20genetically%20targeted%20optical%20control%20of%20neural%20activity%22&resultType=core&format=json",
+      "title": "Millisecond-timescale, genetically targeted optical control of neural activity (Nature Neuroscience 8, 1263-1268; PMID 16116447)",
+      "publisher": "Boyden, Zhang, Bamberg, Nagel, Deisseroth, 2005; abstract via Europe PMC record",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Making%20Sense%20of%20Optogenetics%22&resultType=core&format=json",
+      "title": "Making Sense of Optogenetics (International Journal of Neuropsychopharmacology; PMID 26209858)",
+      "publisher": "Guru, Post, Ho, Warden, 2015; abstract via Europe PMC record",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

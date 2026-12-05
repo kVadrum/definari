@@ -1,0 +1,35 @@
+{
+  "term": "knowledge graph",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "knowledge-graphs",
+  "status": "established",
+  "definition": "a graph of data built to accumulate and convey knowledge about the real world: its nodes stand for things of interest, called entities, and the links between nodes, called edges, stand for the relationships among them.",
+  "note": null,
+  "origin": "the phrase has been used in the literature since at least 1972; its modern usage stems from Google's 2012 Knowledge Graph announcement (Hogan et al.)",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2003.02320",
+      "title": "Knowledge Graphs (Hogan et al.; ACM Computing Surveys 2021)",
+      "publisher": "arXiv / ACM Computing Surveys",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2002.00388",
+      "title": "A Survey on Knowledge Graphs: Representation, Acquisition and Applications (Ji, Pan, Cambria, Marttinen, Yu)",
+      "publisher": "arXiv / IEEE Transactions on Neural Networks and Learning Systems",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

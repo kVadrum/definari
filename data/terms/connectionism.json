@@ -1,0 +1,35 @@
+{
+  "term": "connectionism",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "an approach in cognitive science that seeks to explain intellectual abilities with artificial neural networks, models built from many simple, highly interconnected neuron-like units, rather than with formal rules applied to sentence-like symbols, as the classical approach does.",
+  "note": null,
+  "origin": "pioneered in the 1940s; revived in the 1980s",
+  "sources": [
+    {
+      "url": "https://plato.stanford.edu/entries/connectionism/",
+      "title": "Connectionism (Stanford Encyclopedia of Philosophy, substantive revision 2019)",
+      "publisher": "Stanford Encyclopedia of Philosophy (Cameron Buckner, James Garson)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://iep.utm.edu/connectionism-cognition/",
+      "title": "Connectionism (Internet Encyclopedia of Philosophy)",
+      "publisher": "Internet Encyclopedia of Philosophy (Jonathan Waskan, University of Illinois at Urbana-Champaign)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

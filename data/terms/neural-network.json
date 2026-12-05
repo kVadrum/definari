@@ -1,0 +1,16 @@
+{
+  "term": "neural network",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "building-blocks",
+  "status": null,
+  "definition": "a model of interconnected \"neurons\" (weighted sums plus nonlinearities) that learns to map inputs to outputs.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

@@ -1,0 +1,35 @@
+{
+  "term": "model routing",
+  "aliases": [],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "serving",
+  "status": "established",
+  "definition": "choosing, for each query, which of several separately trained models should answer it, often weighing a stronger, costlier model against a weaker, cheaper one to balance response quality and cost.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2406.18665",
+      "title": "RouteLLM: Learning to Route LLMs with Preference Data",
+      "publisher": "arXiv / ICLR 2025 (Ong, Almahairi, et al.)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.04445",
+      "title": "Dynamic Model Routing and Cascading for Efficient LLM Inference: A Survey",
+      "publisher": "arXiv (Moslem, Kelleher)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

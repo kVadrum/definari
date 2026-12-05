@@ -1,0 +1,16 @@
+{
+  "term": "data poisoning",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "adversarial-ml",
+  "status": null,
+  "definition": "an attack that plants corrupted or malicious examples in the data a model is trained or fine-tuned on, to degrade it, skew it, or hide a backdoor: a hidden trigger that makes the model misbehave on cue while acting normally otherwise.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

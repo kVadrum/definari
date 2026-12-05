@@ -1,0 +1,44 @@
+{
+  "term": "convex optimization",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "minimizing a convex function, whose graph never rises above a straight line joining two of its points, over a convex set of allowed solutions, one containing the line between any two of its points. Every local minimum is then global.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "title": "Convex Optimization (Boyd and Vandenberghe), sec. 4.2.1 and 4.2.2",
+      "publisher": "Cambridge University Press; free PDF hosted by the author at Stanford University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (entries 'convex optimization', 'convex function')",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_optimization/convexity.html",
+      "title": "Dive into Deep Learning, 23.3 Convexity",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "optimization",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "finding the values of variables that make a function, the objective, as small or as large as possible, often within constraints on those values. Training a machine learning model uses it to reduce a loss function on the training data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "title": "Convex Optimization, 1.1 Mathematical optimization (Stephen Boyd and Lieven Vandenberghe)",
+      "publisher": "Cambridge University Press (author-hosted PDF)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_optimization/optimization-intro.html",
+      "title": "9.1 Landscapes and Gradient Descent, Dive into Deep Learning",
+      "publisher": "Zhang, Lipton, Li, Smola (Dive into Deep Learning)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

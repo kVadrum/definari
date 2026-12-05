@@ -1,0 +1,16 @@
+{
+  "term": "parameters / weights",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": null,
+  "definition": "the numbers a model learns during training; a model's size is usually counted in them. The weights are what the model knows.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

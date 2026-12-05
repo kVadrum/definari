@@ -1,0 +1,18 @@
+{
+  "term": "generative AI",
+  "aliases": [
+    "GenAI"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": null,
+  "definition": "AI that creates new content — text, images, audio, video, code — rather than only classifying or scoring existing data.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

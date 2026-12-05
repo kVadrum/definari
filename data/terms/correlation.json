@@ -1,0 +1,35 @@
+{
+  "term": "correlation",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a statistical relationship between two variables, usually measured by a correlation coefficient from -1 to +1: values near either end mean a strong linear relationship, values near 0 little or no linear one. It does not imply causation.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation",
+      "title": "Introductory Statistics 2e, 12.3 The Regression Equation (The Correlation Coefficient r)",
+      "publisher": "OpenStax (Barbara Illowsky, Susan Dean)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://itl.nist.gov/div898/software/dataplot/refman2/auxillar/correlat.htm",
+      "title": "Dataplot Reference Manual: CORRELATION",
+      "publisher": "U.S. National Institute of Standards and Technology",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

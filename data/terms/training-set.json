@@ -1,0 +1,44 @@
+{
+  "term": "training set",
+  "aliases": [],
+  "scope": null,
+  "section": "data",
+  "subsection": "datasets-splits",
+  "status": "established",
+  "definition": "the portion of a dataset that a model learns from during training, kept separate from the validation and test sets that are used to check how well it does on data it has not seen.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote01_MLsetup.html",
+      "title": "Lecture 1: Supervised Learning (CS4780/5780 Machine Learning for Intelligent Systems, Fall 2018)",
+      "publisher": "Cornell University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/fundamentals",
+      "title": "Machine Learning Glossary: ML Fundamentals",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html",
+      "title": "Cross-validation: evaluating estimator performance (scikit-learn User Guide)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

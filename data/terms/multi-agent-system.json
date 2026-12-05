@@ -1,0 +1,16 @@
+{
+  "term": "multi-agent system",
+  "aliases": [],
+  "scope": null,
+  "section": "agents",
+  "subsection": "multi-agent-systems",
+  "status": null,
+  "definition": "several specialized agents collaborating, e.g. a planner, workers, and a critic.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

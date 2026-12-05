@@ -1,0 +1,16 @@
+{
+  "term": "semantic search",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "search-indexing",
+  "status": null,
+  "definition": "finding results by meaning (via embeddings) rather than exact keyword match.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

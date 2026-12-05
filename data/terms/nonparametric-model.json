@@ -1,0 +1,35 @@
+{
+  "term": "nonparametric model",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a model that cannot be described by a fixed, finite set of parameters: the amount of information it keeps about its training data grows as the data grows. Despite the name, it has parameters, in principle infinitely many.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes (Tengyu Ma and Andrew Ng)",
+      "publisher": "Stanford University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3538441/",
+      "title": "Bayesian non-parametrics and the probabilistic approach to modelling (Zoubin Ghahramani, 2013)",
+      "publisher": "Philosophical Transactions of the Royal Society A (open access, PubMed Central)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

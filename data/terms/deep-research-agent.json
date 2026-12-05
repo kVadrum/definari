@@ -1,0 +1,35 @@
+{
+  "term": "deep research agent",
+  "aliases": [],
+  "scope": null,
+  "section": "agents",
+  "subsection": "planning",
+  "status": "established",
+  "definition": "an agent that researches a complex question over many steps: it plans, searches the web and retrieves documents in repeated rounds, reasons over what it finds, and writes a structured report that cites its sources.",
+  "note": null,
+  "origin": "Huang et al. (2025) cite products called Deep Research from Google (December 2024) and OpenAI (February 2025) among examples of the class; no opened source says who coined the term.",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2506.11763",
+      "title": "DeepResearch Bench: A Comprehensive Benchmark for Deep Research Agents",
+      "publisher": "arXiv / ICLR 2026 (Du, Xu, Zhu, Wang, Mao)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.18096",
+      "title": "Deep Research Agents: A Systematic Examination And Roadmap",
+      "publisher": "arXiv (Huang et al.)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

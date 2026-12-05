@@ -1,0 +1,37 @@
+{
+  "term": "variational autoencoder",
+  "aliases": [
+    "VAE"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "an autoencoder whose encoder maps each input to a probability distribution over a hidden (latent) space rather than a single point. Decoding points sampled from that space generates synthetic data.",
+  "note": null,
+  "origin": "Kingma & Welling, 2014; Rezende et al., 2014",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1906.02691",
+      "title": "An Introduction to Variational Autoencoders (Foundations and Trends in Machine Learning 12(4))",
+      "publisher": "arXiv (Kingma & Welling)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://deepgenerativemodels.github.io/notes/vae/",
+      "title": "Variational Autoencoders (CS236 Deep Generative Models course notes)",
+      "publisher": "Stanford University CS236 (notes by Aditya Grover)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

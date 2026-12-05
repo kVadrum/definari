@@ -1,0 +1,44 @@
+{
+  "term": "entropy",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "in information theory, a measure of how unpredictable an uncertain outcome is, given the probabilities of its possible values: the average information, often counted in bits, that learning the outcome provides. It is highest when all values are equally likely.",
+  "note": null,
+  "origin": "Shannon, 1948",
+  "sources": [
+    {
+      "url": "https://www.cs.cmu.edu/~aarti/Class/10704_Fall16/lec2.pdf",
+      "title": "10-704: Information Processing and Learning, Lecture 2 (Fall 2016)",
+      "publisher": "Carnegie Mellon University (lecturer Aarti Singh)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/metrics",
+      "title": "Machine Learning Glossary: Metrics (entry 'entropy')",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html",
+      "title": "Dive into Deep Learning, appendix: Entropy, Cross-Entropy, and KL Divergence",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

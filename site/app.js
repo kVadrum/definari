@@ -1,4 +1,4 @@
-// Definari — vanilla, no build. Fetches terms.json, filters live.
+// Definari — vanilla, no framework or bundler. Fetches terms.json, filters live.
 //
 // Rendering stays on DOM APIs rather than innerHTML: the definitions are
 // prose from a markdown file, and a glossary that grows by editing text
@@ -25,10 +25,12 @@ const numeral = (i) => String(i + 1).padStart(2, '0');
 
 // A chip names its section by the head noun, cut at the first dash, comma,
 // ampersand or bracket; the rail and the chip's title carry the full name.
-// Cutting at "&" as well as "," is what holds the desktop bar to one row: at
-// 116 entries the two "&" names pushed it onto a second line at 1280px.
+// The chips are one row that scrolls sideways, so short names keep more of
+// them in view at once.
 const shortLabel = (c) => c.replace(/[—–,(&].*$/, '').trim();
 
+// Section ids only. Entry ids are the slugs the build puts in terms.json, which
+// are also the term files' names, so a link to an entry names its file.
 const slugify = (s) =>
   s
     .toLowerCase()
@@ -48,11 +50,15 @@ const el = (tag, className, ...kids) => {
   return node;
 };
 
+// The headword as printed: the term, then its other names, as the glossary has
+// always set them ("retrieval-augmented generation (RAG)").
+const headword = (t) => (t.aliases.length ? `${t.term} (${t.aliases.join(', ')})` : t.term);
+
 // `q` is the query already lowercased, once per render rather than per term.
 const matches = (t, q) => {
   if (activeCat !== 'All' && t.category !== activeCat) return false;
   if (!q) return true;
-  return norm(t.term).includes(q) || norm(t.definition).includes(q) || norm(t.scope).includes(q);
+  return norm(headword(t)).includes(q) || norm(t.definition).includes(q) || norm(t.scope).includes(q);
 };
 
 // Wraps every occurrence of the lowercased query `q` in <mark>, building real
@@ -86,14 +92,14 @@ function highlight(text, q) {
 
 function entryNode(t, i, q) {
   const row = el('div', 'entry');
-  row.id = t.id;
+  row.id = t.slug;
   row.style.setProperty('--i', Math.min(i, 24));
 
-  const dt = el('dt', '', el('span', 'headword', highlight(t.term, q)));
+  const dt = el('dt', '', el('span', 'headword', highlight(headword(t), q)));
   if (t.scope) dt.append(el('span', 'scope', t.scope));
 
   const anchor = el('a', 'anchor', '#');
-  anchor.href = `#${t.id}`;
+  anchor.href = `#${t.slug}`;
   anchor.setAttribute('aria-label', `Link to “${t.term}”`);
   dt.append(anchor);
 
@@ -204,17 +210,38 @@ function observeSections() {
       for (const r of records) seen.set(r.target.dataset.cat, r.isIntersecting);
       const active = categories.find((c) => seen.get(c));
       for (const a of railEl.children) a.classList.toggle('is-active', a.dataset.cat === active);
+      // When the rail scrolls inside itself, keep the reader's section in view.
+      // Set directly rather than with scrollIntoView, which would also move the
+      // page, and interrupt a smooth scroll already under way.
+      const on = railEl.querySelector('.is-active');
+      if (on && railEl.scrollHeight > railEl.clientHeight) {
+        // Clear of the faded edges, which take 1.25rem at each end.
+        const edge = 40;
+        const top = on.offsetTop, bottom = top + on.offsetHeight;
+        if (top < railEl.scrollTop + edge || bottom > railEl.scrollTop + railEl.clientHeight - edge) {
+          railEl.scrollTop = top - (railEl.clientHeight - on.offsetHeight) / 2;
+        }
+      }
     },
     { rootMargin: '-144px 0px -70% 0px' }
   );
   for (const sec of results.querySelectorAll('.group')) observer.observe(sec);
 }
 
+// Links shared before entries had slugs used ids built from the headword as it
+// was then ("#artificial-intelligence-ai"). legacy-anchors.json maps each one
+// that changed to its entry's slug; it is fetched only when a hash misses.
+let legacyAnchors = null;
+const legacySlug = async (id) => {
+  legacyAnchors ??= fetch('./legacy-anchors.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+  return Object.hasOwn(await legacyAnchors, id) ? (await legacyAnchors)[id] : null;
+};
+
 // Only term entries get the centre-and-flash treatment. Section ids are in the
 // same namespace and the rail links at them — those want the browser's own
 // fragment scroll, which honours scroll-padding-top and parks the heading just
 // below the sticky bar. Centring them instead fought that landing.
-function flashTarget() {
+async function flashTarget({ instant = false } = {}) {
   const raw = location.hash.slice(1);
   if (!raw) return;
   // A hand-typed or truncated hash can carry a half-written escape ("#%E0%A4%A"),
@@ -225,11 +252,20 @@ function flashTarget() {
   } catch {
     return;
   }
-  const target = document.getElementById(id);
+  let target = document.getElementById(id);
+  if (!target) {
+    const slug = await legacySlug(id);
+    // The lookup can take a round trip; if the visitor went elsewhere meanwhile,
+    // their newer address wins and this late answer is dropped.
+    if (location.hash.slice(1) !== raw) return;
+    target = slug && document.getElementById(slug);
+    // Rewrite the address, so a copied link from here on is the current one.
+    if (target) history.replaceState(null, '', `#${slug}`);
+  }
   if (!target?.classList.contains('entry')) return;
   for (const p of results.querySelectorAll('.is-target')) p.classList.remove('is-target');
   target.classList.add('is-target');
-  target.scrollIntoView({ block: 'center', behavior: firstPaint ? 'auto' : 'smooth' });
+  target.scrollIntoView({ block: 'center', behavior: instant ? 'auto' : 'smooth' });
 }
 
 searchEl.addEventListener('input', render);
@@ -252,7 +288,7 @@ addEventListener('keydown', (e) => {
   }
 });
 
-addEventListener('hashchange', flashTarget);
+addEventListener('hashchange', () => flashTarget());
 
 // Filled before the fetch, so the colophon names the release even when the
 // glossary fails to load. The span stays hidden without JS rather than show a
@@ -265,20 +301,11 @@ try {
   if (!res.ok) throw new Error(`terms.json: ${res.status}`);
   terms = await res.json();
 
-  const used = new Set();
-  for (const t of terms) {
-    const base = slugify(t.term) || 'term';
-    let id = base;
-    for (let n = 2; used.has(id); n++) id = `${base}-${n}`;
-    used.add(id);
-    t.id = id;
-  }
-
   categories = [...new Set(terms.map((t) => t.category))];
   renderCats();
   renderRail();
   render();
-  flashTarget();
+  flashTarget({ instant: true });
   firstPaint = false;
 } catch (err) {
   // A visitor cannot fix a failed fetch, but the whole glossary is also one

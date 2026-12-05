@@ -1,0 +1,35 @@
+{
+  "term": "model inversion attack",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "adversarial-ml",
+  "status": "established",
+  "definition": "an attack that uses access to a trained model to reconstruct sensitive information about its training data, such as a recognizable image of someone's face from a face-recognition model given only their name.",
+  "note": null,
+  "origin": "Fredrikson et al., 2014 (case study in personalized medicine); extended by Fredrikson, Jha and Ristenpart, 2015",
+  "sources": [
+    {
+      "url": "https://rist.tech.cornell.edu/papers/mi-ccs.pdf",
+      "title": "Model Inversion Attacks that Exploit Confidence Information and Basic Countermeasures (Fredrikson, Jha, Ristenpart), ACM CCS 2015",
+      "publisher": "ACM CCS 2015 (author-hosted PDF, Cornell Tech)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "NIST AI 100-2 E2025, Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations, section 'Data Reconstruction' [NISTAML.032]",
+      "publisher": "National Institute of Standards and Technology",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

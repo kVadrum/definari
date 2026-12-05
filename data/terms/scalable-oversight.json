@@ -1,0 +1,44 @@
+{
+  "term": "scalable oversight",
+  "aliases": [],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "alignment-concepts",
+  "status": "established",
+  "definition": "the problem of, and methods for, supervising AI systems and giving them accurate feedback when people cannot easily check their work, because checking is too costly to do often or the system may outperform its human supervisors.",
+  "note": null,
+  "origin": "named as a problem by Amodei et al., 2016 ('Concrete Problems in AI Safety')",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1606.06565",
+      "title": "Concrete Problems in AI Safety (Amodei, Olah, Steinhardt, Christiano, Schulman, Mané), 2016",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.19852",
+      "title": "AI Alignment: A Comprehensive Survey (Ji, Qiu, Chen, et al.), section 2.4 'Scalable Oversight'",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2211.03540",
+      "title": "Measuring Progress on Scalable Oversight for Large Language Models (Bowman et al.), 2022",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

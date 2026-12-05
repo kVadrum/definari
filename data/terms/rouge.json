@@ -1,0 +1,35 @@
+{
+  "term": "ROUGE",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "metrics",
+  "status": "established",
+  "definition": "a set of metrics that judge a machine-written summary by its overlap with one or more human-written reference summaries, counting shared units such as words, word sequences and word pairs. The name stands for Recall-Oriented Understudy for Gisting Evaluation.",
+  "note": null,
+  "origin": "Chin-Yew Lin (USC Information Sciences Institute), 2004",
+  "sources": [
+    {
+      "url": "https://aclanthology.org/W04-1013.pdf",
+      "title": "ROUGE: A Package for Automatic Evaluation of Summaries",
+      "publisher": "ACL Anthology (Text Summarization Branches Out, 2004)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://github.com/huggingface/evaluate/blob/main/metrics/rouge/README.md",
+      "title": "Metric Card for ROUGE",
+      "publisher": "Hugging Face evaluate library documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

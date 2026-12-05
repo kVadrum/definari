@@ -1,0 +1,44 @@
+{
+  "term": "membership inference attack",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "adversarial-ml",
+  "status": "established",
+  "definition": "an attack that tries to determine whether a particular record was part of a model's training data, usually by querying the model; success can expose private facts, such as someone's inclusion in a medical study.",
+  "note": null,
+  "origin": "Shokri et al., 2017, for machine learning models; earlier 'tracing attacks' on genomic statistics, Homer et al., 2008",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1610.05820",
+      "title": "Membership Inference Attacks against Machine Learning Models (Shokri, Stronati, Song, Shmatikov), IEEE S&P 2017",
+      "publisher": "arXiv / IEEE S&P",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "NIST AI 100-2 E2025, Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations, section 'Membership Inference' [NISTAML.033]",
+      "publisher": "National Institute of Standards and Technology",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.07853",
+      "title": "Membership Inference Attacks on Machine Learning: A Survey (Hu, Salcic, Sun, Dobbie, Yu, Zhang), ACM Computing Surveys",
+      "publisher": "arXiv / ACM Computing Surveys",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

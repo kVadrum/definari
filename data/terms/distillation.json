@@ -1,0 +1,16 @@
+{
+  "term": "distillation",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "distillation",
+  "status": null,
+  "definition": "training a smaller \"student\" model to imitate a larger \"teacher,\" keeping much of its ability at lower cost.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

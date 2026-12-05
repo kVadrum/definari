@@ -1,0 +1,37 @@
+{
+  "term": "singular value decomposition",
+  "aliases": [
+    "SVD"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a factorization that writes any matrix as the product of three matrices: two orthogonal matrices, whose columns are perpendicular unit vectors, with a diagonal matrix of scaling factors, the singular values, between them.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/d273f75ee2552a5c3c35ccab37e5edce_MIT18_06SCF11_Ses3.5sum.pdf",
+      "title": "Singular value decomposition, 18.06SC Linear Algebra, session summary (Gilbert Strang's course)",
+      "publisher": "MIT OpenCourseWare",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://linear.axler.net/LADR4e.pdf",
+      "title": "Linear Algebra Done Right, fourth edition (Sheldon Axler; open access, CC BY-NC 4.0)",
+      "publisher": "Sheldon Axler / Springer",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

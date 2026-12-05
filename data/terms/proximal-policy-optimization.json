@@ -1,0 +1,46 @@
+{
+  "term": "proximal policy optimization",
+  "aliases": [
+    "PPO"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "a reinforcement learning algorithm that alternates between collecting experience and several passes of policy updates on it, using a clipped objective that discourages large changes to the policy in any one update. It is used in RLHF.",
+  "note": null,
+  "origin": "Schulman et al., 2017",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1707.06347",
+      "title": "Proximal Policy Optimization Algorithms (Schulman, Wolski, Dhariwal, Radford, Klimov)",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2005.12729",
+      "title": "Implementation Matters in Deep Policy Gradients: A Case Study on PPO and TRPO (Engstrom et al., ICLR 2020)",
+      "publisher": "arXiv / ICLR",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.04964",
+      "title": "Secrets of RLHF in Large Language Models Part I: PPO (Zheng et al., 2023)",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

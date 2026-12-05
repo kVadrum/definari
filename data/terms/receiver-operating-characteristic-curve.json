@@ -1,0 +1,37 @@
+{
+  "term": "receiver operating characteristic curve",
+  "aliases": [
+    "ROC curve"
+  ],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "metrics",
+  "status": "established",
+  "definition": "a graph of a classification model's true positive rate (real positives caught) against its false positive rate (negatives wrongly flagged) as the cutoff for calling an item positive varies. The area under it, AUC, condenses it into one number.",
+  "note": null,
+  "origin": "the name is a holdover from World War II radar detection (Google Machine Learning Crash Course)",
+  "sources": [
+    {
+      "url": "https://stat154.berkeley.edu/fall-2025/lectures/unit2/unit2_false_positives_negatives.html",
+      "title": "Trading off false positives and negatives (Unit 2 lecture notes)",
+      "publisher": "UC Berkeley STAT 154, Fall 2025 (Erez Buchweitz)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc",
+      "title": "Classification: ROC and AUC",
+      "publisher": "Google for Developers, Machine Learning Crash Course",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

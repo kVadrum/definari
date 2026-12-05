@@ -1,0 +1,35 @@
+{
+  "term": "curriculum learning",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "training a model on examples ordered from easy to hard, rather than presented at random, so it meets simpler concepts before more complex ones. It aims to speed up training and improve results on unseen data.",
+  "note": null,
+  "origin": "Bengio, Louradour, Collobert and Weston, 2009",
+  "sources": [
+    {
+      "url": "https://ronan.collobert.com/pub/matos/2009_curriculum_icml.pdf",
+      "title": "Curriculum Learning (Bengio, Louradour, Collobert, Weston), ICML 2009, DOI 10.1145/1553374.1553380",
+      "publisher": "Proceedings of ICML 2009 (co-author-hosted PDF)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.10382",
+      "title": "Curriculum Learning: A Survey (Soviany, Ionescu, Rota, Sebe), International Journal of Computer Vision",
+      "publisher": "arXiv / IJCV",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

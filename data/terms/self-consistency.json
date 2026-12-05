@@ -1,0 +1,35 @@
+{
+  "term": "self-consistency",
+  "aliases": [],
+  "scope": null,
+  "section": "prompting",
+  "subsection": "techniques",
+  "status": "established",
+  "definition": "a technique that has a model answer the same question several times along different chains of reasoning, then takes the majority answer, rather than trusting a single response.",
+  "note": null,
+  "origin": "Wang et al., 2022",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2203.11171",
+      "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+      "publisher": "arXiv (Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou); ICLR 2023",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2406.06608",
+      "title": "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques",
+      "publisher": "arXiv (Schulhoff et al.)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

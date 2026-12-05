@@ -1,0 +1,35 @@
+{
+  "term": "label",
+  "aliases": [],
+  "scope": null,
+  "section": "data",
+  "subsection": "labeling",
+  "status": "established",
+  "definition": "in supervised learning, the correct answer attached to an example in the data: the value a model learns to predict, such as spam or not spam for an email.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote01_MLsetup.html",
+      "title": "Lecture 1: Supervised Learning (CS4780/5780 Machine Learning for Intelligent Systems, Fall 2018)",
+      "publisher": "Cornell University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/fundamentals",
+      "title": "Machine Learning Glossary: ML Fundamentals",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

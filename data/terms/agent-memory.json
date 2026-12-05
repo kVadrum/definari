@@ -1,0 +1,16 @@
+{
+  "term": "agent memory",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "agent-memory",
+  "status": null,
+  "definition": "mechanisms that let an agent persist and recall information across steps or sessions.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

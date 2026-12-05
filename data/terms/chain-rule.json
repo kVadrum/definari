@@ -1,0 +1,35 @@
+{
+  "term": "chain rule",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "in calculus, the rule for differentiating a function built by applying one function to the output of another: the derivatives of the pieces multiply. Backpropagation applies it repeatedly to compute a neural network's gradients layer by layer.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_preliminaries/calculus.html",
+      "title": "Dive into Deep Learning, 1.4 Calculus (1.4.3 The Chain Rule)",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://cs231n.github.io/optimization-2/",
+      "title": "CS231n course notes: Backpropagation, Intuitions",
+      "publisher": "Stanford University CS231n",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

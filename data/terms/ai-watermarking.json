@@ -1,0 +1,16 @@
+{
+  "term": "AI watermarking",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "defenses",
+  "status": null,
+  "definition": "embedding a hidden, machine-detectable signal in AI-generated text, images, audio, or video as it is created, so the content can later be identified as machine-made. Heavy editing or rewriting can weaken or remove it.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

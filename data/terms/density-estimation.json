@@ -1,0 +1,35 @@
+{
+  "term": "density estimation",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "reconstructing, from a set of observed data points, the probability density function that generated them, which describes how probability is spread across possible values. A histogram is a simple estimate; kernel density estimation gives a smooth one.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://faculty.washington.edu/yenchic/25A_stat535/Lec6_density.pdf",
+      "title": "STAT 535: Statistical Machine Learning, Lecture 6: Density Estimation (Autumn 2025)",
+      "publisher": "University of Washington (instructor Yen-Chi Chen)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/density.html",
+      "title": "scikit-learn User Guide: Density Estimation",
+      "publisher": "scikit-learn developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

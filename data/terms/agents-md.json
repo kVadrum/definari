@@ -1,0 +1,53 @@
+{
+  "term": "AGENTS.md",
+  "aliases": [],
+  "scope": null,
+  "section": "agentic-engineering",
+  "subsection": "practice",
+  "status": "established",
+  "definition": "a Markdown file kept in a software repository that gives coding agents project-specific instructions, such as build and test commands and code style. It is an open format read by many agent tools, described as a README for agents.",
+  "note": null,
+  "origin": "released by OpenAI in August 2025, developed with other agent-tool makers; stewarded by the Linux Foundation's Agentic AI Foundation from December 2025",
+  "sources": [
+    {
+      "url": "https://agents.md/",
+      "title": "AGENTS.md",
+      "publisher": "AGENTS.md project (format specification site; stewarded by the Agentic AI Foundation, Linux Foundation)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation",
+      "title": "Linux Foundation Announces the Formation of the Agentic AI Foundation",
+      "publisher": "Linux Foundation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.11988",
+      "title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?",
+      "publisher": "arXiv (Gloaguen, Mündler-Sasahara, Müller, Raychev, Vechev)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2511.12884",
+      "title": "Agent READMEs: An Empirical Study of Context Files for Agentic Coding",
+      "publisher": "arXiv (Chatlatanagulchai et al.)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

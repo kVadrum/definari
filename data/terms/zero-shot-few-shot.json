@@ -1,0 +1,16 @@
+{
+  "term": "zero-shot / few-shot",
+  "aliases": [],
+  "scope": null,
+  "section": "prompting",
+  "subsection": "techniques",
+  "status": null,
+  "definition": "asking with no examples / with a handful of in-prompt examples to steer behavior.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

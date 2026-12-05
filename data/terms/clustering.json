@@ -1,0 +1,35 @@
+{
+  "term": "clustering",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "unsupervised-methods",
+  "status": "established",
+  "definition": "an unsupervised learning task that automatically finds groupings in data, putting related items into the same group, or cluster, without labels that say what the groups should be.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://introml.mit.edu/notes/dev/clustering.html",
+      "title": "10 Clustering (6.390 Intro to Machine Learning lecture notes)",
+      "publisher": "MIT",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/clustering",
+      "title": "Machine Learning Glossary: Clustering",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

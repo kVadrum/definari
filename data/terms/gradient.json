@@ -1,0 +1,44 @@
+{
+  "term": "gradient",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "the vector of a function's partial derivatives, each measuring how the output changes as one input changes alone. It points in the direction in which the function increases fastest, so gradient descent steps the opposite way.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_preliminaries/calculus.html",
+      "title": "Dive into Deep Learning, 1.4 Calculus (1.4.2.3 The Gradient and Steepest Descent)",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (entry 'gradient')",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://cs231n.github.io/optimization-2/",
+      "title": "CS231n course notes: Backpropagation, Intuitions",
+      "publisher": "Stanford University CS231n",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "continual learning",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "continual-learning",
+  "status": "established",
+  "definition": "training a model on tasks or data that arrive over time, so it keeps acquiring, updating and building on knowledge instead of learning once and stopping. It is limited by catastrophic forgetting.",
+  "note": null,
+  "origin": "early use: Ring, 1994 (doctoral dissertation, 'Continual Learning in Reinforcement Environments')",
+  "sources": [
+    {
+      "url": "https://cs.utexas.edu/~ring/Diss/index.html",
+      "title": "Continual Learning in Reinforcement Environments (Mark B. Ring, PhD dissertation, University of Texas at Austin, 1994)",
+      "publisher": "University of Texas at Austin (author's dissertation page)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.00487",
+      "title": "A Comprehensive Survey of Continual Learning: Theory, Method and Application (Wang, Zhang, Su, Zhu; concise version in IEEE TPAMI)",
+      "publisher": "arXiv / IEEE TPAMI",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

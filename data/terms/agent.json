@@ -1,0 +1,16 @@
+{
+  "term": "agent",
+  "aliases": [],
+  "scope": null,
+  "section": "agents",
+  "subsection": "agent-loop",
+  "status": null,
+  "definition": "an AI system that pursues a goal over multiple steps, choosing actions (often tool calls) and reacting to results.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": null
+}

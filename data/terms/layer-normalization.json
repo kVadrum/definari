@@ -1,0 +1,35 @@
+{
+  "term": "layer normalization",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "building-blocks",
+  "status": "established",
+  "definition": "a technique that rescales the values in a network layer using their own mean and variance across that layer, computed separately for each example. It can shorten training and steady the internal dynamics of recurrent networks.",
+  "note": null,
+  "origin": "Ba, Kiros & Hinton, 2016",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1607.06450",
+      "title": "Layer Normalization",
+      "publisher": "arXiv (Ba, Kiros, Hinton)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_convolutional-modern/batch-norm.html",
+      "title": "Dive into Deep Learning, Batch Normalization (subsection Layer Normalization)",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

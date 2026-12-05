@@ -1,0 +1,16 @@
+{
+  "term": "quantum computing",
+  "aliases": [],
+  "scope": null,
+  "section": "quantum-computing",
+  "subsection": "quantum-foundations",
+  "status": null,
+  "definition": "computing with qubits, which use superposition and entanglement. For certain problems, such as simulating molecules or factoring large numbers, a large enough error-corrected quantum computer could reach results that classical computers cannot in practice.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

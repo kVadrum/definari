@@ -1,0 +1,16 @@
+{
+  "term": "reflection",
+  "aliases": [],
+  "scope": null,
+  "section": "agents",
+  "subsection": "agent-loop",
+  "status": null,
+  "definition": "an agent reviewing its own output or a failed attempt, writing a critique in plain language, and using it to guide the next try, with no change to the model's weights. Also called self-reflection.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

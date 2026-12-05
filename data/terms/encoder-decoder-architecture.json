@@ -1,0 +1,35 @@
+{
+  "term": "encoder-decoder architecture",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "sequence-models",
+  "status": "established",
+  "definition": "a model built in two parts: an encoder that reads an input sequence of any length and condenses it into an internal representation, and a decoder that generates an output sequence from that representation, one token at a time.",
+  "note": null,
+  "origin": "Cho et al., 2014",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1406.1078",
+      "title": "Learning Phrase Representations using RNN Encoder-Decoder for Statistical Machine Translation",
+      "publisher": "arXiv (Cho, van Merrienboer, Gulcehre, Bahdanau, Bougares, Schwenk, Bengio)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_recurrent-modern/encoder-decoder.html",
+      "title": "Dive into Deep Learning, The Encoder-Decoder Architecture",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

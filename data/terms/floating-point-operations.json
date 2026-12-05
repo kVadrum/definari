@@ -1,0 +1,46 @@
+{
+  "term": "floating-point operations",
+  "aliases": [
+    "FLOPs"
+  ],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "compute-scaling",
+  "status": "established",
+  "definition": "a count of basic arithmetic operations, such as single additions or multiplications, used to measure how much computation training or running a model takes. Not the same as FLOP/s or FLOPS, a per-second rate that measures hardware speed.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://github.com/stanford-cs336/spring2025-lectures/blob/main/lecture_02.py",
+      "title": "CS336 Language Modeling from Scratch, Lecture 2 (resource accounting)",
+      "publisher": "Stanford University, CS336 Spring 2025 course materials",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://epoch.ai/blog/estimating-training-compute",
+      "title": "Estimating Training Compute of Deep Learning Models (Sevilla, Heim, Hobbhahn, Besiroglu, Ho, Villalobos)",
+      "publisher": "Epoch AI",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2001.08361",
+      "title": "Scaling Laws for Neural Language Models (Kaplan et al., 2020)",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "semi-supervised learning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "training a model on data in which only some examples are labeled, typically few labeled and many unlabeled, to learn more than the labels alone allow. Unlabeled data can hurt when the method's assumptions do not fit the problem.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/glossary/term/semi_supervised_learning",
+      "title": "semi-supervised learning, CSRC Glossary (source: NIST AI 100-2e2025)",
+      "publisher": "NIST",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://pages.cs.wisc.edu/~jerryzhu/pub/ssl_survey.pdf",
+      "title": "Semi-Supervised Learning Literature Survey (Xiaojin Zhu, TR 1530)",
+      "publisher": "University of Wisconsin-Madison",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

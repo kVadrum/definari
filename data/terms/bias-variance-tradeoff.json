@@ -1,0 +1,35 @@
+{
+  "term": "bias-variance tradeoff",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the tension between two sources of model error: bias, from overly simple assumptions, and variance, from sensitivity to the particular training data. More complexity usually lowers bias but raises variance, though in large neural networks adding parameters can lower both.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote12.html",
+      "title": "Lecture 12: Bias-Variance Tradeoff (CS4780/5780 lecture notes, Fall 2018)",
+      "publisher": "Cornell University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1810.08591",
+      "title": "A Modern Take on the Bias-Variance Tradeoff in Neural Networks (Neal, Mittal, Baratin, Tantia, Scicluna, Lacoste-Julien, Mitliagkas; arXiv 1810.08591)",
+      "publisher": "arXiv (Mila / Université de Montréal authors)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

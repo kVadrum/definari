@@ -1,0 +1,16 @@
+{
+  "term": "confidential computing",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "privacy-techniques",
+  "status": null,
+  "definition": "protecting data while it is being processed, not only when stored or sent, by computing inside a hardware-based trusted execution environment (TEE), an isolated area designed to keep out even the host's operating system and administrators. Attestation lets the hardware prove what code is running inside.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}

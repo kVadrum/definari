@@ -1,0 +1,44 @@
+{
+  "term": "AI control",
+  "aliases": [],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "control",
+  "status": "emerging",
+  "definition": "safety measures designed to stop an AI system from causing harm even if it is misaligned and deliberately trying to subvert them, such as trusted models or people monitoring its actions, rather than relying on the system being aligned.",
+  "note": null,
+  "origin": "Greenblatt, Shlegeris, Sachan and Roger, 2023",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2312.06942",
+      "title": "AI Control: Improving Safety Despite Intentional Subversion (Greenblatt, Shlegeris, Sachan, Roger), 2023, ICML 2024",
+      "publisher": "arXiv / ICML",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.aisi.gov.uk/blog/aisis-research-direction-for-technical-solutions",
+      "title": "How we're addressing the gap between AI capabilities and mitigations (AI Security Institute, 11 March 2025)",
+      "publisher": "UK AI Security Institute (Department for Science, Innovation and Technology)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.13087",
+      "title": "GDM AI Control Roadmap (Phuong, Jenner, Simon, Ho, Shah, Farquhar, Coull), July 2026",
+      "publisher": "arXiv",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

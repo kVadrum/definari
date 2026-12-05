@@ -1,0 +1,16 @@
+{
+  "term": "digital twin",
+  "aliases": [],
+  "scope": null,
+  "section": "robotics",
+  "subsection": "systems-applications",
+  "status": null,
+  "definition": "a continuously updated virtual model of a real system — a machine, factory, power grid, or city — used to monitor it, test changes safely, and predict failures.",
+  "note": null,
+  "origin": null,
+  "sources": [],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-04",
+  "verified": null
+}
