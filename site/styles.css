@@ -67,16 +67,22 @@
   --paper: #f2eee6;
   --paper-raised: #f9f6f0;
   --ink: #16152b;
-  --ink-soft: #45425e;
-  /* Already near the 4.5:1 floor for small text (5.3:1 here, 5.0:1 dark), so
-     never fade text drawn in it: at 0.65 opacity it measured 2.7:1. */
-  --ink-faint: #625f78;
-  --rule: #d8d2c4;
+  /* Two inks for text below the headwords, both past 7:1 in either theme, so
+     small mono labels read as printed rather than greyed: --ink-soft carries
+     the definitions, --ink-faint the labels, counts and index. Never fade text
+     drawn in either. */
+  --ink-soft: #312e48;
+  --ink-faint: #4b4862;
+  /* Hairlines are decoration and stay quiet. An edge that is the only sign of
+     a control (the search field's underline, the key cap) takes --rule-strong,
+     which clears the 3:1 that non-text contrast asks of it. */
+  --rule: #cbc4b3;
+  --rule-strong: #868196;
   --rule-soft: #e7e2d7;
   /* A scroll thumb is a rule you can drag: a shade past the hairline, so it is
      findable without competing with the type. Built from the theme's tokens, so
      it follows the dark theme too. */
-  --thumb: color-mix(in srgb, var(--rule) 70%, var(--ink-faint));
+  --thumb: color-mix(in srgb, var(--rule) 82%, var(--ink-faint));
   --indigo: #2f2b9e;
   --indigo-bright: #4f48d6;
   --indigo-tint: #e5e2f6;
@@ -90,6 +96,7 @@
     Consolas, monospace;
 
   --measure: 68rem;
+  --bar-clear: 8.5rem;
   --rail-w: 13rem;
   --ease: cubic-bezier(0.2, 0.65, 0.3, 1);
 }
@@ -99,11 +106,12 @@
     --paper: #0d0c17;
     --paper-raised: #15142a;
     --ink: #ebe6dc;
-    --ink-soft: #a8a3bb;
-    --ink-faint: #837e9c;
-    --rule: #272442;
+    --ink-soft: #c4bfd3;
+    --ink-faint: #a5a0bb;
+    --rule: #312e50;
+    --rule-strong: #6d688a;
     --rule-soft: #1c1a31;
-    --indigo: #9d95ff;
+    --indigo: #aca5ff;
     --indigo-bright: #bcb5ff;
     --indigo-tint: #1d1a3d;
     --mark: #4a3f12;
@@ -120,7 +128,6 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 8.5rem;
   -webkit-text-size-adjust: 100%;
 }
 
@@ -266,12 +273,14 @@ a:hover {
   display: flex;
   align-items: baseline;
   gap: 0.85rem;
-  border-bottom: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule-strong);
   padding-bottom: 0.5rem;
   transition: border-color 0.25s var(--ease);
 }
 .find:focus-within {
   border-bottom-color: var(--indigo);
+  /* Thicker in focus without moving the text: a second pixel drawn below. */
+  box-shadow: 0 1px 0 var(--indigo);
 }
 .find__label {
   font-family: var(--mono);
@@ -304,15 +313,26 @@ a:hover {
 #search:focus {
   outline: none;
 }
+/* Sections, entries and their links land clear of the sticky bar when linked
+   to or tabbed onto. The clearance is set on them, never as scroll-padding on
+   the page: page padding covers the bar too, so the browser counted the search
+   field as hidden under its own bar and scrolled to reveal it on every click
+   and keystroke, carrying the list away from what was being typed. */
+.group,
+.entry,
+.entry a,
+#entries {
+  scroll-margin-top: var(--bar-clear);
+}
 #search::-webkit-search-cancel-button {
   -webkit-appearance: none;
 }
 .find__key {
   flex: none;
   font-family: var(--mono);
-  font-size: 0.68rem;
+  font-size: 0.7rem;
   color: var(--ink-faint);
-  border: 1px solid var(--rule);
+  border: 1px solid var(--rule-strong);
   border-radius: 3px;
   padding: 0.05rem 0.35rem;
   line-height: 1.5;
@@ -335,7 +355,7 @@ a:hover {
 /* One row of chips at every width, scrolling sideways, bled to the bar's edges,
    with the far edge fading to say there is more. Wrapped, the 22 sections took
    three rows on a desktop and more below it, and the sticky bar outgrew
-   scroll-padding-top, so anchor jumps landed underneath it. */
+   --bar-clear, so anchor jumps landed underneath it. */
 .cats {
   display: flex;
   flex-wrap: nowrap;
@@ -386,7 +406,7 @@ a:hover {
   border-bottom-color: var(--indigo);
 }
 .chip__n {
-  font-size: 0.62rem;
+  font-size: 0.7rem;
   vertical-align: super;
   margin-left: 0.22em;
 }
@@ -454,7 +474,7 @@ a:hover {
 /* A section the current filter has emptied. The script owns the state (and
    takes the link out of the tab order); how it looks lives here. */
 .rail__item[aria-disabled="true"] {
-  opacity: 0.32;
+  opacity: 0.4;
   pointer-events: none;
 }
 .rail__item:hover {
@@ -466,7 +486,7 @@ a:hover {
 }
 .rail__n {
   font-family: var(--mono);
-  font-size: 0.66rem;
+  font-size: 0.7rem;
   letter-spacing: 0.05em;
 }
 .rail__name {
@@ -571,7 +591,7 @@ dt {
 
 .scope {
   font-family: var(--mono);
-  font-size: 0.6rem;
+  font-size: 0.7rem;
   font-weight: 400;
   text-transform: uppercase;
   letter-spacing: 0.1em;
@@ -602,9 +622,18 @@ dd {
   margin: 0;
   color: var(--ink-soft);
   font-size: 0.98rem;
+  /* A touch past regular on paper, where Fraunces' fine strokes thin out at
+     body size. The dark plate keeps 400: light type on a dark ground already
+     reads heavier. */
+  font-weight: 430;
   line-height: 1.62;
   max-width: 38rem;
   text-wrap: pretty;
+}
+@media (prefers-color-scheme: dark) {
+  dd {
+    font-weight: 400;
+  }
 }
 
 mark {

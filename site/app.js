@@ -172,6 +172,7 @@ function renderCats() {
       activeCat = c;
       for (const b of catsEl.children) b.setAttribute('aria-pressed', String(b === btn));
       render();
+      startMatchesUnderBar();
       results.classList.remove('is-refiltering');
       void results.offsetWidth; // restart the fade
       results.classList.add('is-refiltering');
@@ -239,7 +240,7 @@ const legacySlug = async (id) => {
 
 // Only term entries get the centre-and-flash treatment. Section ids are in the
 // same namespace and the rail links at them — those want the browser's own
-// fragment scroll, which honours scroll-padding-top and parks the heading just
+// fragment scroll, which honours their scroll-margin-top and parks the heading just
 // below the sticky bar. Centring them instead fought that landing.
 async function flashTarget({ instant = false } = {}) {
   const raw = location.hash.slice(1);
@@ -268,7 +269,24 @@ async function flashTarget({ instant = false } = {}) {
   target.scrollIntoView({ block: 'center', behavior: instant ? 'auto' : 'smooth' });
 }
 
-searchEl.addEventListener('input', render);
+// Filtering shortens the page, and the browser keeps the old offset, pinned to
+// the new bottom: the reader lands at the end of the matches, with the first
+// ones out of sight above. Start the matches just under the bar instead. Only
+// ever upward, so a reader still at the top of the page is not moved.
+const controlsEl = document.querySelector('.controls');
+function startMatchesUnderBar() {
+  const gap = results.getBoundingClientRect().top - controlsEl.getBoundingClientRect().bottom;
+  if (gap < 0) scrollBy({ top: gap, behavior: 'instant' });
+}
+
+// Where the reader was before the first keystroke, so Escape can put them back.
+let readingAt = null;
+
+searchEl.addEventListener('input', () => {
+  if (readingAt === null) readingAt = scrollY;
+  render();
+  startMatchesUnderBar();
+});
 
 // Enter in a single-input form would otherwise submit and reload the page,
 // throwing away the filter. Bound here rather than as an inline onsubmit so the
@@ -285,6 +303,8 @@ addEventListener('keydown', (e) => {
     searchEl.value = '';
     render();
     searchEl.blur();
+    if (readingAt !== null) scrollTo({ top: readingAt, behavior: 'instant' });
+    readingAt = null;
   }
 });
 
