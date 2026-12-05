@@ -1,15 +1,18 @@
-// Assets-only Worker: no script, so Cloudflare serves public/ as-is and a path
-// with no matching file is a 404. public/ is the entire served surface — an
-// allowlist by construction — which is why the site does not live at the repo
-// root: pointing assets at "." would publish scripts/, data/ and, from a local
-// `wrangler deploy`, gitignored working-tree files too.
+// Assets-only Worker: no script, so Cloudflare serves dist/ as-is and a path
+// with no matching file is a 404. dist/ is the entire served surface, built at
+// deploy by `npm run build` from site/ and data/ only, which is why the site
+// does not live at the repo root: pointing assets at "." would publish
+// scripts/, data/ and, from a local `wrangler deploy`, gitignored files too.
 //
-// Deploys run through Cloudflare's Git integration from `main`. `name` must match
-// the Worker's name in the dashboard, or the build fails.
+// Deploys run through Cloudflare's Git integration from `main`, with the
+// dashboard's build command set to `npm run build` (Workers Builds does not read
+// a build command from this file). Without it dist/ does not exist and the
+// deploy fails rather than serving anything stale. `name` must match the
+// Worker's name in the dashboard, or the build fails.
 {
   "name": "definari",
   "compatibility_date": "2026-12-01",
   "assets": {
-    "directory": "./public"
+    "directory": "./dist"
   }
 }

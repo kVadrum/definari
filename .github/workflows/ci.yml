@@ -1,6 +1,6 @@
-# The suite pins the glossary parser, and terms.json / llms.txt are committed
-# artifacts generated from it — so a push that edits data/glossary.md without
-# re-running `npm run build` is a real failure this catches, not just a lint.
+# Runs the deploy build as well as the suite: Cloudflare builds the site from
+# site/ and data/ at deploy, so a glossary that fails the build's gates (a
+# duplicate term, a broken cross-reference) should fail here first, not there.
 name: ci
 
 on:
@@ -22,4 +22,5 @@ jobs:
           # Matches the development runtime. No cache: key and no `npm ci` —
           # the project has zero dependencies and therefore no lockfile.
           node-version: '24'
+      - run: npm run build
       - run: npm test

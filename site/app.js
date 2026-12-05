@@ -4,10 +4,9 @@
 // prose from a markdown file, and a glossary that grows by editing text
 // should never be one stray character away from injecting markup.
 
-// The version the colophon shows. The page has no build step to read
-// package.json, so this mirrors it, and scripts/version.test.mjs fails any
-// push where the two disagree.
-const VERSION = '1.2.18';
+// The version the colophon shows. scripts/build.mjs replaces the placeholder
+// with package.json's version, and refuses to build if the line is missing.
+const VERSION = '__VERSION__';
 
 const results = document.getElementById('entries');
 const searchEl = document.getElementById('search');

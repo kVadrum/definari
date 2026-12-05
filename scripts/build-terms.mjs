@@ -1,9 +1,7 @@
-// Ingest pipeline: parse data/glossary.md (prose) -> public/terms.json
-// (structured) + public/llms.txt (flat text for agents). Tolerant by design — the glossary is
-// hand-written markdown. Re-run after editing it:  npm run build
-import { existsSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
-import { fileURLToPath, pathToFileURL } from 'node:url';
-import { dirname, join } from 'node:path';
+// The glossary parser and its gates: data/glossary.md (prose) -> the terms
+// array behind terms.json (structured) and llms.txt (flat text for agents).
+// Tolerant by design, since the glossary is hand-written markdown. This module
+// writes nothing; scripts/build.mjs runs it and writes dist/.
 
 const clean = (s) =>
   s
@@ -211,47 +209,3 @@ export const renderLlms = (terms, sections) =>
       '',
     ]),
   ].join('\n');
-
-function build() {
-  const root = join(dirname(fileURLToPath(import.meta.url)), '..');
-  const { terms, sections } = parseGlossary(readFileSync(join(root, 'data', 'glossary.md'), 'utf8'));
-
-  // Fail before writing anything: regenerating the artifacts from a glossary
-  // that defines one term twice would bake the ambiguity into both outputs.
-  // exitCode rather than process.exit so the stderr lines flush — a piped
-  // stderr (CI) is asynchronous on POSIX and exit() can truncate it.
-  const duplicates = findDuplicateTerms(terms);
-  if (duplicates.length) {
-    for (const { term, count } of duplicates) {
-      console.error(`duplicate term: ${term} (${count} entries)`);
-    }
-    process.exitCode = 1;
-    return;
-  }
-
-  // Same refusal shape, same reasoning: a build that wrote anyway would
-  // publish broken links, so fail before writing anything.
-  const broken = findBrokenCrossRefs(terms);
-  if (broken.length) {
-    for (const { kind, term, target } of broken) {
-      console.error(`${kind} cross-reference: ${term}${kind === 'self' ? '' : ` -> "${target}"`}`);
-    }
-    process.exitCode = 1;
-    return;
-  }
-
-  writeFileSync(join(root, 'public', 'terms.json'), serializeTerms(terms));
-  writeFileSync(join(root, 'public', 'llms.txt'), renderLlms(terms, sections));
-
-  console.log(`parsed ${terms.length} terms across ${sections.length} categories:`);
-  for (const c of sections) console.log(`  ${String(inSection(terms, c).length).padStart(3)}  ${c}`);
-  console.log('wrote public/terms.json, public/llms.txt');
-}
-
-// Only write files when run as a script; importing this module (the tests do)
-// must stay side-effect free. argv[1] keeps the path as typed while
-// import.meta.url is already symlink-resolved, so the two are compared after
-// realpath — otherwise invoking the build through a symlink matches nothing,
-// writes nothing, and still exits 0, which reads exactly like a successful build.
-const entry = process.argv[1] && existsSync(process.argv[1]) ? realpathSync(process.argv[1]) : null;
-if (entry && import.meta.url === pathToFileURL(entry).href) build();

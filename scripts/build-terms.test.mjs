@@ -1,6 +1,6 @@
-// Pins the glossary parser. terms.json and llms.txt are both generated from it,
-// and llms.txt is the public agent-facing surface — a parse regression ships
-// straight to definari.com with no human in the loop.
+// Pins the glossary parser. terms.json and llms.txt are both generated from it
+// at deploy, and llms.txt is the public agent-facing surface — a parse regression
+// ships straight to definari.com with no human in the loop.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { spawnSync } from 'node:child_process';
@@ -13,21 +13,6 @@ import { findBrokenCrossRefs, findDuplicateTerms, parseGlossary, serializeTerms,
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const glossary = () => readFileSync(join(root, 'data', 'glossary.md'), 'utf8');
-
-test('committed terms.json matches a fresh parse of data/glossary.md', () => {
-  // The project rule is "never hand-edit terms.json" — this is what enforces it.
-  // Failure means either terms.json was edited directly, or the glossary changed
-  // without running `npm run build`.
-  const { terms } = parseGlossary(glossary());
-  assert.equal(serializeTerms(terms), readFileSync(join(root, 'public', 'terms.json'), 'utf8'));
-});
-
-test('committed llms.txt matches a fresh render', () => {
-  // llms.txt is served complete to agents, so a stale one is a wrong answer
-  // published under our name — not merely an out-of-date file.
-  const { terms, sections } = parseGlossary(glossary());
-  assert.equal(renderLlms(terms, sections), readFileSync(join(root, 'public', 'llms.txt'), 'utf8'));
-});
 
 // A separator outside every `(...)` group divides a term from its definition; the
 // same character inside one is prose in an aside that owes no term. Depth is what
@@ -337,23 +322,28 @@ test('the committed glossary defines no term twice', () => {
 });
 
 // Running the real script against fixture content is the only way to reach the
-// build-time branch: build() is not exported, and it derives its root from its own
-// location, so the fixture must sit beside a COPY. A symlink resolves back to the
-// real scripts/ — the entry guard is written against realpath — and would rewrite
-// the committed artifacts from a two-term glossary.
-function runBuild(glossaryText) {
+// refusal as Cloudflare sees it: a non-zero exit with nothing written. That lives
+// in build.mjs's main(), which nothing imports, and the script derives its root
+// from its own location, so the fixture must sit beside COPIES. A symlink resolves
+// back to the real scripts/ — the entry guard is written against realpath — and
+// would rebuild the real dist/ from a two-term glossary.
+function runBuild(glossaryText, { appJs = "const VERSION = '__VERSION__';\n", extra = {} } = {}) {
   const dir = mkdtempSync(join(tmpdir(), 'definari-build-'));
   try {
-    mkdirSync(join(dir, 'data'));
-    mkdirSync(join(dir, 'scripts'));
-    mkdirSync(join(dir, 'public'));
-    copyFileSync(join(root, 'scripts', 'build-terms.mjs'), join(dir, 'scripts', 'build-terms.mjs'));
+    for (const d of ['data', 'scripts', 'site']) mkdirSync(join(dir, d));
+    for (const f of ['build.mjs', 'build-terms.mjs']) copyFileSync(join(root, 'scripts', f), join(dir, 'scripts', f));
+    writeFileSync(join(dir, 'package.json'), '{"version": "9.8.7"}\n');
+    writeFileSync(join(dir, 'site', 'app.js'), appJs);
+    for (const [f, text] of Object.entries(extra)) writeFileSync(join(dir, f), text);
     writeFileSync(join(dir, 'data', 'glossary.md'), glossaryText);
     // Timeout because `node --test` imposes none: a script that hangs would hang
     // CI rather than fail it, and a gate that can hang is worse than one that is
     // merely wrong — nobody reads a run that never ends.
-    const run = spawnSync(process.execPath, [join(dir, 'scripts', 'build-terms.mjs')], { encoding: 'utf8', timeout: 30_000 });
-    return { ...run, wrote: existsSync(join(dir, 'public', 'terms.json')) || existsSync(join(dir, 'public', 'llms.txt')) };
+    const run = spawnSync(process.execPath, [join(dir, 'scripts', 'build.mjs')], { encoding: 'utf8', timeout: 30_000 });
+    // Read now: the finally below deletes the fixture tree.
+    const read = (f) => (existsSync(join(dir, 'dist', f)) ? readFileSync(join(dir, 'dist', f), 'utf8') : null);
+    const dist = Object.fromEntries(['app.js', 'terms.json', 'llms.txt'].map((f) => [f, read(f)]));
+    return { ...run, wrote: existsSync(join(dir, 'dist')) || existsSync(join(dir, 'dist.tmp')), dist };
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
@@ -373,18 +363,15 @@ test('the build writes its artifacts when no term repeats', () => {
 });
 
 test('the build refuses to write when a term is defined twice', () => {
-  // CI runs `npm test`, never `npm run build`, so without this the duplicate gate
-  // ships unexercised. The indirect signal is not a substitute: a stale artifact
-  // does eventually redden the two comparisons at the top of this file, but it
-  // reports "artifact out of date" and sends the reader to `npm run build` rather
-  // than to the duplicated term.
+  // The exit status is what stops a Cloudflare deploy, so the refusal is pinned
+  // as a process outcome, not only as a list of errors from buildSite().
   const run = runBuild(`${FIXTURE}- **alpha** — a second, conflicting definition.\n`);
   // `status === 1`, not `!== 0`: a process killed by a signal reports status null,
   // which is `!== 0` and would read as a correct refusal. The interesting failures
   // here — a hang hitting the timeout, an OOM — all arrive as null.
   assert.equal(run.status, 1, `expected a clean refusal, got status=${run.status} stderr=${run.stderr}`);
   assert.match(run.stderr, /duplicate term: Alpha \(2 entries\)/);
-  assert.ok(!run.wrote, 'wrote artifacts anyway — the ambiguity is baked into terms.json and llms.txt');
+  assert.ok(!run.wrote, 'wrote dist/ anyway — the ambiguity is baked into terms.json and llms.txt');
 });
 
 // ── see-also cross-references ────────────────────────────────────────────────
@@ -476,10 +463,35 @@ test('llms.txt renders cross-references, and renders nothing when there are none
 });
 
 test('the build refuses to write when a cross-reference is broken', () => {
-  // Same reason the duplicate gate is spawned rather than called: the refusal
-  // lives in build(), which CI never runs.
+  // Spawned for the same reason as the duplicate gate.
   const run = runBuild(`${FIXTURE}- **Gamma** — the third letter. [see: Delta]\n`);
   assert.equal(run.status, 1, `expected a clean refusal, got status=${run.status} stderr=${run.stderr}`);
   assert.match(run.stderr, /unresolved cross-reference: Gamma -> "Delta"/);
-  assert.ok(!run.wrote, 'wrote artifacts anyway — a broken link is now baked into llms.txt');
+  assert.ok(!run.wrote, 'wrote dist/ anyway — a broken link is now baked into llms.txt');
+});
+
+// ── the version and the site tree ────────────────────────────────────────────
+
+test('the build writes package.json\'s version into app.js, and the parse beside it', () => {
+  const run = runBuild(FIXTURE, { appJs: "const A = 1;\nconst VERSION = '__VERSION__';\nconst B = 2;\n" });
+  assert.equal(run.status, 0, run.stderr);
+  assert.equal(run.dist['app.js'], "const A = 1;\nconst VERSION = '9.8.7';\nconst B = 2;\n");
+  assert.equal(run.dist['terms.json'], serializeTerms(parseGlossary(FIXTURE).terms));
+  const { terms, sections } = parseGlossary(FIXTURE);
+  assert.equal(run.dist['llms.txt'], renderLlms(terms, sections));
+});
+
+test('the build refuses an app.js without the version placeholder', () => {
+  // A hard-coded version would build fine and show a stale release in the colophon.
+  const run = runBuild(FIXTURE, { appJs: "const VERSION = '1.2.3';\n" });
+  assert.equal(run.status, 1, `expected a clean refusal, got status=${run.status} stderr=${run.stderr}`);
+  assert.match(run.stderr, /site\/app\.js has no `const VERSION = '__VERSION__';` line/);
+  assert.ok(!run.wrote, 'wrote dist/ anyway');
+});
+
+test('the build refuses a generated file left in site/', () => {
+  const run = runBuild(FIXTURE, { extra: { 'site/terms.json': '[]\n' } });
+  assert.equal(run.status, 1, `expected a clean refusal, got status=${run.status} stderr=${run.stderr}`);
+  assert.match(run.stderr, /site\/terms\.json exists, but the build generates it/);
+  assert.ok(!run.wrote, 'wrote dist/ anyway');
 });

@@ -1,0 +1,72 @@
+// The site build: dist/ = site/ copied verbatim, plus terms.json and llms.txt
+// rendered from data/glossary.md, plus package.json's version in app.js.
+// Cloudflare runs it at deploy (Workers Builds → build command `npm run build`),
+// so dist/ is never committed: a content commit is the glossary and nothing else.
+//   npm run build
+import { cpSync, existsSync, mkdirSync, readFileSync, realpathSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { dirname, join } from 'node:path';
+
+import { findBrokenCrossRefs, findDuplicateTerms, parseGlossary, renderLlms, serializeTerms } from './build-terms.mjs';
+
+// Files the build writes. A copy of one in site/ would be silently overwritten,
+// and a hand-edited terms.json is exactly what this pipeline exists to prevent.
+export const GENERATED = ['terms.json', 'llms.txt'];
+export const VERSION_LINE = /^const VERSION = '__VERSION__';$/m;
+
+// Returns { errors } without writing anything, or builds `out` and returns the
+// parse. Every refusal happens before the first write, so a failed build leaves
+// the previous dist/ untouched rather than half-replaced.
+export function buildSite(root, out) {
+  const site = join(root, 'site');
+  const errors = [];
+  const { terms, sections } = parseGlossary(readFileSync(join(root, 'data', 'glossary.md'), 'utf8'));
+
+  for (const { term, count } of findDuplicateTerms(terms)) errors.push(`duplicate term: ${term} (${count} entries)`);
+  for (const { kind, term, target } of findBrokenCrossRefs(terms)) {
+    errors.push(`${kind} cross-reference: ${term}${kind === 'self' ? '' : ` -> "${target}"`}`);
+  }
+  for (const f of GENERATED) if (existsSync(join(site, f))) errors.push(`site/${f} exists, but the build generates it; delete it`);
+  const app = readFileSync(join(site, 'app.js'), 'utf8');
+  // Without the placeholder line the colophon would show whatever version is
+  // hard-coded there, which is the stale-mirror failure this build retired.
+  if (!VERSION_LINE.test(app)) errors.push("site/app.js has no `const VERSION = '__VERSION__';` line");
+  const { version } = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'));
+  if (!/^\d+\.\d+\.\d+$/.test(version ?? '')) errors.push(`package.json version is not X.Y.Z: ${version}`);
+  if (errors.length) return { errors };
+
+  // Build beside the target and swap it in, so dist/ is either the old build or
+  // the complete new one.
+  const tmp = `${out}.tmp`;
+  rmSync(tmp, { recursive: true, force: true });
+  mkdirSync(dirname(tmp), { recursive: true });
+  cpSync(site, tmp, { recursive: true });
+  writeFileSync(join(tmp, 'app.js'), app.replace(VERSION_LINE, `const VERSION = '${version}';`));
+  writeFileSync(join(tmp, 'terms.json'), serializeTerms(terms));
+  writeFileSync(join(tmp, 'llms.txt'), renderLlms(terms, sections));
+  rmSync(out, { recursive: true, force: true });
+  renameSync(tmp, out);
+  return { errors, terms, sections, version };
+}
+
+function main() {
+  const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+  const { errors, terms, sections, version } = buildSite(root, join(root, 'dist'));
+  // exitCode rather than process.exit so the stderr lines flush: a piped stderr
+  // (CI, Cloudflare's build log) is asynchronous on POSIX and exit() can truncate it.
+  if (errors.length) {
+    for (const e of errors) console.error(e);
+    process.exitCode = 1;
+    return;
+  }
+  console.log(`parsed ${terms.length} terms across ${sections.length} categories:`);
+  for (const c of sections) console.log(`  ${String(terms.filter((t) => t.category === c).length).padStart(3)}  ${c}`);
+  console.log(`wrote dist/ (site/ + terms.json + llms.txt), version ${version}`);
+}
+
+// Only build when run as a script; importing this module (the tests do) must
+// stay side-effect free. argv[1] is compared after realpath because
+// import.meta.url is already symlink-resolved: otherwise a run through a symlink
+// matches nothing, writes nothing and exits 0, which reads like a good build.
+const entry = process.argv[1] && existsSync(process.argv[1]) ? realpathSync(process.argv[1]) : null;
+if (entry && import.meta.url === pathToFileURL(entry).href) main();

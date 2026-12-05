@@ -22,34 +22,35 @@ Needs Node (CI runs 24) and Python 3.
 There are no dependencies to install.
 
 ```sh
-npm run build      # data/glossary.md  ->  public/terms.json + public/llms.txt
-npm run dev        # serves public/ on http://localhost:5196
-npm test           # the parser and artifact checks, via node:test
+npm run build      # site/ + data/glossary.md  ->  dist/ (the served site)
+npm run dev        # builds, then serves dist/ on http://localhost:5196
+npm test           # the parser and build checks, via node:test
 ```
 
 Set `DEFINARI_HOST` to bind the dev server to an address other than localhost.
 
 ## Add or change a term
 
-Edit `data/glossary.md`, then run `npm run build`.
-Never edit `terms.json` or `llms.txt` by hand, because both are generated.
-The test suite compares the committed files against a fresh build, so a glossary edit pushed without a rebuild fails CI rather than shipping a stale page.
+Edit `data/glossary.md`, and run `npm run build` to check it.
+`terms.json` and `llms.txt` are generated at deploy and never committed, so a glossary edit is the whole change.
+The build refuses a glossary that defines a term twice or carries a broken cross-reference, and CI runs it on every push.
 
 ## How it is built
 
 - `data/glossary.md` is the source of truth, written by hand.
-- `scripts/build-terms.mjs` parses it into `terms.json` and `llms.txt`.
-  It refuses to build when a term is defined twice, and the tests catch entry-shaped lines it would otherwise skip without a word.
-- `public/` is everything the site serves, and nothing else is served:
+- `scripts/build-terms.mjs` parses it, and the tests catch entry-shaped lines it would otherwise skip without a word.
+- `scripts/build.mjs` writes `dist/`, the entire served site: `site/` copied as is, plus `terms.json` and `llms.txt` rendered from the glossary, plus the version from `package.json`.
+  It refuses to build when a term is defined twice.
+- `site/` holds the hand-written files:
   - `index.html`, `styles.css` and `app.js` make up the page, which renders `terms.json` in the browser.
   - `fonts/` holds the Fraunces and IBM Plex Mono subsets, self-hosted.
   - `_headers` sets the response headers, including a strict Content-Security-Policy.
   - `favicon.svg` is the site icon, and two raster copies are rendered from it, so a change to the SVG means rendering both again.
     `favicon.ico` (16, 32 and 48 px) is for software that asks for that file by name.
     `apple-touch-icon.png` (180 px, square, because iOS rounds the corners itself) is the icon iOS shows on a home screen.
-  - `llms.txt` (the whole glossary as plain text, generated with `terms.json`), `robots.txt`, `sitemap.xml` and `og.png` (the social card) complete the set.
-- `scripts/og-card.html` is the source for `public/og.png`, the social card for both the site and the repository.
-- `wrangler.jsonc` deploys `public/` as a Cloudflare Workers static-assets site.
+  - `robots.txt`, `sitemap.xml` and `og.png` (the social card) complete the set.
+- `scripts/og-card.html` is the source for `site/og.png`, the social card for both the site and the repository.
+- `wrangler.jsonc` deploys `dist/` as a Cloudflare Workers static-assets site.
 
 The page's own files make no request to any other origin, and there is no web-font service.
 The one script from elsewhere is Cloudflare Web Analytics, which Cloudflare adds to the page when it serves it.
@@ -58,7 +59,7 @@ The policy in `_headers` admits that script and nothing else.
 
 ## Deploy
 
-A push to `main` deploys through Cloudflare's Git integration, which serves `public/` exactly as committed.
+A push to `main` deploys through Cloudflare's Git integration, which runs `npm run build` and serves the `dist/` it writes.
 To roll back, revert the change on `main`, or roll back to an earlier version from the Worker's Deployments page in the Cloudflare dashboard.
 
 ## Performance
@@ -88,7 +89,7 @@ This repository is dual-licensed:
 
 - **Code** (HTML, CSS, JavaScript, build scripts, configuration): [MIT](./LICENSE).
 - **Content** (the definitions in `data/glossary.md`, the `terms.json` and `llms.txt` generated from them, and the site's prose): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
-- **Fonts** (Fraunces and IBM Plex Mono in `public/fonts/`): the [SIL Open Font License 1.1](https://openfontlicense.org), with each licence beside the files.
+- **Fonts** (Fraunces and IBM Plex Mono in `site/fonts/`): the [SIL Open Font License 1.1](https://openfontlicense.org), with each licence beside the files.
 - **Names and logos:** the "Definari" name and wordmark, the "define the frontier" tagline, and the favicon and social-card artwork are not licensed; all rights reserved.
   See [`LICENSE`](./LICENSE).
 

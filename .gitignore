@@ -15,3 +15,7 @@ node_modules/
 
 # Wrangler local state
 .wrangler/
+
+# Built at deploy by `npm run build` (Cloudflare Workers Builds), never committed
+dist/
+dist.tmp/

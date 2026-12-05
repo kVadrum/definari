@@ -6,33 +6,33 @@ This repository is dual-licensed.
     https://creativecommons.org/licenses/by/4.0/legalcode
   * Names and logos (the project's name and logo) are NOT licensed. See
     the "Names and logos" note at the end of this file.
-  * The web fonts in public/fonts/ are third-party works under the SIL Open
+  * The web fonts in site/fonts/ are third-party works under the SIL Open
     Font License 1.1, not under either license above. See "Fonts" below.
 
 What is code, what is content
 -----------------------------
 
 Code (MIT):
-  * public/index.html, public/styles.css, public/app.js, public/_headers
+  * site/index.html, site/styles.css, site/app.js, site/_headers
   * scripts/ (the build/ingest pipeline and its tests)
   * package.json, wrangler.jsonc, .github/ and other build configuration
 
 Content (CC BY 4.0):
   * data/glossary.md — the definitions, and the source of truth for them
-  * public/terms.json and public/llms.txt — generated from data/glossary.md;
-    same license
-  * README.md and the prose copy embedded in public/index.html
+  * terms.json and llms.txt as served — generated from data/glossary.md at
+    deploy; same license
+  * README.md and the prose copy embedded in site/index.html
 
 Names and logos (NOT licensed):
   * the "Definari" name and wordmark, and the "define the frontier" tagline
-  * public/favicon.svg and the social card public/og.png
+  * site/favicon.svg and the social card site/og.png
 
 Fonts (SIL Open Font License 1.1 — third-party, NOT MIT or CC BY):
-  * public/fonts/fraunces-*.woff2 — Fraunces, Copyright 2018 The Fraunces
+  * site/fonts/fraunces-*.woff2 — Fraunces, Copyright 2018 The Fraunces
     Project Authors (https://github.com/undercasetype/Fraunces).
-    License: public/fonts/OFL-Fraunces.txt
-  * public/fonts/plex-mono-*.woff2 — IBM Plex Mono, Copyright 2017 IBM Corp.,
-    with Reserved Font Name "Plex". License: public/fonts/OFL-IBMPlexMono.txt
+    License: site/fonts/OFL-Fraunces.txt
+  * site/fonts/plex-mono-*.woff2 — IBM Plex Mono, Copyright 2017 IBM Corp.,
+    with Reserved Font Name "Plex". License: site/fonts/OFL-IBMPlexMono.txt
   * Both are unmodified subsets exactly as distributed by Google Fonts.
 
 ================================================================
@@ -82,6 +82,6 @@ Names and logos (NOT licensed)
 ================================================================
 
 The "Definari" name and wordmark, the "define the frontier" tagline, and the
-brand artwork in public/favicon.svg and public/og.png are not covered by
+brand artwork in site/favicon.svg and site/og.png are not covered by
 either of the licenses above. KeMeK Network reserves all rights in them.
 Independent forks must replace the name and logo with their own.
