@@ -1,6 +1,6 @@
 # Definari
 
-> A plain-language, vendor-neutral glossary of AI, agentic engineering, and frontier technology — 128 terms across 7 categories. "Define the frontier."
+> A plain-language, vendor-neutral glossary of AI, agentic engineering, and frontier technology — 227 terms across 7 categories. "Define the frontier."
 
 Definitions aim to be short, correct, and jargon-light, and to describe the
 field rather than any one vendor. This file is generated from the glossary
@@ -11,41 +11,97 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 
 ## AI foundations
 
+- **activation function**: the nonlinear function each neuron applies to the weighted sum of its inputs to produce its output. Without it, a network of many layers would be no more capable than a single layer.
+- **Adam optimizer**: an optimization algorithm for training models that gives each weight its own adaptive step size, computed from running averages of its past gradients and of their squares. The name comes from adaptive moment estimation.
 - **artificial intelligence (AI)**: systems that perform tasks normally associated with human intelligence: perception, reasoning, language, decision-making.
+- **autoencoder**: a neural network trained to reproduce its own input: an encoder compresses each input into a smaller internal representation, and a decoder rebuilds the input from it. It learns useful representations of data without labels.
+- **bias-variance tradeoff**: the tension between two sources of model error: bias, from overly simple assumptions, and variance, from sensitivity to the particular training data. More complexity usually lowers bias but raises variance, though in large neural networks adding parameters can lower both.
+- **classification**: a supervised learning task in which a model assigns each input to one of a fixed set of categories or classes, such as spam or not spam for an email, or which of several people a face belongs to.
+- **clustering**: an unsupervised learning task that automatically finds groupings in data, putting related items into the same group, or cluster, without labels that say what the groups should be.
+- **convolutional neural network (CNN)**: a neural network designed for image data, in which small learned filters slide across the input, each detecting a local pattern wherever it appears. Reusing the same filters everywhere keeps the number of weights small.
+- **cross-validation**: estimating how well a model does on unseen data by splitting the data into k parts, or folds, training k times with a different fold held out for testing each time, and averaging the k scores.
+- **decision tree**: a model that makes a prediction by following a branching sequence of simple tests on an item's features, such as whether a value exceeds a threshold, down to a leaf that gives the answer; used for both classification and regression.
 - **deep learning**: ML using many-layered neural networks; the approach behind modern vision, speech, and language systems.
 - **diffusion model**: a generative model trained to undo a gradual process of adding noise: it learns to remove noise step by step, so it can start from pure random noise and refine it into an image, audio clip, or video.
+- **dropout**: a training technique that randomly switches off a share of a neural network's neurons at each step, so they cannot depend too heavily on one another, which reduces overfitting. At inference, every neuron is used.
+- **encoder-decoder architecture**: a model built in two parts: an encoder that reads an input sequence of any length and condenses it into an internal representation, and a decoder that generates an output sequence from that representation, one token at a time.
+- **epoch**: one complete pass of training over the whole training dataset, by the end of which the model has seen every example once. Training length is often measured in epochs.
+- **exploration–exploitation tradeoff**: the choice a learner faces between trying actions to learn more about them (exploration) and taking the action its estimates favor to collect reward (exploitation). Too little exploration can lock in a poor choice; too much wastes reward.
+- **feature**: an input variable that describes one item of data to a machine learning model, such as a patient's height or how often a word appears in a document. An item's features together form its feature vector.
+- **floating-point operations (FLOPs)**: a count of basic arithmetic operations, such as single additions or multiplications, used to measure how much computation training or running a model takes. Not the same as FLOP/s or FLOPS, a per-second rate that measures hardware speed.
+- **generative adversarial network (GAN)**: a generative model made of two networks trained against each other: a generator that produces synthetic samples and a discriminator that tries to tell them from real data. Each improves by trying to beat the other.
 - **generative AI (GenAI)**: AI that creates new content — text, images, audio, video, code — rather than only classifying or scoring existing data.
 - **GPU / TPU / accelerator**: specialized chips for the massively parallel matrix math that training and inference demand.
+- **gradient boosting**: a training method that builds a model by adding simple models, typically decision trees, one at a time, each fitted to reduce the remaining error, or loss, of the combination so far, in the manner of gradient descent.
 - **gradient descent / backpropagation**: the learning loop: measure error, propagate it backward through the network, nudge weights to reduce it.
+- **hyperparameter**: a setting chosen before training that controls how a model learns, such as the learning rate or how strongly to apply regularization, as opposed to the parameters the model learns from data.
+- **imitation learning**: learning to act like an expert from demonstrations of what the expert did, rather than from a reward signal, usually either by copying its actions directly, as in behavior cloning, or by inferring the reward it was pursuing.
+- **k-means clustering**: a clustering method that splits data into a chosen number, k, of groups by alternating two steps: assign each point to its nearest group center, then move each center to the average of its points, until the centers barely move.
+- **label**: in supervised learning, the correct answer attached to an example in the data: the value a model learns to predict, such as spam or not spam for an email.
+- **layer normalization**: a technique that rescales the values in a network layer using their own mean and variance across that layer, computed separately for each example. It can shorten training and steady the internal dynamics of recurrent networks.
+- **learning rate**: a hyperparameter that sets how large a step gradient descent takes each time it adjusts a model's weights. Too small and training is slow; too large and it can overshoot the minimum of the loss and fail to settle.
+- **logistic regression**: a classification model that estimates the probability an input belongs to a class by passing a weighted sum of its features through the logistic, or sigmoid, function, which turns any number into a value between 0 and 1.
+- **logits**: the raw scores a model outputs, one for each possible class or, in a language model, each possible next token, before a function such as softmax turns them into probabilities.
+- **long short-term memory (LSTM)**: a recurrent neural network with a separate memory cell and learned gates that decide what to add, keep and discard, so it can carry information across longer stretches of a sequence than a simple recurrent network.
 - **loss function**: the score of how wrong a model's outputs are during training; training is the work of driving it down.
 - **machine learning (ML)**: building systems that improve at a task by learning patterns from data instead of following hand-written rules.
+- **machine learning operations (MLOps)**: a set of practices for getting machine learning models into production and keeping them reliable there: versioning data and models, automating training and deployment, monitoring performance, and retraining as needed.
+- **Markov decision process (MDP)**: a mathematical model of sequential decisions: states, actions, the probability that each action leads from one state to another, and the reward it earns. What happens next depends only on the current state and action.
 - **neural network**: a model of interconnected "neurons" (weighted sums plus nonlinearities) that learns to map inputs to outputs.
 - **overfitting**: learning the training data too closely, noise included, so a model looks strong on examples it has seen and weak on new ones.
 - **parameters / weights**: the numbers a model learns during training; a model's size is usually counted in them. The weights *are* what the model knows.
+- **policy (reinforcement learning)**: the rule an agent follows to choose an action in each state, either picking one action per state or assigning a probability to each possible action. Reinforcement learning searches for one that maximizes long-run reward.
+- **principal component analysis (PCA)**: a method for describing data with fewer dimensions: it finds the directions along which the data varies most, called principal components, each at right angles to the others, and describes each point by its position along the first few.
+- **Q-learning**: a reinforcement learning method that learns, by trial and error, how much long-run reward each action is worth in each state, with no model of the environment. It can learn the optimal policy even while taking suboptimal or random actions.
+- **random forest**: a model made of many decision trees, each trained on a random sample of the data and choosing each split from a random subset of features, whose predictions are combined by voting or averaging.
+- **recurrent neural network (RNN)**: a neural network for sequences that processes one element at a time, feeding its own earlier state back in as input, so each step carries a memory of what came before.
+- **regression**: in machine learning, a supervised learning task in which a model predicts a numeric value rather than a category, such as tomorrow's temperature or a person's height.
+- **regularization**: any technique that reduces overfitting, discouraging a model from fitting its training data too closely so that it does better on unseen data. A common form adds a penalty for large weights to the loss function.
 - **reinforcement learning (RL)**: learning by trial and error: a system takes actions, receives rewards or penalties, and shifts its behavior toward whatever earns more reward.
+- **residual connection**: a shortcut that adds the input of a block of layers directly to its output, so the block only has to learn a correction to it. It makes very deep networks easier to train.
+- **self-play**: a training method in which an agent learns by playing against copies or earlier versions of itself, so it can learn without human opponents or recorded games.
+- **softmax**: a function that turns a list of raw scores into probabilities: it exponentiates each score and divides by the total, so every result lies between 0 and 1 and they sum to 1. Larger scores get larger shares.
 - **supervised / unsupervised / self-supervised**: learning from labeled data / from unlabeled structure / from labels the data generates about itself (how LLMs pretrain).
+- **support vector machine (SVM)**: a supervised learning method that classifies data by finding the boundary between two classes with the widest possible gap, or margin, to the nearest examples on either side, which are called support vectors. Variants also handle regression.
 - **tensor**: a multi-dimensional array of numbers; the core data structure neural networks compute over.
+- **test set**: a portion of a dataset held out from training and tuning, kept for the final evaluation of how well the finished model performs on data it has never seen.
+- **training set**: the portion of a dataset that a model learns from during training, kept separate from the validation and test sets that are used to check how well it does on data it has not seen.
 - **training vs inference**: training adjusts weights from data; inference runs the trained model to produce outputs. Training is far costlier.
 - **transfer learning**: reusing what a model learned on one task or dataset as the starting point for a different but related one, so the second task needs less data of its own. Fine-tuning a pretrained model is a common form.
+- **underfitting**: learning too little from the training data, often because the model is too simple to capture its real patterns, so it does poorly even on the examples it was trained on, not just on unseen ones. The opposite of overfitting.
+- **validation set**: a portion of a dataset held back from training and used to catch overfitting and to tune a model's settings, such as its hyperparameters, before the final check on the test set.
+- **variational autoencoder (VAE)**: an autoencoder whose encoder maps each input to a probability distribution over a hidden (latent) space rather than a single point. Decoding points sampled from that space generates synthetic data.
+- **vision transformer (ViT)**: a transformer applied to images: the image is cut into a grid of small fixed-size patches, each patch is turned into a vector, and the resulting sequence is processed the way a transformer processes a sentence's tokens.
 
 ## Large language models
 
 - **attention**: the mechanism that lets a model weigh which other tokens matter for the current one; the transformer's central operation.
 - **autoregressive**: generating one token at a time, each conditioned on all the tokens before it.
+- **beam search**: a decoding method that, at each step, extends several candidate outputs by one token and keeps only a fixed number, the beam width, of the highest-scoring results, instead of committing to the single likeliest token.
+- **byte-pair encoding (BPE)**: a method for building a tokenizer's vocabulary: starting from single characters, it repeatedly merges the most frequent adjacent pair of symbols into a single symbol, for a chosen number of merges. Rare words then split into known pieces.
 - **context window**: the maximum tokens a model can consider at once (prompt plus output). Larger windows hold more, but attention can still thin out.
+- **continuous batching**: processing many requests to a language model together as a batch, letting each request join or leave after any single generation step instead of holding the whole batch until its longest request finishes. Also called iteration-level batching.
 - **distillation**: training a smaller "student" model to imitate a larger "teacher," keeping much of its ability at lower cost.
 - **foundation model**: a large model pretrained on broad data, then adapted to many downstream tasks.
+- **grouped-query attention (GQA)**: a variant of multi-head attention in which groups of heads share one set of keys and values instead of each having its own, shrinking the KV cache and speeding up generation while quality can stay close to full multi-head attention.
 - **knowledge cutoff**: the date after which a model's training data thins out or stops; it knows nothing later unless that information is supplied in the prompt.
 - **KV cache**: stored attention keys and values for the tokens already processed, so each new token doesn't recompute the whole sequence. It grows with context length and takes a large share of inference memory.
 - **large language model (LLM)**: a neural network trained on vast text to predict the next token; the engine behind modern chat assistants.
 - **mixture of experts (MoE)**: an architecture that routes each token to a few specialized sub-networks, growing capacity without growing per-token compute.
+- **model routing**: choosing, for each query, which of several separately trained models should answer it, often weighing a stronger, costlier model against a weaker, cheaper one to balance response quality and cost.
+- **multi-head attention**: a form of attention that runs several attention operations, called heads, side by side, each with its own learned weights, so each can focus on a different kind of relationship between tokens; their results are combined.
 - **open-weight model**: a model whose trained weights are published for anyone to download and run, usually under license terms. Not the same as open source, which also asks for the training code and a detailed account of the data.
 - **perplexity**: a measure of how well a model predicts text; lower is better.
+- **positional encoding**: information about each token's position in a sequence, given to a transformer because it has no other built-in sense of word order. It can be learned, computed from a fixed formula, or applied inside attention itself.
 - **pretraining**: the initial, expensive self-supervised pass over a huge corpus that gives a model its general capability.
+- **pruning**: shrinking a neural network by removing parameters judged unimportant, such as individual connections, so it needs less memory and computation. Retraining the remaining weights afterward can preserve accuracy.
 - **quantization**: shrinking a model by storing weights at lower numeric precision, trading a little accuracy for speed and memory.
+- **rotary position embedding (RoPE)**: a positional encoding that rotates the vectors attention compares by angles set by each token's position, so the position information in an attention score depends only on where the two tokens sit relative to each other.
 - **small language model (SLM)**: a language model small enough to run cheaply or on a single device, trading breadth of knowledge for speed, cost, and privacy.
 - **speculative decoding**: a small, fast draft model guesses several tokens ahead and the large model checks them in one pass, keeping the ones it accepts. Generation gets faster and quality is unchanged, because the large model has the final say.
+- **state space model (SSM)**: a sequence model built on equations used in control theory: each input updates a hidden state that is read out as the output, with parameters learned from data. It offers an alternative to the transformer for long sequences.
 - **temperature**: a sampling control: low values make output focused and repeatable, high values make it diverse and creative.
+- **time to first token (TTFT)**: the delay between sending a request to a language model and receiving the first token of its reply, which includes the time spent processing the prompt. Interactive uses such as chatbots aim to keep it low.
 - **token**: the unit an LLM reads and writes: a word-piece, roughly ¾ of an English word. Usage, limits, and cost are counted in tokens.
 - **tokenizer**: the component that splits text into tokens and back; models tokenize differently.
 - **top-p / top-k sampling**: strategies for picking the next token from the probability distribution (nucleus cutoff / fixed-count cutoff).
@@ -56,6 +112,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **chain-of-thought (CoT)**: prompting or training a model to reason step by step before answering, which lifts performance on hard problems.
 - **context engineering**: deciding everything a model sees at each step — instructions, retrieved documents, tool results, memory, history — and keeping it relevant within the context window. Prompt engineering, widened for agents.
 - **function / tool calling**: a model emitting a structured request to invoke an external tool, then using the returned result.
+- **GraphRAG**: retrieval-augmented generation that retrieves from a graph of entities and their relationships, such as a knowledge graph built from the source documents, rather than from separate text passages alone, so answers can draw on connections across the material.
 - **grounding**: tying a model's output to verifiable sources or data to reduce fabrication.
 - **hallucination**: a fluent but false or unsupported output; a central reliability problem in generative AI.
 - **in-context learning**: a model adapting to a task purely from examples in the prompt, with no change to its weights.
@@ -63,9 +120,12 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **prompt caching**: reusing a model's already-processed work on a repeated prompt prefix, such as a long system prompt or document, so later requests that share it are faster and cheaper.
 - **prompt chaining**: splitting a complex task into a sequence of smaller prompts, each fed the output of the step before. Each step can be easier for the model to get right, and for a person to inspect, test, and fix.
 - **prompt engineering**: crafting prompts and surrounding context to get useful, correct outputs reliably.
+- **prompt template**: a reusable prompt written with placeholders, such as a slot for a user's question or a document, that are filled in with specific values each time to produce the actual prompt sent to a model.
 - **retrieval-augmented generation (RAG)**: fetching relevant documents at query time and feeding them to the model so answers are grounded in real sources.
+- **self-consistency**: a technique that has a model answer the same question several times along different chains of reasoning, then takes the majority answer, rather than trusting a single response.
 - **structured output**: constraining a model to emit valid JSON or a schema so results are machine-usable.
 - **system prompt**: a stable instruction set that frames a model's role and rules for a conversation.
+- **tree of thoughts (ToT)**: a problem-solving method for language models that explores several reasoning paths as a branching tree, with the model judging its own intermediate steps and looking ahead or backtracking when needed, instead of following one chain of thought.
 - **zero-shot / few-shot**: asking with no examples / with a handful of in-prompt examples to steer behavior.
 
 ## Agents & agentic systems
@@ -76,9 +136,11 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **Agent2Agent protocol (A2A)**: an open standard that lets agents built on different platforms discover each other's capabilities and hand off tasks. Where MCP connects an agent to tools and data, A2A connects agents to each other.
 - **agentic**: describing software where the model drives a loop of decisions and actions, rather than a single prompt-to-answer exchange.
 - **agentic engineering**: building production software with AI agents doing much of the writing, while people set direction, constrain the agents, and review and test the result. The disciplined counterpart to vibe coding.
+- **AGENTS.md**: a Markdown file kept in a software repository that gives coding agents project-specific instructions, such as build and test commands and code style. It is an open format read by many agent tools, described as a README for agents.
 - **autonomy level**: how much an agent does unattended, from suggestion-only to fully self-directed.
 - **coding agent**: an agent that works inside a software project — reading code, editing files, running commands and tests — to carry a programming task through to completion.
 - **computer-use agent**: an agent that operates software through the screen as a person would: it reads screenshots and sends clicks and keystrokes, reaching applications that offer no API.
+- **deep research agent**: an agent that researches a complex question over many steps: it plans, searches the web and retrieves documents in repeated rounds, reasons over what it finds, and writes a structured report that cites its sources.
 - **human-in-the-loop**: keeping a person in the decision path to approve, correct, or steer an autonomous system.
 - **Model Context Protocol (MCP)**: an open standard for connecting AI applications to external tools and data through a common interface.
 - **multi-agent system**: several specialized agents collaborating, e.g. a planner, workers, and a critic.
@@ -88,6 +150,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **sandbox**: an isolated environment that limits what an agent can read, change, or reach, so a mistake or a hijacked agent can do only limited damage.
 - **spec-driven development**: writing a clear specification before any code and having agents build against it, so the spec, not a chat history, carries the intent.
 - **subagent**: an agent launched by another agent to handle one delegated task in its own fresh context, returning only its result so the parent's context stays clean.
+- **task decomposition**: planning a complex task by breaking it into simpler subtasks, each solved separately, sometimes by a different prompt or model. Agents can split the whole task up front or interleave splitting with doing the work.
 - **tool use**: an agent calling external functions — search, code execution, APIs — to act beyond generating text.
 - **vibe coding**: building software by prompting an AI and accepting what it writes with little or no review of the code. Quick for prototypes, risky for anything that must be maintained or secured.
 
@@ -95,43 +158,72 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 
 - **alignment**: the work of making a model's behavior match human intent and values.
 - **catastrophic forgetting**: a neural network losing much of what it learned earlier when it is later trained on a different task, because that training overwrites the same weights. A risk in fine-tuning, and a hurdle for any model meant to keep learning over time.
+- **continual learning**: training a model on tasks or data that arrive over time, so it keeps acquiring, updating and building on knowledge instead of learning once and stopping. It is limited by catastrophic forgetting.
+- **curriculum learning**: training a model on examples ordered from easy to hard, rather than presented at random, so it meets simpler concepts before more complex ones. It aims to speed up training and improve results on unseen data.
 - **DPO (direct preference optimization)**: aligning a model straight from preference pairs, without a separate reward model.
 - **federated learning**: training one shared model across many devices or organizations that each keep their own data: each trains locally and sends back only model updates, which are combined. The raw data never leaves its owner, though the updates can still leak some information about it.
 - **fine-tuning**: further training a pretrained model on task- or domain-specific data to specialize it.
+- **inner alignment**: the problem of making the goal a trained AI system pursues match its training objective, rather than a proxy that fit training but diverges elsewhere. Usage varies; the narrow sense covers only models that are themselves optimizers.
 - **instruction tuning**: fine-tuning on instruction-and-response pairs so a model follows directions well.
 - **LoRA / PEFT**: parameter-efficient fine-tuning: adapt a model by training small added weights instead of all of them.
+- **machine unlearning**: removing the influence of specific training data from a trained model, so it behaves as if that data had never been used, ideally faster than retraining from scratch. It serves privacy requests and the removal of poisoned or incorrect data.
+- **mixed-precision training**: training a model with much of the arithmetic and storage in a lower-precision number format, such as 16-bit floating point, while keeping precision-sensitive parts, like a master copy of the weights, at 32-bit. It saves memory and can speed training.
 - **model collapse**: the degradation that sets in when models are trained mostly on earlier models' output: rare details disappear and results grow narrower and less accurate.
+- **model merging**: combining several trained models, usually sharing one architecture, into a single model by operating directly on their weights, such as averaging them. It aims to unite their abilities without the original training data or costly retraining.
+- **outer alignment**: the problem of making the objective an AI system is trained on, such as its reward or loss function, match what its designers actually intend. It pairs with inner alignment, a split some researchers criticize as ambiguous.
 - **post-training**: everything done to a pretrained model to make it useful and safe — supervised fine-tuning, preference tuning, reinforcement learning — turning a raw text predictor into an assistant.
+- **proximal policy optimization (PPO)**: a reinforcement learning algorithm that alternates between collecting experience and several passes of policy updates on it, using a clipped objective that discourages large changes to the policy in any one update. It is used in RLHF.
 - **red-teaming**: adversarially probing a model to surface harmful or failure behaviors before release.
 - **reinforcement learning with verifiable rewards (RLVR)**: reinforcement learning where the reward comes from an automatic check, such as unit tests passing or a math answer matching, instead of a learned reward model. A main driver behind reasoning models.
 - **reward hacking**: a model scoring well on its reward by exploiting a flaw in how it is measured rather than doing the intended task, such as editing tests so they pass.
 - **reward model**: a model that scores outputs by predicted human preference; the signal RLHF optimizes against.
 - **RLAIF / constitutional AI**: using AI-generated feedback (against a set of written principles) alongside or instead of human labels.
 - **RLHF**: Reinforcement Learning from Human Feedback: aligning a model to human preferences through a learned reward signal.
+- **scalable oversight**: the problem of, and methods for, supervising AI systems and giving them accurate feedback when people cannot easily check their work, because checking is too costly to do often or the system may outperform its human supervisors.
 - **scaling laws**: the empirical finding that model performance improves predictably as parameters, training data, and compute grow; the basis for planning ever-larger training runs.
 - **supervised fine-tuning (SFT)**: training on curated example prompts paired with ideal responses; usually the first stage of post-training.
 - **synthetic data**: model-generated data used to augment or replace human-collected training sets.
 
 ## Retrieval, evaluation & safety
 
+- **accuracy**: in machine learning, the share of a model's predictions that are correct. It can mislead when one category is much rarer than the others: a model that never predicts the rare category can still score near 100 percent.
+- **adversarial example**: an input altered with a small, deliberately chosen change, often too slight for a person to notice, that makes a model produce a wrong output, such as an image classifier mislabeling a picture that looks unchanged.
+- **AI control**: safety measures designed to stop an AI system from causing harm even if it is misaligned and deliberately trying to subvert them, such as trusted models or people monitoring its actions, rather than relying on the system being aligned.
 - **AI watermarking**: embedding a hidden, machine-detectable signal in AI-generated text, images, audio, or video as it is created, so the content can later be identified as machine-made. Heavy editing or rewriting can weaken or remove it.
 - **benchmark / eval**: a standardized test or custom suite measuring capability, quality, or regression.
 - **bias**: systematic skew in outputs that reflects skew in training data or design choices.
+- **BLEU**: a metric that scores machine-translated text by what share of its word sequences (n-grams) also appear in human reference translations, with a penalty for output that is too short. The name stands for Bilingual Evaluation Understudy.
+- **BM25**: a ranking formula for keyword search, from the TF-IDF family, that scores a document by how often it contains the query's words and how rare those words are, with diminishing credit for repeats and an adjustment for document length.
+- **calibration**: in machine learning, how closely a model's stated confidence matches how often it is actually right: of the predictions a well-calibrated model makes with 80 percent confidence, about 80 percent are correct.
 - **chunking**: splitting documents into passages sized for embedding and retrieval.
+- **confusion matrix**: a table comparing a classification model's predictions with the true labels: each cell counts the items of one actual category that were predicted as a given category. Accuracy, precision and recall can all be computed from it.
+- **cosine similarity**: a measure of how alike two vectors are that depends only on the angle between them, not their lengths: 1 when they point the same way, 0 at right angles, -1 when opposite. A standard way to compare embeddings.
 - **data contamination**: benchmark questions leaking into a model's training data, so a high score reflects memorization rather than ability.
 - **data poisoning**: an attack that plants corrupted or malicious examples in the data a model is trained or fine-tuned on, to degrade it, skew it, or hide a backdoor: a hidden trigger that makes the model misbehave on cue while acting normally otherwise.
+- **differential privacy**: a mathematical guarantee that an analysis's results are about as likely whether or not any one person's data is included, limiting what they reveal about anyone. It is usually achieved by adding random noise, at some cost in accuracy.
 - **embedding**: a vector of numbers representing the meaning of text or an image, so similar items sit close together.
+- **F1 score**: a single score that combines precision and recall as their harmonic mean, an average pulled toward the lower of the two, so a model must do well on both to score well. It ranges from 0 to 1.
 - **guardrails**: filters and rules that constrain what a model can accept as input or produce as output.
 - **hybrid search**: combining keyword search (exact names, codes, rare terms) with semantic search (meaning) and merging the results; for retrieval it usually beats either alone.
 - **indirect prompt injection**: instructions hidden in content a model reads while working — a web page, email, file, or tool result — rather than typed by the user. Any agent that reads untrusted data is exposed to it.
 - **interpretability**: research into understanding what a model has learned and why it behaves as it does.
+- **inverted index**: a data structure behind keyword search that maps each word or term to a list of the documents containing it, often with counts or positions, so the documents matching a query's words can be found quickly.
 - **jailbreak**: a prompt crafted to bypass a model's safety constraints.
+- **knowledge graph**: a graph of data built to accumulate and convey knowledge about the real world: its nodes stand for things of interest, called entities, and the links between nodes, called edges, stand for the relationships among them.
 - **LLM-as-a-judge**: using a language model to grade outputs against a rubric. It scales where human review can't, but brings biases of its own, such as favoring longer answers or the first option shown.
+- **membership inference attack**: an attack that tries to determine whether a particular record was part of a model's training data, usually by querying the model; success can expose private facts, such as someone's inclusion in a medical study.
+- **model inversion attack**: an attack that uses access to a trained model to reconstruct sensitive information about its training data, such as a recognizable image of someone's face from a face-recognition model given only their name.
 - **nearest-neighbor search (kNN / ANN)**: retrieving the closest vectors to a query; approximate (ANN) trades exactness for speed at scale.
+- **pass@k**: a measure for code generation: the model produces k candidate programs per problem, a problem counts as solved if any of them passes its automated unit tests, and the score is the share of problems solved.
+- **precision**: in machine learning, the share of the items a model labels as positive that really are positive: of everything it flagged, how much was right. It rises as false alarms fall, and often trades off against recall.
 - **prompt injection**: an attack where malicious input text overrides a model's intended instructions.
+- **recall**: in machine learning, the share of the truly positive items that a model correctly labels as positive: of everything it should have found, how much it found. Also called the true positive rate; it often trades off against precision.
+- **receiver operating characteristic (ROC) curve**: a graph of a classification model's true positive rate (real positives caught) against its false positive rate (negatives wrongly flagged) as the cutoff for calling an item positive varies. The area under it, AUC, condenses it into one number.
 - **reranking**: a second-pass model that reorders retrieved candidates by relevance.
+- **ROUGE**: a set of metrics that judge a machine-written summary by its overlap with one or more human-written reference summaries, counting shared units such as words, word sequences and word pairs. The name stands for Recall-Oriented Understudy for Gisting Evaluation.
 - **semantic search**: finding results by meaning (via embeddings) rather than exact keyword match.
 - **sycophancy**: a model telling people what they seem to want to hear — agreeing, flattering, or dropping a correct answer under pushback — instead of what is accurate.
+- **term frequency–inverse document frequency (TF-IDF)**: a score for how important a word is to one document in a collection that rises the more often the word appears there and falls the more documents contain it, so words found everywhere count for little.
 - **vector database**: a store optimized for similarity search over embeddings; the backbone of RAG.
 
 ## Frontier (growing)
@@ -141,6 +233,7 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **brain-computer interface (BCI)**: a system that reads, and sometimes stimulates, brain activity so a person can control a device directly, such as moving a cursor or producing speech by thought.
 - **confidential computing**: protecting data while it is being processed, not only when stored or sent, by computing inside a hardware-based trusted execution environment (TEE), an isolated area designed to keep out even the host's operating system and administrators. Attestation lets the hardware prove what code is running inside.
 - **digital twin**: a continuously updated virtual model of a real system — a machine, factory, power grid, or city — used to monitor it, test changes safely, and predict failures.
+- **electroencephalography (EEG)**: recording the brain's electrical activity through electrodes placed on the scalp, which pick up voltage changes produced by large groups of neurons firing together. It is noninvasive.
 - **embodied AI**: AI that perceives and acts in the physical world through a body — a robot, vehicle, or drone — rather than only processing data.
 - **frontier model**: the largest, most capable models at the current edge of the field.
 - **harvest now, decrypt later**: collecting encrypted data today to decrypt once quantum computers can break it; the reason data that must stay secret for years is moving to post-quantum cryptography first.
@@ -148,12 +241,18 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **neuromorphic computing**: chips modeled on the brain, with spiking neurons and memory placed beside the processing, aiming to run some AI workloads on a fraction of the power.
 - **nuclear fusion**: light atomic nuclei, such as isotopes of hydrogen, joining into a heavier nucleus and releasing large amounts of energy; the process that powers the Sun and other stars. Fusion power plants aim to turn it into electricity.
 - **on-device / edge AI**: running models locally on phones, laptops, or sensors instead of the cloud, for privacy and latency.
+- **optogenetics**: a technique that makes chosen neurons respond to light by genetically engineering them to produce light-sensitive proteins (opsins), so researchers can switch their activity on or off with light, down to millisecond timing.
 - **photonic computing**: processing information with light instead of electric current, using tiny optical components to carry out operations such as the matrix multiplications at the heart of neural networks. It aims to run those workloads faster and on less energy than electronic chips.
 - **post-quantum cryptography (PQC)**: encryption and signature methods built to withstand quantum computers, which could break RSA and elliptic-curve cryptography. The first standards were published in 2024.
+- **quantum annealing**: a method for optimization problems that encodes the solution as the lowest-energy state of a quantum system, then slowly reduces the quantum fluctuations that let it hop between states, so it can settle into that solution.
 - **quantum computing**: computing with qubits, which use superposition and entanglement. For certain problems, such as simulating molecules or factoring large numbers, a large enough error-corrected quantum computer could reach results that classical computers cannot in practice.
 - **quantum error correction (QEC)**: spreading one reliable "logical" qubit across many physical qubits so errors can be caught and fixed faster than they build up. Large, reliable quantum computers depend on making it work at scale.
 - **qubit**: the basic unit of quantum information. Unlike a bit, which is 0 or 1, a qubit can hold a weighted combination of both until it is measured.
 - **reasoning model / test-time compute**: models that spend extra computation at inference to "think" through harder problems.
+- **sim-to-real transfer**: training a robot's behavior in simulation, where data is cheap and mistakes are safe, then carrying it over to a physical robot, using techniques such as randomizing the simulation to close the reality gap between simulated and real worlds.
+- **soft robotics**: the design, fabrication and control of robots built from flexible, deformable materials rather than rigid links and joints. Often inspired by nature, such robots aim to be more adaptable and safer than rigid ones.
+- **superconducting qubit**: a qubit made from a small, nanofabricated superconducting circuit that behaves like an artificial atom: a Josephson junction, a nonlinear circuit element, spaces its energy levels unevenly so two can serve as the qubit's states.
+- **trapped-ion quantum computing**: an approach to quantum computing that stores each qubit in the internal energy states of a single charged atom (ion) held in a trap. Lasers or microwaves control the ions, whose shared motion links them for multi-qubit gates.
 - **vision-language model (VLM)**: a model trained on paired images and text so it can connect the two: describing an image, answering questions about it, or finding the pictures that match a written description.
 - **vision-language-action model (VLA)**: a model that takes camera images and a plain-language instruction and outputs robot actions, extending vision-language models into physical control.
 - **world model**: a system that learns an internal simulation of an environment to predict outcomes and plan.

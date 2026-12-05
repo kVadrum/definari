@@ -1,7 +1,61 @@
 [
   {
+    "term": "activation function",
+    "definition": "the nonlinear function each neuron applies to the weighted sum of its inputs to produce its output. Without it, a network of many layers would be no more capable than a single layer.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "Adam optimizer",
+    "definition": "an optimization algorithm for training models that gives each weight its own adaptive step size, computed from running averages of its past gradients and of their squares. The name comes from adaptive moment estimation.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "artificial intelligence (AI)",
     "definition": "systems that perform tasks normally associated with human intelligence: perception, reasoning, language, decision-making.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "autoencoder",
+    "definition": "a neural network trained to reproduce its own input: an encoder compresses each input into a smaller internal representation, and a decoder rebuilds the input from it. It learns useful representations of data without labels.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "bias-variance tradeoff",
+    "definition": "the tension between two sources of model error: bias, from overly simple assumptions, and variance, from sensitivity to the particular training data. More complexity usually lowers bias but raises variance, though in large neural networks adding parameters can lower both.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "classification",
+    "definition": "a supervised learning task in which a model assigns each input to one of a fixed set of categories or classes, such as spam or not spam for an email, or which of several people a face belongs to.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "clustering",
+    "definition": "an unsupervised learning task that automatically finds groupings in data, putting related items into the same group, or cluster, without labels that say what the groups should be.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "convolutional neural network (CNN)",
+    "definition": "a neural network designed for image data, in which small learned filters slide across the input, each detecting a local pattern wherever it appears. Reusing the same filters everywhere keeps the number of weights small.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "cross-validation",
+    "definition": "estimating how well a model does on unseen data by splitting the data into k parts, or folds, training k times with a different fold held out for testing each time, and averaging the k scores.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "decision tree",
+    "definition": "a model that makes a prediction by following a branching sequence of simple tests on an item's features, such as whether a value exceeds a threshold, down to a leaf that gives the answer; used for both classification and regression.",
     "category": "AI foundations",
     "scope": null
   },
@@ -18,6 +72,48 @@
     "scope": null
   },
   {
+    "term": "dropout",
+    "definition": "a training technique that randomly switches off a share of a neural network's neurons at each step, so they cannot depend too heavily on one another, which reduces overfitting. At inference, every neuron is used.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "encoder-decoder architecture",
+    "definition": "a model built in two parts: an encoder that reads an input sequence of any length and condenses it into an internal representation, and a decoder that generates an output sequence from that representation, one token at a time.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "epoch",
+    "definition": "one complete pass of training over the whole training dataset, by the end of which the model has seen every example once. Training length is often measured in epochs.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "exploration–exploitation tradeoff",
+    "definition": "the choice a learner faces between trying actions to learn more about them (exploration) and taking the action its estimates favor to collect reward (exploitation). Too little exploration can lock in a poor choice; too much wastes reward.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "feature",
+    "definition": "an input variable that describes one item of data to a machine learning model, such as a patient's height or how often a word appears in a document. An item's features together form its feature vector.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "floating-point operations (FLOPs)",
+    "definition": "a count of basic arithmetic operations, such as single additions or multiplications, used to measure how much computation training or running a model takes. Not the same as FLOP/s or FLOPS, a per-second rate that measures hardware speed.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "generative adversarial network (GAN)",
+    "definition": "a generative model made of two networks trained against each other: a generator that produces synthetic samples and a discriminator that tries to tell them from real data. Each improves by trying to beat the other.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "generative AI (GenAI)",
     "definition": "AI that creates new content — text, images, audio, video, code — rather than only classifying or scoring existing data.",
     "category": "AI foundations",
@@ -30,8 +126,68 @@
     "scope": null
   },
   {
+    "term": "gradient boosting",
+    "definition": "a training method that builds a model by adding simple models, typically decision trees, one at a time, each fitted to reduce the remaining error, or loss, of the combination so far, in the manner of gradient descent.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "gradient descent / backpropagation",
     "definition": "the learning loop: measure error, propagate it backward through the network, nudge weights to reduce it.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "hyperparameter",
+    "definition": "a setting chosen before training that controls how a model learns, such as the learning rate or how strongly to apply regularization, as opposed to the parameters the model learns from data.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "imitation learning",
+    "definition": "learning to act like an expert from demonstrations of what the expert did, rather than from a reward signal, usually either by copying its actions directly, as in behavior cloning, or by inferring the reward it was pursuing.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "k-means clustering",
+    "definition": "a clustering method that splits data into a chosen number, k, of groups by alternating two steps: assign each point to its nearest group center, then move each center to the average of its points, until the centers barely move.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "label",
+    "definition": "in supervised learning, the correct answer attached to an example in the data: the value a model learns to predict, such as spam or not spam for an email.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "layer normalization",
+    "definition": "a technique that rescales the values in a network layer using their own mean and variance across that layer, computed separately for each example. It can shorten training and steady the internal dynamics of recurrent networks.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "learning rate",
+    "definition": "a hyperparameter that sets how large a step gradient descent takes each time it adjusts a model's weights. Too small and training is slow; too large and it can overshoot the minimum of the loss and fail to settle.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "logistic regression",
+    "definition": "a classification model that estimates the probability an input belongs to a class by passing a weighted sum of its features through the logistic, or sigmoid, function, which turns any number into a value between 0 and 1.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "logits",
+    "definition": "the raw scores a model outputs, one for each possible class or, in a language model, each possible next token, before a function such as softmax turns them into probabilities.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "long short-term memory (LSTM)",
+    "definition": "a recurrent neural network with a separate memory cell and learned gates that decide what to add, keep and discard, so it can carry information across longer stretches of a sequence than a simple recurrent network.",
     "category": "AI foundations",
     "scope": null
   },
@@ -44,6 +200,18 @@
   {
     "term": "machine learning (ML)",
     "definition": "building systems that improve at a task by learning patterns from data instead of following hand-written rules.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "machine learning operations (MLOps)",
+    "definition": "a set of practices for getting machine learning models into production and keeping them reliable there: versioning data and models, automating training and deployment, monitoring performance, and retraining as needed.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "Markov decision process (MDP)",
+    "definition": "a mathematical model of sequential decisions: states, actions, the probability that each action leads from one state to another, and the reward it earns. What happens next depends only on the current state and action.",
     "category": "AI foundations",
     "scope": null
   },
@@ -66,8 +234,68 @@
     "scope": null
   },
   {
+    "term": "policy (reinforcement learning)",
+    "definition": "the rule an agent follows to choose an action in each state, either picking one action per state or assigning a probability to each possible action. Reinforcement learning searches for one that maximizes long-run reward.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "principal component analysis (PCA)",
+    "definition": "a method for describing data with fewer dimensions: it finds the directions along which the data varies most, called principal components, each at right angles to the others, and describes each point by its position along the first few.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "Q-learning",
+    "definition": "a reinforcement learning method that learns, by trial and error, how much long-run reward each action is worth in each state, with no model of the environment. It can learn the optimal policy even while taking suboptimal or random actions.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "random forest",
+    "definition": "a model made of many decision trees, each trained on a random sample of the data and choosing each split from a random subset of features, whose predictions are combined by voting or averaging.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "recurrent neural network (RNN)",
+    "definition": "a neural network for sequences that processes one element at a time, feeding its own earlier state back in as input, so each step carries a memory of what came before.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "regression",
+    "definition": "in machine learning, a supervised learning task in which a model predicts a numeric value rather than a category, such as tomorrow's temperature or a person's height.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "regularization",
+    "definition": "any technique that reduces overfitting, discouraging a model from fitting its training data too closely so that it does better on unseen data. A common form adds a penalty for large weights to the loss function.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "reinforcement learning (RL)",
     "definition": "learning by trial and error: a system takes actions, receives rewards or penalties, and shifts its behavior toward whatever earns more reward.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "residual connection",
+    "definition": "a shortcut that adds the input of a block of layers directly to its output, so the block only has to learn a correction to it. It makes very deep networks easier to train.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "self-play",
+    "definition": "a training method in which an agent learns by playing against copies or earlier versions of itself, so it can learn without human opponents or recorded games.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "softmax",
+    "definition": "a function that turns a list of raw scores into probabilities: it exponentiates each score and divides by the total, so every result lies between 0 and 1 and they sum to 1. Larger scores get larger shares.",
     "category": "AI foundations",
     "scope": null
   },
@@ -78,8 +306,26 @@
     "scope": null
   },
   {
+    "term": "support vector machine (SVM)",
+    "definition": "a supervised learning method that classifies data by finding the boundary between two classes with the widest possible gap, or margin, to the nearest examples on either side, which are called support vectors. Variants also handle regression.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "tensor",
     "definition": "a multi-dimensional array of numbers; the core data structure neural networks compute over.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "test set",
+    "definition": "a portion of a dataset held out from training and tuning, kept for the final evaluation of how well the finished model performs on data it has never seen.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "training set",
+    "definition": "the portion of a dataset that a model learns from during training, kept separate from the validation and test sets that are used to check how well it does on data it has not seen.",
     "category": "AI foundations",
     "scope": null
   },
@@ -96,6 +342,30 @@
     "scope": null
   },
   {
+    "term": "underfitting",
+    "definition": "learning too little from the training data, often because the model is too simple to capture its real patterns, so it does poorly even on the examples it was trained on, not just on unseen ones. The opposite of overfitting.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "validation set",
+    "definition": "a portion of a dataset held back from training and used to catch overfitting and to tune a model's settings, such as its hyperparameters, before the final check on the test set.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "variational autoencoder (VAE)",
+    "definition": "an autoencoder whose encoder maps each input to a probability distribution over a hidden (latent) space rather than a single point. Decoding points sampled from that space generates synthetic data.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "vision transformer (ViT)",
+    "definition": "a transformer applied to images: the image is cut into a grid of small fixed-size patches, each patch is turned into a vector, and the resulting sequence is processed the way a transformer processes a sentence's tokens.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "attention",
     "definition": "the mechanism that lets a model weigh which other tokens matter for the current one; the transformer's central operation.",
     "category": "Large language models",
@@ -108,8 +378,26 @@
     "scope": null
   },
   {
+    "term": "beam search",
+    "definition": "a decoding method that, at each step, extends several candidate outputs by one token and keeps only a fixed number, the beam width, of the highest-scoring results, instead of committing to the single likeliest token.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "byte-pair encoding (BPE)",
+    "definition": "a method for building a tokenizer's vocabulary: starting from single characters, it repeatedly merges the most frequent adjacent pair of symbols into a single symbol, for a chosen number of merges. Rare words then split into known pieces.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
     "term": "context window",
     "definition": "the maximum tokens a model can consider at once (prompt plus output). Larger windows hold more, but attention can still thin out.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "continuous batching",
+    "definition": "processing many requests to a language model together as a batch, letting each request join or leave after any single generation step instead of holding the whole batch until its longest request finishes. Also called iteration-level batching.",
     "category": "Large language models",
     "scope": null
   },
@@ -122,6 +410,12 @@
   {
     "term": "foundation model",
     "definition": "a large model pretrained on broad data, then adapted to many downstream tasks.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "grouped-query attention (GQA)",
+    "definition": "a variant of multi-head attention in which groups of heads share one set of keys and values instead of each having its own, shrinking the KV cache and speeding up generation while quality can stay close to full multi-head attention.",
     "category": "Large language models",
     "scope": null
   },
@@ -150,6 +444,18 @@
     "scope": null
   },
   {
+    "term": "model routing",
+    "definition": "choosing, for each query, which of several separately trained models should answer it, often weighing a stronger, costlier model against a weaker, cheaper one to balance response quality and cost.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "multi-head attention",
+    "definition": "a form of attention that runs several attention operations, called heads, side by side, each with its own learned weights, so each can focus on a different kind of relationship between tokens; their results are combined.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
     "term": "open-weight model",
     "definition": "a model whose trained weights are published for anyone to download and run, usually under license terms. Not the same as open source, which also asks for the training code and a detailed account of the data.",
     "category": "Large language models",
@@ -162,14 +468,32 @@
     "scope": null
   },
   {
+    "term": "positional encoding",
+    "definition": "information about each token's position in a sequence, given to a transformer because it has no other built-in sense of word order. It can be learned, computed from a fixed formula, or applied inside attention itself.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
     "term": "pretraining",
     "definition": "the initial, expensive self-supervised pass over a huge corpus that gives a model its general capability.",
     "category": "Large language models",
     "scope": null
   },
   {
+    "term": "pruning",
+    "definition": "shrinking a neural network by removing parameters judged unimportant, such as individual connections, so it needs less memory and computation. Retraining the remaining weights afterward can preserve accuracy.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
     "term": "quantization",
     "definition": "shrinking a model by storing weights at lower numeric precision, trading a little accuracy for speed and memory.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "rotary position embedding (RoPE)",
+    "definition": "a positional encoding that rotates the vectors attention compares by angles set by each token's position, so the position information in an attention score depends only on where the two tokens sit relative to each other.",
     "category": "Large language models",
     "scope": null
   },
@@ -186,8 +510,20 @@
     "scope": null
   },
   {
+    "term": "state space model (SSM)",
+    "definition": "a sequence model built on equations used in control theory: each input updates a hidden state that is read out as the output, with parameters learned from data. It offers an alternative to the transformer for long sequences.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
     "term": "temperature",
     "definition": "a sampling control: low values make output focused and repeatable, high values make it diverse and creative.",
+    "category": "Large language models",
+    "scope": null
+  },
+  {
+    "term": "time to first token (TTFT)",
+    "definition": "the delay between sending a request to a language model and receiving the first token of its reply, which includes the time spent processing the prompt. Interactive uses such as chatbots aim to keep it low.",
     "category": "Large language models",
     "scope": null
   },
@@ -234,6 +570,12 @@
     "scope": null
   },
   {
+    "term": "GraphRAG",
+    "definition": "retrieval-augmented generation that retrieves from a graph of entities and their relationships, such as a knowledge graph built from the source documents, rather than from separate text passages alone, so answers can draw on connections across the material.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
     "term": "grounding",
     "definition": "tying a model's output to verifiable sources or data to reduce fabrication.",
     "category": "Prompting & generation",
@@ -276,8 +618,20 @@
     "scope": null
   },
   {
+    "term": "prompt template",
+    "definition": "a reusable prompt written with placeholders, such as a slot for a user's question or a document, that are filled in with specific values each time to produce the actual prompt sent to a model.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
     "term": "retrieval-augmented generation (RAG)",
     "definition": "fetching relevant documents at query time and feeding them to the model so answers are grounded in real sources.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "self-consistency",
+    "definition": "a technique that has a model answer the same question several times along different chains of reasoning, then takes the majority answer, rather than trusting a single response.",
     "category": "Prompting & generation",
     "scope": null
   },
@@ -290,6 +644,12 @@
   {
     "term": "system prompt",
     "definition": "a stable instruction set that frames a model's role and rules for a conversation.",
+    "category": "Prompting & generation",
+    "scope": null
+  },
+  {
+    "term": "tree of thoughts (ToT)",
+    "definition": "a problem-solving method for language models that explores several reasoning paths as a branching tree, with the model judging its own intermediate steps and looking ahead or backtracking when needed, instead of following one chain of thought.",
     "category": "Prompting & generation",
     "scope": null
   },
@@ -336,6 +696,12 @@
     "scope": null
   },
   {
+    "term": "AGENTS.md",
+    "definition": "a Markdown file kept in a software repository that gives coding agents project-specific instructions, such as build and test commands and code style. It is an open format read by many agent tools, described as a README for agents.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
     "term": "autonomy level",
     "definition": "how much an agent does unattended, from suggestion-only to fully self-directed.",
     "category": "Agents & agentic systems",
@@ -350,6 +716,12 @@
   {
     "term": "computer-use agent",
     "definition": "an agent that operates software through the screen as a person would: it reads screenshots and sends clicks and keystrokes, reaching applications that offer no API.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
+    "term": "deep research agent",
+    "definition": "an agent that researches a complex question over many steps: it plans, searches the web and retrieves documents in repeated rounds, reasons over what it finds, and writes a structured report that cites its sources.",
     "category": "Agents & agentic systems",
     "scope": null
   },
@@ -408,6 +780,12 @@
     "scope": null
   },
   {
+    "term": "task decomposition",
+    "definition": "planning a complex task by breaking it into simpler subtasks, each solved separately, sometimes by a different prompt or model. Agents can split the whole task up front or interleave splitting with doing the work.",
+    "category": "Agents & agentic systems",
+    "scope": null
+  },
+  {
     "term": "tool use",
     "definition": "an agent calling external functions — search, code execution, APIs — to act beyond generating text.",
     "category": "Agents & agentic systems",
@@ -432,6 +810,18 @@
     "scope": null
   },
   {
+    "term": "continual learning",
+    "definition": "training a model on tasks or data that arrive over time, so it keeps acquiring, updating and building on knowledge instead of learning once and stopping. It is limited by catastrophic forgetting.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "curriculum learning",
+    "definition": "training a model on examples ordered from easy to hard, rather than presented at random, so it meets simpler concepts before more complex ones. It aims to speed up training and improve results on unseen data.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
     "term": "DPO (direct preference optimization)",
     "definition": "aligning a model straight from preference pairs, without a separate reward model.",
     "category": "Training, tuning & alignment",
@@ -450,6 +840,12 @@
     "scope": null
   },
   {
+    "term": "inner alignment",
+    "definition": "the problem of making the goal a trained AI system pursues match its training objective, rather than a proxy that fit training but diverges elsewhere. Usage varies; the narrow sense covers only models that are themselves optimizers.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
     "term": "instruction tuning",
     "definition": "fine-tuning on instruction-and-response pairs so a model follows directions well.",
     "category": "Training, tuning & alignment",
@@ -462,14 +858,44 @@
     "scope": null
   },
   {
+    "term": "machine unlearning",
+    "definition": "removing the influence of specific training data from a trained model, so it behaves as if that data had never been used, ideally faster than retraining from scratch. It serves privacy requests and the removal of poisoned or incorrect data.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "mixed-precision training",
+    "definition": "training a model with much of the arithmetic and storage in a lower-precision number format, such as 16-bit floating point, while keeping precision-sensitive parts, like a master copy of the weights, at 32-bit. It saves memory and can speed training.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
     "term": "model collapse",
     "definition": "the degradation that sets in when models are trained mostly on earlier models' output: rare details disappear and results grow narrower and less accurate.",
     "category": "Training, tuning & alignment",
     "scope": null
   },
   {
+    "term": "model merging",
+    "definition": "combining several trained models, usually sharing one architecture, into a single model by operating directly on their weights, such as averaging them. It aims to unite their abilities without the original training data or costly retraining.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "outer alignment",
+    "definition": "the problem of making the objective an AI system is trained on, such as its reward or loss function, match what its designers actually intend. It pairs with inner alignment, a split some researchers criticize as ambiguous.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
     "term": "post-training",
     "definition": "everything done to a pretrained model to make it useful and safe — supervised fine-tuning, preference tuning, reinforcement learning — turning a raw text predictor into an assistant.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "proximal policy optimization (PPO)",
+    "definition": "a reinforcement learning algorithm that alternates between collecting experience and several passes of policy updates on it, using a clipped objective that discourages large changes to the policy in any one update. It is used in RLHF.",
     "category": "Training, tuning & alignment",
     "scope": null
   },
@@ -510,6 +936,12 @@
     "scope": null
   },
   {
+    "term": "scalable oversight",
+    "definition": "the problem of, and methods for, supervising AI systems and giving them accurate feedback when people cannot easily check their work, because checking is too costly to do often or the system may outperform its human supervisors.",
+    "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
     "term": "scaling laws",
     "definition": "the empirical finding that model performance improves predictably as parameters, training data, and compute grow; the basis for planning ever-larger training runs.",
     "category": "Training, tuning & alignment",
@@ -525,6 +957,24 @@
     "term": "synthetic data",
     "definition": "model-generated data used to augment or replace human-collected training sets.",
     "category": "Training, tuning & alignment",
+    "scope": null
+  },
+  {
+    "term": "accuracy",
+    "definition": "in machine learning, the share of a model's predictions that are correct. It can mislead when one category is much rarer than the others: a model that never predicts the rare category can still score near 100 percent.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "adversarial example",
+    "definition": "an input altered with a small, deliberately chosen change, often too slight for a person to notice, that makes a model produce a wrong output, such as an image classifier mislabeling a picture that looks unchanged.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "AI control",
+    "definition": "safety measures designed to stop an AI system from causing harm even if it is misaligned and deliberately trying to subvert them, such as trusted models or people monitoring its actions, rather than relying on the system being aligned.",
+    "category": "Retrieval, evaluation & safety",
     "scope": null
   },
   {
@@ -546,8 +996,38 @@
     "scope": null
   },
   {
+    "term": "BLEU",
+    "definition": "a metric that scores machine-translated text by what share of its word sequences (n-grams) also appear in human reference translations, with a penalty for output that is too short. The name stands for Bilingual Evaluation Understudy.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "BM25",
+    "definition": "a ranking formula for keyword search, from the TF-IDF family, that scores a document by how often it contains the query's words and how rare those words are, with diminishing credit for repeats and an adjustment for document length.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "calibration",
+    "definition": "in machine learning, how closely a model's stated confidence matches how often it is actually right: of the predictions a well-calibrated model makes with 80 percent confidence, about 80 percent are correct.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
     "term": "chunking",
     "definition": "splitting documents into passages sized for embedding and retrieval.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "confusion matrix",
+    "definition": "a table comparing a classification model's predictions with the true labels: each cell counts the items of one actual category that were predicted as a given category. Accuracy, precision and recall can all be computed from it.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "cosine similarity",
+    "definition": "a measure of how alike two vectors are that depends only on the angle between them, not their lengths: 1 when they point the same way, 0 at right angles, -1 when opposite. A standard way to compare embeddings.",
     "category": "Retrieval, evaluation & safety",
     "scope": null
   },
@@ -564,8 +1044,20 @@
     "scope": null
   },
   {
+    "term": "differential privacy",
+    "definition": "a mathematical guarantee that an analysis's results are about as likely whether or not any one person's data is included, limiting what they reveal about anyone. It is usually achieved by adding random noise, at some cost in accuracy.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
     "term": "embedding",
     "definition": "a vector of numbers representing the meaning of text or an image, so similar items sit close together.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "F1 score",
+    "definition": "a single score that combines precision and recall as their harmonic mean, an average pulled toward the lower of the two, so a model must do well on both to score well. It ranges from 0 to 1.",
     "category": "Retrieval, evaluation & safety",
     "scope": null
   },
@@ -594,8 +1086,20 @@
     "scope": null
   },
   {
+    "term": "inverted index",
+    "definition": "a data structure behind keyword search that maps each word or term to a list of the documents containing it, often with counts or positions, so the documents matching a query's words can be found quickly.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
     "term": "jailbreak",
     "definition": "a prompt crafted to bypass a model's safety constraints.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "knowledge graph",
+    "definition": "a graph of data built to accumulate and convey knowledge about the real world: its nodes stand for things of interest, called entities, and the links between nodes, called edges, stand for the relationships among them.",
     "category": "Retrieval, evaluation & safety",
     "scope": null
   },
@@ -606,8 +1110,32 @@
     "scope": null
   },
   {
+    "term": "membership inference attack",
+    "definition": "an attack that tries to determine whether a particular record was part of a model's training data, usually by querying the model; success can expose private facts, such as someone's inclusion in a medical study.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "model inversion attack",
+    "definition": "an attack that uses access to a trained model to reconstruct sensitive information about its training data, such as a recognizable image of someone's face from a face-recognition model given only their name.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
     "term": "nearest-neighbor search (kNN / ANN)",
     "definition": "retrieving the closest vectors to a query; approximate (ANN) trades exactness for speed at scale.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "pass@k",
+    "definition": "a measure for code generation: the model produces k candidate programs per problem, a problem counts as solved if any of them passes its automated unit tests, and the score is the share of problems solved.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "precision",
+    "definition": "in machine learning, the share of the items a model labels as positive that really are positive: of everything it flagged, how much was right. It rises as false alarms fall, and often trades off against recall.",
     "category": "Retrieval, evaluation & safety",
     "scope": null
   },
@@ -618,8 +1146,26 @@
     "scope": null
   },
   {
+    "term": "recall",
+    "definition": "in machine learning, the share of the truly positive items that a model correctly labels as positive: of everything it should have found, how much it found. Also called the true positive rate; it often trades off against precision.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "receiver operating characteristic (ROC) curve",
+    "definition": "a graph of a classification model's true positive rate (real positives caught) against its false positive rate (negatives wrongly flagged) as the cutoff for calling an item positive varies. The area under it, AUC, condenses it into one number.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
     "term": "reranking",
     "definition": "a second-pass model that reorders retrieved candidates by relevance.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "ROUGE",
+    "definition": "a set of metrics that judge a machine-written summary by its overlap with one or more human-written reference summaries, counting shared units such as words, word sequences and word pairs. The name stands for Recall-Oriented Understudy for Gisting Evaluation.",
     "category": "Retrieval, evaluation & safety",
     "scope": null
   },
@@ -632,6 +1178,12 @@
   {
     "term": "sycophancy",
     "definition": "a model telling people what they seem to want to hear — agreeing, flattering, or dropping a correct answer under pushback — instead of what is accurate.",
+    "category": "Retrieval, evaluation & safety",
+    "scope": null
+  },
+  {
+    "term": "term frequency–inverse document frequency (TF-IDF)",
+    "definition": "a score for how important a word is to one document in a collection that rises the more often the word appears there and falls the more documents contain it, so words found everywhere count for little.",
     "category": "Retrieval, evaluation & safety",
     "scope": null
   },
@@ -668,6 +1220,12 @@
   {
     "term": "digital twin",
     "definition": "a continuously updated virtual model of a real system — a machine, factory, power grid, or city — used to monitor it, test changes safely, and predict failures.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "electroencephalography (EEG)",
+    "definition": "recording the brain's electrical activity through electrodes placed on the scalp, which pick up voltage changes produced by large groups of neurons firing together. It is noninvasive.",
     "category": "Frontier (growing)",
     "scope": null
   },
@@ -714,6 +1272,12 @@
     "scope": null
   },
   {
+    "term": "optogenetics",
+    "definition": "a technique that makes chosen neurons respond to light by genetically engineering them to produce light-sensitive proteins (opsins), so researchers can switch their activity on or off with light, down to millisecond timing.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
     "term": "photonic computing",
     "definition": "processing information with light instead of electric current, using tiny optical components to carry out operations such as the matrix multiplications at the heart of neural networks. It aims to run those workloads faster and on less energy than electronic chips.",
     "category": "Frontier (growing)",
@@ -722,6 +1286,12 @@
   {
     "term": "post-quantum cryptography (PQC)",
     "definition": "encryption and signature methods built to withstand quantum computers, which could break RSA and elliptic-curve cryptography. The first standards were published in 2024.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "quantum annealing",
+    "definition": "a method for optimization problems that encodes the solution as the lowest-energy state of a quantum system, then slowly reduces the quantum fluctuations that let it hop between states, so it can settle into that solution.",
     "category": "Frontier (growing)",
     "scope": null
   },
@@ -746,6 +1316,30 @@
   {
     "term": "reasoning model / test-time compute",
     "definition": "models that spend extra computation at inference to \"think\" through harder problems.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "sim-to-real transfer",
+    "definition": "training a robot's behavior in simulation, where data is cheap and mistakes are safe, then carrying it over to a physical robot, using techniques such as randomizing the simulation to close the reality gap between simulated and real worlds.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "soft robotics",
+    "definition": "the design, fabrication and control of robots built from flexible, deformable materials rather than rigid links and joints. Often inspired by nature, such robots aim to be more adaptable and safer than rigid ones.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "superconducting qubit",
+    "definition": "a qubit made from a small, nanofabricated superconducting circuit that behaves like an artificial atom: a Josephson junction, a nonlinear circuit element, spaces its energy levels unevenly so two can serve as the qubit's states.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
+    "term": "trapped-ion quantum computing",
+    "definition": "an approach to quantum computing that stores each qubit in the internal energy states of a single charged atom (ion) held in a trap. Lasers or microwaves control the ions, whose shared motion links them for multi-qubit gates.",
     "category": "Frontier (growing)",
     "scope": null
   },
