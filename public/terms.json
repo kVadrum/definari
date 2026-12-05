@@ -12,6 +12,18 @@
     "scope": null
   },
   {
+    "term": "AI system",
+    "definition": "in AI policy and regulation, a machine-based system that, for explicit or implicit objectives, infers from the input it receives how to generate outputs, such as predictions, content, recommendations or decisions, that can influence physical or virtual environments.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "algorithm",
+    "definition": "a computable set of steps for solving a problem or achieving a desired result, such as sorting a list, suited to being carried out by a computer.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "artificial intelligence (AI)",
     "definition": "systems that perform tasks normally associated with human intelligence: perception, reasoning, language, decision-making.",
     "category": "AI foundations",
@@ -30,6 +42,12 @@
     "scope": null
   },
   {
+    "term": "chain rule",
+    "definition": "in calculus, the rule for differentiating a function built by applying one function to the output of another: the derivatives of the pieces multiply. Backpropagation applies it repeatedly to compute a neural network's gradients layer by layer.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "classification",
     "definition": "a supervised learning task in which a model assigns each input to one of a fixed set of categories or classes, such as spam or not spam for an email, or which of several people a face belongs to.",
     "category": "AI foundations",
@@ -42,14 +60,56 @@
     "scope": null
   },
   {
+    "term": "connectionism",
+    "definition": "an approach in cognitive science that seeks to explain intellectual abilities with artificial neural networks, models built from many simple, highly interconnected neuron-like units, rather than with formal rules applied to sentence-like symbols, as the classical approach does.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "constrained optimization",
+    "definition": "finding the values of variables that minimize or maximize an objective function while meeting explicit conditions on those variables, called constraints, which can range from simple bounds to systems of equations and inequalities.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "convex optimization",
+    "definition": "minimizing a convex function, whose graph never rises above a straight line joining two of its points, over a convex set of allowed solutions, one containing the line between any two of its points. Every local minimum is then global.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "convexity",
+    "definition": "the property of a set that contains the whole straight line between any two of its points, or of a function whose graph never rises above the straight line joining any two points on it.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "convolutional neural network (CNN)",
     "definition": "a neural network designed for image data, in which small learned filters slide across the input, each detecting a local pattern wherever it appears. Reusing the same filters everywhere keeps the number of weights small.",
     "category": "AI foundations",
     "scope": null
   },
   {
+    "term": "correlation",
+    "definition": "a statistical relationship between two variables, usually measured by a correlation coefficient from -1 to +1: values near either end mean a strong linear relationship, values near 0 little or no linear one. It does not imply causation.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "cross-entropy",
+    "definition": "a measure of the difference between two probability distributions: the average surprise of a model that expects one distribution when outcomes actually follow the other. It is a common loss for training classifiers, scoring predicted probabilities against the true labels.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "cross-validation",
     "definition": "estimating how well a model does on unseen data by splitting the data into k parts, or folds, training k times with a different fold held out for testing each time, and averaging the k scores.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "curse of dimensionality",
+    "definition": "the difficulties that arise as data gains more dimensions, or features: the data needed to learn can grow exponentially with the dimension, and points tend to lie far apart at similar distances, undermining methods that rely on the closest examples.",
     "category": "AI foundations",
     "scope": null
   },
@@ -66,6 +126,12 @@
     "scope": null
   },
   {
+    "term": "density estimation",
+    "definition": "reconstructing, from a set of observed data points, the probability density function that generated them, which describes how probability is spread across possible values. A histogram is a simple estimate; kernel density estimation gives a smooth one.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "diffusion model",
     "definition": "a generative model trained to undo a gradual process of adding noise: it learns to remove noise step by step, so it can start from pure random noise and refine it into an image, audio clip, or video.",
     "category": "AI foundations",
@@ -78,8 +144,20 @@
     "scope": null
   },
   {
+    "term": "empirical risk minimization (ERM)",
+    "definition": "a learning principle that picks the model with the lowest average loss on the training data, its empirical risk, as a stand-in for its error on unseen data, which cannot be measured directly. Without care, it can overfit.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "encoder-decoder architecture",
     "definition": "a model built in two parts: an encoder that reads an input sequence of any length and condenses it into an internal representation, and a decoder that generates an output sequence from that representation, one token at a time.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "entropy",
+    "definition": "in information theory, a measure of how unpredictable an uncertain outcome is, given the probabilities of its possible values: the average information, often counted in bits, that learning the outcome provides. It is highest when all values are equally likely.",
     "category": "AI foundations",
     "scope": null
   },
@@ -108,6 +186,12 @@
     "scope": null
   },
   {
+    "term": "frame (knowledge representation)",
+    "definition": "in knowledge representation, a data structure describing a stereotyped object or situation, such as a living room or a birthday party, with slots for its parts and attributes that are filled with specific values or with defaults.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "generative adversarial network (GAN)",
     "definition": "a generative model made of two networks trained against each other: a generator that produces synthetic samples and a discriminator that tries to tell them from real data. Each improves by trying to beat the other.",
     "category": "AI foundations",
@@ -122,6 +206,12 @@
   {
     "term": "GPU / TPU / accelerator",
     "definition": "specialized chips for the massively parallel matrix math that training and inference demand.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "gradient",
+    "definition": "the vector of a function's partial derivatives, each measuring how the output changes as one input changes alone. It points in the direction in which the function increases fastest, so gradient descent steps the opposite way.",
     "category": "AI foundations",
     "scope": null
   },
@@ -156,8 +246,20 @@
     "scope": null
   },
   {
+    "term": "Kullback–Leibler divergence (KL divergence)",
+    "definition": "a measure of how one probability distribution differs from another: the average extra cost of encoding outcomes with the second when they actually follow the first. Also called relative entropy, it is never negative and is not symmetric.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "label",
     "definition": "in supervised learning, the correct answer attached to an example in the data: the value a model learns to predict, such as spam or not spam for an email.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "Lagrange multipliers",
+    "definition": "variables, one per constraint, used when optimizing a function subject to constraints: the constraints are added to the function as a weighted sum, forming the Lagrangian, and each multiplier is a weight setting how heavily breaking its constraint is penalized.",
     "category": "AI foundations",
     "scope": null
   },
@@ -170,6 +272,12 @@
   {
     "term": "learning rate",
     "definition": "a hyperparameter that sets how large a step gradient descent takes each time it adjusts a model's weights. Too small and training is slow; too large and it can overshoot the minimum of the loss and fail to settle.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "linear algebra",
+    "definition": "the branch of mathematics that studies vectors and linear maps, functions on vectors that preserve addition and scaling, often written as matrices. Machine learning uses it to express computations such as a network layer's weighted sums.",
     "category": "AI foundations",
     "scope": null
   },
@@ -210,14 +318,56 @@
     "scope": null
   },
   {
+    "term": "Markov chain",
+    "definition": "a random process that moves step by step among a set of states, where the probability of each move depends only on the current state, not on the states the process passed through before.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "Markov decision process (MDP)",
     "definition": "a mathematical model of sequential decisions: states, actions, the probability that each action leads from one state to another, and the reward it earns. What happens next depends only on the current state and action.",
     "category": "AI foundations",
     "scope": null
   },
   {
+    "term": "matrix calculus",
+    "definition": "the extension of calculus to functions of vectors and matrices: rules for taking derivatives with respect to many variables at once, arranged as vectors and matrices. Neural networks are trained using such derivatives of a loss function.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "maximum likelihood estimation (MLE)",
+    "definition": "a method for estimating a statistical model's parameters by choosing the values under which the observed data are most probable. In regression, minimizing squared error is equivalent to it when the errors are assumed to be normally distributed.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "model",
+    "definition": "in machine learning, a mathematical function, with adjustable parameters set by training on data, that turns inputs into outputs such as predictions. The word also names the trained artifact itself: its structure plus its learned parameter values.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "neural network",
     "definition": "a model of interconnected \"neurons\" (weighted sums plus nonlinearities) that learns to map inputs to outputs.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "nonparametric model",
+    "definition": "a model that cannot be described by a fixed, finite set of parameters: the amount of information it keeps about its training data grows as the data grows. Despite the name, it has parameters, in principle infinitely many.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "norm",
+    "definition": "a function that measures a vector's length, or magnitude, as a nonnegative number: zero only for the zero vector, scaling in proportion when the vector is scaled, and never larger for a sum of vectors than their lengths added.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "optimization",
+    "definition": "finding the values of variables that make a function, the objective, as small or as large as possible, often within constraints on those values. Training a machine learning model uses it to reduce a loss function on the training data.",
     "category": "AI foundations",
     "scope": null
   },
@@ -234,6 +384,12 @@
     "scope": null
   },
   {
+    "term": "parametric model",
+    "definition": "a model with a fixed, finite number of parameters: once they are fitted to the training data, they capture everything the model uses to make predictions, so the data itself need not be kept. Linear regression is an example.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "policy (reinforcement learning)",
     "definition": "the rule an agent follows to choose an action in each state, either picking one action per state or assigning a probability to each possible action. Reinforcement learning searches for one that maximizes long-run reward.",
     "category": "AI foundations",
@@ -246,6 +402,18 @@
     "scope": null
   },
   {
+    "term": "probability density function (PDF)",
+    "definition": "a function describing a continuous random quantity as a curve: the area under it between two values is the probability of falling between them, and the whole area is 1. Its height is not a probability, and can exceed 1.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "probability distribution",
+    "definition": "a description of how likely each possible value of a random quantity is: separate values each get a probability, together summing to 1; for continuous values, the area under a curve over an interval gives the probability.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "Q-learning",
     "definition": "a reinforcement learning method that learns, by trial and error, how much long-run reward each action is worth in each state, with no model of the environment. It can learn the optimal policy even while taking suboptimal or random actions.",
     "category": "AI foundations",
@@ -254,6 +422,12 @@
   {
     "term": "random forest",
     "definition": "a model made of many decision trees, each trained on a random sample of the data and choosing each split from a random subset of features, whose predictions are combined by voting or averaging.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "random variable",
+    "definition": "a quantity whose value depends on the outcome of a random experiment, such as the number of heads in ten coin tosses; formally, a function that assigns a number to each possible outcome.",
     "category": "AI foundations",
     "scope": null
   },
@@ -282,6 +456,12 @@
     "scope": null
   },
   {
+    "term": "representation learning",
+    "definition": "learning, from data, how to represent it, for example as feature vectors, so that useful information is easier to extract when building classifiers or other predictors, with less reliance on features designed by hand.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
     "term": "residual connection",
     "definition": "a shortcut that adds the input of a block of layers directly to its output, so the block only has to learn a correction to it. It makes very deep networks easier to train.",
     "category": "AI foundations",
@@ -290,6 +470,18 @@
   {
     "term": "self-play",
     "definition": "a training method in which an agent learns by playing against copies or earlier versions of itself, so it can learn without human opponents or recorded games.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "semi-supervised learning",
+    "definition": "training a model on data in which only some examples are labeled, typically few labeled and many unlabeled, to learn more than the labels alone allow. Unlabeled data can hurt when the method's assumptions do not fit the problem.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "singular value decomposition (SVD)",
+    "definition": "a factorization that writes any matrix as the product of three matrices: two orthogonal matrices, whose columns are perpendicular unit vectors, with a diagonal matrix of scaling factors, the singular values, between them.",
     "category": "AI foundations",
     "scope": null
   },
@@ -356,6 +548,12 @@
   {
     "term": "variational autoencoder (VAE)",
     "definition": "an autoencoder whose encoder maps each input to a probability distribution over a hidden (latent) space rather than a single point. Decoding points sampled from that space generates synthetic data.",
+    "category": "AI foundations",
+    "scope": null
+  },
+  {
+    "term": "vector space",
+    "definition": "a set of objects, called vectors, that can be added and multiplied by numbers, called scalars, with every result staying in the set and both operations following natural algebraic rules, such as addition giving the same answer in either order.",
     "category": "AI foundations",
     "scope": null
   },
