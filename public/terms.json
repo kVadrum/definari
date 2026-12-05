@@ -1554,6 +1554,12 @@
     "scope": null
   },
   {
+    "term": "world action model (WAM)",
+    "definition": "a model that controls a robot by predicting the future state of its surroundings, for example as video frames, and generating its actions from or alongside that prediction, rather than mapping observations directly to actions or only forecasting outcomes.",
+    "category": "Frontier (growing)",
+    "scope": null
+  },
+  {
     "term": "world model",
     "definition": "a system that learns an internal simulation of an environment to predict outcomes and plan.",
     "category": "Frontier (growing)",

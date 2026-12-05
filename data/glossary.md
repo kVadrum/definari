@@ -293,6 +293,7 @@ terms are added as the field moves.
 - **soft robotics** — the design, fabrication and control of robots built from flexible, deformable materials rather than rigid links and joints. Often inspired by nature, such robots aim to be more adaptable and safer than rigid ones.
 - **electroencephalography (EEG)** — recording the brain's electrical activity through electrodes placed on the scalp, which pick up voltage changes produced by large groups of neurons firing together. It is noninvasive.
 - **optogenetics** — a technique that makes chosen neurons respond to light by genetically engineering them to produce light-sensitive proteins (opsins), so researchers can switch their activity on or off with light, down to millisecond timing.
+- **world action model (WAM)** — a model that controls a robot by predicting the future state of its surroundings, for example as video frames, and generating its actions from or alongside that prediction, rather than mapping observations directly to actions or only forecasting outcomes.
 
 ---
 *Definari · clear definitions for the frontier of technology · a public, open work in progress.*

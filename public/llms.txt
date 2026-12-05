@@ -1,6 +1,6 @@
 # Definari
 
-> A plain-language, vendor-neutral glossary of AI, agentic engineering, and frontier technology — 260 terms across 7 categories. "Define the frontier."
+> A plain-language, vendor-neutral glossary of AI, agentic engineering, and frontier technology — 261 terms across 7 categories. "Define the frontier."
 
 Definitions aim to be short, correct, and jargon-light, and to describe the
 field rather than any one vendor. This file is generated from the glossary
@@ -288,4 +288,5 @@ Attribution: "Definari by KeMeK Network — https://definari.com".
 - **trapped-ion quantum computing**: an approach to quantum computing that stores each qubit in the internal energy states of a single charged atom (ion) held in a trap. Lasers or microwaves control the ions, whose shared motion links them for multi-qubit gates.
 - **vision-language model (VLM)**: a model trained on paired images and text so it can connect the two: describing an image, answering questions about it, or finding the pictures that match a written description.
 - **vision-language-action model (VLA)**: a model that takes camera images and a plain-language instruction and outputs robot actions, extending vision-language models into physical control.
+- **world action model (WAM)**: a model that controls a robot by predicting the future state of its surroundings, for example as video frames, and generating its actions from or alongside that prediction, rather than mapping observations directly to actions or only forecasting outcomes.
 - **world model**: a system that learns an internal simulation of an environment to predict outcomes and plan.
