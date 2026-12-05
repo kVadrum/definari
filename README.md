@@ -44,7 +44,9 @@ The test suite compares the committed files against a fresh build, so a glossary
   - `index.html`, `styles.css` and `app.js` make up the page, which renders `terms.json` in the browser.
   - `fonts/` holds the Fraunces and IBM Plex Mono subsets, self-hosted.
   - `_headers` sets the response headers, including a strict Content-Security-Policy.
-  - `llms.txt` (the whole glossary as plain text, generated with `terms.json`), `favicon.svg`, `robots.txt`, `sitemap.xml` and `og.png` (the social card) complete the set.
+  - `favicon.svg` is the site icon.
+    `favicon.ico` (16, 32 and 48 px) and `apple-touch-icon.png` (180 px) are rendered from it for browsers and devices that do not use an SVG icon, so a change to the SVG means rendering both again.
+  - `llms.txt` (the whole glossary as plain text, generated with `terms.json`), `robots.txt`, `sitemap.xml` and `og.png` (the social card) complete the set.
 - `scripts/og-card.html` is the source for `public/og.png`, the social card for both the site and the repository.
 - `wrangler.jsonc` deploys `public/` as a Cloudflare Workers static-assets site.
 
