@@ -1,0 +1,44 @@
+{
+  "term": "boosting",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "ensembles",
+  "status": "established",
+  "definition": "a method that builds an accurate model from many weak ones, each only slightly better than random guessing: they are trained in sequence, often stressing the examples earlier ones got wrong, and combined by a weighted vote or sum.",
+  "note": null,
+  "origin": "Kearns and Valiant first asked whether a weak learner could be boosted into a strong one; Schapire gave the first provable polynomial-time boosting algorithm in 1989",
+  "sources": [
+    {
+      "url": "https://www.schapire.net/papers/msri.pdf",
+      "title": "The Boosting Approach to Machine Learning: An Overview (in Nonlinear Estimation and Classification, Springer, 2003)",
+      "publisher": "Robert E. Schapire (author-hosted; AT&T Labs Research)",
+      "year": 2003,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote19.html",
+      "title": "19: Boosting (CS4780/5780 lecture notes, Fall 2018)",
+      "publisher": "Cornell University",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "title": "1.11. Ensembles: Gradient boosting, random forests, bagging, voting, stacking (scikit-learn User Guide)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

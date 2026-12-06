@@ -1,0 +1,38 @@
+{
+  "term": "Gaussian mixture model",
+  "aliases": [
+    "GMM",
+    "mixture of Gaussians"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "a probabilistic model that treats data as drawn from a weighted mix of a finite number of Gaussian, or bell-shaped, distributions, each with its own center and spread. It is used for density estimation and for clustering.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/mixture.html",
+      "title": "2.1. Gaussian mixture models (scikit-learn User Guide)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://www.ocw.mit.edu/courses/6-867-machine-learning-fall-2006/735de5b1396c8364cc51a5b1d479760e_lec16.pdf",
+      "title": "6.867 Machine learning, lecture 16 (Jaakkola), Fall 2006",
+      "publisher": "MIT OpenCourseWare (Tommi Jaakkola)",
+      "year": 2006,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

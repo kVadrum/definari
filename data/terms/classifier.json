@@ -1,0 +1,44 @@
+{
+  "term": "classifier",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "supervised-methods",
+  "status": "established",
+  "definition": "a model that assigns each input to one of a finite set of discrete categories, or classes, carrying out classification. Some also output scores or probability estimates, which a threshold can turn into a class decision.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/glossary.html",
+      "title": "Glossary of Common Terms and API Elements (entry 'classifier')",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://ai.stanford.edu/~ronnyk/glossary.html",
+      "title": "Glossary of Terms (Machine Learning, vol. 30, pp. 271-274, special issue on Applications of Machine Learning and the Knowledge Discovery Process)",
+      "publisher": "Kluwer Academic Publishers (Ron Kohavi and Foster Provost; author-hosted)",
+      "year": 1998,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://introml.mit.edu/notes/classification.html",
+      "title": "4 Classification (6.390 Intro to Machine Learning lecture notes)",
+      "publisher": "MIT",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

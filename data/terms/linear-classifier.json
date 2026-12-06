@@ -1,0 +1,35 @@
+{
+  "term": "linear classifier",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "supervised-methods",
+  "status": "established",
+  "definition": "a classifier that decides from a weighted sum of an input's features plus a constant, or one such sum per class. With two classes, the boundary between them is flat: a line, a plane, or a hyperplane in more dimensions.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs231n.github.io/linear-classify/",
+      "title": "Linear Classification (CS231n Deep Learning for Computer Vision course notes)",
+      "publisher": "Stanford University (CS231n)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://introml.mit.edu/notes/dev/classification.html",
+      "title": "4 Classification (6.390 Intro to Machine Learning lecture notes), section 4.2 Linear classifiers",
+      "publisher": "MIT",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

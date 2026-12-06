@@ -1,0 +1,44 @@
+{
+  "term": "sparse coding",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "unsupervised-methods",
+  "status": "established",
+  "definition": "representing each data point as a weighted combination of a few elements, or atoms, chosen from a larger set called a dictionary, so most weights are zero. The dictionary can be fixed in advance or learned from data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/decomposition.html",
+      "title": "2.5 Decomposing signals in components (scikit-learn User Guide), section 2.5.4 Dictionary Learning",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://www.deeplearningbook.org/contents/linear_factors.html",
+      "title": "Chapter 13 Linear Factor Models, section 13.4 Sparse Coding (Deep Learning)",
+      "publisher": "Goodfellow, Bengio and Courville (MIT Press, author-hosted HTML)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://jmlr.org/papers/v11/mairal10a.html",
+      "title": "Online Learning for Matrix Factorization and Sparse Coding",
+      "publisher": "Journal of Machine Learning Research (Mairal, Bach, Ponce, Sapiro)",
+      "year": 2010,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "ridge regression",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "supervised-methods",
+  "status": "established",
+  "definition": "linear regression, which predicts a number as a weighted sum of input features, with a penalty proportional to the sum of the squared weights added to the squared error, shrinking the weights toward zero to curb overfitting.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+      "title": "1.1 Linear Models (scikit-learn User Guide), section 1.1.2 Ridge regression and classification",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://introml.mit.edu/notes/dev/regression.html",
+      "title": "2 Regression (6.390 Intro to Machine Learning lecture notes), sections 2.7.1-2.7.2",
+      "publisher": "MIT",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

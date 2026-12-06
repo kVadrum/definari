@@ -1,0 +1,37 @@
+{
+  "term": "naive Bayes",
+  "aliases": [
+    "naive Bayes classifier"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "a family of classifiers based on Bayes' theorem that pick the class making an input's features most probable, weighted by how common each class is, naively assuming the features are independent of one another once the class is known.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/naive_bayes.html",
+      "title": "1.9 Naive Bayes (scikit-learn User Guide)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote05.html",
+      "title": "Lecture 5: Bayes Classifier and Naive Bayes (CS4780 Machine Learning for Intelligent Systems, Fall 2018)",
+      "publisher": "Cornell University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

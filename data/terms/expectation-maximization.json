@@ -1,0 +1,38 @@
+{
+  "term": "expectation maximization",
+  "aliases": [
+    "EM",
+    "EM algorithm"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "an iterative method for maximum likelihood estimation from incomplete data, with some values missing or hidden. Each round averages the log-likelihood over the possible missing values given the current parameters, then re-estimates the parameters to maximize that average.",
+  "note": null,
+  "origin": "Dempster, Laird and Rubin, 1977",
+  "sources": [
+    {
+      "url": "https://academic.oup.com/jrsssb/article/39/1/1/7027539",
+      "title": "Maximum Likelihood from Incomplete Data Via the EM Algorithm (Journal of the Royal Statistical Society: Series B, 39(1))",
+      "publisher": "Royal Statistical Society / Oxford University Press (A. P. Dempster, N. M. Laird, D. B. Rubin)",
+      "year": 1977,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://people.ece.uw.edu/bilmes/p/mypubs/bilmes1997-em.pdf",
+      "title": "A Gentle Tutorial of the EM Algorithm and its Application to Parameter Estimation for Gaussian Mixture and Hidden Markov Models (TR-97-021)",
+      "publisher": "International Computer Science Institute and U.C. Berkeley (Jeff A. Bilmes; author-hosted)",
+      "year": 1998,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "generalized linear model",
+  "aliases": [
+    "GLM"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "supervised-methods",
+  "status": "established",
+  "definition": "a family of statistical models in which a link function ties the predicted value to a weighted sum of the inputs, and the outcome can follow a normal, binomial, Poisson or similar distribution. Logistic regression is one.",
+  "note": null,
+  "origin": "Nelder and Wedderburn, 1972",
+  "sources": [
+    {
+      "url": "https://repository.rothamsted.ac.uk/item/8v5q8/generalized-linear-models",
+      "title": "Generalized linear models (Journal of the Royal Statistical Society, Series A, 135(3), 370-384)",
+      "publisher": "Rothamsted Research repository (J. A. Nelder and R. W. M. Wedderburn)",
+      "year": 1972,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/linear_model.html",
+      "title": "1.1. Linear Models, section 1.1.12 Generalized Linear Models (scikit-learn User Guide)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}
