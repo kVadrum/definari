@@ -12,7 +12,6 @@ artificial-intelligence
 attention
 autonomy-level
 autoregressive
-benchmark-eval
 bias
 brain-computer-interface
 catastrophic-forgetting
@@ -32,6 +31,7 @@ direct-preference-optimization
 distillation
 embedding
 embodied-ai
+eval
 federated-learning
 fine-tuning
 foundation-model

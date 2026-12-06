@@ -1,11 +1,13 @@
 {
-  "term": "benchmark / eval",
-  "aliases": [],
+  "term": "eval",
+  "aliases": [
+    "evals"
+  ],
   "scope": null,
   "section": "evaluation",
-  "subsection": "benchmark-design",
+  "subsection": "methods",
   "status": null,
-  "definition": "a standardized test or custom suite measuring capability, quality, or regression.",
+  "definition": "a custom suite of tests measuring capability, quality, or regression.",
   "note": null,
   "origin": null,
   "sources": [],
