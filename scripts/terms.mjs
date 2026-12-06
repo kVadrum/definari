@@ -30,7 +30,10 @@ export const MAX_NOTE_WORDS = 80;
 // membership is frozen too. data/unverified-snapshot.txt is the list as it stood
 // on 2026-12-06 and never changes; an entry may be listed only if the snapshot
 // holds it, or if a snapshot entry that is gone was renamed to it, which
-// data/legacy-anchors.json records for every rename.
+// data/legacy-anchors.json records for every rename. A rename is taken on
+// trust: deleting a snapshot entry and mapping it onto a new unsourced file is
+// still a swap, so a new mapping onto a listed entry is a review stop, as any
+// change to the snapshot is.
 export const LEGACY_CUTOFF = '2026-12-04';
 export const UNVERIFIED_CEILING = 118;
 
@@ -312,8 +315,9 @@ export function checkStore({ entries, sections, unverified, unverifiedSnapshot =
   if (unverified.length > UNVERIFIED_CEILING) {
     problems.push(`data/unverified.txt: ${unverified.length} entries; the most is ${UNVERIFIED_CEILING}, and the list never grows`);
   }
-  // An absent or unreadable snapshot is an empty one, so every listed entry is
-  // refused: the check fails closed rather than going quiet.
+  // An absent snapshot is an empty one, so every listed entry is refused: the
+  // check fails closed rather than going quiet. An unreadable one throws, which
+  // stops the build as well.
   const frozen = new Set(unverifiedSnapshot);
   const renamedTo = new Set();
   if (legacyAnchors && typeof legacyAnchors === 'object') {

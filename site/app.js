@@ -332,20 +332,31 @@ function scrollsItself(el) {
   }
   return false;
 }
+// A press steps from where the last one was headed, as the browser's own paging
+// does. Measured from where a smooth scroll is mid-animation, two presses 60 ms
+// apart moved one page, and PageDown then PageUp ended above the start. The
+// target lapses when a scroll ends or arrives, or when the reader takes over
+// with the wheel, touch, a pointer or another key.
+let pagingTo = null;
+const dropTarget = () => { pagingTo = null; };
+for (const type of ['scrollend', 'wheel', 'touchstart', 'pointerdown']) addEventListener(type, dropTarget, { passive: true });
+addEventListener('scroll', () => { if (pagingTo !== null && Math.abs(scrollY - pagingTo) < 1) dropTarget(); }, { passive: true });
 addEventListener('keydown', (e) => {
   if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
   const space = e.key === ' ';
-  if (!space && e.key !== 'PageDown' && e.key !== 'PageUp') return;
+  if (!space && e.key !== 'PageDown' && e.key !== 'PageUp') return dropTarget();
   const t = e.target;
   if (t.closest?.('textarea, select, [contenteditable]')) return;
   if (space && t.closest?.('input, button, summary, [role="button"]')) return;
   if (scrollsItself(t)) return;
   e.preventDefault();
-  const step = Math.max((document.documentElement.clientHeight - controlsEl.offsetHeight) * 0.875, 40);
+  const root = document.documentElement;
+  const step = Math.max((root.clientHeight - controlsEl.offsetHeight) * 0.875, 40);
   const down = space ? !e.shiftKey : e.key === 'PageDown';
+  pagingTo = Math.min(Math.max((pagingTo ?? scrollY) + (down ? step : -step), 0), root.scrollHeight - root.clientHeight);
   // 'auto' takes the page's scroll-behavior, smooth unless the reader asked for
   // reduced motion; a held key jumps, since smooth steps would pile up.
-  scrollBy({ top: down ? step : -step, behavior: e.repeat ? 'instant' : 'auto' });
+  scrollTo({ top: pagingTo, behavior: e.repeat ? 'instant' : 'auto' });
 });
 
 addEventListener('hashchange', () => flashTarget());
