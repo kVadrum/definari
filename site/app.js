@@ -1,8 +1,8 @@
 // Definari — vanilla, no framework or bundler. Fetches terms.json, filters live.
 //
 // Rendering stays on DOM APIs rather than innerHTML: the definitions are
-// prose from a markdown file, and a glossary that grows by editing text
-// should never be one stray character away from injecting markup.
+// prose from hand- and machine-edited term files, and a glossary that grows
+// by editing text should never be one stray character away from injecting markup.
 
 // The version the colophon shows. scripts/build.mjs replaces the placeholder
 // with package.json's version, and refuses to build if the line is missing.
@@ -170,6 +170,8 @@ function renderCats() {
 
     btn.addEventListener('click', () => {
       activeCat = c;
+      // The spot Escape would restore belongs to a list this click just replaced.
+      readingAt = null;
       for (const b of catsEl.children) b.setAttribute('aria-pressed', String(b === btn));
       render();
       startMatchesUnderBar();
@@ -283,6 +285,14 @@ function startMatchesUnderBar() {
 let readingAt = null;
 
 searchEl.addEventListener('input', () => {
+  // An emptied field ends the search however it was emptied, as Escape does, so
+  // a spot remembered for an abandoned search is never restored by a later one.
+  if (searchEl.value === '') {
+    render();
+    if (readingAt !== null) scrollTo({ top: readingAt, behavior: 'instant' });
+    readingAt = null;
+    return;
+  }
   if (readingAt === null) readingAt = scrollY;
   render();
   startMatchesUnderBar();

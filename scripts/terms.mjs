@@ -30,7 +30,8 @@ export const UNVERIFIED_CEILING = 118;
 // The one slug rule. A slug is the headword's full form, lowercase ASCII with
 // hyphens. The symbols that carry meaning are spelled out, so "A* search" and
 // "A search" cannot collide; accents fold to their letters, and an apostrophe
-// joins rather than splits ("Moore's law" -> moores-law).
+// joins rather than splits ("Moore's law" -> moores-law), whichever of the
+// four apostrophe-like characters it is written with.
 // Letters with no decomposition are spelled the way their names are written in
 // English ("β-VAE" -> beta-vae), so a slug never silently drops a letter.
 const SPELLED = { '*': ' star ', '+': ' plus ', '&': ' and ', '@': ' at ' };
@@ -41,7 +42,7 @@ GREEK['ς'] = ' sigma ';
 export const slugify = (text) => text
   .normalize('NFKD').replace(/[\u0300-\u036f]/g, '')
   .toLowerCase()
-  .replace(/['’]/g, '')
+  .replace(/['‘’ʼ]/g, '')
   .replace(/[*+&@]/g, (c) => SPELLED[c])
   .replace(/[ßæœøđðłþı]/g, (c) => LATIN[c])
   .replace(/[\u03b1-\u03c9]/g, (c) => GREEK[c] ?? '-')
@@ -59,10 +60,12 @@ const fold = (s) => s.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim(
 const isDate = (s) => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s)
   && !Number.isNaN(Date.parse(`${s}T00:00:00Z`)) && new Date(`${s}T00:00:00Z`).toISOString().startsWith(s);
 const isText = (s) => typeof s === 'string' && s.trim() !== '' && s === s.trim();
-// Control and format characters, and the Unicode line and paragraph separators:
-// line breaks to many readers, or text a reader cannot see (bidi overrides,
-// zero-width characters, the tag characters that smuggle instructions to models).
-const INVISIBLE = /[\p{Cc}\p{Cf}\p{Zl}\p{Zp}]/u;
+// Control and format characters, the Unicode line and paragraph separators, and
+// every default-ignorable code point: line breaks to many readers, or text a
+// reader cannot see (bidi overrides, zero-width characters, the tag characters
+// and variation selectors that smuggle instructions to models, Hangul fillers).
+// The braille blank is neither, and renders as nothing, so it is named.
+const INVISIBLE = /[\p{Cc}\p{Cf}\p{Zl}\p{Zp}\p{Default_Ignorable_Code_Point}\u2800]/u;
 const LINK = /[a-z][a-z0-9+.-]*:\/\/|www\.|\b(?:javascript|mailto|vbscript|data|file):(?=\S)|[\w.+-]+@[\w-]+\.[a-z]{2,}/i;
 const words = (s) => s.split(/\s+/).filter(Boolean).length;
 
@@ -184,7 +187,9 @@ export function checkEntry(slug, e, sectionsBySlug) {
     if (verified && (e.sources.length < 2 || !e.sources.some((s) => s?.kind === 'primary'))) {
       p.push('a verified entry needs at least two sources, one of them primary');
     }
-    const urls = e.sources.map((s) => s?.url).filter(isHttpsUrl).map((u) => { const x = new URL(u); x.hash = ''; return x.href; });
+    // One page however its URL ends: a fragment or a trailing slash.
+    const page = (u) => { const x = new URL(u); x.hash = ''; x.pathname = x.pathname.replace(/\/+$/, ''); return x.href; };
+    const urls = e.sources.map((s) => s?.url).filter(isHttpsUrl).map(page);
     if (new Set(urls).size !== urls.length) p.push('two sources are one page');
     // A verified entry's sources were opened when it was verified: none later,
     // none left unopened, and none published after the entry was written.
@@ -250,26 +255,30 @@ export function checkStore({ entries, sections, unverified, legacyAnchors }) {
   }
 
   const slugs = new Set(entries.map((x) => x.slug));
-  const senses = new Map(); // folded term + scope -> first slug
-  const names = new Map(); // folded term -> slugs carrying it as a term
+  // Two names are one when their slugs are, so "chain of thought" and
+  // "chain-of-thought" collide here as they would in a URL. A name with nothing
+  // to slug falls back to its folded form rather than colliding with every other.
+  const nameKey = (s) => slugify(s) || fold(s);
+  const senses = new Map(); // term + scope, keyed -> first slug
+  const names = new Map(); // keyed term -> slugs carrying it as a term
   for (const { slug, entry } of sound) {
-    const key = `${fold(entry.term)}\u0000${typeof entry.scope === 'string' ? fold(entry.scope) : ''}`;
+    const key = `${nameKey(entry.term)}\u0000${typeof entry.scope === 'string' ? nameKey(entry.scope) : ''}`;
     if (senses.has(key)) {
       const scope = typeof entry.scope === 'string' ? ` (${entry.scope})` : '';
       problems.push(`duplicate term: ${entry.term}${scope} is defined by both ${at(senses.get(key))} and ${at(slug)}`);
     } else senses.set(key, slug);
-    names.set(fold(entry.term), [...(names.get(fold(entry.term)) ?? []), slug]);
+    names.set(nameKey(entry.term), [...(names.get(nameKey(entry.term)) ?? []), slug]);
   }
   const aliasOwner = new Map();
   for (const { slug, entry } of sound) {
     if (!Array.isArray(entry.aliases)) continue;
     for (const alias of entry.aliases) {
       if (!isText(alias)) continue;
-      const other = (names.get(fold(alias)) ?? []).find((s) => s !== slug);
+      const other = (names.get(nameKey(alias)) ?? []).find((s) => s !== slug);
       if (other) problems.push(`alias collision: "${alias}" in ${at(slug)} is the term of ${at(other)}`);
-      const owner = aliasOwner.get(fold(alias));
+      const owner = aliasOwner.get(nameKey(alias));
       if (owner && owner !== slug) problems.push(`alias collision: "${alias}" is an alias of both ${at(owner)} and ${at(slug)}`);
-      else aliasOwner.set(fold(alias), slug);
+      else aliasOwner.set(nameKey(alias), slug);
     }
     for (const field of ['related', 'distinct_from']) {
       if (!Array.isArray(entry[field])) continue;

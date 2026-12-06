@@ -372,8 +372,11 @@ a:hover {
   -webkit-mask-image: linear-gradient(to right, transparent, #000 1.25rem, #000 calc(100% - 2.5rem), transparent);
   mask-image: linear-gradient(to right, transparent, #000 1.25rem, #000 calc(100% - 2.5rem), transparent);
 }
-.cats::-webkit-scrollbar {
-  display: none;
+/* Older WebKit ignores scrollbar-width, so this rule hides the bar there too; it is kept off mouse pointers, which have no other way to scroll. */
+@media (hover: none), (pointer: coarse), (pointer: none) {
+  .cats::-webkit-scrollbar {
+    display: none;
+  }
 }
 /* A mouse cannot swipe, so where the pointer is a mouse the overflow shows as a
    thin rule it can drag, instead of being taken over by the wheel. */

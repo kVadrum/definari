@@ -5,7 +5,7 @@
   "section": "foundations",
   "subsection": "optimization",
   "status": "established",
-  "definition": "variables, one per constraint, used when optimizing a function subject to constraints: the constraints are added to the function as a weighted sum, forming the Lagrangian, and each multiplier is a weight setting how heavily breaking its constraint is penalized.",
+  "definition": "variables, one per constraint, that weight the constraints when they are added to a function being optimized, forming the Lagrangian. Their optimal values, found with the solution, typically measure how sensitive the best achievable value is to each constraint.",
   "note": null,
   "origin": null,
   "sources": [

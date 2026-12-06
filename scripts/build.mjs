@@ -44,8 +44,18 @@ export function buildSite(root, out) {
   writeFileSync(join(tmp, 'terms.json'), serializePublic(rows));
   writeFileSync(join(tmp, 'llms.txt'), renderLlms(rows, store.sections));
   writeFileSync(join(tmp, 'legacy-anchors.json'), readFileSync(join(root, 'data', 'legacy-anchors.json')));
-  rmSync(out, { recursive: true, force: true });
-  renameSync(tmp, out);
+  // The old build is set aside, not deleted, until the new one is in place, so
+  // a failed rename puts it back instead of leaving no dist/ at all.
+  const old = `${out}.old`;
+  rmSync(old, { recursive: true, force: true });
+  if (existsSync(out)) renameSync(out, old);
+  try {
+    renameSync(tmp, out);
+  } catch (err) {
+    if (existsSync(old)) renameSync(old, out);
+    throw err;
+  }
+  rmSync(old, { recursive: true, force: true });
   return { errors, rows, sections: store.sections, version };
 }
 

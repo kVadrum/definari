@@ -10,11 +10,20 @@
   "origin": "pioneered in the 1940s; revived in the 1980s",
   "sources": [
     {
+      "url": "https://www.uh.edu/~garson/CogSciNotes.htm",
+      "title": "Phil 3395 Introduction to Cognitive Science, course notes",
+      "publisher": "University of Houston (James Garson)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
       "url": "https://plato.stanford.edu/entries/connectionism/",
       "title": "Connectionism (Stanford Encyclopedia of Philosophy, substantive revision 2019)",
       "publisher": "Stanford Encyclopedia of Philosophy (Cameron Buckner, James Garson)",
       "year": null,
-      "kind": "primary",
+      "kind": "secondary",
       "opened": "2026-12-05",
       "archived": null
     },

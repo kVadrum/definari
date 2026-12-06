@@ -19,3 +19,4 @@ node_modules/
 # Built at deploy by `npm run build` (Cloudflare Workers Builds), never committed
 dist/
 dist.tmp/
+dist.old/

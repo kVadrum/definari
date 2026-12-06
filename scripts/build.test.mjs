@@ -69,7 +69,9 @@ const entry = (term, extra = {}) => ({
 });
 const CLEAN = { alpha: entry('alpha'), beta: entry('beta') };
 
-function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION__';\n", extra = {} } = {}) {
+// `prior` leaves a dist/ from an earlier build in place, holding one file the
+// new build would not write.
+function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION__';\n", extra = {}, prior = false } = {}) {
   const dir = mkdtempSync(join(tmpdir(), 'definari-build-'));
   try {
     for (const d of ['data/terms', 'scripts', 'site']) mkdirSync(join(dir, d), { recursive: true });
@@ -84,6 +86,10 @@ function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION
     const unverified = slugs.filter((s) => terms[s].verified === null).sort();
     writeFileSync(join(dir, 'data', 'unverified.txt'), unverified.map((s) => `${s}\n`).join(''));
     for (const [f, text] of Object.entries(extra)) writeFileSync(join(dir, f), text);
+    if (prior) {
+      mkdirSync(join(dir, 'dist'));
+      writeFileSync(join(dir, 'dist', 'prior.txt'), 'the last good build\n');
+    }
     // Timeout because `node --test` imposes none: a script that hangs would hang
     // CI rather than fail it, and a gate that can hang is worse than one that is
     // merely wrong — nobody reads a run that never ends.
@@ -91,7 +97,10 @@ function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION
     // Read now: the finally below deletes the fixture tree.
     const read = (f) => (existsSync(join(dir, 'dist', f)) ? readFileSync(join(dir, 'dist', f), 'utf8') : null);
     const dist = Object.fromEntries(['app.js', ...GENERATED].map((f) => [f, read(f)]));
-    return { ...run, wrote: existsSync(join(dir, 'dist')) || existsSync(join(dir, 'dist.tmp')), dist };
+    const left = ['dist.tmp', 'dist.old'].filter((d) => existsSync(join(dir, d)));
+    const distFiles = existsSync(join(dir, 'dist')) ? files(join(dir, 'dist')) : null;
+    const untouched = prior ? JSON.stringify(distFiles) === '["prior.txt"]' && read('prior.txt') === 'the last good build\n' : distFiles === null;
+    return { ...run, wrote: !untouched || left.length > 0, left, distFiles, dist };
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
@@ -148,4 +157,37 @@ test('the build refuses an app.js without the version placeholder', () => {
 
 test('the build refuses a generated file left in site/', () => {
   refused(runBuild({ extra: { 'site/terms.json': '[]\n' } }), /site\/terms\.json exists, but the build generates it/);
+});
+
+test('the build refuses a version that is not X.Y.Z', () => {
+  // The colophon would show it as the release.
+  refused(runBuild({ extra: { 'package.json': '{"version": "1.3"}\n' } }), /package\.json version is not X\.Y\.Z: 1\.3/);
+});
+
+test('the build refuses an alias that is another entry\'s term', () => {
+  refused(runBuild({ terms: { ...CLEAN, gamma: entry('gamma', { aliases: ['alpha'] }) } }),
+    /alias collision: "alpha" in data\/terms\/gamma\.json is the term of data\/terms\/alpha\.json/);
+});
+
+test('the build refuses a distinct_from link to an entry that does not exist', () => {
+  refused(runBuild({ terms: { ...CLEAN, gamma: entry('gamma', { distinct_from: ['delta'] }) } }),
+    /broken link: data\/terms\/gamma\.json distinct_from -> "delta"/);
+});
+
+test('the build refuses a term file named for another term', () => {
+  refused(runBuild({ terms: { ...CLEAN, gamma: entry('delta') } }), /data\/terms\/gamma\.json: file name should be delta\.json/);
+});
+
+test('a refused build leaves the earlier dist/ exactly as it was', () => {
+  refused(runBuild({ prior: true, appJs: "const VERSION = '1.2.3';\n" }), /site\/app\.js has no `const VERSION/);
+});
+
+test('a clean build replaces the earlier dist/ whole, and leaves nothing beside it', () => {
+  // Positive control for the test above: with a prior dist/, its check reads
+  // "unchanged", and this shows a build that runs does change it.
+  const run = runBuild({ prior: true });
+  assert.equal(run.status, 0, run.stderr);
+  assert.ok(!run.distFiles.includes('prior.txt'), 'the earlier build survived inside the new one');
+  assert.deepEqual(run.left, [], 'a working directory was left beside dist/');
+  assert.equal(JSON.parse(run.dist['terms.json']).length, 2);
 });
