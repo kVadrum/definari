@@ -9,7 +9,7 @@
   "status": "established",
   "definition": "training several versions of a model on random samples of the training data, drawn with replacement, then averaging their predictions or, for classes, voting. It works well when small data changes alter the model a lot, as with decision trees.",
   "note": null,
-  "origin": "Breiman, 1994 (Berkeley technical report; journal version 1996); the name is an acronym of bootstrap aggregating",
+  "origin": "Breiman, 1994 (Berkeley technical report); the name is an acronym of bootstrap aggregating",
   "sources": [
     {
       "url": "https://www.stat.berkeley.edu/~breiman/bagging.pdf",

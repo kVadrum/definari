@@ -5,7 +5,7 @@
   "section": "classical-ml",
   "subsection": "supervised-methods",
   "status": "established",
-  "definition": "the boundary that a classifier sets in the space of possible inputs, separating those it assigns to one class from those it assigns to another: a straight line or flat plane for a linear classifier, possibly curved for others.",
+  "definition": "the boundary in the space of inputs that separates those a classifier assigns to one class from those it assigns to another. For a two-class linear classifier it is flat (a line, plane or hyperplane); for others it may curve.",
   "note": null,
   "origin": null,
   "sources": [
