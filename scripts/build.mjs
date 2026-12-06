@@ -47,6 +47,9 @@ export function buildSite(root, out) {
   // The old build is set aside, not deleted, until the new one is in place, so
   // a failed rename puts it back instead of leaving no dist/ at all.
   const old = `${out}.old`;
+  // A crash between the two renames below leaves the last good build in
+  // dist.old with no dist/; put it back before clearing the way.
+  if (!existsSync(out) && existsSync(old)) renameSync(old, out);
   rmSync(old, { recursive: true, force: true });
   if (existsSync(out)) renameSync(out, old);
   try {

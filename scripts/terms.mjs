@@ -269,16 +269,25 @@ export function checkStore({ entries, sections, unverified, legacyAnchors }) {
     } else senses.set(key, slug);
     names.set(nameKey(entry.term), [...(names.get(nameKey(entry.term)) ?? []), slug]);
   }
-  const aliasOwner = new Map();
+  const aliasOwner = new Map(); // keyed alias -> { slug, alias } of the first entry holding it
   for (const { slug, entry } of sound) {
     if (!Array.isArray(entry.aliases)) continue;
     for (const alias of entry.aliases) {
       if (!isText(alias)) continue;
-      const other = (names.get(nameKey(alias)) ?? []).find((s) => s !== slug);
+      const key = nameKey(alias);
+      // A respelling of the entry's own headword ("fine tuning" for
+      // "fine-tuning") keys the same as every other sense of that headword, so
+      // it can only ever collide with its own siblings, which is no collision.
+      if (key === nameKey(entry.term)) continue;
+      const other = (names.get(key) ?? []).find((s) => s !== slug);
       if (other) problems.push(`alias collision: "${alias}" in ${at(slug)} is the term of ${at(other)}`);
-      const owner = aliasOwner.get(nameKey(alias));
-      if (owner && owner !== slug) problems.push(`alias collision: "${alias}" is an alias of both ${at(owner)} and ${at(slug)}`);
-      else aliasOwner.set(nameKey(alias), slug);
+      const first = aliasOwner.get(key);
+      if (!first) aliasOwner.set(key, { slug, alias });
+      else if (first.slug !== slug) {
+        problems.push(first.alias === alias
+          ? `alias collision: "${alias}" is an alias of both ${at(first.slug)} and ${at(slug)}`
+          : `alias collision: "${first.alias}" in ${at(first.slug)} and "${alias}" in ${at(slug)} are one alias`);
+      }
     }
     for (const field of ['related', 'distinct_from']) {
       if (!Array.isArray(entry[field])) continue;

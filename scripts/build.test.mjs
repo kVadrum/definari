@@ -71,7 +71,7 @@ const CLEAN = { alpha: entry('alpha'), beta: entry('beta') };
 
 // `prior` leaves a dist/ from an earlier build in place, holding one file the
 // new build would not write.
-function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION__';\n", extra = {}, prior = false } = {}) {
+function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION__';\n", extra = {}, prior = false, leftover = false, failSwap = false } = {}) {
   const dir = mkdtempSync(join(tmpdir(), 'definari-build-'));
   try {
     for (const d of ['data/terms', 'scripts', 'site']) mkdirSync(join(dir, d), { recursive: true });
@@ -86,9 +86,29 @@ function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION
     const unverified = slugs.filter((s) => terms[s].verified === null).sort();
     writeFileSync(join(dir, 'data', 'unverified.txt'), unverified.map((s) => `${s}\n`).join(''));
     for (const [f, text] of Object.entries(extra)) writeFileSync(join(dir, f), text);
-    if (prior) {
-      mkdirSync(join(dir, 'dist'));
-      writeFileSync(join(dir, 'dist', 'prior.txt'), 'the last good build\n');
+    // prior: the last good build in dist/. leftover: the same build stranded in
+    // dist.old by a crash mid-swap, with no dist/.
+    if (prior || leftover) {
+      mkdirSync(join(dir, prior ? 'dist' : 'dist.old'));
+      writeFileSync(join(dir, prior ? 'dist' : 'dist.old', 'prior.txt'), 'the last good build\n');
+    }
+    if (failSwap) {
+      // The swap's last rename fails, as a cross-device or permission error
+      // would: the copied build gets a node:fs whose renameSync throws for
+      // dist.tmp and is the real one otherwise.
+      writeFileSync(join(dir, 'scripts', 'fs-shim.mjs'), [
+        "import * as fs from 'node:fs';",
+        "export * from 'node:fs';",
+        'export function renameSync(from, to) {',
+        "  if (from.endsWith('dist.tmp')) throw Object.assign(new Error('simulated EXDEV'), { code: 'EXDEV' });",
+        '  return fs.renameSync(from, to);',
+        '}',
+      ].join('\n'));
+      const build = join(dir, 'scripts', 'build.mjs');
+      const src = readFileSync(build, 'utf8');
+      const shimmed = src.replace(" from 'node:fs';", " from './fs-shim.mjs';");
+      assert.notEqual(shimmed, src, "build.mjs no longer imports from 'node:fs', so the failure cannot be injected");
+      writeFileSync(build, shimmed);
     }
     // Timeout because `node --test` imposes none: a script that hangs would hang
     // CI rather than fail it, and a gate that can hang is worse than one that is
@@ -180,6 +200,20 @@ test('the build refuses a term file named for another term', () => {
 
 test('a refused build leaves the earlier dist/ exactly as it was', () => {
   refused(runBuild({ prior: true, appJs: "const VERSION = '1.2.3';\n" }), /site\/app\.js has no `const VERSION/);
+});
+
+test('a swap that fails puts the earlier dist/ back', () => {
+  const run = runBuild({ prior: true, failSwap: true });
+  assert.notEqual(run.status, 0, 'a failed swap exited 0');
+  assert.match(run.stderr, /simulated EXDEV/);
+  assert.deepEqual(run.distFiles, ['prior.txt'], 'the earlier build is gone');
+  assert.ok(!run.left.includes('dist.old'), 'the earlier build was left aside instead of put back');
+});
+
+test('a build stranded in dist.old by a crash survives the next failed swap', () => {
+  const run = runBuild({ leftover: true, failSwap: true });
+  assert.notEqual(run.status, 0, 'a failed swap exited 0');
+  assert.deepEqual(run.distFiles, ['prior.txt'], 'the last good build was deleted');
 });
 
 test('a clean build replaces the earlier dist/ whole, and leaves nothing beside it', () => {

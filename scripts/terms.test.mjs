@@ -161,12 +161,13 @@ test('each rule rejects the case that breaks it', () => {
       s.entries[0].entry.scope = 'letter';
     }, /duplicate term: alpha \(letter\) is defined by both data\/terms\/alpha\.json and data\/terms\/alpha-letter\.json/],
     ['an alias that is another entry\'s term', (s, a) => { a.aliases = ['Beta']; }, /alias collision: "Beta" in data\/terms\/alpha\.json is the term of data\/terms\/beta\.json/],
-    ['an alias shared by two entries', (s, a, b) => { a.aliases = ['A']; b.aliases = ['a']; }, /alias collision: "a" is an alias of both/],
+    ['an alias shared by two entries', (s, a, b) => { a.aliases = ['A']; b.aliases = ['A']; }, /alias collision: "A" is an alias of both data\/terms\/alpha\.json and data\/terms\/beta\.json/],
+    ['an alias shared by two entries, cased differently', (s, a, b) => { a.aliases = ['A']; b.aliases = ['a']; }, /alias collision: "A" in data\/terms\/alpha\.json and "a" in data\/terms\/beta\.json are one alias/],
     ['an alias that is another entry\'s term, spaced where it is hyphenated', (s, a) => {
       s.entries.push({ slug: 'chain-of-thought', entry: verifiedEntry('chain-of-thought') });
       a.aliases = ['chain of thought'];
     }, /alias collision: "chain of thought" in data\/terms\/alpha\.json is the term of data\/terms\/chain-of-thought\.json/],
-    ['an alias shared by two entries, punctuated differently', (s, a, b) => { a.aliases = ['A-B']; b.aliases = ['a b']; }, /alias collision: "a b" is an alias of both/],
+    ['an alias shared by two entries, punctuated differently', (s, a, b) => { a.aliases = ['A-B']; b.aliases = ['a b']; }, /alias collision: "A-B" in data\/terms\/alpha\.json and "a b" in data\/terms\/beta\.json are one alias/],
     ['an unverified entry missing from the list', (s) => { s.unverified = []; }, /beta\.json: unverified, and not in data\/unverified\.txt/],
     ['a listed entry that is verified', (s) => { s.unverified = ['alpha', 'beta']; }, /unverified\.txt: alpha is verified/],
     ['a listed entry that does not exist', (s) => { s.unverified = ['beta', 'gamma']; }, /unverified\.txt: gamma is not an entry/],
@@ -215,6 +216,14 @@ test('an asterisk straight after a letter is a name, not emphasis', () => {
 test('a later sense of the same word lives at <slug>-<scope>', () => {
   assert.deepEqual(problemsAfter((s) => {
     s.entries.push({ slug: 'alpha-finance', entry: { ...verifiedEntry('alpha'), scope: 'finance', definition: 'excess return.' } });
+  }), []);
+});
+
+test('a respelling of a headword collides with none of that headword\'s senses', () => {
+  const sense = (scope, aliases) => ({ ...verifiedEntry('fine-tuning'), scope, aliases });
+  assert.deepEqual(problemsAfter((s) => {
+    s.entries.push({ slug: 'fine-tuning', entry: sense('machine learning', ['fine tuning']) });
+    s.entries.push({ slug: 'fine-tuning-music', entry: sense('music', ['fine tuning']) });
   }), []);
 });
 
