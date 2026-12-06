@@ -318,6 +318,36 @@ addEventListener('keydown', (e) => {
   }
 });
 
+// The browser pages by the whole window, so with the sticky bar over its top
+// each PageDown or Space slid a strip of text under the bar unread. Page by the
+// part below the bar instead, seven eighths of it, the share Chromium pages a
+// plain window by, so a few lines of the last page stay in view. A single-line
+// field has no use for PageUp or PageDown and hands them to the page, so those
+// are paged from the search box too; Space there types a space. Keys meant for
+// a button or an inner scroller (the rail) are left alone.
+function scrollsItself(el) {
+  for (; el && el !== document.body && el !== document.documentElement; el = el.parentElement) {
+    const { overflowY } = getComputedStyle(el);
+    if ((overflowY === 'auto' || overflowY === 'scroll') && el.scrollHeight > el.clientHeight) return true;
+  }
+  return false;
+}
+addEventListener('keydown', (e) => {
+  if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
+  const space = e.key === ' ';
+  if (!space && e.key !== 'PageDown' && e.key !== 'PageUp') return;
+  const t = e.target;
+  if (t.closest?.('textarea, select, [contenteditable]')) return;
+  if (space && t.closest?.('input, button, summary, [role="button"]')) return;
+  if (scrollsItself(t)) return;
+  e.preventDefault();
+  const step = Math.max((document.documentElement.clientHeight - controlsEl.offsetHeight) * 0.875, 40);
+  const down = space ? !e.shiftKey : e.key === 'PageDown';
+  // 'auto' takes the page's scroll-behavior, smooth unless the reader asked for
+  // reduced motion; a held key jumps, since smooth steps would pile up.
+  scrollBy({ top: down ? step : -step, behavior: e.repeat ? 'instant' : 'auto' });
+});
+
 addEventListener('hashchange', () => flashTarget());
 
 // Filled before the fetch, so the colophon names the release even when the
