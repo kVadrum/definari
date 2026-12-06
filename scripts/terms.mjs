@@ -1,6 +1,7 @@
 // The term store and its gates. One JSON file per sense, data/terms/<slug>.json,
 // beside data/sections.json (the taxonomy), data/unverified.txt (the entries
-// that predate stored sources) and data/legacy-anchors.json (old /#… links).
+// that predate stored sources), data/unverified-snapshot.txt (that list, frozen)
+// and data/legacy-anchors.json (old /#… links).
 // This module reads, checks and renders them and writes nothing:
 // scripts/build.mjs writes dist/ from it, and scripts/fmt.mjs rewrites files
 // into canonical form.
@@ -23,7 +24,13 @@ export const MAX_NOTE_WORDS = 80;
 // sources were stored. Only an entry added by the cutoff, the last day a legacy
 // entry was written, may be on it, and never more of them than the ceiling.
 // The ceiling equals the list's length (a test holds them together), so
-// verifying a legacy entry lowers it, and the list can only shrink.
+// verifying a legacy entry lowers it.
+// The count alone let one entry be swapped for another: verify one, list a new
+// unsourced file with an old `added` date, and every number still agreed. So
+// membership is frozen too. data/unverified-snapshot.txt is the list as it stood
+// on 2026-12-06 and never changes; an entry may be listed only if the snapshot
+// holds it, or if a snapshot entry that is gone was renamed to it, which
+// data/legacy-anchors.json records for every rename.
 export const LEGACY_CUTOFF = '2026-12-04';
 export const UNVERIFIED_CEILING = 118;
 
@@ -241,7 +248,7 @@ function checkSections(sections) {
 
 // Everything only the whole store can get wrong: two entries claiming one
 // name, links to entries that do not exist, and the unverified list.
-export function checkStore({ entries, sections, unverified, legacyAnchors }) {
+export function checkStore({ entries, sections, unverified, unverifiedSnapshot = [], legacyAnchors }) {
   const problems = checkSections(sections);
   const sectionsBySlug = new Map((Array.isArray(sections) ? sections : []).map((s) => [s?.slug, s]));
   const at = (slug) => `data/terms/${slug}.json`;
@@ -305,9 +312,19 @@ export function checkStore({ entries, sections, unverified, legacyAnchors }) {
   if (unverified.length > UNVERIFIED_CEILING) {
     problems.push(`data/unverified.txt: ${unverified.length} entries; the most is ${UNVERIFIED_CEILING}, and the list never grows`);
   }
+  // An absent or unreadable snapshot is an empty one, so every listed entry is
+  // refused: the check fails closed rather than going quiet.
+  const frozen = new Set(unverifiedSnapshot);
+  const renamedTo = new Set();
+  if (legacyAnchors && typeof legacyAnchors === 'object') {
+    for (const old of frozen) if (!slugs.has(old) && typeof legacyAnchors[old] === 'string') renamedTo.add(legacyAnchors[old]);
+  }
   unverified.forEach((slug, i) => {
     if (i && unverified[i - 1] >= slug) problems.push(`data/unverified.txt: not sorted, or ${slug} repeats`);
     listed.add(slug);
+    if (!frozen.has(slug) && !renamedTo.has(slug)) {
+      problems.push(`data/unverified.txt: ${slug} is not in data/unverified-snapshot.txt, and no entry there was renamed to it`);
+    }
     const hit = entries.find((x) => x.slug === slug)?.entry;
     if (!hit) problems.push(`data/unverified.txt: ${slug} is not an entry`);
     else if (hit.verified !== null) problems.push(`data/unverified.txt: ${slug} is verified; remove it from the list`);
@@ -351,10 +368,12 @@ export function loadStore(root) {
   }
   const sections = readJson(join(data, 'sections.json'), problems, 'data/sections.json') ?? [];
   const unverifiedPath = join(data, 'unverified.txt');
-  const unverified = existsSync(unverifiedPath) ? readFileSync(unverifiedPath, 'utf8').split('\n').filter((l) => l !== '') : [];
+  const lines = (path) => (existsSync(path) ? readFileSync(path, 'utf8').split('\n').filter((l) => l !== '') : []);
+  const unverified = lines(unverifiedPath);
+  const unverifiedSnapshot = lines(join(data, 'unverified-snapshot.txt'));
   const legacyAnchors = readJson(join(data, 'legacy-anchors.json'), problems, 'data/legacy-anchors.json') ?? {};
-  problems.push(...checkStore({ entries, sections, unverified, legacyAnchors }));
-  return { entries, sections, unverified, legacyAnchors, problems };
+  problems.push(...checkStore({ entries, sections, unverified, unverifiedSnapshot, legacyAnchors }));
+  return { entries, sections, unverified, unverifiedSnapshot, legacyAnchors, problems };
 }
 
 // terms.json: an array, as it always was, in section order and then by name.

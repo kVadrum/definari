@@ -88,6 +88,7 @@ const fixture = () => ({
   ],
   sections: structuredClone(SECTIONS),
   unverified: ['beta'],
+  unverifiedSnapshot: ['beta'],
   legacyAnchors: { 'alpha-old': 'alpha' },
 });
 const problemsAfter = (mutate) => {
@@ -181,6 +182,18 @@ test('each rule rejects the case that breaks it', () => {
       Object.assign(a, legacyEntry('alpha'), { added: after });
       s.unverified = ['alpha', 'beta'];
     }, /only entries added by .* may be unverified/],
+    // The swap the count could not see: one entry verified off the list, a new
+    // unsourced one with an old date listed in its place, the length unchanged.
+    ['a legacy entry swapped onto the list for one verified off it', (s, a, b) => {
+      Object.assign(a, legacyEntry('alpha'));
+      Object.assign(b, verifiedEntry('beta'));
+      s.unverified = ['alpha'];
+    }, /unverified\.txt: alpha is not in data\/unverified-snapshot\.txt, and no entry there was renamed to it/],
+    ['a rename recorded from an entry the snapshot never held', (s) => {
+      s.unverifiedSnapshot = ['gamma'];
+      s.legacyAnchors = { 'alpha-old': 'alpha', zeta: 'beta' };
+    }, /unverified\.txt: beta is not in data\/unverified-snapshot\.txt/],
+    ['no snapshot at all', (s) => { delete s.unverifiedSnapshot; }, /unverified\.txt: beta is not in data\/unverified-snapshot\.txt/],
     ['a list longer than the ceiling', (s) => {
       s.entries = Array.from({ length: UNVERIFIED_CEILING + 1 }, (_, i) => ({ slug: `l${i}`, entry: legacyEntry(`l${i}`) }));
       s.unverified = s.entries.map((x) => x.slug).sort();
@@ -199,6 +212,14 @@ test('each rule rejects the case that breaks it', () => {
 
 test('house style binds from verification on, so a legacy entry keeps its length until then', () => {
   assert.deepEqual(problemsAfter((s, a, b) => { b.definition = `${words(41)}.`; }), []);
+});
+
+test('a listed entry may be one a snapshot entry was renamed to', () => {
+  // The four entries that joined the list legitimately were renames and a split.
+  assert.deepEqual(problemsAfter((s) => {
+    s.unverifiedSnapshot = ['beta-old'];
+    s.legacyAnchors = { 'alpha-old': 'alpha', 'beta-old': 'beta' };
+  }), []);
 });
 
 test('an entry added on the cutoff day may be unverified (the boundary)', () => {

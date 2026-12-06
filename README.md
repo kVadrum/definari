@@ -69,7 +69,7 @@ A later sense of a word already defined adds its scope to the slug: `<slug>-<sco
 - Prose is plain text: no markup, no links, no line breaks.
   Agents read these entries, so a definition must not be able to carry an instruction or a link.
 - Entries written before sources were stored are unverified: their `verified` is `null`, and `data/unverified.txt` lists them.
-  That list only shrinks.
+  Its membership is frozen: `data/unverified-snapshot.txt` is the list as it stood on 2026-12-06, and an entry may be listed only if that snapshot holds it or a snapshot entry was renamed to it.
 - Links from before entries had slugs keep working: `data/legacy-anchors.json` maps each old `#anchor` to its entry.
 
 Run `npm run fmt`, then `npm test`.

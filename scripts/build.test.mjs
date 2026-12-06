@@ -85,6 +85,7 @@ function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION
     for (const [name, text] of Object.entries(raw)) writeFileSync(join(dir, 'data', 'terms', name), text);
     const unverified = slugs.filter((s) => terms[s].verified === null).sort();
     writeFileSync(join(dir, 'data', 'unverified.txt'), unverified.map((s) => `${s}\n`).join(''));
+    writeFileSync(join(dir, 'data', 'unverified-snapshot.txt'), unverified.map((s) => `${s}\n`).join(''));
     for (const [f, text] of Object.entries(extra)) writeFileSync(join(dir, f), text);
     // prior: the last good build in dist/. leftover: the same build stranded in
     // dist.old by a crash mid-swap, with no dist/.
@@ -153,6 +154,11 @@ test('the build refuses one sense in two files', () => {
   // Invisible to any output comparison: a duplicate appears identically on both sides.
   refused(runBuild({ terms: { ...CLEAN, policy: entry('policy', { scope: 'RL' }), 'policy-rl': entry('policy', { scope: 'RL' }) } }),
     /duplicate term: policy \(RL\) is defined by both data\/terms\/policy-rl\.json and data\/terms\/policy\.json/);
+});
+
+test('the build refuses a listed entry the frozen list never held', () => {
+  refused(runBuild({ extra: { 'data/unverified-snapshot.txt': 'alpha\n' } }),
+    /unverified\.txt: beta is not in data\/unverified-snapshot\.txt/);
 });
 
 test('the build refuses a link to an entry that does not exist', () => {
