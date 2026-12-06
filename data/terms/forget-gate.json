@@ -19,9 +19,9 @@
       "archived": null
     },
     {
-      "url": "https://sonar.ch/global/documents/133388",
-      "title": "Learning to forget: continual prediction with LSTM",
-      "publisher": "SONAR (Swiss academic repository, RERO) record of Gers, Schmidhuber and Cummins (IDSIA), Neural Computation",
+      "url": "https://doi.org/10.1162/089976600300015015",
+      "title": "Learning to Forget: Continual Prediction with LSTM",
+      "publisher": "Neural Computation (Gers, Schmidhuber, Cummins)",
       "year": 2000,
       "kind": "primary",
       "opened": "2026-12-06",
