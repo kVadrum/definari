@@ -10,19 +10,19 @@
   "origin": null,
   "sources": [
     {
-      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Millisecond-timescale%2C%20genetically%20targeted%20optical%20control%20of%20neural%20activity%22&resultType=core&format=json",
-      "title": "Millisecond-timescale, genetically targeted optical control of neural activity (Nature Neuroscience 8, 1263-1268; PMID 16116447)",
-      "publisher": "Boyden, Zhang, Bamberg, Nagel, Deisseroth, 2005; abstract via Europe PMC record",
-      "year": null,
+      "url": "https://doi.org/10.1038/nn1525",
+      "title": "Millisecond-timescale, genetically targeted optical control of neural activity",
+      "publisher": "Nature Neuroscience (Boyden, Zhang, Bamberg, Nagel, Deisseroth)",
+      "year": 2005,
       "kind": "primary",
       "opened": "2026-12-05",
       "archived": null
     },
     {
-      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE:%22Making%20Sense%20of%20Optogenetics%22&resultType=core&format=json",
-      "title": "Making Sense of Optogenetics (International Journal of Neuropsychopharmacology; PMID 26209858)",
-      "publisher": "Guru, Post, Ho, Warden, 2015; abstract via Europe PMC record",
-      "year": null,
+      "url": "https://doi.org/10.1093/ijnp/pyv079",
+      "title": "Making Sense of Optogenetics",
+      "publisher": "International Journal of Neuropsychopharmacology (Guru, Post, Ho, Warden)",
+      "year": 2015,
       "kind": "secondary",
       "opened": "2026-12-05",
       "archived": null

@@ -65,6 +65,7 @@ A later sense of a word already defined adds its scope to the slug: `<slug>-<sco
 - `status` is `established`, `emerging`, `contested` or `historical`.
 - A verified entry has at least two sources, one of them primary: the paper, standard or specification that defines the term.
   The other is independent of it.
+- A paywalled journal article is cited by its DOI (`https://doi.org/…`), with the journal and the authors' surnames in `publisher` and its year in `year`.
 - `related` and `distinct_from` hold the slugs of other entries.
 - Prose is plain text: no markup, no links, no line breaks.
   Agents read these entries, so a definition must not be able to carry an instruction or a link.

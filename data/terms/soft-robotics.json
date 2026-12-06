@@ -19,10 +19,10 @@
       "archived": null
     },
     {
-      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26017446%20AND%20SRC:MED&resultType=core&format=json",
-      "title": "Design, fabrication and control of soft robots (Nature 521, 467-475)",
-      "publisher": "Rus, Tolley, 2015; abstract via Europe PMC record (nature.com redirects to a login)",
-      "year": null,
+      "url": "https://doi.org/10.1038/nature14543",
+      "title": "Design, fabrication and control of soft robots",
+      "publisher": "Nature (Rus, Tolley)",
+      "year": 2015,
       "kind": "secondary",
       "opened": "2026-12-05",
       "archived": null

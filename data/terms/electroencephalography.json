@@ -21,10 +21,10 @@
       "archived": null
     },
     {
-      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:30721678%20AND%20SRC:MED&resultType=core&format=json",
-      "title": "Electroencephalography (Current Biology primer)",
-      "publisher": "Biasiucci, Franceschiello, Murray, 2019; abstract via Europe PMC record",
-      "year": null,
+      "url": "https://doi.org/10.1016/j.cub.2018.11.052",
+      "title": "Electroencephalography",
+      "publisher": "Current Biology, primer (Biasiucci, Franceschiello, Murray)",
+      "year": 2019,
       "kind": "secondary",
       "opened": "2026-12-05",
       "archived": null
