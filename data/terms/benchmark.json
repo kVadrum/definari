@@ -1,0 +1,35 @@
+{
+  "term": "benchmark",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "benchmark-design",
+  "status": "established",
+  "definition": "in AI, a dataset, or several, paired with a metric that sums up performance as a single score, taken to represent one or more tasks or abilities and shared by researchers as a common basis for comparing models and methods.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-2.ipd.pdf",
+      "title": "NIST AI 800-2 (Initial Public Draft): Practices for Automated Benchmark Evaluations of Language Models, Appendix A: Glossary",
+      "publisher": "Center for AI Standards and Innovation (CAISI), National Institute of Standards and Technology",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2502.15620v2",
+      "title": "Paradigms of AI Evaluation: Mapping Goals, Methodologies and Culture",
+      "publisher": "arXiv (Burden, Tesic, Pacchiardi, Hernandez-Orallo; Leverhulme Centre for the Future of Intelligence, University of Cambridge, and VRAIN, Universitat Politecnica de Valencia)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}
