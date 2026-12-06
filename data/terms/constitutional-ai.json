@@ -1,0 +1,46 @@
+{
+  "term": "constitutional AI",
+  "aliases": [
+    "CAI"
+  ],
+  "scope": null,
+  "section": "training",
+  "subsection": "learning-from-feedback",
+  "status": "established",
+  "definition": "a method for training a harmless AI assistant guided by written principles, called a constitution, instead of human labels of harmful outputs. The model critiques and revises its own responses against them, then learns from AI-judged preferences through reinforcement learning.",
+  "note": null,
+  "origin": "Bai et al., Anthropic, 2022",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2212.08073",
+      "title": "Constitutional AI: Harmlessness from AI Feedback",
+      "publisher": "arXiv; Anthropic",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://rlhfbook.com/c/13-cai.html",
+      "title": "Reinforcement Learning from Human Feedback: Synthetic Data & Distillation",
+      "publisher": "Nathan Lambert (online book; Manning edition 2026)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://huggingface.co/blog/constitutional_ai",
+      "title": "Constitutional AI with Open LLMs",
+      "publisher": "Hugging Face",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -25,7 +25,7 @@ export const MAX_NOTE_WORDS = 80;
 // The ceiling equals the list's length (a test holds them together), so
 // verifying a legacy entry lowers it, and the list can only shrink.
 export const LEGACY_CUTOFF = '2026-12-04';
-export const UNVERIFIED_CEILING = 128;
+export const UNVERIFIED_CEILING = 118;
 
 // The one slug rule. A slug is the headword's full form, lowercase ASCII with
 // hyphens. The symbols that carry meaning are spelled out, so "A* search" and

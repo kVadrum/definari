@@ -1,0 +1,44 @@
+{
+  "term": "inference",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "in machine learning, running a trained model, with its weights fixed, on fresh inputs to produce outputs, such as predictions or, in a language model, a response to a prompt. In statistics the word means something different.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Dive into Deep Learning, chapter 1: Introduction",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola; textbook)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/fundamentals",
+      "title": "Machine Learning Glossary: ML Fundamentals",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://sebastianraschka.com/pdf/lecture-notes/stat479fs18/02_knn_notes.pdf",
+      "title": "STAT 479: Machine Learning, Lecture Notes 2: Nearest Neighbor Methods (Fall 2018)",
+      "publisher": "University of Wisconsin-Madison, Department of Statistics (Sebastian Raschka)",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

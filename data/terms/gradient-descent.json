@@ -1,0 +1,44 @@
+{
+  "term": "gradient descent",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "an iterative method for minimizing a function, such as a model's loss, by repeatedly moving its inputs, such as the model's weights, a small step in the direction opposite to the gradient, where the function falls fastest locally.",
+  "note": null,
+  "origin": "attributed to Cauchy, 1847, as the gradient method",
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_optimization/gd.html",
+      "title": "Dive into Deep Learning, 9.1 Landscapes and Gradient Descent",
+      "publisher": "d2l.ai (second edition, Alexander J. Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://cs231n.github.io/optimization-1/",
+      "title": "CS231n course notes: Optimization (Gradient Descent)",
+      "publisher": "Stanford University CS231n",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://ems.press/content/book-chapter-files/27368?nt=1",
+      "title": "Cauchy and the Gradient Method (Documenta Mathematica, Extra Volume: Optimization Stories, 251-254)",
+      "publisher": "EMS Press (Claude Lemaréchal)",
+      "year": 2012,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

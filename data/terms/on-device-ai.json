@@ -1,6 +1,8 @@
 {
-  "term": "on-device / edge AI",
-  "aliases": [],
+  "term": "on-device AI",
+  "aliases": [
+    "edge AI"
+  ],
   "scope": null,
   "section": "infrastructure",
   "subsection": "on-device",

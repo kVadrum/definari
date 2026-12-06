@@ -1,0 +1,46 @@
+{
+  "term": "test-time compute",
+  "aliases": [
+    "inference-time compute"
+  ],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "reasoning",
+  "status": "established",
+  "definition": "the computation a model uses when producing outputs, at inference, rather than in training. Spending more of it, for example by sampling many answers and combining them or by having the model reason longer, can improve results.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.columbia.edu/~johnhew/coms4705/lecs-html/lec_12_rlvr_agents.html",
+      "title": "COMS 4705 Natural Language Processing, Lecture 12: Test-Time Scaling, Reasoning Models and Reinforcement Learning, section Motivation: scaling test-time computation",
+      "publisher": "Columbia University (course notes, John Hewitt)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://aclanthology.org/2026.cl-3.10.pdf",
+      "title": "A Survey of Test-time Compute: From Intuitive Inference to Deliberate Reasoning",
+      "publisher": "Computational Linguistics 52(3), ACL Anthology; Soochow University, National University of Singapore, Ant Group",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.03314",
+      "title": "Scaling LLM Test-Time Compute Optimally can be More Effective than Scaling Model Parameters",
+      "publisher": "arXiv",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

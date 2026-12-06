@@ -1,0 +1,37 @@
+{
+  "term": "low-rank adaptation",
+  "aliases": [
+    "LoRA"
+  ],
+  "scope": null,
+  "section": "training",
+  "subsection": "fine-tuning",
+  "status": "established",
+  "definition": "a fine-tuning method that freezes a pretrained model's weights and learns the change to chosen weight matrices as the product of two small matrices, which trains far fewer parameters. The learned change can be merged back into the weights.",
+  "note": null,
+  "origin": "Hu et al., 2021",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2106.09685",
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "publisher": "arXiv (Hu, Shen, Wallis, Allen-Zhu, Li, Wang, Wang, Chen)",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://huggingface.co/docs/peft/main/en/conceptual_guides/adapter",
+      "title": "PEFT documentation: Adapters (Low-Rank Adaptation section)",
+      "publisher": "Hugging Face",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

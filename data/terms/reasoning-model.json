@@ -1,0 +1,47 @@
+{
+  "term": "reasoning model",
+  "aliases": [
+    "large reasoning model",
+    "LRM"
+  ],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "reasoning",
+  "status": "established",
+  "definition": "a language model trained to generate a sequence of intermediate tokens, such as a step-by-step chain of thought, before giving its final answer, often through reinforcement learning that rewards reaching correct answers.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.columbia.edu/~johnhew/coms4705/lecs-html/lec_12_rlvr_agents.html",
+      "title": "COMS 4705 Natural Language Processing, Lecture 12: Test-Time Scaling, Reasoning Models and Reinforcement Learning",
+      "publisher": "Columbia University (course notes, John Hewitt)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://machinelearning.apple.com/research/illusion-of-thinking",
+      "title": "The Illusion of Thinking: Understanding the Strengths and Limitations of Reasoning Models via the Lens of Problem Complexity",
+      "publisher": "Apple Machine Learning Research (NeurIPS 2025)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://aclanthology.org/2026.cl-3.10.pdf",
+      "title": "A Survey of Test-time Compute: From Intuitive Inference to Deliberate Reasoning",
+      "publisher": "Computational Linguistics 52(3), ACL Anthology; Soochow University, National University of Singapore, Ant Group",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

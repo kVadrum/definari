@@ -1,0 +1,44 @@
+{
+  "term": "top-k sampling",
+  "aliases": [],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "context-decoding",
+  "status": "established",
+  "definition": "a decoding method that samples each next token from only the k highest-probability tokens, a number fixed in advance, after rescaling their probabilities to sum to one. With k set to 1, it always picks the single likeliest token.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/7.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, Aug 2026), Chapter 7: Transformers and Pretraining, section 7.6.4 Top-k and top-p sampling",
+      "publisher": "Jurafsky & Martin, Stanford University (textbook)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1904.09751",
+      "title": "The Curious Case of Neural Text Degeneration, section 3.2 Top-k Sampling",
+      "publisher": "arXiv (published at ICLR 2020); University of Washington, Allen Institute for AI, University of Cape Town",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://aclanthology.org/P18-1082.pdf",
+      "title": "Hierarchical Neural Story Generation, section 5.4 Generation",
+      "publisher": "ACL Anthology (ACL 2018); Facebook AI Research",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,19 +1,47 @@
 {
   "term": "nearest-neighbor search",
   "aliases": [
-    "kNN",
-    "ANN"
+    "closest-point problem",
+    "post office problem"
   ],
   "scope": null,
   "section": "retrieval-memory",
   "subsection": "search-indexing",
-  "status": null,
-  "definition": "retrieving the closest vectors to a query; approximate (ANN) trades exactness for speed at scale.",
+  "status": "established",
+  "definition": "the problem of finding which stored points, such as embedding vectors, lie closest to a query point under a distance measure, usually by first organizing them into a data structure that answers such queries quickly.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.cs.princeton.edu/~hy2/teaching/fall23-cos521/notes/NNS%20%26%20LSH.pdf",
+      "title": "COS 521 Advanced Algorithm Design, Lecture 13: Nearest Neighbor Search and Locality Sensitive Hashing (Fall 2023)",
+      "publisher": "Princeton University (lecturer Huacheng Yu)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.cse.ust.hk/~arya/pub/JACM.pdf",
+      "title": "An Optimal Algorithm for Approximate Nearest Neighbor Searching in Fixed Dimensions (Journal of the ACM 45(6), author's copy)",
+      "publisher": "Journal of the ACM (Arya, Mount, Netanyahu, Silverman, Wu)",
+      "year": 1998,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2401.08281v4",
+      "title": "The Faiss library",
+      "publisher": "arXiv (Douze et al.; FAIR at Meta, Zilliz, DeepSeek, Skip Labs)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
   "related": [],
   "distinct_from": [],
-  "added": "2026-06-22",
-  "verified": null
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
 }

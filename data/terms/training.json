@@ -1,0 +1,35 @@
+{
+  "term": "training",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "in machine learning, the process of setting a model's parameters, or weights, from data: the model is shown examples and its parameters are adjusted gradually, typically to reduce a loss function that measures its errors.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Dive into Deep Learning, chapter 1: Introduction",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola; textbook)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/fundamentals",
+      "title": "Machine Learning Glossary: ML Fundamentals",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

@@ -1,6 +1,8 @@
 {
-  "term": "function / tool calling",
-  "aliases": [],
+  "term": "tool calling",
+  "aliases": [
+    "function calling"
+  ],
   "scope": null,
   "section": "agents",
   "subsection": "tool-use",

@@ -1,0 +1,44 @@
+{
+  "term": "unsupervised learning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "machine learning from unlabeled data, in which a model learns patterns or structure in the data itself rather than being shown correct answers. Examples include clustering, which groups similar items, and learning representations of the data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/glossary/term/unsupervised_learning",
+      "title": "unsupervised learning, CSRC Glossary (source: NIST AI 100-2e2025)",
+      "publisher": "NIST",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Dive into Deep Learning, Introduction: Kinds of Machine Learning Problems (2nd ed., Alexander J. Smola)",
+      "publisher": "d2l.ai (1st ed. Cambridge University Press, 2023)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes (Tengyu Ma and Andrew Ng), dated August 23, 2026",
+      "publisher": "Stanford University",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

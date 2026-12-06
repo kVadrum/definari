@@ -1,0 +1,47 @@
+{
+  "term": "AI accelerator",
+  "aliases": [
+    "machine learning accelerator",
+    "AI chip"
+  ],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "hardware",
+  "status": "established",
+  "definition": "a processor that runs machine learning calculations, usually for deep neural networks, more efficiently than a computer's general-purpose main processor, in training models or running them. Graphics processing units, not originally designed for this, are often counted alongside purpose-built chips.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4787/2020sp/notebooks/Slides24.html",
+      "title": "CS4787 Principles of Large-Scale Machine Learning Systems, Lecture 24: ML Accelerators",
+      "publisher": "Cornell University",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2109.08957",
+      "title": "AI Accelerator Survey and Trends (IEEE HPEC 2021)",
+      "publisher": "arXiv (Reuther, Michaleas, Jones, Gadepally, Samsi, Kepner; MIT Lincoln Laboratory)",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://cset.georgetown.edu/wp-content/uploads/AI-Chips—What-They-Are-and-Why-They-Matter-1.pdf",
+      "title": "AI Chips: What They Are and Why They Matter",
+      "publisher": "Center for Security and Emerging Technology, Georgetown University (Khan, Mann)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

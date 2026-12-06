@@ -1,0 +1,44 @@
+{
+  "term": "self-supervised learning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "machine learning in which the labels are derived automatically from the training data itself rather than supplied by people, for example by training a model to predict a hidden part of an input. Foundation models are typically pretrained this way.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/glossary/term/self_supervised_learning",
+      "title": "self-supervised learning, CSRC Glossary (source: NIST AI 100-2e2025)",
+      "publisher": "NIST",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes (Tengyu Ma and Andrew Ng), dated August 23, 2026",
+      "publisher": "Stanford University",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Dive into Deep Learning, Introduction: Kinds of Machine Learning Problems (2nd ed., Alexander J. Smola)",
+      "publisher": "d2l.ai (1st ed. Cambridge University Press, 2023)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

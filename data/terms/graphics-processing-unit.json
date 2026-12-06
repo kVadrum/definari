@@ -1,0 +1,46 @@
+{
+  "term": "graphics processing unit",
+  "aliases": [
+    "GPU"
+  ],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "hardware",
+  "status": "established",
+  "definition": "a processor originally designed to render computer graphics, built to carry out very many calculations in parallel. That parallelism also suits other numerical work, such as the matrix multiplications used in training and running neural networks.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs.cornell.edu/courses/cs4787/2020sp/notebooks/Slides19.html",
+      "title": "CS4787 Principles of Large-Scale Machine Learning Systems, Lecture 19: GPU Computing",
+      "publisher": "Cornell University",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://escholarship.org/content/qt0cv1p1nc/qt0cv1p1nc.pdf",
+      "title": "GPU Computing (Proceedings of the IEEE 96(5))",
+      "publisher": "UC Davis eScholarship (Owens, Houston, Luebke, Green, Stone, Phillips)",
+      "year": 2008,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://cset.georgetown.edu/wp-content/uploads/AI-Chips—What-They-Are-and-Why-They-Matter-1.pdf",
+      "title": "AI Chips: What They Are and Why They Matter",
+      "publisher": "Center for Security and Emerging Technology, Georgetown University (Khan, Mann)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

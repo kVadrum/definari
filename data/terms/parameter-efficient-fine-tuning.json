@@ -1,0 +1,37 @@
+{
+  "term": "parameter-efficient fine-tuning",
+  "aliases": [
+    "PEFT"
+  ],
+  "scope": null,
+  "section": "training",
+  "subsection": "fine-tuning",
+  "status": "established",
+  "definition": "a family of methods that adapt a pretrained model to a particular task or domain by training only a small set of parameters, which may be existing ones or newly added, with the rest frozen, to save compute and memory.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/8.pdf",
+      "title": "Speech and Language Processing, 3rd ed. draft (August 19, 2026), Chapter 8: Post-training, section 8.2 Parameter Efficient Fine Tuning (Daniel Jurafsky and James H. Martin)",
+      "publisher": "Stanford University (author-hosted textbook draft)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.15647",
+      "title": "Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning (Lialin, Deshpande, Yao, Rumshisky; read in HTML v2, section 1)",
+      "publisher": "arXiv (University of Massachusetts Lowell)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

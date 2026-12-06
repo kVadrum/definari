@@ -1,0 +1,44 @@
+{
+  "term": "supervised learning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "machine learning from examples that each pair an input with its correct output, or label, often supplied by people, so that the trained model can predict the labels of other inputs. Classification and regression are common examples.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/glossary/term/supervised_learning",
+      "title": "supervised learning, CSRC Glossary (source: NIST AI 100-2e2025)",
+      "publisher": "NIST",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes (Tengyu Ma and Andrew Ng), dated August 23, 2026",
+      "publisher": "Stanford University",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Dive into Deep Learning, Introduction: Kinds of Machine Learning Problems (2nd ed., Alexander J. Smola)",
+      "publisher": "d2l.ai (1st ed. Cambridge University Press, 2023)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

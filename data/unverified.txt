@@ -36,10 +36,7 @@ federated-learning
 fine-tuning
 foundation-model
 frontier-model
-function-tool-calling
 generative-ai
-gpu-tpu-accelerator
-gradient-descent-backpropagation
 grounding
 guardrails
 hallucination
@@ -55,7 +52,6 @@ knowledge-cutoff
 kv-cache
 large-language-model
 llm-as-a-judge
-lora-peft
 loss-function
 machine-learning
 mixture-of-experts
@@ -63,15 +59,14 @@ model-collapse
 model-context-protocol
 multi-agent-system
 multimodal
-nearest-neighbor-search
 neural-network
 neuromorphic-computing
 nuclear-fusion
-on-device-edge-ai
+on-device-ai
 open-weight-model
 orchestration
 overfitting
-parameters-weights
+parameters
 perplexity
 photonic-computing
 post-quantum-cryptography
@@ -87,7 +82,6 @@ quantum-computing
 quantum-error-correction
 qubit
 react
-reasoning-model-test-time-compute
 red-teaming
 reflection
 reinforcement-learning
@@ -96,7 +90,6 @@ reranking
 retrieval-augmented-generation
 reward-hacking
 reward-model
-rlaif-constitutional-ai
 rlhf
 sandbox
 scaling-laws
@@ -107,7 +100,6 @@ speculative-decoding
 structured-output
 subagent
 supervised-fine-tuning
-supervised-unsupervised-self-supervised
 sycophancy
 synthetic-data
 system-prompt
@@ -115,9 +107,8 @@ temperature
 tensor
 token
 tokenizer
+tool-calling
 tool-use
-top-p-top-k-sampling
-training-vs-inference
 transfer-learning
 transformer
 vector-database
@@ -125,4 +116,3 @@ vibe-coding
 vision-language-action-model
 vision-language-model
 world-model
-zero-shot-few-shot

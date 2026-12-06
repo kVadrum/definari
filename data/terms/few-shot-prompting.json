@@ -1,0 +1,35 @@
+{
+  "term": "few-shot prompting",
+  "aliases": [],
+  "scope": null,
+  "section": "prompting",
+  "subsection": "techniques",
+  "status": "established",
+  "definition": "including a small number of worked examples of a task, called demonstrations, in a prompt to guide how a model performs it. The model's learning from them, with no change to its weights, is called in-context learning.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/1.pdf",
+      "title": "Speech and Language Processing, 3rd ed. draft (August 19, 2026), Chapter 1: Introduction, section 1.7 Inference (Daniel Jurafsky and James H. Martin)",
+      "publisher": "Stanford University (author-hosted textbook draft)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.06608",
+      "title": "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques (Schulhoff et al.; read in HTML v6, sections 2.2.1 and 2.2.1.3)",
+      "publisher": "arXiv (University of Maryland and others)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}

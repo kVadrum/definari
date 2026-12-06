@@ -1,0 +1,46 @@
+{
+  "term": "backpropagation",
+  "aliases": [
+    "backprop"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "a method for computing the gradient of a neural network's loss with respect to each weight, working backward from the output and applying the chain rule at every step. Training then uses those gradients to update the weights.",
+  "note": null,
+  "origin": "Hecht-Nielsen (1989) cites Bryson and Ho (1969) and Werbos (1974) as the two earliest known instances; reinvented several times in machine learning, as by Parker (1985), before Rumelhart et al. (1986) brought it to fame (Baydin et al., 2018)",
+  "sources": [
+    {
+      "url": "https://cs231n.github.io/optimization-2/",
+      "title": "CS231n course notes: Backpropagation, Intuitions",
+      "publisher": "Stanford University CS231n",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.jmlr.org/papers/volume18/17-468/17-468.pdf",
+      "title": "Automatic Differentiation in Machine Learning: a Survey (JMLR 18(153))",
+      "publisher": "Journal of Machine Learning Research (Baydin, Pearlmutter, Radul, Siskind)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cmu.edu/~mgormley/courses/10601-s25//slides/lecture12-backprop.pdf",
+      "title": "10-301/10-601 Lecture 12: Neural Networks + Backpropagation",
+      "publisher": "Carnegie Mellon University (Gormley, Chai)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-05",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-05",
+  "verified": "2026-12-05"
+}
