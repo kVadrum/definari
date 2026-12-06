@@ -1,0 +1,37 @@
+{
+  "term": "key",
+  "aliases": [
+    "key vector"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "attention-transformers",
+  "status": "established",
+  "definition": "in attention, a vector computed for each input element and compared with the query, the vector for the element being processed: the closer the match, the more that element's paired value vector counts in the output's weighted sum.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/1706.03762v7",
+      "title": "Attention Is All You Need",
+      "publisher": "arXiv (Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin); NeurIPS 2017",
+      "year": 2017,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/7.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, August 19, 2026), Chapter 7: Transformers and Pretraining",
+      "publisher": "Jurafsky & Martin, Stanford University (textbook)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

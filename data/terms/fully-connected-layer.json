@@ -1,0 +1,46 @@
+{
+  "term": "fully connected layer",
+  "aliases": [
+    "dense layer"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "building-blocks",
+  "status": "established",
+  "definition": "a neural network layer in which every unit takes input from every unit in the previous layer. It amounts to multiplying the input by a weight matrix, adding a bias and, usually, applying an activation function.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/6.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, August 19, 2026), Chapter 6: Neural Networks",
+      "publisher": "Jurafsky & Martin, Stanford University (textbook)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary",
+      "publisher": "Google for Developers (Machine Learning Education)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://cs231n.github.io/neural-networks-1/",
+      "title": "CS231n Deep Learning for Computer Vision, course notes: Neural Networks Part 1",
+      "publisher": "Stanford University (CS231n course notes)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

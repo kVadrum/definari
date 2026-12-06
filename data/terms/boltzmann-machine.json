@@ -1,0 +1,35 @@
+{
+  "term": "Boltzmann machine",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "a network of symmetrically connected, neuron-like units that each switch on or off at random, with a probability set by their weighted inputs. Trained on binary data, it learns weights under which its states model the data's probability distribution.",
+  "note": null,
+  "origin": "Ackley, Hinton and Sejnowski, 1985 (first explicit derivation of its learning algorithm)",
+  "sources": [
+    {
+      "url": "https://www.cs.toronto.edu/~hinton/csc321/readings/boltz321.pdf",
+      "title": "Boltzmann Machines (March 25, 2007)",
+      "publisher": "Geoffrey E. Hinton, University of Toronto (author-hosted course reading)",
+      "year": 2007,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/1806.07066",
+      "title": "Restricted Boltzmann Machines: Introduction and Review",
+      "publisher": "arXiv (Guido Montúfar, UCLA)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

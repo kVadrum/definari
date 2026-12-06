@@ -1,0 +1,44 @@
+{
+  "term": "pooling",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "convolutional",
+  "status": "established",
+  "definition": "an operation in convolutional neural networks that slides a window across its input and replaces each patch with one summary value, such as its maximum or average, typically shrinking the data and making the result tolerant to small shifts.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_convolutional-neural-networks/pooling.html",
+      "title": "Dive into Deep Learning, 6.5 Pooling",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://cs231n.github.io/convolutional-networks/",
+      "title": "CS231n Deep Learning for Computer Vision: Convolutional Neural Networks (course notes)",
+      "publisher": "Stanford University, CS231n",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

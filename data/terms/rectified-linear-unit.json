@@ -1,0 +1,47 @@
+{
+  "term": "rectified linear unit",
+  "aliases": [
+    "ReLU",
+    "rectifier"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "building-blocks",
+  "status": "established",
+  "definition": "an activation function that returns its input unchanged when it is positive and zero otherwise: max(0, x). Its gradient for large inputs stays at 1, unlike functions that level off, whose near-zero gradients there hamper learning.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/6.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, August 19, 2026), Chapter 6: Neural Networks",
+      "publisher": "Jurafsky & Martin, Stanford University (textbook)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/mlp.html",
+      "title": "Dive into Deep Learning, 4.1 Multilayer Perceptrons",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

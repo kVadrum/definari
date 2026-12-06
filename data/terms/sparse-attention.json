@@ -1,0 +1,35 @@
+{
+  "term": "sparse attention",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "attention-transformers",
+  "status": "established",
+  "definition": "a form of attention in which each token attends to only some positions, such as its neighbors or positions at fixed intervals. This can save time and memory over full attention, whose cost grows with the square of sequence length.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1904.10509",
+      "title": "Generating Long Sequences with Sparse Transformers",
+      "publisher": "arXiv (Child, Gray, Radford, Sutskever; OpenAI)",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2007.14062",
+      "title": "Big Bird: Transformers for Longer Sequences",
+      "publisher": "arXiv (Zaheer et al.); NeurIPS 2020",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

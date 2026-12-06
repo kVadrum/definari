@@ -1,0 +1,35 @@
+{
+  "term": "generative model",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a model that learns the probability distribution of its data as a whole, rather than only how to predict labels from inputs, so that it can generate plausible examples or estimate how likely a given example is.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://deepgenerativemodels.github.io/notes/introduction/",
+      "title": "Introduction (CS236 Deep Generative Models course notes)",
+      "publisher": "Stanford University CS236 (notes by Aditya Grover)",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary",
+      "publisher": "Google for Developers (Machine Learning Education)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

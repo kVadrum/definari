@@ -1,0 +1,44 @@
+{
+  "term": "sequence model",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "sequence-models",
+  "status": "established",
+  "definition": "a model for sequential data, such as text, audio or a stream of sensor readings, whose length can vary and whose items depend on one another and on their order. Recurrent neural networks and transformers are examples.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/index.html",
+      "title": "Dive into Deep Learning, Chapter 8: Sequence Models",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1904.10509",
+      "title": "Generating Long Sequences with Sparse Transformers",
+      "publisher": "arXiv (Child, Gray, Radford, Sutskever; OpenAI)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

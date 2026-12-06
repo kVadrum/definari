@@ -1,0 +1,37 @@
+{
+  "term": "neuron",
+  "aliases": [
+    "unit"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "building-blocks",
+  "status": "established",
+  "definition": "in a neural network, a unit that computes a weighted sum of its inputs plus a constant, then passes the result through an activation function to produce its output. It is loosely modeled on a biological nerve cell.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs231n.github.io/neural-networks-1/",
+      "title": "CS231n Deep Learning for Computer Vision: Neural Networks Part 1 (course notes)",
+      "publisher": "Stanford University, CS231n",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}
