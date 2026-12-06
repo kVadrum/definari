@@ -216,6 +216,13 @@ test('a build stranded in dist.old by a crash survives the next failed swap', ()
   assert.deepEqual(run.distFiles, ['prior.txt'], 'the last good build was deleted');
 });
 
+test('a refused build still puts back a build stranded in dist.old', () => {
+  const run = runBuild({ leftover: true, appJs: "const VERSION = '1.2.3';\n" });
+  assert.equal(run.status, 1, run.stderr);
+  assert.deepEqual(run.distFiles, ['prior.txt'], 'the last good build stayed stranded');
+  assert.deepEqual(run.left, []);
+});
+
 test('a clean build replaces the earlier dist/ whole, and leaves nothing beside it', () => {
   // Positive control for the test above: with a prior dist/, its check reads
   // "unchanged", and this shows a build that runs does change it.
