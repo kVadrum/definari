@@ -367,9 +367,8 @@ export function loadStore(root) {
     entries.push({ slug: m[1], entry, text });
   }
   const sections = readJson(join(data, 'sections.json'), problems, 'data/sections.json') ?? [];
-  const unverifiedPath = join(data, 'unverified.txt');
   const lines = (path) => (existsSync(path) ? readFileSync(path, 'utf8').split('\n').filter((l) => l !== '') : []);
-  const unverified = lines(unverifiedPath);
+  const unverified = lines(join(data, 'unverified.txt'));
   const unverifiedSnapshot = lines(join(data, 'unverified-snapshot.txt'));
   const legacyAnchors = readJson(join(data, 'legacy-anchors.json'), problems, 'data/legacy-anchors.json') ?? {};
   problems.push(...checkStore({ entries, sections, unverified, unverifiedSnapshot, legacyAnchors }));
