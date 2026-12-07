@@ -154,7 +154,10 @@ function showSummary() {
   // Missing every card of the whole deck makes "start over" the same deal as
   // "study again", so it is offered only when it would deal something else.
   if (again.length < deck.length) {
-    const label = again.length ? `Start over with all ${deck.length}` : deck.length === 1 ? 'Start again' : 'Shuffle and start again';
+    // "Start again" would read as this round again, so name the deck whenever
+    // it holds more than this round did.
+    const whole = again.length || total < deck.length;
+    const label = whole ? `Start over with all ${deck.length}` : deck.length === 1 ? 'Start again' : 'Shuffle and start again';
     actions.push([label, () => begin(deck, { focusCard: true })]);
   }
   showMessage(line, actions);
@@ -227,10 +230,12 @@ function undoLast() {
 // A click anywhere on the card turns it, except on the back's link. A swipe
 // can end in a click (with pointer capture it lands on the slip itself), and
 // that click must not also turn the card; the next press clears the flag.
+// A click from the keyboard (detail 0) comes after no press at all, so the
+// flag never applies to it: Space and Enter on the front must keep working.
 let swiped = false;
 
 ui.slip.addEventListener('click', (e) => {
-  if (swiped || e.target.closest('a')) return;
+  if ((swiped && e.detail !== 0) || e.target.closest('a')) return;
   turn();
 });
 ui.again.addEventListener('click', () => gradeCurrent('again'));
@@ -244,7 +249,11 @@ ui.menu.addEventListener('change', () => {
 
 document.addEventListener('keydown', (e) => {
   if (!round || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
-  if (e.target.closest?.('select, input, textarea')) return;
+  // The deck menu keeps its keys except ← and →, which the page offers for
+  // grading: in a closed menu on Windows and Linux they would switch the deck
+  // and throw the round away.
+  const inMenu = e.target === ui.menu;
+  if (inMenu ? e.key !== 'ArrowLeft' && e.key !== 'ArrowRight' : e.target.closest?.('select, input, textarea')) return;
   const onControl = e.target.closest?.('button, a');
   switch (e.key) {
     case ' ':
@@ -256,6 +265,7 @@ document.addEventListener('keydown', (e) => {
       break;
     case 'ArrowRight':
     case 'ArrowLeft':
+      if (inMenu) e.preventDefault();
       if (isDone(round) || e.repeat) return;
       e.preventDefault();
       gradeCurrent(e.key === 'ArrowRight' ? 'knew' : 'again');

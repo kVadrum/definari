@@ -31,6 +31,7 @@ npm test           # the store and build checks, via node:test
 ```
 
 Set `DEFINARI_HOST` to bind the dev server to an address other than localhost.
+The dev server is not Cloudflare: it ignores `_headers`, and it serves the flash cards at `/cards.html`, where Cloudflare serves them at `/cards`, so the glossary's link to them is a 404 locally.
 
 ## Add or change a term
 

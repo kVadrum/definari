@@ -155,8 +155,12 @@
 .slip.is-turned .slip__inner {
   transform: rotateY(180deg);
 }
-.slip.is-instant .slip__inner {
-  transition: none;
+.slip.is-instant .slip__inner,
+.slip.is-instant .face {
+  /* Dealing the next card turns the slip back at once. The faces are covered
+     too, because under reduced motion they fade, and a fade would show the
+     next card's definition on its way out. !important outranks that fade's. */
+  transition: none !important;
 }
 
 .face {
