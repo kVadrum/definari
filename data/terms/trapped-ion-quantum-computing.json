@@ -10,10 +10,10 @@
   "origin": "proposed by Cirac and Zoller, 1995",
   "sources": [
     {
-      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.74.4091",
+      "url": "https://doi.org/10.1103/PhysRevLett.74.4091",
       "title": "Quantum Computations with Cold Trapped Ions",
-      "publisher": "Physical Review Letters 74, 4091 (Cirac, Zoller, 1995); official abstract page",
-      "year": null,
+      "publisher": "Physical Review Letters (Cirac, Zoller)",
+      "year": 1995,
       "kind": "primary",
       "opened": "2026-12-05",
       "archived": null

@@ -13,9 +13,9 @@
   "origin": "Dempster, Laird and Rubin, 1977",
   "sources": [
     {
-      "url": "https://academic.oup.com/jrsssb/article/39/1/1/7027539",
-      "title": "Maximum Likelihood from Incomplete Data Via the EM Algorithm (Journal of the Royal Statistical Society: Series B, 39(1))",
-      "publisher": "Royal Statistical Society / Oxford University Press (A. P. Dempster, N. M. Laird, D. B. Rubin)",
+      "url": "https://doi.org/10.1111/j.2517-6161.1977.tb01600.x",
+      "title": "Maximum Likelihood from Incomplete Data Via the EM Algorithm",
+      "publisher": "Journal of the Royal Statistical Society: Series B (Dempster, Laird, Rubin)",
       "year": 1977,
       "kind": "primary",
       "opened": "2026-12-06",
