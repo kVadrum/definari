@@ -21,17 +21,17 @@
       "archived": null
     },
     {
-      "url": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/vision-transformer.html",
-      "title": "Dive into Deep Learning, 11.5 Transformers for Vision",
+      "url": "https://d2l.ai/chapter_transformers/vision-transformer.html",
+      "title": "Dive into Deep Learning, 11.5 Vision Transformer (ViT)",
       "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
       "year": null,
       "kind": "secondary",
-      "opened": "2026-12-05",
+      "opened": "2026-12-07",
       "archived": null
     }
   ],
   "related": [],
   "distinct_from": [],
   "added": "2026-12-05",
-  "verified": "2026-12-05"
+  "verified": "2026-12-07"
 }

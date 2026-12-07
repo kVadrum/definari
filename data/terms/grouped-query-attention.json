@@ -21,17 +21,17 @@
       "archived": null
     },
     {
-      "url": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/multihead-attention.html",
-      "title": "Dive into Deep Learning, Multi-Head Attention (section on multi-query and grouped-query attention)",
+      "url": "https://d2l.ai/chapter_attention/multihead-attention.html",
+      "title": "Dive into Deep Learning, 10.3 Self-Attention and Multiple Heads (multi-head and grouped-query attention)",
       "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
       "year": null,
       "kind": "secondary",
-      "opened": "2026-12-05",
+      "opened": "2026-12-07",
       "archived": null
     }
   ],
   "related": [],
   "distinct_from": [],
   "added": "2026-12-05",
-  "verified": "2026-12-05"
+  "verified": "2026-12-07"
 }
