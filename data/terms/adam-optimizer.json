@@ -1,6 +1,8 @@
 {
   "term": "Adam optimizer",
-  "aliases": [],
+  "aliases": [
+    "Adam"
+  ],
   "scope": null,
   "section": "foundations",
   "subsection": "optimization",
