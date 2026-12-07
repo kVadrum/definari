@@ -1,0 +1,37 @@
+{
+  "term": "policy gradient",
+  "aliases": [
+    "policy gradient methods"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "a family of reinforcement learning methods that give the policy, the rule for choosing actions, its own adjustable parameters and repeatedly adjust them along the gradient of expected reward, typically estimated from experience, toward a local maximum.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1224/CS234Win2019/slides/lnotes8.pdf",
+      "title": "CS234 Notes - Lecture 8 & 9: Policy Gradient",
+      "publisher": "Stanford University CS234 course notes (Johnston, Brunskill)",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/1999/hash/464d828b85b0bed98e80ade0a5c43b0f-Abstract.html",
+      "title": "Policy Gradient Methods for Reinforcement Learning with Function Approximation",
+      "publisher": "Advances in Neural Information Processing Systems 12 (Sutton, McAllester, Singh, Mansour)",
+      "year": 1999,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

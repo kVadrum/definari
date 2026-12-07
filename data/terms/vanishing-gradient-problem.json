@@ -1,0 +1,37 @@
+{
+  "term": "vanishing gradient problem",
+  "aliases": [
+    "vanishing gradients"
+  ],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "a difficulty in training some deep neural networks, including recurrent networks over long sequences, in which the gradients reaching early layers or time steps during backpropagation shrink toward zero, so the weights there change little and learning slows or stops.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/14.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft), Chapter 14: RNNs and LSTMs",
+      "publisher": "Jurafsky & Martin, Stanford University (textbook)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (vanishing gradient problem)",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "concept drift",
+  "aliases": [],
+  "scope": null,
+  "section": "data",
+  "subsection": "quality-leakage",
+  "status": "contested",
+  "definition": "a change over time in how a model's inputs relate to the outcome it predicts, even when the inputs themselves are distributed as before. Some authors use the term for any change over time in the distribution of streaming data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://stat.cmu.edu/~cshalizi/dm/20/lectures/26/lecture-26.html",
+      "title": "Lecture 26: Waste, fraud and abuse I: when is our data-mining project going to be a technical failure? (Statistics 36-462/662: Data Mining, Spring 2020), section 3.3 Concept drift",
+      "publisher": "Carnegie Mellon University course notes (Shalizi)",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2004.05785",
+      "title": "Learning under Concept Drift: A Review",
+      "publisher": "IEEE Transactions on Knowledge and Data Engineering (Lu, Liu, Dong, Gu, Gama, Zhang)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "automated machine learning",
+  "aliases": [
+    "AutoML"
+  ],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "the field that aims to automate the design decisions of applying machine learning, such as choosing the model, its architecture, its training procedure and its hyperparameters, so that a user provides data and a system determines a well-performing approach.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.automl.org/wp-content/uploads/2019/05/AutoML_Book_Preface.pdf",
+      "title": "AutoML: Methods, Systems, Challenges (book page title), Preface",
+      "publisher": "automl.org, open-access book (Hutter, Kotthoff, Vanschoren, eds.)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1908.00709",
+      "title": "AutoML: A Survey of the State-of-the-Art",
+      "publisher": "Knowledge-Based Systems (He, Zhao, Chu)",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

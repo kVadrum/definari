@@ -1,0 +1,37 @@
+{
+  "term": "hyperparameter optimization",
+  "aliases": [
+    "HPO"
+  ],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "the search, often automated, for the hyperparameter values, such as the learning rate, that minimize a chosen objective, by default a model's error on held-out validation data. Each setting tried requires training and validating a model.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_hyperparameter-optimization/hyperopt-intro.html",
+      "title": "Dive into Deep Learning, 29.1 What Is Hyperparameter Optimization?",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://jmlr.org/papers/v13/bergstra12a.html",
+      "title": "Random Search for Hyper-Parameter Optimization",
+      "publisher": "Journal of Machine Learning Research (Bergstra, Bengio)",
+      "year": 2012,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

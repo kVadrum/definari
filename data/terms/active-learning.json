@@ -1,0 +1,35 @@
+{
+  "term": "active learning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "a machine learning approach in which the learning algorithm chooses the data it learns from, asking an oracle, such as a human annotator, to label examples it selects. It aims for greater accuracy with fewer labels when labeling is costly.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.mit.edu/~9.520/spring06/Classes/class22.pdf",
+      "title": "Active Learning (9.520 Class 22, 03 May 2006)",
+      "publisher": "Massachusetts Institute of Technology, course 9.520 slides (Monteleoni, MIT CSAIL)",
+      "year": 2006,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://research.cs.wisc.edu/techreports/2009/TR1648.pdf",
+      "title": "Active Learning Literature Survey (Computer Sciences Technical Report 1648)",
+      "publisher": "University of Wisconsin–Madison (Settles)",
+      "year": 2009,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

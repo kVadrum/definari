@@ -1,0 +1,37 @@
+{
+  "term": "backpropagation through time",
+  "aliases": [
+    "BPTT"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "a method for computing a recurrent neural network's gradients in training: the network is unrolled across a sequence's time steps into a deep feedforward network that reuses the same weights at every step, and backpropagation is applied to it.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/bptt.html",
+      "title": "Dive into Deep Learning, 8.5 Backpropagation Through Time",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/14.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft of August 19, 2026), chapter 14: RNNs and LSTMs",
+      "publisher": "Stanford University, author-hosted textbook draft (Jurafsky, Martin)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

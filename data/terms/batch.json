@@ -1,0 +1,35 @@
+{
+  "term": "batch",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "in training a model, the set of examples used in one iteration to compute a single update of its parameters. The batch size, the number of examples in it, can range from one to the whole training set.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs231n.github.io/optimization-1/",
+      "title": "CS231n: Optimization: Stochastic Gradient Descent (section Mini-batch gradient descent)",
+      "publisher": "Stanford University CS231n course notes",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary: batch; batch size",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

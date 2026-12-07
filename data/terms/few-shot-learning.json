@@ -1,0 +1,35 @@
+{
+  "term": "few-shot learning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "the problem of learning a task from only a few labeled examples, so few that a model must rely on assumptions built in beforehand. Approaches include fine-tuning a pretrained model, in-context learning, and meta-learning, which trains across many such tasks.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cmdowney.io/teaching/dscc251/spring26/slides/12_few-shot_learning.pdf",
+      "title": "Few-Shot Learning (lecture slides, DSCC/LING 251/451: Machine Learning with Limited Data, Spring 2026)",
+      "publisher": "University of Rochester course slides (Downey)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary: few-shot learning",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

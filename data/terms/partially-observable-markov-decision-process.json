@@ -1,0 +1,37 @@
+{
+  "term": "partially observable Markov decision process",
+  "aliases": [
+    "POMDP"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "fundamentals",
+  "status": "established",
+  "definition": "a Markov decision process whose states are hidden: the agent receives only observations, which depend on the action taken and the state it led to. It can choose actions from a belief state, a probability distribution over states.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://davidstarsilver.wordpress.com/wp-content/uploads/2025/04/lecture-2-mdp.pdf",
+      "title": "Lecture 2: Markov Decision Processes (UCL course COMPM050/COMPGI13, Reinforcement Learning), section Extensions to MDPs: Partially Observable MDPs",
+      "publisher": "University College London course slides (Silver)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://cs.brown.edu/research/pubs/techreports/reports/96/cs96-08.pdf",
+      "title": "Planning and Acting in Partially Observable Stochastic Domains (technical report CS-96-08)",
+      "publisher": "Brown University, Department of Computer Science (Kaelbling, Littman, Cassandra)",
+      "year": 1996,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

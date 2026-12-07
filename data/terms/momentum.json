@@ -1,0 +1,46 @@
+{
+  "term": "momentum",
+  "aliases": [
+    "heavy-ball momentum"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "a variant of gradient descent that steps along a velocity, a running sum of past gradients in which older ones count for exponentially less, so movement in persistent directions builds up while back-and-forth oscillations cancel out.",
+  "note": null,
+  "origin": "Polyak, 1964",
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_optimization/momentum.html",
+      "title": "Dive into Deep Learning, 9.4 Momentum",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://cs231n.github.io/neural-networks-3/",
+      "title": "CS231n course notes: Learning (Momentum update)",
+      "publisher": "Stanford University CS231n",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (momentum)",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

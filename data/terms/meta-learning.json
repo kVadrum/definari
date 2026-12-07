@@ -1,0 +1,46 @@
+{
+  "term": "meta-learning",
+  "aliases": [
+    "learning to learn"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "machine learning that uses experience gained across a set of tasks to improve the learning algorithm itself, so that later tasks can be learned quickly, even from a small amount of data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://yxw.cs.illinois.edu/course/CS598LTL/F22",
+      "title": "CS 598 Learning to Learn (Fall 2022): Course Overview",
+      "publisher": "University of Illinois Urbana-Champaign (Yuxiong Wang)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://cs330.stanford.edu/",
+      "title": "CS 330: Deep Multi-Task and Meta Learning (Fall 2023)",
+      "publisher": "Stanford University (Chelsea Finn)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (meta-learning)",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

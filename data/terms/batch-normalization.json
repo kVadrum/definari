@@ -1,0 +1,35 @@
+{
+  "term": "batch normalization",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "building-blocks",
+  "status": "established",
+  "definition": "a technique that standardizes the inputs to a neural network layer using the mean and variance of each mini-batch, the examples processed together in one training step, then applies a learned scale and shift. It can allow higher learning rates.",
+  "note": null,
+  "origin": "Ioffe and Szegedy, 2015",
+  "sources": [
+    {
+      "url": "https://proceedings.mlr.press/v37/ioffe15.html",
+      "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+      "publisher": "Proceedings of the 32nd International Conference on Machine Learning, PMLR 37 (Ioffe, Szegedy)",
+      "year": 2015,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_convolutional-modern/batch-norm.html",
+      "title": "Dive into Deep Learning, 7.3 Normalization Layers",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

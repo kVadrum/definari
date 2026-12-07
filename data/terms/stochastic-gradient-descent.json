@@ -1,0 +1,46 @@
+{
+  "term": "stochastic gradient descent",
+  "aliases": [
+    "SGD"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "a version of gradient descent that estimates the gradient at each step from one randomly chosen training example, or, in common usage, a small random batch of them, rather than the whole training set, making each update cheaper.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_optimization/sgd.html",
+      "title": "Dive into Deep Learning, 9.2 Stochastic and Minibatch Gradient Descent",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://cs231n.github.io/optimization-1/",
+      "title": "CS231n course notes: Optimization (Mini-batch gradient descent)",
+      "publisher": "Stanford University CS231n",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/fundamentals",
+      "title": "Machine Learning Glossary: ML Fundamentals (stochastic gradient descent)",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

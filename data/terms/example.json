@@ -1,0 +1,38 @@
+{
+  "term": "example",
+  "aliases": [
+    "instance",
+    "data point"
+  ],
+  "scope": null,
+  "section": "data",
+  "subsection": "datasets-splits",
+  "status": "established",
+  "definition": "in machine learning, a single item of data, such as one photograph or patient record, described by its features and, in supervised learning, paired with a label. Models learn from some examples and are then applied to others.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Dive into Deep Learning, 1 Introduction, Key Components: Data",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://ai.stanford.edu/~ronnyk/glossary.html",
+      "title": "Glossary of Terms (Machine Learning 30, 271-274, special issue on applications of machine learning and the knowledge discovery process)",
+      "publisher": "Kluwer Academic Publishers, Machine Learning journal (Kohavi, Provost); author-hosted copy",
+      "year": 1998,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "weight initialization",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "setting the starting values of a neural network's weights before training. They are usually small random numbers, since identical weights would give units in a layer identical updates, and are often scaled according to each unit's number of inputs.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs231n.github.io/neural-networks-2/",
+      "title": "CS231n course notes: Setting up the data and the model (Weight Initialization)",
+      "publisher": "Stanford University CS231n",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1511.06422",
+      "title": "All you need is a good init",
+      "publisher": "arXiv (Mishkin, Matas; ICLR 2016)",
+      "year": 2015,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

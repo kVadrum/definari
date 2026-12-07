@@ -1,0 +1,46 @@
+{
+  "term": "mean squared error",
+  "aliases": [
+    "MSE"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "the average, over a set of examples, of the squared differences between a model's predictions and the true values. Commonly used as the loss in regression, it penalizes large errors much more heavily than small ones.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://introml.mit.edu/notes/dev/regression.html",
+      "title": "2 Regression (6.390 Intro to Machine Learning lecture notes)",
+      "publisher": "MIT",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/model_evaluation.html",
+      "title": "Metrics and scoring: 3.4.6.3 Mean squared error (scikit-learn User Guide)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_linear-regression/linear-regression.html",
+      "title": "Dive into Deep Learning, 2.1 Linear Regression (2.1.1.3 The Squared Loss)",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}
