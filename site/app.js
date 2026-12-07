@@ -40,8 +40,9 @@ const slugify = (s) =>
 // The rail links at these ids, so the section and its link must build them
 // the same way — a mismatch fails silently, as a link that scrolls nowhere.
 // Entry rows take their slug as their id (entryNode), so checkStore in
-// scripts/terms.mjs keeps slugs out of this `section-` range and off the ids in
-// index.html; a change to either id scheme changes that check with it.
+// scripts/terms.mjs keeps slugs and old-link keys out of this `section-` range
+// and off the ids in index.html; a change to either id scheme changes that
+// check with it.
 const sectionId = (c) => `section-${slugify(c)}`;
 
 // Text goes in through append(), which makes Text nodes: the same guarantee as

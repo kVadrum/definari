@@ -228,6 +228,8 @@ test('each rule rejects the case that breaks it', () => {
       /data\/terms\/section-letters\.json: "section-letters" starts with "section-"/],
     ['a legacy anchor the page uses as an id', (s) => { s.legacyAnchors = { 'alpha-old': 'alpha', entries: 'alpha' }; },
       /#entries is an id the glossary page already uses/],
+    ['a legacy anchor in the section-id range', (s) => { s.legacyAnchors = { 'alpha-old': 'alpha', 'section-letters': 'alpha' }; },
+      /#section-letters starts with "section-"/],
     ['no page ids given', (s) => { delete s.pageIds; }, /the store check was given no page ids/],
     ['a section listed twice', (s) => { s.sections.push(structuredClone(SECTIONS[0])); }, /section letters is listed twice/],
     ['two sections with one name', (s) => { s.sections[1].name = 'letters'; }, /two sections are named letters/],

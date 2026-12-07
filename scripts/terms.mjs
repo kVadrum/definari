@@ -359,10 +359,11 @@ export function checkStore({ entries, sections, unverified, unverifiedSnapshot =
   } else {
     for (const [anchor, slug] of Object.entries(legacyAnchors)) {
       if (!slugs.has(slug)) problems.push(`data/legacy-anchors.json: #${anchor} -> "${slug}", which is not an entry`);
-      // The page tries the id first, so a mapping from a live slug, or from one
-      // of the page's own ids, never runs.
+      // The page tries the id first, so a mapping from a live slug, from one of
+      // the page's own ids or from a section's id never runs.
       if (slugs.has(anchor)) problems.push(`data/legacy-anchors.json: #${anchor} is itself an entry's slug`);
       if (pageId.has(anchor)) problems.push(`data/legacy-anchors.json: #${anchor} is an id the glossary page already uses (site/index.html)`);
+      else if (anchor.startsWith('section-')) problems.push(`data/legacy-anchors.json: #${anchor} starts with "section-", which the glossary page keeps for its section ids`);
     }
   }
   return problems;
