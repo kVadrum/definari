@@ -9,14 +9,14 @@ import { cpSync, existsSync, mkdirSync, readFileSync, realpathSync, renameSync, 
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
 
-import { pageContext, renderSitemap, renderTermMarkdown, renderTermPage } from './pages.mjs';
+import { pageContext, renderSitemap, renderTermMarkdown, renderTermPage, TERM_DIR } from './pages.mjs';
 import { loadStore, renderCards, renderLlms, serializePublic, toPublic } from './terms.mjs';
 
 // Files the build writes. A copy of one in site/ would be silently overwritten,
 // and a hand-edited terms.json is exactly what this pipeline exists to prevent.
 export const GENERATED = ['terms.json', 'llms.txt', 'cards.json', 'sitemap.xml', 'legacy-anchors.json'];
-// The term pages: term/<slug>.html, served at /term/<slug>, and term/<slug>.md.
-export const TERM_DIR = 'term';
+// The term pages' folder is defined beside the URLs that point into it.
+export { TERM_DIR };
 export const VERSION_LINE = /^const VERSION = '__VERSION__';$/m;
 
 // Returns { errors } without writing anything, or builds `out` and returns what
@@ -89,7 +89,7 @@ function main() {
   const used = sections.filter((s) => rows.some((t) => t.section === s.slug));
   console.log(`built ${rows.length} terms across ${used.length} sections:`);
   for (const s of used) console.log(`  ${String(rows.filter((t) => t.section === s.slug).length).padStart(4)}  ${s.name}`);
-  console.log(`wrote dist/ (site/ + terms.json + llms.txt + cards.json + sitemap.xml + legacy-anchors.json + ${rows.length} term pages), version ${version}`);
+  console.log(`wrote dist/ (${['site/', ...GENERATED].join(' + ')} + ${rows.length} term pages), version ${version}`);
 }
 
 // Only build when run as a script; importing this module (the tests do) must

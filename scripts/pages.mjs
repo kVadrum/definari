@@ -5,10 +5,15 @@
 // page is the one output a browser parses, and the rule could be loosened
 // without anyone remembering this file depends on it.
 
+import { senseName } from './terms.mjs';
+
 export const SITE = 'https://definari.com';
 const REPO = 'https://github.com/kVadrum/definari';
 
-export const termPath = (slug) => `/term/${slug}`;
+// The folder build.mjs writes the pages into, and the URL each is served at,
+// defined together so the two cannot drift apart.
+export const TERM_DIR = 'term';
+export const termPath = (slug) => `/${TERM_DIR}/${slug}`;
 const termUrl = (slug) => `${SITE}${termPath(slug)}`;
 
 const ENTITIES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
@@ -25,9 +30,6 @@ export const longDate = (iso) => {
   const [y, m, d] = iso.split('-').map(Number);
   return `${MONTHS[m - 1]} ${d}, ${y}`;
 };
-
-// A scoped entry is named with its scope, so two senses of a word stay apart.
-const nameOf = (t) => (t.scope ? `${t.term} (${t.scope})` : t.term);
 
 // The quotable answer: the definition's first sentence. A sentence ends at a
 // full stop followed by a capital, since definitions start lowercase and an
@@ -54,44 +56,50 @@ export function pageContext(rows, sections) {
   return { bySlug, senses, sectionBySlug };
 }
 
-function place(t, ctx) {
+// "Section / subsection", or nothing for a section the sections file lacks.
+function placeName(t, ctx) {
   const section = ctx.sectionBySlug.get(t.section);
-  const sub = section?.subsections?.find((s) => s.slug === t.subsection);
-  return { section, sub };
+  if (!section) return '';
+  const sub = section.subsections?.find((s) => s.slug === t.subsection);
+  return sub ? `${section.name} / ${sub.name}` : section.name;
 }
 
-const otherSenses = (t, ctx) => (ctx.senses.get(t.term.toLowerCase()) ?? []).filter((o) => o.slug !== t.slug);
+// The links to other entries, in the order both renderers print them, each
+// list left out when it is empty.
+function crossRefs(t, ctx) {
+  const others = (ctx.senses.get(t.term.toLowerCase()) ?? []).filter((o) => o.slug !== t.slug);
+  const entries = (slugs) => slugs.map((s) => ctx.bySlug.get(s));
+  return [['Other senses', others], ['See also', entries(t.related)], ['Not to be confused with', entries(t.distinct_from)]]
+    .filter(([, list]) => list.length);
+}
+
+const byline = (s) => [s.publisher, s.year].filter((v) => v !== null && v !== undefined && v !== '').join(', ');
 
 // ── the HTML page ────────────────────────────────────────────────────────────
-
-const termLinks = (slugs, ctx) => slugs.map((s) => ctx.bySlug.get(s))
-  .map((o) => `<a href="${esc(termPath(o.slug))}">${esc(nameOf(o))}</a>`).join(', ');
 
 // The store already refuses a source URL that is not https, but an href is
 // where any other scheme would run, so the page checks again rather than trust it.
 const isHttps = (u) => typeof u === 'string' && /^https:\/\/[^\s]+$/.test(u);
 
 function sourceItem(s) {
-  const by = [s.publisher, s.year].filter((v) => v !== null && v !== undefined && v !== '').join(', ');
   const title = isHttps(s.url) ? `<a class="source__title" href="${esc(s.url)}">${esc(s.title)}</a>` : `<span class="source__title">${esc(s.title)}</span>`;
   return `<li class="source">
                   ${title}
-                  <span class="source__by">${esc(by)}. <span class="source__kind">${esc(s.kind)}</span></span>
+                  <span class="source__by">${esc(byline(s))}. <span class="source__kind">${esc(s.kind)}</span></span>
                 </li>`;
 }
 
 function issueUrl(t) {
-  const title = `Correction: ${nameOf(t)}`;
+  const title = `Correction: ${senseName(t)}`;
   const body = `Entry: ${termUrl(t.slug)}\nFile: data/terms/${t.slug}.json\n\nWhat is wrong, and which source shows it:\n`;
   return `${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
 }
 
-export const citation = (t) => `“${nameOf(t)}.” Definari, KeMeK Network, ${(t.verified ?? t.added).slice(0, 4)}. ${termUrl(t.slug)}`;
+export const citation = (t) => `“${senseName(t)}.” Definari, KeMeK Network, ${(t.verified ?? t.added).slice(0, 4)}. ${termUrl(t.slug)}`;
 
 export function renderTermPage(t, ctx) {
   const url = termUrl(t.slug);
-  const name = nameOf(t);
-  const { section, sub } = place(t, ctx);
+  const name = senseName(t);
   const description = `${name}: ${firstSentence(t.definition)}`;
   const ld = {
     '@context': 'https://schema.org',
@@ -114,17 +122,25 @@ export function renderTermPage(t, ctx) {
                 ${t.sources.map(sourceItem).join('\n                ')}
               </ul>`
     : 'None yet. This entry was written before every entry needed two published sources, one of them primary, and it is waiting to be checked against them.');
-  const others = otherSenses(t, ctx);
-  if (others.length) row('Other senses', termLinks(others.map((o) => o.slug), ctx));
-  if (t.related.length) row('See also', termLinks(t.related, ctx));
-  if (t.distinct_from.length) row('Not to be confused with', termLinks(t.distinct_from, ctx));
-  if (t.status) row('Status', `${esc(t.status[0].toUpperCase() + t.status.slice(1))}${STATUS[t.status] ? `: ${esc(STATUS[t.status])}` : ''}.`);
-  row('Entry', `Added <time datetime="${esc(t.added)}">${esc(longDate(t.added))}</time>. ${t.verified
-    ? `Checked against its sources <time datetime="${esc(t.verified)}">${esc(longDate(t.verified))}</time>.`
-    : 'Not yet checked against sources.'}`);
+  for (const [label, list] of crossRefs(t, ctx)) {
+    row(label, list.map((o) => `<a href="${esc(termPath(o.slug))}">${esc(senseName(o))}</a>`).join(', '));
+  }
+  if (t.status) {
+    const gloss = STATUS[t.status];
+    row('Status', `${esc(t.status[0].toUpperCase() + t.status.slice(1))}${gloss ? `: ${esc(gloss)}` : ''}.`);
+  }
+  const time = (iso) => `<time datetime="${esc(iso)}">${esc(longDate(iso))}</time>`;
+  row('Entry', `Added ${time(t.added)}. ${t.verified ? `Checked against its sources ${time(t.verified)}.` : 'Not yet checked against sources.'}`);
   row('Cite it as', `<span class="cite">${esc(citation(t))}</span>`);
 
-  const where = section ? `${esc(section.name)}${sub ? ` / ${esc(sub.name)}` : ''}` : '';
+  const where = esc(placeName(t, ctx));
+  const head = [
+    where && `<p class="lemma__where">${where}</p>`,
+    `<h1 class="lemma__term">${esc(t.term)}</h1>`,
+    t.scope && `<p class="lemma__scope"><span class="scope">${esc(t.scope)}</span></p>`,
+    t.aliases.length > 0 && `<p class="lemma__aka"><i>also</i> ${t.aliases.map((a) => `<b>${esc(a)}</b>`).join(', ')}</p>`,
+    `<p class="lemma__def">${esc(t.definition)}</p>`,
+  ].filter(Boolean);
   return `<!doctype html>
 <html lang="en">
   <head>
@@ -169,9 +185,7 @@ export function renderTermPage(t, ctx) {
 
       <main id="entry" tabindex="-1">
         <article class="lemma">
-          ${where ? `<p class="lemma__where">${where}</p>\n          ` : ''}<h1 class="lemma__term">${esc(t.term)}</h1>
-          ${t.scope ? `<p class="lemma__scope"><span class="scope">${esc(t.scope)}</span></p>\n          ` : ''}${t.aliases.length
-    ? `<p class="lemma__aka"><i>also</i> ${t.aliases.map((a) => `<b>${esc(a)}</b>`).join(', ')}</p>\n          ` : ''}<p class="lemma__def">${esc(t.definition)}</p>
+          ${head.join('\n          ')}
 
           <dl class="apparatus">
             ${rows.join('\n            ')}
@@ -207,29 +221,25 @@ const mdText = (s) => String(s).replace(/[\\[\]]/g, '\\$&');
 const mdLink = (text, url) => `[${mdText(text)}](<${url}>)`;
 
 export function renderTermMarkdown(t, ctx) {
-  const { section, sub } = place(t, ctx);
-  const lines = [`# ${nameOf(t)}`, '', t.definition, ''];
+  const where = placeName(t, ctx);
+  const lines = [`# ${senseName(t)}`, '', t.definition, ''];
   const facts = [];
   if (t.aliases.length) facts.push(`- Also called: ${t.aliases.join(', ')}`);
-  if (section) facts.push(`- Section: ${section.name}${sub ? ` / ${sub.name}` : ''}`);
+  if (where) facts.push(`- Section: ${where}`);
   if (t.status) facts.push(`- Status: ${t.status}`);
   if (t.origin) facts.push(`- Origin: ${t.origin}`);
   if (facts.length) lines.push(...facts, '');
   if (t.note) lines.push(t.note, '');
   lines.push('## Sources', '');
   if (t.sources.length) {
-    for (const s of t.sources) lines.push(`- ${isHttps(s.url) ? mdLink(s.title, s.url) : mdText(s.title)}. ${[s.publisher, s.year].filter((v) => v !== null && v !== '').join(', ')}. (${s.kind})`);
+    for (const s of t.sources) lines.push(`- ${isHttps(s.url) ? mdLink(s.title, s.url) : mdText(s.title)}. ${byline(s)}. (${s.kind})`);
   } else {
     lines.push('None yet: this entry predates the two-source rule and is waiting to be checked.');
   }
   lines.push('');
-  const linkList = (title, slugs) => {
-    if (!slugs.length) return;
-    lines.push(`## ${title}`, '', ...slugs.map((s) => ctx.bySlug.get(s)).map((o) => `- ${mdLink(nameOf(o), termUrl(o.slug))}`), '');
-  };
-  linkList('Other senses', otherSenses(t, ctx).map((o) => o.slug));
-  linkList('See also', t.related);
-  linkList('Not to be confused with', t.distinct_from);
+  for (const [label, list] of crossRefs(t, ctx)) {
+    lines.push(`## ${label}`, '', ...list.map((o) => `- ${mdLink(senseName(o), termUrl(o.slug))}`), '');
+  }
   lines.push(
     `Added ${t.added}.${t.verified ? ` Checked against its sources ${t.verified}.` : ' Not yet checked against sources.'}`,
     '',

@@ -407,6 +407,10 @@ export const serializePublic = (rows) => `${JSON.stringify(rows, null, 2)}\n`;
 // The headword as the page and llms.txt show it: the term, then its aliases.
 export const headword = (t) => (t.aliases.length ? `${t.term} (${t.aliases.join(', ')})` : t.term);
 
+// One sense by name, as llms.txt and the term pages link to it: a scoped entry
+// is named with its scope, so two senses of a word stay apart.
+export const senseName = (t) => (t.scope ? `${t.term} (${t.scope})` : t.term);
+
 // cards.json: what the flash cards need and nothing else. terms.json carries
 // every source, which the cards never show, and would grow past several
 // megabytes as the glossary does; this keeps the fields a card prints.
@@ -422,9 +426,7 @@ export function renderCards(rows, sections) {
 export function renderLlms(rows, sections) {
   const bySlug = new Map(rows.map((t) => [t.slug, t]));
   const used = sections.filter((s) => rows.some((t) => t.section === s.slug));
-  // A scoped entry is named with its scope, so two senses of a word stay apart.
-  const name = (t) => (t.scope ? `${t.term} (${t.scope})` : t.term);
-  const links = (label, slugs) => (slugs.length ? ` ${label}: ${slugs.map((s) => name(bySlug.get(s))).join(', ')}.` : '');
+  const links = (label, slugs) => (slugs.length ? ` ${label}: ${slugs.map((s) => senseName(bySlug.get(s))).join(', ')}.` : '');
   return [
     '# Definari',
     '',
