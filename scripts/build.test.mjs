@@ -237,6 +237,14 @@ test('the build refuses a term file named for another term', () => {
   refused(runBuild({ terms: { ...CLEAN, gamma: entry('delta') } }), /data\/terms\/gamma\.json: file name should be delta\.json/);
 });
 
+test('the build refuses a slug that is an id on the glossary page', () => {
+  // Two elements would share the id, and #search would find the search box.
+  refused(runBuild({ terms: { ...CLEAN, search: entry('search') }, extra: { 'site/index.html': '<input\n  id="search">\n' } }),
+    /data\/terms\/search\.json: "search" is also an id on the glossary page/);
+  refused(runBuild({ terms: { ...CLEAN, 'section-letters': entry('section letters') } }),
+    /data\/terms\/section-letters\.json: "section-letters" is also an id on the glossary page/);
+});
+
 test('a refused build leaves the earlier dist/ exactly as it was', () => {
   refused(runBuild({ prior: true, appJs: "const VERSION = '1.2.3';\n" }), /site\/app\.js has no `const VERSION/);
 });

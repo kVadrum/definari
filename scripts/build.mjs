@@ -34,6 +34,15 @@ export function buildSite(root, out) {
   const errors = [...store.problems];
 
   for (const f of [...GENERATED, TERM_DIR]) if (existsSync(join(site, f))) errors.push(`site/${f} exists, but the build generates it; delete it`);
+  // The glossary page gives each entry's row its slug as an id, beside the
+  // page's own ids and the section ids (`section-…`). A slug equal to one of
+  // them makes two elements share an id, and the entry's #link then lands on
+  // the page's element, with nothing anywhere reporting it.
+  const index = join(site, 'index.html');
+  const pageIds = new Set(existsSync(index) ? [...readFileSync(index, 'utf8').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]) : []);
+  for (const { slug } of store.entries) {
+    if (pageIds.has(slug) || slug.startsWith('section-')) errors.push(`data/terms/${slug}.json: "${slug}" is also an id on the glossary page (site/index.html, or a section's), so its #link would not reach the entry`);
+  }
   const app = readFileSync(join(site, 'app.js'), 'utf8');
   // Without the placeholder line the colophon would show whatever version is
   // hard-coded there, which is the stale-mirror failure this build retired.
