@@ -212,11 +212,15 @@ function gradeCurrent(g) {
   // Focus stays on a grade button that was pressed; from anywhere outside the
   // study (the page, a header link, the deck menu) it moves to the new card,
   // where U can undo the grade.
-  const focusOnCard = ui.slip.contains(document.activeElement) || !ui.study.contains(document.activeElement);
+  const fromOutside = !ui.study.contains(document.activeElement);
+  const focusOnCard = fromOutside || ui.slip.contains(document.activeElement);
   throwSlip(g === 'knew' ? 'to-right' : 'to-left');
   ui.slip.style.transform = '';
   round = grade(round, g);
   render({ focusCard: focusOnCard });
+  // Focus moves without scrolling, which suits a reader at the card; from a
+  // footer link on a short screen, the card (or the summary) may be out of view.
+  if (fromOutside) document.activeElement?.scrollIntoView({ block: 'nearest' });
   // Focus stayed on a grade button, so the new card is not read out by
   // moving to it; say which card it is instead.
   if (!focusOnCard && !isDone(round)) announce(`${current(round).term}, card ${ui.count.textContent}`);

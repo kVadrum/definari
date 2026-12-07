@@ -35,13 +35,20 @@ test('every section id the glossary page has served still opens its section', ()
   assert.ok(src, 'site/app.js no longer defines slugify the way this test reads it');
   const pageSlug = new Function(`return ${src}`)();
   assert.equal(pageSlug('Retrieval & memory'), 'retrieval-memory');
-  const { sections } = loadStore(root);
-  const live = new Set(sections.map((s) => `section-${pageSlug(s.name)}`));
-  const former = sections.flatMap((s) => s.formerly ?? []);
+  const { sections, entries } = loadStore(root);
+  const own = sections.map((s) => `section-${pageSlug(s.name)}`);
+  // Two names can differ only in what that slugify drops ("Foundations!").
+  assert.equal(new Set(own).size, own.length, 'two sections share a page id (data/sections.json names)');
+  // The page renders only sections that hold an entry, so a former id opens only
+  // through one of those. A section's own id stays listed even with no entries:
+  // reserved, for a section waiting for its first entry. (A served section that
+  // empties keeps its id the same way; nothing here tells the two apart.)
+  const used = new Set(entries.map((e) => e.entry.section));
+  const kept = new Set([...own, ...sections.flatMap((s) => (used.has(s.slug) ? s.formerly ?? [] : []))]);
   const served = readFileSync(join(root, 'data', 'section-ids-served.txt'), 'utf8').split('\n').filter(Boolean);
-  for (const id of served) assert.ok(live.has(id) || former.includes(id), `#${id} was served and now opens nothing: a renamed section lists its old id in its formerly (data/sections.json)`);
-  for (const id of live) assert.ok(served.includes(id), `#${id} is served, so it belongs in data/section-ids-served.txt`);
-  for (const id of former) assert.ok(!live.has(id) && served.includes(id), `#${id} in a formerly is a live id, or one never served`);
+  for (const id of served) assert.ok(kept.has(id), `#${id} was served and now opens nothing: a renamed section lists its old id in its formerly, which opens only while that section holds entries (data/sections.json)`);
+  for (const id of own) assert.ok(served.includes(id), `#${id} is a section's id, so it belongs in data/section-ids-served.txt`);
+  for (const id of sections.flatMap((s) => s.formerly ?? [])) assert.ok(!own.includes(id) && served.includes(id), `#${id} in a formerly is a section's own id, or one never served`);
 });
 
 test('the unverified ceiling is the list\'s length, so the list can only shrink', () => {

@@ -175,6 +175,12 @@ a:hover {
   outline-offset: 3px;
   border-radius: 1px;
 }
+/* A linked section or entry holds focus only as the keyboard's starting point
+   (app.js, startKeysAt); it is no control, so it draws no ring. */
+.group:focus-visible,
+.entry:focus-visible {
+  outline: none;
+}
 
 .skip {
   position: absolute;

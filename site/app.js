@@ -259,6 +259,8 @@ const legacySlug = async (id) => {
 // below the sticky bar. Centring them instead fought that landing. The browser
 // cannot do it on first load, when no section exists yet, nor for an old id it
 // cannot find, so in those two cases a section is scrolled to that same place.
+// There this function stands in for the browser's fragment navigation, which also
+// moves the keyboard's starting point to the target, so it does that half too.
 async function flashTarget({ instant = false } = {}) {
   const raw = location.hash.slice(1);
   if (!raw) return;
@@ -270,8 +272,12 @@ async function flashTarget({ instant = false } = {}) {
   } catch {
     return;
   }
+  // What held focus as this navigation began; on first load, the page itself.
+  // If the reader moves focus while the page loads or an old id is looked up
+  // (typing in the search box, say), the landing leaves focus where they put it.
+  const focusWas = instant ? document.body : document.activeElement;
   let target = document.getElementById(id);
-  let scrollSection = instant;
+  let standIn = instant;
   if (!target) {
     const slug = await legacySlug(id);
     // The lookup can take a round trip; if the visitor went elsewhere meanwhile,
@@ -280,10 +286,13 @@ async function flashTarget({ instant = false } = {}) {
     target = slug && (id.startsWith('section-') ? results.querySelector(`.group[data-section="${slug}"]`) : document.getElementById(slug));
     // Rewrite the address, so a copied link from here on is the current one.
     if (target) history.replaceState(null, '', `#${target.id}`);
-    scrollSection = true;
+    standIn = true;
   }
   if (target?.classList.contains('group')) {
-    if (scrollSection) target.scrollIntoView({ block: 'start', behavior: instant ? 'instant' : 'auto' });
+    if (standIn) {
+      target.scrollIntoView({ block: 'start', behavior: instant ? 'instant' : 'auto' });
+      startKeysAt(target, focusWas);
+    }
     return;
   }
   if (!target?.classList.contains('entry')) return;
@@ -291,6 +300,16 @@ async function flashTarget({ instant = false } = {}) {
   target.classList.add('is-target');
   // 'auto' follows the stylesheet: smooth, unless the reader asked for reduced motion.
   target.scrollIntoView({ block: 'center', behavior: instant ? 'instant' : 'auto' });
+  if (standIn) startKeysAt(target, focusWas);
+}
+
+// Focusing is the one way a script can move the starting point. A section or an
+// entry is not otherwise focusable, so it is made focusable for that one focus.
+function startKeysAt(el, focusWas) {
+  if (document.activeElement !== focusWas) return;
+  el.tabIndex = -1;
+  el.addEventListener('blur', () => el.removeAttribute('tabindex'), { once: true });
+  el.focus({ preventScroll: true });
 }
 
 // Filtering shortens the page, and the browser keeps the old offset, pinned to
