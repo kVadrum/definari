@@ -3,6 +3,7 @@
 // against a case that breaks it as well as against the real files.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -14,6 +15,16 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 test('the committed store passes every gate', () => {
   assert.deepEqual(loadStore(root).problems, []);
+});
+
+test('the page ids the slug check reads include every id app.js looks up', () => {
+  // Positive control on the real files: a reformat of index.html that the id
+  // reader no longer matches would empty the list, and the check would pass
+  // every slug while staying green.
+  const looked = [...readFileSync(join(root, 'site', 'app.js'), 'utf8').matchAll(/getElementById\('([^']+)'\)/g)].map((m) => m[1]);
+  assert.ok(looked.length >= 5, `found only ${looked.length} getElementById('…') calls in app.js`);
+  const { pageIds } = loadStore(root);
+  for (const id of looked) assert.ok(pageIds.includes(id), `app.js looks up #${id}, which the slug check does not see in index.html`);
 });
 
 test('the unverified ceiling is the list\'s length, so the list can only shrink', () => {
@@ -100,6 +111,7 @@ const fixture = () => ({
   unverified: ['beta'],
   unverifiedSnapshot: ['beta'],
   legacyAnchors: { 'alpha-old': 'alpha' },
+  pageIds: ['search', 'entries'],
 });
 const problemsAfter = (mutate) => {
   const s = fixture();
@@ -210,6 +222,13 @@ test('each rule rejects the case that breaks it', () => {
     }, /unverified\.txt: \d+ entries; the most is \d+, and the list never grows/],
     ['a legacy anchor to no entry', (s) => { s.legacyAnchors = { 'alpha-old': 'gamma' }; }, /#alpha-old -> "gamma", which is not an entry/],
     ['a legacy anchor that is a live slug', (s) => { s.legacyAnchors = { beta: 'alpha' }; }, /#beta is itself an entry's slug/],
+    ['a slug the page uses as an id', (s) => { s.entries.push({ slug: 'search', entry: verifiedEntry('search') }); },
+      /data\/terms\/search\.json: "search" is an id the glossary page already uses/],
+    ['a slug in the section-id range', (s) => { s.entries.push({ slug: 'section-letters', entry: verifiedEntry('section letters') }); },
+      /data\/terms\/section-letters\.json: "section-letters" starts with "section-"/],
+    ['a legacy anchor the page uses as an id', (s) => { s.legacyAnchors = { 'alpha-old': 'alpha', entries: 'alpha' }; },
+      /#entries is an id the glossary page already uses/],
+    ['no page ids given', (s) => { delete s.pageIds; }, /the store check was given no page ids/],
     ['a section listed twice', (s) => { s.sections.push(structuredClone(SECTIONS[0])); }, /section letters is listed twice/],
     ['two sections with one name', (s) => { s.sections[1].name = 'letters'; }, /two sections are named letters/],
     ['a section with no subsection list', (s) => { delete s.sections[0].subsections; }, /malformed section "letters"/],

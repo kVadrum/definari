@@ -240,9 +240,9 @@ test('the build refuses a term file named for another term', () => {
 test('the build refuses a slug that is an id on the glossary page', () => {
   // Two elements would share the id, and #search would find the search box.
   refused(runBuild({ terms: { ...CLEAN, search: entry('search') }, extra: { 'site/index.html': '<input\n  id="search">\n' } }),
-    /data\/terms\/search\.json: "search" is also an id on the glossary page/);
+    /data\/terms\/search\.json: "search" is an id the glossary page already uses/);
   refused(runBuild({ terms: { ...CLEAN, 'section-letters': entry('section letters') } }),
-    /data\/terms\/section-letters\.json: "section-letters" is also an id on the glossary page/);
+    /data\/terms\/section-letters\.json: "section-letters" starts with "section-"/);
 });
 
 test('a refused build leaves the earlier dist/ exactly as it was', () => {

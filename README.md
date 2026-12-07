@@ -76,7 +76,7 @@ A later sense of a word already defined adds its scope to the slug: `<slug>-<sco
 - Links from before entries had slugs keep working: `data/legacy-anchors.json` maps each old `#anchor` to its entry.
 
 Run `npm run fmt`, then `npm test`.
-The build refuses a store with any problem: a duplicate term or alias, a broken link, a malformed or misnamed file, or an entry that breaks the rules above.
+The build refuses a store with any problem: a duplicate term or alias, a broken link, a malformed or misnamed file, a slug the glossary page already uses as an id, or an entry that breaks the rules above.
 `terms.json` and `llms.txt` are generated at deploy and never committed, so the term files are the whole change, and CI runs the checks on every push.
 
 ## How it is built

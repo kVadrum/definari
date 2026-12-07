@@ -1,7 +1,8 @@
 // The term store and its gates. One JSON file per sense, data/terms/<slug>.json,
 // beside data/sections.json (the taxonomy), data/unverified.txt (the entries
 // that predate stored sources), data/unverified-snapshot.txt (that list, frozen)
-// and data/legacy-anchors.json (old /#… links).
+// and data/legacy-anchors.json (old /#… links), plus the ids in
+// site/index.html, which no slug may reuse.
 // This module reads, checks and renders them and writes nothing:
 // scripts/build.mjs writes dist/ from it, and scripts/fmt.mjs rewrites files
 // into canonical form.
@@ -257,7 +258,7 @@ function checkSections(sections) {
 
 // Everything only the whole store can get wrong: two entries claiming one
 // name, links to entries that do not exist, and the unverified list.
-export function checkStore({ entries, sections, unverified, unverifiedSnapshot = [], legacyAnchors }) {
+export function checkStore({ entries, sections, unverified, unverifiedSnapshot = [], legacyAnchors, pageIds }) {
   const problems = checkSections(sections);
   const sectionsBySlug = new Map((Array.isArray(sections) ? sections : []).map((s) => [s?.slug, s]));
   const at = (slug) => `data/terms/${slug}.json`;
@@ -271,6 +272,17 @@ export function checkStore({ entries, sections, unverified, unverifiedSnapshot =
   }
 
   const slugs = new Set(entries.map((x) => x.slug));
+  // The glossary page (site/app.js) gives each entry's row its slug as an id,
+  // beside its own ids in site/index.html and a `section-…` id per section. A
+  // slug equal to one makes two elements share an id, and #slug lands on the
+  // page's element with nothing reporting it. pageIds has no default, so a
+  // caller that forgets it is told rather than passing every slug.
+  if (!Array.isArray(pageIds)) problems.push("site/index.html: the store check was given no page ids, so it cannot tell which slugs the glossary page already uses");
+  const pageId = new Set(Array.isArray(pageIds) ? pageIds : []);
+  for (const slug of slugs) {
+    if (pageId.has(slug)) problems.push(`${at(slug)}: "${slug}" is an id the glossary page already uses (site/index.html), so its #link would not reach the entry`);
+    else if (slug.startsWith('section-')) problems.push(`${at(slug)}: "${slug}" starts with "section-", which the glossary page keeps for its section ids, so its #link could miss the entry`);
+  }
   const senses = new Map(); // term + scope, keyed -> first slug
   const names = new Map(); // keyed term -> slugs carrying it as a term
   for (const { slug, entry } of sound) {
@@ -347,8 +359,10 @@ export function checkStore({ entries, sections, unverified, unverifiedSnapshot =
   } else {
     for (const [anchor, slug] of Object.entries(legacyAnchors)) {
       if (!slugs.has(slug)) problems.push(`data/legacy-anchors.json: #${anchor} -> "${slug}", which is not an entry`);
-      // The page tries the id first, so a mapping from a live slug never runs.
+      // The page tries the id first, so a mapping from a live slug, or from one
+      // of the page's own ids, never runs.
       if (slugs.has(anchor)) problems.push(`data/legacy-anchors.json: #${anchor} is itself an entry's slug`);
+      if (pageId.has(anchor)) problems.push(`data/legacy-anchors.json: #${anchor} is an id the glossary page already uses (site/index.html)`);
     }
   }
   return problems;
@@ -377,8 +391,10 @@ export function loadStore(root) {
   const unverified = lines(join(data, 'unverified.txt'));
   const unverifiedSnapshot = lines(join(data, 'unverified-snapshot.txt'));
   const legacyAnchors = readJson(join(data, 'legacy-anchors.json'), problems, 'data/legacy-anchors.json') ?? {};
-  problems.push(...checkStore({ entries, sections, unverified, unverifiedSnapshot, legacyAnchors }));
-  return { entries, sections, unverified, unverifiedSnapshot, legacyAnchors, problems };
+  const index = join(root, 'site', 'index.html');
+  const pageIds = existsSync(index) ? [...readFileSync(index, 'utf8').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]) : [];
+  problems.push(...checkStore({ entries, sections, unverified, unverifiedSnapshot, legacyAnchors, pageIds }));
+  return { entries, sections, unverified, unverifiedSnapshot, legacyAnchors, pageIds, problems };
 }
 
 // terms.json: an array, as it always was, in section order and then by name.
