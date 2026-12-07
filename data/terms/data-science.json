@@ -1,0 +1,35 @@
+{
+  "term": "data science",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the field of drawing useful knowledge and conclusions from data, often large and varied, through exploration for patterns, prediction, and hypothesis testing, with statistics and computing as central components.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1500-1r2.pdf",
+      "title": "NIST Big Data Interoperability Framework: Volume 1, Definitions (NIST SP 1500-1r2, Version 3)",
+      "publisher": "National Institute of Standards and Technology (NIST Big Data Public Working Group)",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://inferentialthinking.com/chapters/01/what-is-data-science/index.html",
+      "title": "Computational and Inferential Thinking: The Foundations of Data Science, 1. What is Data Science?",
+      "publisher": "UC Berkeley Data 8 textbook (Adhikari, DeNero, Wagner)",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

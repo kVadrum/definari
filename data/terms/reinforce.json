@@ -1,0 +1,35 @@
+{
+  "term": "REINFORCE",
+  "aliases": [],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "a class of reinforcement learning algorithms for neural networks with stochastic units, whose outputs are random. They adjust the weights, on average along the gradient of expected reward, in immediate-reward and some delayed-reward tasks, without explicitly computing gradient estimates.",
+  "note": null,
+  "origin": "Williams, 1992",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1007/BF00992696",
+      "title": "Simple statistical gradient-following algorithms for connectionist reinforcement learning",
+      "publisher": "Machine Learning (Williams)",
+      "year": 1992,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume4/kaelbling96a-html/node37.html",
+      "title": "Reinforcement Learning: A Survey, section 6.1.1: REINFORCE Algorithms",
+      "publisher": "Journal of Artificial Intelligence Research (Kaelbling, Littman, Moore)",
+      "year": 1996,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "outlier",
+  "aliases": [],
+  "scope": null,
+  "section": "data",
+  "subsection": "quality-leakage",
+  "status": "established",
+  "definition": "a data point that appears to differ markedly from the other observations in a dataset. It may reflect bad data, such as an incorrectly coded value, or random variation or something scientifically interesting, so it is typically not simply deleted.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda35h.htm",
+      "title": "NIST/SEMATECH e-Handbook of Statistical Methods, 1.3.5.17 Detection of Outliers",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

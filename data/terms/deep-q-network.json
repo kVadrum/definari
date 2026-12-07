@@ -1,0 +1,46 @@
+{
+  "term": "deep Q-network",
+  "aliases": [
+    "DQN"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "a reinforcement learning agent that learns to act directly from high-dimensional inputs, such as raw pixels, using a deep neural network trained with a variant of Q-learning to estimate the future reward of its actions.",
+  "note": null,
+  "origin": "Mnih et al., 2013 (arXiv); named a deep Q-network in Mnih et al., Nature, 2015",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/nature14236",
+      "title": "Human-level control through deep reinforcement learning",
+      "publisher": "Nature (Mnih, Kavukcuoglu, Silver et al.)",
+      "year": 2015,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1312.5602",
+      "title": "Playing Atari with Deep Reinforcement Learning",
+      "publisher": "arXiv (Mnih, Kavukcuoglu, Silver, Graves, Antonoglou, Wierstra, Riedmiller)",
+      "year": 2013,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1708.05866",
+      "title": "A Brief Survey of Deep Reinforcement Learning",
+      "publisher": "arXiv (Arulkumaran, Deisenroth, Brundage, Bharath); extended version of an IEEE Signal Processing Magazine article",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

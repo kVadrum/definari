@@ -1,0 +1,35 @@
+{
+  "term": "dynamic programming",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "a method for solving a complex problem by breaking it into overlapping subproblems and combining their solutions, each stored for reuse. In reinforcement learning, it computes optimal policies by planning with full knowledge of the environment's Markov decision process.",
+  "note": null,
+  "origin": "formalized and popularized by Richard Bellman while at the RAND Corporation, though he was not the first to use the technique (Erickson)",
+  "sources": [
+    {
+      "url": "https://davidstarsilver.wordpress.com/wp-content/uploads/2025/04/lecture-3-planning-by-dynamic-programming-.pdf",
+      "title": "Lecture 3: Planning by Dynamic Programming (UCL course COMPM050/COMPGI13, Reinforcement Learning)",
+      "publisher": "University College London course slides (Silver)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/book/03-dynprog.pdf",
+      "title": "Algorithms, chapter 3: Dynamic Programming",
+      "publisher": "University of Illinois Urbana-Champaign, author-hosted textbook (Erickson)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

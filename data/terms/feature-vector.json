@@ -1,0 +1,44 @@
+{
+  "term": "feature vector",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "features",
+  "status": "established",
+  "definition": "the list of feature values describing one example, or item of data, to a machine learning model, usually numbers such as a document's word counts. Each example is then a point in a space with one axis per feature.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "title": "Understanding Machine Learning: From Theory to Algorithms (Shalev-Shwartz and Ben-David)",
+      "publisher": "Cambridge University Press; author-hosted PDF, The Hebrew University",
+      "year": 2014,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote01_MLsetup.html",
+      "title": "Lecture 1: Supervised Learning (CS4780/5780 Machine Learning for Intelligent Systems, Fall 2018)",
+      "publisher": "Cornell University",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}

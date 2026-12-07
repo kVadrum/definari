@@ -1,0 +1,37 @@
+{
+  "term": "temporal difference learning",
+  "aliases": [
+    "temporal difference methods"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "a family of prediction-learning methods that adjust each prediction toward the next one in time instead of waiting for the final outcome; in reinforcement learning, a state's estimated value is updated from the immediate reward and the next state's estimate.",
+  "note": null,
+  "origin": "Sutton, 1988",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1007/BF00115009",
+      "title": "Learning to predict by the methods of temporal differences",
+      "publisher": "Machine Learning (Sutton)",
+      "year": 1988,
+      "kind": "primary",
+      "opened": "2026-12-06",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cmu.edu/afs/cs/project/jair/pub/volume4/kaelbling96a-html/node23.html",
+      "title": "Reinforcement Learning: A Survey, section 4: Learning an Optimal Policy: Model-free Methods",
+      "publisher": "Journal of Artificial Intelligence Research (Kaelbling, Littman, Moore)",
+      "year": 1996,
+      "kind": "secondary",
+      "opened": "2026-12-06",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-06",
+  "verified": "2026-12-06"
+}
