@@ -413,13 +413,18 @@ export const headword = (t) => (t.aliases.length ? `${t.term} (${t.aliases.join(
 // is named with its scope, so two senses of a word stay apart.
 export const senseName = (t) => (t.scope ? `${t.term} (${t.scope})` : t.term);
 
+// The sections that hold at least one entry, in reading order, each with its
+// rows. Every output lists only these, so an empty section never shows.
+export const sectionsInUse = (rows, sections) => sections
+  .map((s) => ({ ...s, rows: rows.filter((t) => t.section === s.slug) }))
+  .filter((s) => s.rows.length);
+
 // cards.json: what the flash cards need and nothing else. terms.json carries
 // every source, which the cards never show, and would grow past several
 // megabytes as the glossary does; this keeps the fields a card prints.
 export function renderCards(rows, sections) {
-  const used = sections.filter((s) => rows.some((t) => t.section === s.slug));
   return `${JSON.stringify({
-    sections: used.map((s) => ({ slug: s.slug, name: s.name, count: rows.filter((t) => t.section === s.slug).length })),
+    sections: sectionsInUse(rows, sections).map((s) => ({ slug: s.slug, name: s.name, count: s.rows.length })),
     cards: rows.map(({ slug, term, scope, aliases, definition, note, section }) => ({ slug, term, scope, aliases, definition, note, section })),
   })}\n`;
 }
@@ -427,7 +432,7 @@ export function renderCards(rows, sections) {
 // llms.txt: the whole glossary as flat text, so an agent needs one fetch.
 export function renderLlms(rows, sections) {
   const bySlug = new Map(rows.map((t) => [t.slug, t]));
-  const used = sections.filter((s) => rows.some((t) => t.section === s.slug));
+  const used = sectionsInUse(rows, sections);
   const links = (label, slugs) => (slugs.length ? ` ${label}: ${slugs.map((s) => senseName(bySlug.get(s))).join(', ')}.` : '');
   return [
     '# Definari',
@@ -448,7 +453,7 @@ export function renderLlms(rows, sections) {
     ...used.flatMap((s) => [
       `## ${s.name}`,
       '',
-      ...rows.filter((t) => t.section === s.slug).map((t) => `- **${headword(t)}**${t.scope ? ` (${t.scope})` : ''}: ${t.definition}`
+      ...s.rows.map((t) => `- **${headword(t)}**${t.scope ? ` (${t.scope})` : ''}: ${t.definition}`
         + `${t.note ? ` ${t.note}` : ''}${links('See also', t.related)}${links('Not to be confused with', t.distinct_from)}`),
       '',
     ]),

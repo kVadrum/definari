@@ -10,7 +10,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
 
 import { pageContext, renderSitemap, renderTermMarkdown, renderTermPage, TERM_DIR } from './pages.mjs';
-import { loadStore, renderCards, renderLlms, serializePublic, toPublic } from './terms.mjs';
+import { loadStore, renderCards, renderLlms, sectionsInUse, serializePublic, toPublic } from './terms.mjs';
 
 // Files the build writes. A copy of one in site/ would be silently overwritten,
 // and a hand-edited terms.json is exactly what this pipeline exists to prevent.
@@ -95,9 +95,9 @@ function main() {
     process.exitCode = 1;
     return;
   }
-  const used = sections.filter((s) => rows.some((t) => t.section === s.slug));
+  const used = sectionsInUse(rows, sections);
   console.log(`built ${rows.length} terms across ${used.length} sections:`);
-  for (const s of used) console.log(`  ${String(rows.filter((t) => t.section === s.slug).length).padStart(4)}  ${s.name}`);
+  for (const s of used) console.log(`  ${String(s.rows.length).padStart(4)}  ${s.name}`);
   console.log(`wrote dist/ (${['site/', ...GENERATED].join(' + ')} + ${rows.length} term pages), version ${version}`);
 }
 
