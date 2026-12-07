@@ -1,0 +1,35 @@
+{
+  "term": "chatbot",
+  "aliases": [],
+  "scope": null,
+  "section": "language-models",
+  "subsection": null,
+  "status": "established",
+  "definition": "a program that converses with people, mostly in typed messages but sometimes in speech, and may draw its replies from scripted rules, stored answers or a language model. Some authors reserve the term for open-ended chat rather than task-oriented dialogue.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/jacobeisenstein/gt-nlp-class/master/notes/eisenstein-nlp-notes.pdf",
+      "title": "Natural Language Processing (draft of November 13, 2018), Section 19.3.3: Neural chatbots",
+      "publisher": "Jacob Eisenstein, author-hosted textbook draft (under contract with MIT Press, CC BY-NC-ND; written at Georgia Tech)",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://hsph.harvard.edu/advanced-learning-academy/news/chatbot/",
+      "title": "What is a chatbot? (The AI Glossary)",
+      "publisher": "Harvard T.H. Chan School of Public Health, Advanced Learning Academy (Panch)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

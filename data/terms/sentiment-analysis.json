@@ -1,0 +1,35 @@
+{
+  "term": "sentiment analysis",
+  "aliases": [],
+  "scope": null,
+  "section": "language-models",
+  "subsection": null,
+  "status": "established",
+  "definition": "the task of classifying the attitude a writer expresses in a text toward something, such as a product, movie or political candidate, typically as positive or negative, often with neutral as a third class.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, August 19, 2026), Chapter 4: Logistic Regression and Text Classification",
+      "publisher": "Jurafsky & Martin, Stanford University / University of Colorado (textbook draft, author-hosted)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/language",
+      "title": "Machine Learning Glossary (language terms)",
+      "publisher": "Google for Developers (Machine Learning Education), reference glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

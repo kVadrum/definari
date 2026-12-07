@@ -1,0 +1,35 @@
+{
+  "term": "bag of words",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "features",
+  "status": "established",
+  "definition": "a representation of a text that records which words it contains, often with how many times each occurs, while ignoring their order and position. It can be stored as a vector with one entry for each word in the vocabulary.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/B.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, August 19, 2026), Appendix B: Naive Bayes Classification",
+      "publisher": "Jurafsky & Martin, Stanford University / University of Colorado (textbook draft, author-hosted)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/language",
+      "title": "Machine Learning Glossary (language terms)",
+      "publisher": "Google for Developers (Machine Learning Education), reference glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

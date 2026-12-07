@@ -1,0 +1,35 @@
+{
+  "term": "computer vision",
+  "aliases": [],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": "image-video",
+  "status": "established",
+  "definition": "the field that studies how to give computers the ability to see, inferring from images what is in the world and where. Its tasks include recognizing and locating objects, reading text and reconstructing 3D structure.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://visionbook.mit.edu/taxonomy.html",
+      "title": "Foundations of Computer Vision, Chapter 1: The Challenge of Vision",
+      "publisher": "The MIT Press (Torralba, Isola, Freeman), open online edition",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://www.cambridge.org/core/books/abs/computer-vision/preface/46E2BF52416F74032FDB9DED7D90F4E7",
+      "title": "Computer Vision: Models, Learning, and Inference, Preface",
+      "publisher": "Cambridge University Press (Prince)",
+      "year": 2012,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

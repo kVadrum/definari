@@ -1,0 +1,46 @@
+{
+  "term": "Bidirectional Encoder Representations from Transformers",
+  "aliases": [
+    "BERT"
+  ],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "model-classes",
+  "status": "established",
+  "definition": "a transformer encoder language model pretrained to predict masked-out words from the words on both sides of them, which can then be fine-tuned for tasks such as classification or question answering; the name also covers a family of similar models.",
+  "note": null,
+  "origin": "Devlin, Chang, Lee and Toutanova (Google AI Language), NAACL 2019",
+  "sources": [
+    {
+      "url": "https://aclanthology.org/N19-1423.pdf",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "publisher": "Proceedings of NAACL-HLT 2019, ACL Anthology (Devlin, Chang, Lee, Toutanova; Google AI Language)",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/9.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, August 19, 2026), Chapter 9: Masked Language Models",
+      "publisher": "Jurafsky & Martin, Stanford University / University of Colorado (textbook draft, author-hosted)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://aclanthology.org/2020.tacl-1.54.pdf",
+      "title": "A Primer in BERTology: What We Know About How BERT Works",
+      "publisher": "Transactions of the Association for Computational Linguistics (Rogers, Kovaleva, Rumshisky; University of Copenhagen, UMass Lowell)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

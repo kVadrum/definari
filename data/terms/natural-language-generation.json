@@ -1,0 +1,37 @@
+{
+  "term": "natural language generation",
+  "aliases": [
+    "NLG"
+  ],
+  "scope": null,
+  "section": "language-models",
+  "subsection": null,
+  "status": "established",
+  "definition": "the automatic production of text or speech in a human language by computer systems, aiming at output that is fluent, coherent and useful to people. Some sources restrict the term to output generated from non-linguistic input, such as data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/archive/cs/cs224n/cs224n.1234/slides/cs224n-2023-lecture10-nlg.pdf",
+      "title": "CS224N: Natural Language Processing with Deep Learning, lecture 'Neural Language Generation' (Winter 2023)",
+      "publisher": "Stanford University course slides (Xiang Lisa Li; adapted from slides by Antoine Bosselut and Chris Manning)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://www.jair.org/index.php/jair/article/view/11173",
+      "title": "Survey of the State of the Art in Natural Language Generation: Core Tasks, Applications and Evaluation",
+      "publisher": "Journal of Artificial Intelligence Research 61 (Gatt, Krahmer)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

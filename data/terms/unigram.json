@@ -1,0 +1,35 @@
+{
+  "term": "unigram",
+  "aliases": [],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "tokens-embeddings",
+  "status": "established",
+  "definition": "a single word or other token taken on its own, in contrast to sequences of two (bigrams) or three (trigrams). A unigram language model assigns each word a probability from its frequency alone, ignoring the words before it.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/language-model.html",
+      "title": "Dive into Deep Learning, 8.3 Language Models, 8.3.1 n-gram Language Models",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/3.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft of August 19, 2026), Chapter 3: N-gram Language Models",
+      "publisher": "Jurafsky & Martin, Stanford University / University of Colorado (textbook)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

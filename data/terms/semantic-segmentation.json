@@ -1,0 +1,35 @@
+{
+  "term": "semantic segmentation",
+  "aliases": [],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": "image-video",
+  "status": "established",
+  "definition": "the task of assigning a class label, such as dog, cat or background, to every pixel in an image, dividing it into regions by category. It does not tell apart separate objects of the same class, such as two dogs.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_computer-vision/semantic-segmentation-and-dataset.html",
+      "title": "Dive into Deep Learning, 20.9 Semantic Segmentation and the Dataset",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1801.00868",
+      "title": "Panoptic Segmentation",
+      "publisher": "arXiv (Kirillov, He, Girshick, Rother, Dollár)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

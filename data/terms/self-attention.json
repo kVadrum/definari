@@ -1,0 +1,46 @@
+{
+  "term": "self-attention",
+  "aliases": [
+    "intra-attention"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "attention-transformers",
+  "status": "established",
+  "definition": "a form of attention in which the queries, keys and values all come from one sequence, so that each element, such as a word in a sentence, gets a representation informed by other elements of that same sequence.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_attention/multihead-attention.html",
+      "title": "Dive into Deep Learning, Section 10.3: Self-Attention and Multiple Heads",
+      "publisher": "Dive into Deep Learning (d2l.ai), interactive textbook (A. J. Smola; first edition by Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/language",
+      "title": "Machine Learning Glossary (language terms)",
+      "publisher": "Google for Developers (Machine Learning Education), reference glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf",
+      "title": "Attention Is All You Need",
+      "publisher": "Advances in Neural Information Processing Systems 30 (Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "object detection",
+  "aliases": [],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": "image-video",
+  "status": "established",
+  "definition": "the task of finding objects of predefined categories, such as people or cars, in an image and giving each one's category and position, usually as a bounding box: a rectangle drawn around the object.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_computer-vision/bounding-box.html",
+      "title": "Dive into Deep Learning, 20.3 Object Detection and Bounding Boxes",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1809.02165",
+      "title": "Deep Learning for Generic Object Detection: A Survey",
+      "publisher": "arXiv (Liu, Ouyang, Wang, Fieguth, Chen, Liu, Pietikäinen)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

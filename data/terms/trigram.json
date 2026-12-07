@@ -1,0 +1,37 @@
+{
+  "term": "trigram",
+  "aliases": [
+    "3-gram"
+  ],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "tokens-embeddings",
+  "status": "established",
+  "definition": "a sequence of three adjacent words or other tokens, such as \"the water of\". A trigram language model estimates the probability of each word from the two words before it.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/3.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft of August 19, 2026), Chapter 3: N-gram Language Models",
+      "publisher": "Jurafsky & Martin, Stanford University / University of Colorado (textbook)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/language-model.html",
+      "title": "Dive into Deep Learning, 8.3 Language Models, 8.3.1 n-gram Language Models",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

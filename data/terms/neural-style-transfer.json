@@ -1,0 +1,37 @@
+{
+  "term": "neural style transfer",
+  "aliases": [
+    "NST"
+  ],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": "image-video",
+  "status": "established",
+  "definition": "a technique that uses convolutional neural networks to render the content of one image in the visual style of another, by separating and recombining image content and style as the network represents them.",
+  "note": null,
+  "origin": "Gatys et al., 2016",
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_computer-vision/neural-style.html",
+      "title": "Dive into Deep Learning, 20.12 Neural Style Transfer",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1705.04058",
+      "title": "Neural Style Transfer: A Review",
+      "publisher": "arXiv (Jing, Yang, Feng, Ye, Yu, Song)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

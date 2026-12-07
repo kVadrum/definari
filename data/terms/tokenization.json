@@ -1,0 +1,35 @@
+{
+  "term": "tokenization",
+  "aliases": [],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "tokens-embeddings",
+  "status": "established",
+  "definition": "in natural language processing, segmenting text into tokens, the basic units a model works with, such as words, parts of words or single characters. It is usually the first step in processing text.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/2.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft of August 19, 2026), Chapter 2: Words and Tokens, sec. 2.4 Subword Tokenization: Byte-Pair Encoding",
+      "publisher": "Jurafsky & Martin, Stanford University / University of Colorado (textbook)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/text-sequence.html",
+      "title": "Dive into Deep Learning, 8.2 From Text to Tokens",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}
