@@ -9,9 +9,7 @@ ai-watermarking
 alignment
 artificial-general-intelligence
 artificial-intelligence
-attention
 autonomy-level
-autoregressive
 bias
 brain-computer-interface
 catastrophic-forgetting

@@ -1,16 +1,46 @@
 {
   "term": "attention",
-  "aliases": [],
+  "aliases": [
+    "attention mechanism"
+  ],
   "scope": null,
   "section": "neural-networks",
   "subsection": "attention-transformers",
-  "status": null,
-  "definition": "the mechanism that lets a model weigh which other tokens matter for the current one; the transformer's central operation.",
+  "status": "established",
+  "definition": "a mechanism that compares a query vector, representing what is sought, with key vectors, each paired with a value vector, and outputs a sum of the values, each weighted by how well its key matches the query.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "introduced for neural machine translation (Bahdanau, Cho and Bengio, 2015)",
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/1706.03762v7",
+      "title": "Attention Is All You Need, section 3.2 Attention",
+      "publisher": "arXiv (Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser, Polosukhin); NeurIPS 2017",
+      "year": 2017,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_attention/queries-keys-values.html",
+      "title": "Dive into Deep Learning, 2nd edition, 10.1 Queries, Keys, and Values",
+      "publisher": "d2l.ai, open textbook (Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_attention/index.html",
+      "title": "Dive into Deep Learning, 2nd edition, 10 Attention (chapter introduction)",
+      "publisher": "d2l.ai, open textbook (Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
   "related": [],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-07"
 }

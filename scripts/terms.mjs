@@ -35,7 +35,7 @@ export const MAX_NOTE_WORDS = 80;
 // still a swap, so a new mapping onto a listed entry is a review stop, as any
 // change to the snapshot is.
 export const LEGACY_CUTOFF = '2026-12-04';
-export const UNVERIFIED_CEILING = 118;
+export const UNVERIFIED_CEILING = 116;
 
 // The one slug rule. A slug is the headword's full form, lowercase ASCII with
 // hyphens. The symbols that carry meaning are spelled out, so "A* search" and

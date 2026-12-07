@@ -1,16 +1,46 @@
 {
   "term": "autoregressive",
-  "aliases": [],
+  "aliases": [
+    "autoregressive model"
+  ],
   "scope": null,
-  "section": "language-models",
-  "subsection": "model-classes",
-  "status": null,
-  "definition": "generating one token at a time, each conditioned on all the tokens before it.",
-  "note": null,
+  "section": "neural-networks",
+  "subsection": "sequence-models",
+  "status": "established",
+  "definition": "describing a model that predicts each element of a sequence from the elements before it. Such a model can generate a sequence one element at a time, feeding each new element back in to predict the next.",
+  "note": "The term comes from time-series analysis, where an autoregressive (AR) model forecasts a variable from a linear combination of its own past values: a regression of the variable against itself.",
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/sequence.html",
+      "title": "Dive into Deep Learning, 2nd edition, 8.1 Working with Sequences",
+      "publisher": "d2l.ai, open textbook (Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://deepgenerativemodels.github.io/notes/autoregressive/",
+      "title": "Autoregressive Models (course notes, CS236: Deep Generative Models)",
+      "publisher": "Stanford University CS236 (Grover)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://otexts.com/fpp3/arima.html#sec-AR",
+      "title": "Forecasting: Principles and Practice, 3rd edition, 9.3 Autoregressive models",
+      "publisher": "OTexts (Hyndman, Athanasopoulos)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
   "related": [],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-07"
 }
