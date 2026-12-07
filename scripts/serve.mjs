@@ -6,7 +6,7 @@
 //   npm run dev          (builds, then serves on 127.0.0.1:5196)
 //   DEFINARI_HOST=<ip> DEFINARI_PORT=<port> npm run dev
 import { createServer } from 'node:http';
-import { readFile, stat } from 'node:fs/promises';
+import { readFile, realpath, stat } from 'node:fs/promises';
 import { existsSync, readFileSync, realpathSync } from 'node:fs';
 import { dirname, extname, join, resolve as resolvePath, sep } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -36,13 +36,26 @@ export const headersFor = (rules, path) => rules
   .filter(({ pattern }) => (pattern.endsWith('*') ? path.startsWith(pattern.slice(0, -1)) : path === pattern))
   .flatMap((r) => r.headers);
 
-const isFile = async (p) => {
-  try { return (await stat(p)).isFile(); } catch { return false; }
-};
+// The lexical check in route() cannot see a symlink, and stat and readFile
+// follow one, so a link under root to a file outside it would be served. A
+// candidate is served only if it is a file whose real path is inside root too.
+// Anything else answers as a missing file does: a 403 here would tell a client
+// which files exist outside root.
+async function servable(root, p) {
+  try {
+    const real = await realpath(p);
+    if (real !== root && !real.startsWith(root + sep)) return false;
+    return (await stat(real)).isFile();
+  } catch { return false; }
+}
 
 // What a request path maps to: { file }, { redirect }, or { status } for a
 // refusal. A path that resolves outside root is refused before any file is
-// looked at, whatever encoding it arrived in.
+// looked at, whatever encoding it arrived in. Each candidate file is then
+// checked by its real path (servable), which also covers the one candidate the
+// lexical check never sees: for a path that resolves to root itself
+// ("/term%2F.."), root's own .html sibling. root must itself be a real path
+// (serve() resolves it).
 export async function route(root, rawPath) {
   let path;
   try { path = decodeURIComponent(rawPath); } catch { return { status: 400 }; }
@@ -59,9 +72,9 @@ export async function route(root, rawPath) {
   if (path.endsWith('.html')) return { redirect: path.slice(0, -'.html'.length) };
   if (path.length > 1 && path.endsWith('/')) return { redirect: path.slice(0, -1) };
 
-  if (path === '/') return { file: join(root, 'index.html') };
-  if (await isFile(full)) return { file: full };
-  if (await isFile(`${full}.html`)) return { file: `${full}.html` };
+  for (const file of path === '/' ? [join(root, 'index.html')] : [full, `${full}.html`]) {
+    if (await servable(root, file)) return { file };
+  }
   return { status: 404 };
 }
 

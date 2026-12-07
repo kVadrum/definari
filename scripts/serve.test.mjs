@@ -4,7 +4,7 @@
 // included, to that network.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { chmodSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
+import { chmodSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
@@ -45,6 +45,31 @@ test('no path reaches outside dist/, however it is encoded', async () => {
     }
     assert.deepEqual(await route(root, '/%E0%A4%A'), { status: 400 });
     assert.deepEqual(await route(root, '/a%00b'), { status: 400 });
+  } finally {
+    rmSync(top, { recursive: true, force: true });
+  }
+});
+
+test('no file outside dist/ is served through a symlink, or found out about', async () => {
+  const { top, root } = fixture();
+  try {
+    symlinkSync('../../secret.txt', join(root, 'term', 'leak.html'));
+    symlinkSync('..', join(root, 'up'));
+    symlinkSync('cards.html', join(root, 'deck.html'));
+    // dist/'s own .html sibling: a path that resolves to dist/ itself
+    // (/term%2F..) once fell back to it.
+    writeFileSync(join(top, 'dist.html'), 'outside dist/');
+    // Positive controls: a link that stays inside dist/ is served, and the
+    // sibling exists and is a file that can be served.
+    assert.deepEqual(await route(root, '/deck'), { file: join(root, 'deck.html') });
+    assert.deepEqual(await route(top, '/dist'), { file: join(top, 'dist.html') });
+    // An existing outside file answers exactly as a missing one does.
+    for (const p of ['/term/leak', '/up/secret.txt', '/up/no-such-file', '/term%2F..', '/%2e']) {
+      assert.deepEqual(await route(root, p), { status: 404 }, p);
+    }
+    // A link to an outside directory does not hide the page of the same name.
+    symlinkSync('..', join(root, 'cards'));
+    assert.deepEqual(await route(root, '/cards'), { file: join(root, 'cards.html') });
   } finally {
     rmSync(top, { recursive: true, force: true });
   }
