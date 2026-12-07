@@ -1,7 +1,7 @@
 {
-  "term": "Bidirectional Encoder Representations from Transformers",
+  "term": "BERT",
   "aliases": [
-    "BERT"
+    "Bidirectional Encoder Representations from Transformers"
   ],
   "scope": null,
   "section": "language-models",
