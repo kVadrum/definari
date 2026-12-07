@@ -9,7 +9,7 @@
   "status": "established",
   "definition": "a reinforcement learning agent that learns to act directly from high-dimensional inputs, such as raw pixels, using a deep neural network trained with a variant of Q-learning to estimate the future reward of its actions.",
   "note": null,
-  "origin": "Mnih et al., 2013 (arXiv); named a deep Q-network in Mnih et al., Nature, 2015",
+  "origin": "Mnih et al., 2013 (arXiv), which named it Deep Q-Networks (DQN); Mnih et al., Nature, 2015",
   "sources": [
     {
       "url": "https://doi.org/10.1038/nature14236",

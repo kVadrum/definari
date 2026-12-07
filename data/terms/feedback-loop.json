@@ -5,7 +5,7 @@
   "section": "data",
   "subsection": "quality-leakage",
   "status": "established",
-  "definition": "in machine learning, a cycle in which a model's predictions, or actions based on them, shape the data used to train it or another model. A recommender's picks can gain clicks because they were shown, so retraining favors them further.",
+  "definition": "in machine learning, a cycle in which a model's predictions, or actions based on them, shape the data used to train it or another model. Patrols sent to predicted hotspots record more crime there, so retraining sends them back.",
   "note": null,
   "origin": null,
   "sources": [

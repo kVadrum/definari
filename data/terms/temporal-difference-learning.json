@@ -9,7 +9,7 @@
   "status": "established",
   "definition": "a family of prediction-learning methods that adjust each prediction toward the next one in time instead of waiting for the final outcome; in reinforcement learning, a state's estimated value is updated from the immediate reward and the next state's estimate.",
   "note": null,
-  "origin": "Sutton, 1988",
+  "origin": "Sutton, 1988, which notes earlier uses such as Samuel's checker player",
   "sources": [
     {
       "url": "https://doi.org/10.1007/BF00115009",

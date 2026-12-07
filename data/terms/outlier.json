@@ -5,7 +5,7 @@
   "section": "data",
   "subsection": "quality-leakage",
   "status": "established",
-  "definition": "a data point that appears to differ markedly from the other observations in a dataset. It may reflect bad data, such as an incorrectly coded value, or random variation or something scientifically interesting, so it is typically not simply deleted.",
+  "definition": "a data point that appears to differ markedly from the other observations in a dataset. It may reflect bad data, such as an incorrectly coded value, or random variation or something scientifically interesting, so it should not simply be deleted.",
   "note": null,
   "origin": null,
   "sources": [
