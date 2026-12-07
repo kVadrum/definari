@@ -5,7 +5,7 @@
   "section": "neural-networks",
   "subsection": "sequence-models",
   "status": "established",
-  "definition": "a model built in two parts: an encoder that reads an input sequence of any length and condenses it into an internal representation, and a decoder that generates an output sequence from that representation, one token at a time.",
+  "definition": "a model built in two parts: an encoder that reads an input sequence of variable length and condenses it into an internal representation, and a decoder that generates an output sequence from that representation, one token at a time.",
   "note": null,
   "origin": "Cho et al., 2014",
   "sources": [
@@ -31,5 +31,5 @@
   "related": [],
   "distinct_from": [],
   "added": "2026-12-05",
-  "verified": "2026-12-05"
+  "verified": "2026-12-07"
 }

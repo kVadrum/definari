@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 
 import { buildSite, GENERATED, TERM_DIR, VERSION_LINE } from './build.mjs';
 import { pageContext, renderSitemap, renderTermMarkdown, renderTermPage } from './pages.mjs';
-import { canonical, loadStore, renderCards, renderLlms, serializePublic, toPublic } from './terms.mjs';
+import { canonical, loadStore, renderCards, renderLegacyAnchors, renderLlms, serializePublic, toPublic } from './terms.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const files = (dir) => readdirSync(dir, { recursive: true, withFileTypes: true })
@@ -48,7 +48,12 @@ test('dist/ is site/ verbatim, plus the generated files, the term pages and the 
     const listed = new Set(deck.sections.map((s) => s.slug));
     assert.deepEqual(deck.cards.filter((c) => !listed.has(c.section)), [], 'a card is in a section the menu does not list');
     assert.ok(deck.sections.every((s) => s.count > 0), 'the menu lists an empty section');
-    assert.ok(readFileSync(join(out, 'legacy-anchors.json')).equals(readFileSync(join(root, 'data', 'legacy-anchors.json'))));
+    const anchors = JSON.parse(readFileSync(join(out, 'legacy-anchors.json'), 'utf8'));
+    assert.equal(readFileSync(join(out, 'legacy-anchors.json'), 'utf8'), renderLegacyAnchors(store.legacyAnchors, store.sections));
+    // Every old link the data keeps: each entry anchor, and each section's former ids.
+    assert.deepEqual(Object.entries(anchors).filter(([id]) => !id.startsWith('section-')), Object.entries(store.legacyAnchors));
+    for (const s of store.sections) for (const id of s.formerly ?? []) assert.equal(anchors[id], s.slug, `#${id} does not lead to ${s.slug}`);
+    assert.equal(anchors['section-large-language-models'], 'language-models', 'the Release B renames are not in the old-link map');
     // Files in = entries out. A term file's existence is the intent marker, read
     // without the loader, so an entry the loader drops cannot hide here.
     const termFiles = readdirSync(join(root, 'data', 'terms'));
@@ -91,13 +96,14 @@ const CLEAN = { alpha: entry('alpha'), beta: entry('beta') };
 
 // `prior` leaves a dist/ from an earlier build in place, holding one file the
 // new build would not write.
-function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION__';\n", extra = {}, prior = false, leftover = false, failSwap = false } = {}) {
+function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION__';\n", index = '<main id="entries"></main>\n', extra = {}, prior = false, leftover = false, failSwap = false } = {}) {
   const dir = mkdtempSync(join(tmpdir(), 'definari-build-'));
   try {
     for (const d of ['data/terms', 'scripts', 'site']) mkdirSync(join(dir, d), { recursive: true });
     for (const f of ['build.mjs', 'terms.mjs', 'pages.mjs']) copyFileSync(join(root, 'scripts', f), join(dir, 'scripts', f));
     writeFileSync(join(dir, 'package.json'), '{"version": "9.8.7"}\n');
     writeFileSync(join(dir, 'site', 'app.js'), appJs);
+    if (index !== null) writeFileSync(join(dir, 'site', 'index.html'), index);
     writeFileSync(join(dir, 'data', 'sections.json'), JSON.stringify(SECTIONS));
     writeFileSync(join(dir, 'data', 'legacy-anchors.json'), '{}\n');
     const slugs = Object.keys(terms);
@@ -243,6 +249,11 @@ test('the build refuses a slug that is an id on the glossary page', () => {
     /data\/terms\/search\.json: "search" is an id the glossary page already uses/);
   refused(runBuild({ terms: { ...CLEAN, 'section-letters': entry('section letters') } }),
     /data\/terms\/section-letters\.json: "section-letters" starts with "section-"/);
+});
+
+test('the build refuses a site with no glossary page', () => {
+  // Without it the slug check would read no ids, and the deploy would have no page at /.
+  refused(runBuild({ index: null }), /site\/index\.html is missing/);
 });
 
 test('a refused build leaves the earlier dist/ exactly as it was', () => {

@@ -2,6 +2,9 @@
   {
     "slug": "foundations",
     "name": "Foundations",
+    "formerly": [
+      "section-ai-foundations"
+    ],
     "subsections": [
       {
         "slug": "core-concepts",
@@ -128,6 +131,9 @@
   {
     "slug": "training",
     "name": "Training & adaptation",
+    "formerly": [
+      "section-training-tuning-alignment"
+    ],
     "subsections": [
       {
         "slug": "pretraining",
@@ -158,6 +164,9 @@
   {
     "slug": "language-models",
     "name": "Language models",
+    "formerly": [
+      "section-large-language-models"
+    ],
     "subsections": [
       {
         "slug": "tokens-embeddings",
@@ -224,6 +233,9 @@
   {
     "slug": "retrieval-memory",
     "name": "Retrieval & memory",
+    "formerly": [
+      "section-retrieval-evaluation-safety"
+    ],
     "subsections": [
       {
         "slug": "search-indexing",
@@ -540,6 +552,9 @@
   {
     "slug": "frontier",
     "name": "Frontier",
+    "formerly": [
+      "section-frontier-growing"
+    ],
     "subsections": [
       {
         "slug": "computing-paradigms",

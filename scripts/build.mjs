@@ -1,6 +1,7 @@
 // The site build: dist/ = site/ copied verbatim, plus terms.json, llms.txt,
 // cards.json and sitemap.xml rendered from the term files in data/, plus a page
-// and a Markdown twin per term under term/, plus data/legacy-anchors.json, plus
+// and a Markdown twin per term under term/, plus legacy-anchors.json (old
+// #links: data/'s entry anchors and each section's `formerly`), plus
 // package.json's version in app.js. Cloudflare runs it at deploy (Workers
 // Builds → build command `npm run build`), so dist/ is never committed: a
 // content commit is term files and nothing else.
@@ -10,7 +11,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
 
 import { pageContext, renderSitemap, renderTermMarkdown, renderTermPage, TERM_DIR } from './pages.mjs';
-import { loadStore, renderCards, renderLlms, sectionsInUse, serializePublic, toPublic } from './terms.mjs';
+import { loadStore, renderCards, renderLegacyAnchors, renderLlms, sectionsInUse, serializePublic, toPublic } from './terms.mjs';
 
 // Files the build writes. A copy of one in site/ would be silently overwritten,
 // and a hand-edited terms.json is exactly what this pipeline exists to prevent.
@@ -61,7 +62,7 @@ export function buildSite(root, out) {
     writeFileSync(join(tmp, TERM_DIR, `${t.slug}.html`), renderTermPage(t, ctx));
     writeFileSync(join(tmp, TERM_DIR, `${t.slug}.md`), renderTermMarkdown(t, ctx));
   }
-  writeFileSync(join(tmp, 'legacy-anchors.json'), readFileSync(join(root, 'data', 'legacy-anchors.json')));
+  writeFileSync(join(tmp, 'legacy-anchors.json'), renderLegacyAnchors(store.legacyAnchors, store.sections));
   // The old build is set aside, not deleted, until the new one is in place, so
   // a failed rename puts it back instead of leaving no dist/ at all.
   rmSync(old, { recursive: true, force: true });

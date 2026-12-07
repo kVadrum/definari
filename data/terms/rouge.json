@@ -1,11 +1,13 @@
 {
   "term": "ROUGE",
-  "aliases": [],
+  "aliases": [
+    "Recall-Oriented Understudy for Gisting Evaluation"
+  ],
   "scope": null,
   "section": "evaluation",
   "subsection": "metrics",
   "status": "established",
-  "definition": "a set of metrics that judge a machine-written summary by its overlap with one or more human-written reference summaries, counting shared units such as words, word sequences and word pairs. The name stands for Recall-Oriented Understudy for Gisting Evaluation.",
+  "definition": "a set of metrics that judge a machine-written summary by its overlap with one or more human-written reference summaries, counting shared units such as words, word sequences and word pairs.",
   "note": null,
   "origin": "Chin-Yew Lin (USC Information Sciences Institute), 2004",
   "sources": [
@@ -31,5 +33,5 @@
   "related": [],
   "distinct_from": [],
   "added": "2026-12-05",
-  "verified": "2026-12-05"
+  "verified": "2026-12-07"
 }

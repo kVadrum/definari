@@ -1,11 +1,13 @@
 {
   "term": "BLEU",
-  "aliases": [],
+  "aliases": [
+    "Bilingual Evaluation Understudy"
+  ],
   "scope": null,
   "section": "evaluation",
   "subsection": "metrics",
   "status": "established",
-  "definition": "a metric that scores machine-translated text by what share of its word sequences (n-grams) also appear in human reference translations, with a penalty for output that is too short. The name stands for Bilingual Evaluation Understudy.",
+  "definition": "a metric that scores machine-translated text by what share of its word sequences (n-grams) also appear in human reference translations, each capped at its highest count in a single reference, with a penalty for output that is too short.",
   "note": null,
   "origin": "Papineni, Roukos, Ward and Zhu (IBM), ACL 2002",
   "sources": [
@@ -31,5 +33,5 @@
   "related": [],
   "distinct_from": [],
   "added": "2026-12-05",
-  "verified": "2026-12-05"
+  "verified": "2026-12-07"
 }

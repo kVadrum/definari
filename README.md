@@ -74,6 +74,8 @@ A later sense of a word already defined adds its scope to the slug: `<slug>-<sco
 - Entries written before sources were stored are unverified: their `verified` is `null`, and `data/unverified.txt` lists them.
   Its membership is frozen: `data/unverified-snapshot.txt` is the list as it stood on 2026-12-06, and an entry may be listed only if that snapshot holds it or a snapshot entry was renamed to it.
 - Links from before entries had slugs keep working: `data/legacy-anchors.json` maps each old `#anchor` to its entry.
+  Old section links do too: a section's `formerly`, in `data/sections.json`, lists the `#section-…` ids it went by.
+  The page builds a section's id from its name, so renaming a section changes it: `data/section-ids-served.txt` lists every section id the page has served, and the tests fail until the old one is in `formerly`.
 
 Run `npm run fmt`, then `npm test`.
 The build refuses a store with any problem: a duplicate term or alias, a broken link, a malformed or misnamed file, a slug the glossary page already uses as an id, or an entry that breaks the rules above.

@@ -40,9 +40,11 @@ const slugify = (s) =>
 // The rail links at these ids, so the section and its link must build them
 // the same way — a mismatch fails silently, as a link that scrolls nowhere.
 // Entry rows take their slug as their id (entryNode), so checkStore in
-// scripts/terms.mjs keeps slugs and old-link keys out of this `section-` range
-// and off the ids in index.html; a change to either id scheme changes that
-// check with it.
+// scripts/terms.mjs keeps slugs and old entry links out of this `section-`
+// range and off the ids in index.html; a change to either id scheme changes
+// that check with it. The id follows the section's NAME, so renaming a section
+// changes it: data/section-ids-served.txt lists every id ever served, and
+// terms.test.mjs fails until the old one is in the section's `formerly`.
 const sectionId = (c) => `section-${slugify(c)}`;
 
 // Text goes in through append(), which makes Text nodes: the same guarantee as
@@ -157,6 +159,7 @@ function render() {
     const sec = el('section', 'group', head, dl);
     sec.id = sectionId(cat);
     sec.dataset.cat = cat;
+    sec.dataset.section = list[0].section;
     results.append(sec);
   }
 
@@ -240,8 +243,10 @@ function observeSections() {
 }
 
 // Links shared before entries had slugs used ids built from the headword as it
-// was then ("#artificial-intelligence-ai"). legacy-anchors.json maps each one
-// that changed to its entry's slug; it is fetched only when a hash misses.
+// was then ("#artificial-intelligence-ai"), and sections had other names before
+// Release B ("#section-large-language-models"). legacy-anchors.json maps an old
+// entry id to the entry's slug, and an old section id ("section-…") to the
+// section's slug; it is fetched only when a hash misses.
 let legacyAnchors = null;
 const legacySlug = async (id) => {
   legacyAnchors ??= fetch('./legacy-anchors.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
@@ -251,7 +256,9 @@ const legacySlug = async (id) => {
 // Only term entries get the centre-and-flash treatment. Section ids are in the
 // same namespace and the rail links at them — those want the browser's own
 // fragment scroll, which honours their scroll-margin-top and parks the heading just
-// below the sticky bar. Centring them instead fought that landing.
+// below the sticky bar. Centring them instead fought that landing. The browser
+// cannot do it on first load, when no section exists yet, nor for an old id it
+// cannot find, so in those two cases a section is scrolled to that same place.
 async function flashTarget({ instant = false } = {}) {
   const raw = location.hash.slice(1);
   if (!raw) return;
@@ -264,19 +271,26 @@ async function flashTarget({ instant = false } = {}) {
     return;
   }
   let target = document.getElementById(id);
+  let scrollSection = instant;
   if (!target) {
     const slug = await legacySlug(id);
     // The lookup can take a round trip; if the visitor went elsewhere meanwhile,
     // their newer address wins and this late answer is dropped.
     if (location.hash.slice(1) !== raw) return;
-    target = slug && document.getElementById(slug);
+    target = slug && (id.startsWith('section-') ? results.querySelector(`.group[data-section="${slug}"]`) : document.getElementById(slug));
     // Rewrite the address, so a copied link from here on is the current one.
-    if (target) history.replaceState(null, '', `#${slug}`);
+    if (target) history.replaceState(null, '', `#${target.id}`);
+    scrollSection = true;
+  }
+  if (target?.classList.contains('group')) {
+    if (scrollSection) target.scrollIntoView({ block: 'start', behavior: instant ? 'instant' : 'auto' });
+    return;
   }
   if (!target?.classList.contains('entry')) return;
   for (const p of results.querySelectorAll('.is-target')) p.classList.remove('is-target');
   target.classList.add('is-target');
-  target.scrollIntoView({ block: 'center', behavior: instant ? 'auto' : 'smooth' });
+  // 'auto' follows the stylesheet: smooth, unless the reader asked for reduced motion.
+  target.scrollIntoView({ block: 'center', behavior: instant ? 'instant' : 'auto' });
 }
 
 // Filtering shortens the page, and the browser keeps the old offset, pinned to

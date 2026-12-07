@@ -104,9 +104,11 @@ function labelProblem(s) {
   return m ? `markup or a link (${JSON.stringify(m[0])})` : null;
 }
 // An https URL with a host and no credentials ("https://good.example@evil.example"
-// is a URL for evil.example).
+// is a URL for evil.example). The scheme must be written in lower case: the
+// pages link a source only when its URL starts "https://" (pages.mjs), and
+// URL() would pass "HTTPS://", leaving a verified entry with no link to it.
 function isHttpsUrl(s) {
-  if (typeof s !== 'string' || /\s/.test(s) || INVISIBLE.test(s)) return false;
+  if (typeof s !== 'string' || !s.startsWith('https://') || /\s/.test(s) || INVISIBLE.test(s)) return false;
   try {
     const u = new URL(s);
     return u.protocol === 'https:' && u.username === '' && u.password === '' && u.hostname.includes('.');
@@ -237,6 +239,7 @@ function checkSections(sections) {
   if (!Array.isArray(sections) || !sections.length) return ['data/sections.json: not a list of sections'];
   const p = [];
   const seen = new Set();
+  const formerly = new Map();
   for (const s of sections) {
     if (!s || !SLUG.test(s.slug ?? '') || !isText(s.name) || !Array.isArray(s.subsections)) {
       p.push(`data/sections.json: malformed section ${JSON.stringify(s?.slug ?? s)}`);
@@ -251,6 +254,15 @@ function checkSections(sections) {
       if (!sub || !SLUG.test(sub.slug ?? '') || !isText(sub.name)) p.push(`data/sections.json: malformed subsection in ${s.slug}`);
       else if (subs.has(sub.slug)) p.push(`data/sections.json: subsection ${s.slug}/${sub.slug} is listed twice`);
       else subs.add(sub.slug);
+    }
+    // `formerly`: the page ids the section went by ("#section-large-language-models"
+    // before Release B), so a link to one still opens it (renderLegacyAnchors).
+    if (s.formerly === undefined) continue;
+    if (!Array.isArray(s.formerly)) { p.push(`data/sections.json: ${s.slug}.formerly is not a list`); continue; }
+    for (const id of s.formerly) {
+      if (typeof id !== 'string' || !id.startsWith('section-') || !SLUG.test(id)) p.push(`data/sections.json: ${s.slug}.formerly holds ${JSON.stringify(id)}, which is not a "section-…" id`);
+      else if (formerly.has(id)) p.push(`data/sections.json: #${id} is listed as a former id of ${formerly.get(id)} and of ${s.slug}`);
+      else formerly.set(id, s.slug);
     }
   }
   return p;
@@ -359,8 +371,10 @@ export function checkStore({ entries, sections, unverified, unverifiedSnapshot =
   } else {
     for (const [anchor, slug] of Object.entries(legacyAnchors)) {
       if (!slugs.has(slug)) problems.push(`data/legacy-anchors.json: #${anchor} -> "${slug}", which is not an entry`);
-      // The page tries the id first, so a mapping from a live slug, from one of
-      // the page's own ids or from a section's id never runs.
+      // The page tries the id first, so a mapping from a live slug or from one
+      // of the page's own ids never runs; and it reads any old id starting
+      // "section-" as a section's (renderLegacyAnchors), so an entry mapping
+      // there would never reach its entry.
       if (slugs.has(anchor)) problems.push(`data/legacy-anchors.json: #${anchor} is itself an entry's slug`);
       if (pageId.has(anchor)) problems.push(`data/legacy-anchors.json: #${anchor} is an id the glossary page already uses (site/index.html)`);
       else if (anchor.startsWith('section-')) problems.push(`data/legacy-anchors.json: #${anchor} starts with "section-", which the glossary page keeps for its section ids`);
@@ -392,7 +406,10 @@ export function loadStore(root) {
   const unverified = lines(join(data, 'unverified.txt'));
   const unverifiedSnapshot = lines(join(data, 'unverified-snapshot.txt'));
   const legacyAnchors = readJson(join(data, 'legacy-anchors.json'), problems, 'data/legacy-anchors.json') ?? {};
+  // A missing page is a problem, never an empty id list: the slug check would
+  // pass on nothing, and the deploy would have no page at `/`.
   const index = join(root, 'site', 'index.html');
+  if (!existsSync(index)) problems.push('site/index.html is missing: the glossary page, whose ids no slug may reuse');
   const pageIds = existsSync(index) ? [...readFileSync(index, 'utf8').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]) : [];
   problems.push(...checkStore({ entries, sections, unverified, unverifiedSnapshot, legacyAnchors, pageIds }));
   return { entries, sections, unverified, unverifiedSnapshot, legacyAnchors, pageIds, problems };
@@ -446,6 +463,15 @@ export function renderCards(rows, sections) {
   })}\n`;
 }
 
+// legacy-anchors.json, as served: data/legacy-anchors.json's old entry anchors,
+// each to its entry's slug, then each section's former ids to the section's
+// slug. site/app.js reads it when a hash matches no id, and tells the two kinds
+// apart by the "section-" prefix, which checkStore keeps off entry anchors.
+export function renderLegacyAnchors(legacyAnchors, sections) {
+  const former = sections.flatMap((s) => (s.formerly ?? []).map((id) => [id, s.slug]));
+  return `${JSON.stringify({ ...legacyAnchors, ...Object.fromEntries(former) }, null, 2)}\n`;
+}
+
 // llms.txt: the whole glossary as flat text, so an agent needs one fetch.
 export function renderLlms(rows, sections) {
   const bySlug = new Map(rows.map((t) => [t.slug, t]));
@@ -470,7 +496,10 @@ export function renderLlms(rows, sections) {
     ...used.flatMap((s) => [
       `## ${s.name}`,
       '',
-      ...s.rows.map((t) => `- **${headword(t)}**${t.scope ? ` (${t.scope})` : ''}: ${t.definition}`
+      // The store lets a headword carry "*" ("A* search"); inside ** it would
+      // close the emphasis early, so it is escaped there, and so is a backslash,
+      // which would otherwise escape the escape.
+      ...s.rows.map((t) => `- **${headword(t).replace(/[\\*]/g, '\\$&')}**${t.scope ? ` (${t.scope})` : ''}: ${t.definition}`
         + `${t.note ? ` ${t.note}` : ''}${links('See also', t.related)}${links('Not to be confused with', t.distinct_from)}`),
       '',
     ]),

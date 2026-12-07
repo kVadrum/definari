@@ -11,7 +11,7 @@ import { current, deckFor, grade, isDone, knewCount, missed, startRound, undo } 
 
 const $ = (id) => document.getElementById(id);
 const ui = {
-  menu: $('deck'), table: $('table'), slip: $('slip'), front: $('front'), back: $('back'),
+  menu: $('deck'), study: $('study'), table: $('table'), slip: $('slip'), front: $('front'), back: $('back'),
   frontTerm: $('front-term'), frontScope: $('front-scope'), frontSection: $('front-section'),
   backTerm: $('back-term'), backScope: $('back-scope'), def: $('back-def'), aka: $('back-aka'),
   note: $('back-note'), link: $('back-link'), summary: $('summary'), line: $('summary-line'),
@@ -209,7 +209,10 @@ function throwSlip(direction) {
 
 function gradeCurrent(g) {
   if (!round || isDone(round)) return;
-  const focusOnCard = ui.slip.contains(document.activeElement) || document.activeElement === document.body;
+  // Focus stays on a grade button that was pressed; from anywhere outside the
+  // study (the page, a header link, the deck menu) it moves to the new card,
+  // where U can undo the grade.
+  const focusOnCard = ui.slip.contains(document.activeElement) || !ui.study.contains(document.activeElement);
   throwSlip(g === 'knew' ? 'to-right' : 'to-left');
   ui.slip.style.transform = '';
   round = grade(round, g);
@@ -258,8 +261,15 @@ document.addEventListener('keydown', (e) => {
   switch (e.key) {
     case ' ':
     case 'Enter':
+      // A held Enter repeats, and each repeat presses a focused button again:
+      // on a grade button, which keeps focus, that grades every card dealt
+      // under it, unseen. So a repeat presses nothing.
+      if (e.repeat) {
+        if (onControl) e.preventDefault();
+        return;
+      }
       // A focused button or link answers these keys itself (the card's front is one).
-      if (onControl || isDone(round) || e.repeat) return;
+      if (onControl || isDone(round)) return;
       e.preventDefault();
       turn();
       break;
@@ -275,7 +285,9 @@ document.addEventListener('keydown', (e) => {
       break;
     case 'u':
     case 'U':
-      if (!e.repeat) undoLast();
+      // A letter key acts only where the study is (WCAG 2.1.4), so a U from
+      // speech input or a stray key on the header or footer undoes nothing.
+      if (!e.repeat && e.target.closest?.('#study')) undoLast();
       break;
   }
 });

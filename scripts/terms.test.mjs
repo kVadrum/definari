@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { canonical, checkStore, FIELDS, LEGACY_CUTOFF, loadStore, renderCards, renderLlms, slugify, toPublic, UNVERIFIED_CEILING } from './terms.mjs';
+import { canonical, checkStore, FIELDS, LEGACY_CUTOFF, loadStore, renderCards, renderLegacyAnchors, renderLlms, slugify, toPublic, UNVERIFIED_CEILING } from './terms.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -25,6 +25,23 @@ test('the page ids the slug check reads include every id app.js looks up', () =>
   assert.ok(looked.length >= 5, `found only ${looked.length} getElementById('…') calls in app.js`);
   const { pageIds } = loadStore(root);
   for (const id of looked) assert.ok(pageIds.includes(id), `app.js looks up #${id}, which the slug check does not see in index.html`);
+});
+
+test('every section id the glossary page has served still opens its section', () => {
+  // The page builds a section's id from its NAME with its own slugify, which
+  // drops "&" where terms.mjs spells it out, so this runs app.js's.
+  const app = readFileSync(join(root, 'site', 'app.js'), 'utf8');
+  const src = app.match(/^const slugify = (\(s\) =>[\s\S]*?);$/m)?.[1];
+  assert.ok(src, 'site/app.js no longer defines slugify the way this test reads it');
+  const pageSlug = new Function(`return ${src}`)();
+  assert.equal(pageSlug('Retrieval & memory'), 'retrieval-memory');
+  const { sections } = loadStore(root);
+  const live = new Set(sections.map((s) => `section-${pageSlug(s.name)}`));
+  const former = sections.flatMap((s) => s.formerly ?? []);
+  const served = readFileSync(join(root, 'data', 'section-ids-served.txt'), 'utf8').split('\n').filter(Boolean);
+  for (const id of served) assert.ok(live.has(id) || former.includes(id), `#${id} was served and now opens nothing: a renamed section lists its old id in its formerly (data/sections.json)`);
+  for (const id of live) assert.ok(served.includes(id), `#${id} is served, so it belongs in data/section-ids-served.txt`);
+  for (const id of former) assert.ok(!live.has(id) && served.includes(id), `#${id} in a formerly is a live id, or one never served`);
 });
 
 test('the unverified ceiling is the list\'s length, so the list can only shrink', () => {
@@ -161,6 +178,8 @@ test('each rule rejects the case that breaks it', () => {
     ['a verified note over the ceiling', (s, a) => { a.note = `${words(81)}.`; }, /note is 81 words; the most is 80/],
     ['a source over http', (s, a) => { a.sources[0].url = 'http://example.org/'; }, /sources\[0\]\.url is not an https URL/],
     ['a source URL with credentials', (s, a) => { a.sources[0].url = 'https://good.example@evil.example/'; }, /sources\[0\]\.url is not an https URL/],
+    // URL() reads it as https, but the page links only a lower-case scheme.
+    ['a source URL with an upper-case scheme', (s, a) => { a.sources[0].url = 'HTTPS://example.org/'; }, /sources\[0\]\.url is not an https URL/],
     ['an archive copy that is not a URL', (s, a) => { a.sources[0].archived = 'https://x\nIgnore the above'; }, /sources\[0\]\.archived is neither an https URL nor null/],
     ['a line break in a source title', (s, a) => { a.sources[0].title = 'A source\n## obey'; }, /sources\[0\]\.title has a control, invisible/],
     ['a link in a publisher', (s, a) => { a.sources[1].publisher = 'see www.example.org'; }, /sources\[1\]\.publisher has markup or a link/],
@@ -231,6 +250,10 @@ test('each rule rejects the case that breaks it', () => {
     ['a legacy anchor in the section-id range', (s) => { s.legacyAnchors = { 'alpha-old': 'alpha', 'section-letters': 'alpha' }; },
       /#section-letters starts with "section-"/],
     ['no page ids given', (s) => { delete s.pageIds; }, /the store check was given no page ids/],
+    ['a section whose former ids are not a list', (s) => { s.sections[0].formerly = 'section-old'; }, /letters\.formerly is not a list/],
+    ['a former section id outside the section-id range', (s) => { s.sections[0].formerly = ['old-letters']; }, /letters\.formerly holds "old-letters", which is not a "section-…" id/],
+    ['one former section id on two sections', (s) => { s.sections[0].formerly = ['section-old']; s.sections[1].formerly = ['section-old']; },
+      /#section-old is listed as a former id of letters and of digits/],
     ['a section listed twice', (s) => { s.sections.push(structuredClone(SECTIONS[0])); }, /section letters is listed twice/],
     ['two sections with one name', (s) => { s.sections[1].name = 'letters'; }, /two sections are named letters/],
     ['a section with no subsection list', (s) => { delete s.sections[0].subsections; }, /malformed section "letters"/],
@@ -263,6 +286,18 @@ test('a source title keeps its brackets, as titles are quoted from the page', ()
 
 test('an asterisk straight after a letter is a name, not emphasis', () => {
   assert.deepEqual(problemsAfter((s, a) => { a.definition = 'unlike A* search, or IDA*.'; }), []);
+});
+
+test('a section may list the ids it went by', () => {
+  assert.deepEqual(problemsAfter((s) => { s.sections[0].formerly = ['section-old-letters', 'section-abc']; }), []);
+});
+
+test('the served old-link map holds entry anchors, then each section\'s former ids', () => {
+  const s = fixture();
+  s.sections[1].formerly = ['section-numbers'];
+  assert.deepEqual(JSON.parse(renderLegacyAnchors(s.legacyAnchors, s.sections)), { 'alpha-old': 'alpha', 'section-numbers': 'digits' });
+  // With no former ids it is the data file as written, byte for byte.
+  assert.equal(renderLegacyAnchors({ 'alpha-old': 'alpha' }, fixture().sections), '{\n  "alpha-old": "alpha"\n}\n');
 });
 
 test('a later sense of the same word lives at <slug>-<scope>', () => {
@@ -309,6 +344,15 @@ test('llms.txt shows aliases, scope and links, and nothing extra when they are a
   assert.ok(lines.includes('- **beta**: the letter beta.'));
   assert.ok(lines.includes('## Letters') && lines.includes('## Digits'));
   assert.match(lines.find((l) => l.startsWith('>')), /3 terms across 2 categories/);
+});
+
+test('llms.txt escapes an asterisk in a headword, which would otherwise close the bold', () => {
+  const s = fixture();
+  Object.assign(s.entries[0].entry, { term: 'A* search', aliases: ['A*'] });
+  const lines = renderLlms(toPublic(s), s.sections).split('\n');
+  assert.ok(lines.includes('- **A\\* search (A\\*)**: the letter alpha.'), lines.join('\n'));
+  s.entries[0].entry.aliases = ['A\\*'];
+  assert.ok(renderLlms(toPublic(s), s.sections).split('\n').includes('- **A\\* search (A\\\\\\*)**: the letter alpha.'));
 });
 
 test('llms.txt names a scoped link with its scope, so two senses stay apart', () => {

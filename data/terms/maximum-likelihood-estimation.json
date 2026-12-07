@@ -7,7 +7,7 @@
   "section": "foundations",
   "subsection": "probability-statistics",
   "status": "established",
-  "definition": "a method for estimating a statistical model's parameters by choosing the values under which the observed data are most probable. In regression, minimizing squared error is equivalent to it when the errors are assumed to be normally distributed.",
+  "definition": "a method for estimating a statistical model's parameters by choosing the values under which the observed data are most probable. In regression, minimizing squared error is equivalent to it when the errors are independent, normal, zero-mean and of equal variance.",
   "note": null,
   "origin": null,
   "sources": [
@@ -42,5 +42,5 @@
   "related": [],
   "distinct_from": [],
   "added": "2026-12-05",
-  "verified": "2026-12-05"
+  "verified": "2026-12-07"
 }
