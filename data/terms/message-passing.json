@@ -1,0 +1,37 @@
+{
+  "term": "message passing",
+  "aliases": [
+    "neural message passing"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "graph-other",
+  "status": "established",
+  "definition": "in graph neural networks, the process in which each node repeatedly gathers vectors, called messages, from its neighbors and updates its own vector from them, so that after k rounds it holds information from nodes up to k steps away.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.mcgill.ca/~wlh/grl_book/files/GRL_Book.pdf",
+      "title": "Graph Representation Learning, Chapter 5: The Graph Neural Network Model",
+      "publisher": "McGill University (Hamilton), author-hosted pre-publication draft of a Morgan & Claypool book",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.01212",
+      "title": "Neural Message Passing for Quantum Chemistry",
+      "publisher": "arXiv (Gilmer, Schoenholz, Riley, Vinyals, Dahl)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

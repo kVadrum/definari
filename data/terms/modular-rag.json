@@ -1,0 +1,35 @@
+{
+  "term": "modular RAG",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "retrieval-augmented-generation",
+  "status": "established",
+  "definition": "a design for retrieval-augmented generation that splits the system into separate components, such as retrievers, generators, search and routing modules, which can be added, replaced or reconfigured independently, rather than following one fixed retrieve-then-generate sequence.",
+  "note": null,
+  "origin": "Gao et al., 2023, as the third of three RAG paradigms, after naive and advanced RAG",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2312.10997",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "publisher": "arXiv (Gao, Xiong, Gao, Jia, Pan, Bi, Dai, Sun, Wang, Wang)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.09136",
+      "title": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
+      "publisher": "arXiv (Singh, Ehtesham, Kumar, Talaei Khoei, Vasilakos)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

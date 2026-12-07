@@ -1,0 +1,44 @@
+{
+  "term": "human evaluation",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "assessing a model's outputs by having people judge them, for example by rating each on a scale or by choosing the better of two. It suits tasks with no single right answer, but takes more time than automatic evaluation.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/13.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft), Ch. 13: Machine Translation, sec. 13.6 MT Evaluation",
+      "publisher": "Jurafsky & Martin (Stanford University / University of Colorado), textbook",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/generative",
+      "title": "Machine Learning Glossary: Generative AI, 'human evaluation'",
+      "publisher": "Google for Developers, Machine Learning Glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2307.03109",
+      "title": "A Survey on Evaluation of Large Language Models (sec. 'Human Evaluation')",
+      "publisher": "ACM Transactions on Intelligent Systems and Technology, accepted (Chang, Wang, Wang, Wu, Yang, Zhu, Chen, Yi, Wang, Wang, Ye, Zhang, Chang, Yu, Yang, Xie), arXiv",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

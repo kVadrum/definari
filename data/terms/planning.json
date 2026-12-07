@@ -1,0 +1,35 @@
+{
+  "term": "planning",
+  "aliases": [],
+  "scope": null,
+  "section": "agents",
+  "subsection": "planning",
+  "status": "established",
+  "definition": "in AI, choosing and organizing the actions that can achieve a given goal, typically by reasoning with a model of each action's effects. In agents built on language models, the language model can act as the planner.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://assets.cambridge.org/97811070/37274/excerpt/9781107037274_excerpt.pdf",
+      "title": "Automated Planning and Acting, Chapter 1: Introduction (publisher's excerpt)",
+      "publisher": "Cambridge University Press (Ghallab, Nau, Traverso), textbook",
+      "year": 2016,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.02716",
+      "title": "Understanding the planning of LLM agents: A survey",
+      "publisher": "arXiv (Huang, Liu, Chen, Wang, Wang, Lian, Wang, Tang, Chen)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

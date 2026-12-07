@@ -1,0 +1,44 @@
+{
+  "term": "episodic memory",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "agent-memory",
+  "status": "contested",
+  "definition": "in AI agents and language models, stored records of specific past experiences, such as earlier events and conversations, that can be recalled to guide later behavior. Usage varies: some count everything a model learns after training as episodic.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2309.02427",
+      "title": "Cognitive Architectures for Language Agents",
+      "publisher": "Transactions on Machine Learning Research, via arXiv (Sumers, Yao, Narasimhan, Griffiths)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.06975",
+      "title": "Position: Episodic Memory is the Missing Piece for Long-Term LLM Agents",
+      "publisher": "arXiv (Pink, Wu, Vo, Turek, Mu, Huth, Toneva)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary",
+      "publisher": "Google for Developers (Machine Learning Education), reference glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

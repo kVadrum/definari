@@ -1,0 +1,37 @@
+{
+  "term": "false positive",
+  "aliases": [
+    "FP"
+  ],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "metrics",
+  "status": "established",
+  "definition": "in binary classification, an error in which a model wrongly predicts the positive class, the class it is testing for, as when a spam filter flags a legitimate email as spam.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://stat154.berkeley.edu/fall-2025/lectures/unit2/unit2_false_positives_negatives.html",
+      "title": "Trading off false positives and negatives (Unit 2 lecture notes)",
+      "publisher": "UC Berkeley STAT 154, Fall 2025 (Erez Buchweitz)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/metrics",
+      "title": "Machine Learning Glossary: Metrics, 'false positive (FP)'",
+      "publisher": "Google for Developers, Machine Learning Glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

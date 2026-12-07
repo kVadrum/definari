@@ -1,0 +1,35 @@
+{
+  "term": "self-improvement",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "fine-tuning",
+  "status": "contested",
+  "definition": "a model getting better at tasks by training on data it generated and selected, such as its own high-confidence answers to unlabeled questions. Usage varies: some also count improvement without weight changes, such as revising answers in context.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2210.11610",
+      "title": "Large Language Models Can Self-Improve",
+      "publisher": "arXiv (Huang, Gu, Hou, Wu, Wang, Yu, Han)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.02665",
+      "title": "Self-Improvement in Multimodal Large Language Models: A Survey",
+      "publisher": "arXiv (Deng, Wang, Yang, Singh, Tian)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

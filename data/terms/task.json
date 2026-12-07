@@ -1,0 +1,44 @@
+{
+  "term": "task",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "in machine learning, a particular problem for a model to solve, such as classification, regression or clustering, often specified together with its desired solutions and how answers are graded or performance is measured.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.800-2.ipd.pdf",
+      "title": "NIST AI 800-2 ipd, Practices for Automated Benchmark Evaluations of Language Models (Initial Public Draft), Appendix A: Glossary, 'Task'",
+      "publisher": "National Institute of Standards and Technology, Center for AI Standards and Innovation",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cmu.edu/~10701-s26/lectures/lecture1.pdf",
+      "title": "10-701 Introduction to Machine Learning, lecture 1: Intro and problem definition (slides)",
+      "publisher": "Carnegie Mellon University (Geoff Gordon, Pradeep Ravikumar)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary, 'task'",
+      "publisher": "Google for Developers, Machine Learning Glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

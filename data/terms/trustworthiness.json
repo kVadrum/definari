@@ -1,0 +1,35 @@
+{
+  "term": "trustworthiness",
+  "aliases": [],
+  "scope": null,
+  "section": "governance",
+  "subsection": "responsible-ai-fairness",
+  "status": "established",
+  "definition": "in AI, the extent to which a system, together with the people and processes behind it, warrants confidence, judged against characteristics that frameworks list differently, such as safety, privacy, transparency, fairness and accountability.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1, sec. 3 AI Risks and Trustworthiness",
+      "publisher": "National Institute of Standards and Technology",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=60419",
+      "title": "Ethics Guidelines for Trustworthy AI",
+      "publisher": "High-Level Expert Group on Artificial Intelligence, set up by the European Commission",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

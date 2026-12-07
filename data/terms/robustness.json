@@ -1,0 +1,35 @@
+{
+  "term": "robustness",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": null,
+  "status": "established",
+  "definition": "in AI, a system's ability to maintain its level of performance under a variety of circumstances, including unexpected inputs, such as data unlike what it was trained on or inputs deliberately crafted to mislead it.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1, sec. 3.1 Valid and Reliable",
+      "publisher": "National Institute of Standards and Technology",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2307.03109",
+      "title": "A Survey on Evaluation of Large Language Models (sec. 3.2.1 Robustness)",
+      "publisher": "ACM Transactions on Intelligent Systems and Technology, accepted (Chang, Wang, Wang, Wu, Yang, Zhu, Chen, Yi, Wang, Wang, Ye, Zhang, Chang, Yu, Yang, Xie), arXiv",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}

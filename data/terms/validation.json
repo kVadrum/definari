@@ -1,0 +1,35 @@
+{
+  "term": "validation",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "in machine learning, measuring how well a trained model performs on a validation set, data kept out of its training, for example to compare hyperparameter settings or catch overfitting, before a final check on a test set.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://introml.mit.edu/notes/dev/regression.html",
+      "title": "6.390 Intro to Machine Learning course notes, ch. 2 Regression, sec. 2.8 (Validation; Hyperparameter tuning)",
+      "publisher": "Massachusetts Institute of Technology, 6.390",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-07",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/fundamentals",
+      "title": "Machine Learning Glossary: ML Fundamentals, 'validation'",
+      "publisher": "Google for Developers, Machine Learning Glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-07",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-07",
+  "verified": "2026-12-07"
+}
