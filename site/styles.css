@@ -253,6 +253,12 @@ a:hover {
   text-wrap: pretty;
 }
 
+.masthead__study {
+  margin: 1.1rem 0 0;
+  font-style: italic;
+  font-size: 1.02rem;
+}
+
 /* ─────────────────────────────  controls  ───────────────────────────── */
 
 .controls {

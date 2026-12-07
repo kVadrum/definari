@@ -11,7 +11,7 @@ import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { buildSite, GENERATED, VERSION_LINE } from './build.mjs';
-import { canonical, loadStore, renderLlms, serializePublic, toPublic } from './terms.mjs';
+import { canonical, loadStore, renderCards, renderLlms, serializePublic, toPublic } from './terms.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const files = (dir) => readdirSync(dir, { recursive: true, withFileTypes: true })
@@ -37,6 +37,15 @@ test('dist/ is site/ verbatim, plus the generated files and the version', () => 
     const rows = toPublic(store);
     assert.equal(readFileSync(join(out, 'terms.json'), 'utf8'), serializePublic(rows));
     assert.equal(readFileSync(join(out, 'llms.txt'), 'utf8'), renderLlms(rows, store.sections));
+    // The flash cards' own file: every entry is a card, and the deck menu's
+    // section counts add up to the whole deck.
+    assert.equal(readFileSync(join(out, 'cards.json'), 'utf8'), renderCards(rows, store.sections));
+    const deck = JSON.parse(readFileSync(join(out, 'cards.json'), 'utf8'));
+    assert.equal(deck.cards.length, rows.length, 'cards.json lost or gained an entry');
+    assert.equal(deck.sections.reduce((n, s) => n + s.count, 0), deck.cards.length);
+    const listed = new Set(deck.sections.map((s) => s.slug));
+    assert.deepEqual(deck.cards.filter((c) => !listed.has(c.section)), [], 'a card is in a section the menu does not list');
+    assert.ok(deck.sections.every((s) => s.count > 0), 'the menu lists an empty section');
     assert.ok(readFileSync(join(out, 'legacy-anchors.json')).equals(readFileSync(join(root, 'data', 'legacy-anchors.json'))));
     // Files in = entries out. A term file's existence is the intent marker, read
     // without the loader, so an entry the loader drops cannot hide here.

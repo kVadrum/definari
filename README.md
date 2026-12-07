@@ -82,10 +82,12 @@ The build refuses a store with any problem: a duplicate term or alias, a broken 
 - `data/` is the source of truth: the term files, the sections, the unverified list and the legacy anchors.
 - `scripts/terms.mjs` reads and checks them.
   Every file in `data/terms/` is either an entry or a reported problem, so the count of files equals the count of entries served.
-- `scripts/build.mjs` writes `dist/`, the entire served site: `site/` copied as is, plus `terms.json`, `llms.txt` and `legacy-anchors.json` rendered from `data/`, plus the version from `package.json`.
+- `scripts/build.mjs` writes `dist/`, the entire served site: `site/` copied as is, plus `terms.json`, `llms.txt`, `cards.json` and `legacy-anchors.json` rendered from `data/`, plus the version from `package.json`.
   It writes nothing when the store has a problem.
 - `site/` holds the hand-written files:
   - `index.html`, `styles.css` and `app.js` make up the page, which renders `terms.json` in the browser.
+  - `cards.html`, `cards.css`, `cards.js` and `deck.js` make up the flash cards at `/cards`, which read `cards.json`: the fields a card shows, without the sources `terms.json` carries.
+    `deck.js` holds a round's bookkeeping with no page code in it, so `scripts/deck.test.mjs` tests it under Node.
   - `fonts/` holds the Fraunces and IBM Plex Mono subsets, self-hosted.
   - `_headers` sets the response headers, including a strict Content-Security-Policy.
   - `favicon.svg` is the site icon, and two raster copies are rendered from it, so a change to the SVG means rendering both again.

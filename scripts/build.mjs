@@ -1,5 +1,5 @@
-// The site build: dist/ = site/ copied verbatim, plus terms.json and llms.txt
-// rendered from the term files in data/, plus data/legacy-anchors.json, plus
+// The site build: dist/ = site/ copied verbatim, plus terms.json, llms.txt and
+// cards.json rendered from the term files in data/, plus data/legacy-anchors.json, plus
 // package.json's version in app.js. Cloudflare runs it at deploy (Workers
 // Builds → build command `npm run build`), so dist/ is never committed: a
 // content commit is term files and nothing else.
@@ -8,11 +8,11 @@ import { cpSync, existsSync, mkdirSync, readFileSync, realpathSync, renameSync, 
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
 
-import { loadStore, renderLlms, serializePublic, toPublic } from './terms.mjs';
+import { loadStore, renderCards, renderLlms, serializePublic, toPublic } from './terms.mjs';
 
 // Files the build writes. A copy of one in site/ would be silently overwritten,
 // and a hand-edited terms.json is exactly what this pipeline exists to prevent.
-export const GENERATED = ['terms.json', 'llms.txt', 'legacy-anchors.json'];
+export const GENERATED = ['terms.json', 'llms.txt', 'cards.json', 'legacy-anchors.json'];
 export const VERSION_LINE = /^const VERSION = '__VERSION__';$/m;
 
 // Returns { errors } without writing anything, or builds `out` and returns what
@@ -49,6 +49,7 @@ export function buildSite(root, out) {
   writeFileSync(join(tmp, 'app.js'), app.replace(VERSION_LINE, `const VERSION = '${version}';`));
   writeFileSync(join(tmp, 'terms.json'), serializePublic(rows));
   writeFileSync(join(tmp, 'llms.txt'), renderLlms(rows, store.sections));
+  writeFileSync(join(tmp, 'cards.json'), renderCards(rows, store.sections));
   writeFileSync(join(tmp, 'legacy-anchors.json'), readFileSync(join(root, 'data', 'legacy-anchors.json')));
   // The old build is set aside, not deleted, until the new one is in place, so
   // a failed rename puts it back instead of leaving no dist/ at all.
@@ -77,7 +78,7 @@ function main() {
   const used = sections.filter((s) => rows.some((t) => t.section === s.slug));
   console.log(`built ${rows.length} terms across ${used.length} sections:`);
   for (const s of used) console.log(`  ${String(rows.filter((t) => t.section === s.slug).length).padStart(4)}  ${s.name}`);
-  console.log(`wrote dist/ (site/ + terms.json + llms.txt + legacy-anchors.json), version ${version}`);
+  console.log(`wrote dist/ (site/ + terms.json + llms.txt + cards.json + legacy-anchors.json), version ${version}`);
 }
 
 // Only build when run as a script; importing this module (the tests do) must

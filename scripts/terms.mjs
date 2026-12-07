@@ -407,6 +407,17 @@ export const serializePublic = (rows) => `${JSON.stringify(rows, null, 2)}\n`;
 // The headword as the page and llms.txt show it: the term, then its aliases.
 export const headword = (t) => (t.aliases.length ? `${t.term} (${t.aliases.join(', ')})` : t.term);
 
+// cards.json: what the flash cards need and nothing else. terms.json carries
+// every source, which the cards never show, and would grow past several
+// megabytes as the glossary does; this keeps the fields a card prints.
+export function renderCards(rows, sections) {
+  const used = sections.filter((s) => rows.some((t) => t.section === s.slug));
+  return `${JSON.stringify({
+    sections: used.map((s) => ({ slug: s.slug, name: s.name, count: rows.filter((t) => t.section === s.slug).length })),
+    cards: rows.map(({ slug, term, scope, aliases, definition, note, section }) => ({ slug, term, scope, aliases, definition, note, section })),
+  })}\n`;
+}
+
 // llms.txt: the whole glossary as flat text, so an agent needs one fetch.
 export function renderLlms(rows, sections) {
   const bySlug = new Map(rows.map((t) => [t.slug, t]));

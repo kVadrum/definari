@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { canonical, checkStore, FIELDS, LEGACY_CUTOFF, loadStore, renderLlms, slugify, toPublic, UNVERIFIED_CEILING } from './terms.mjs';
+import { canonical, checkStore, FIELDS, LEGACY_CUTOFF, loadStore, renderCards, renderLlms, slugify, toPublic, UNVERIFIED_CEILING } from './terms.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -40,6 +40,16 @@ test('llms.txt passes the checks Lighthouse runs on it', () => {
 });
 
 // ── the slug rule ────────────────────────────────────────────────────────────
+
+test('cards.json lists only sections with cards, and carries no sources', () => {
+  // Every section in the live store has entries, so only a fixture can show an
+  // empty one being left out of the deck menu.
+  const sections = [{ slug: 'a', name: 'A', subsections: [] }, { slug: 'b', name: 'B', subsections: [] }, { slug: 'c', name: 'C', subsections: [] }];
+  const row = (slug, section) => ({ slug, term: slug, scope: null, aliases: [], definition: 'd', note: null, section, sources: [{ url: 'https://example.org' }], origin: 'o' });
+  const deck = JSON.parse(renderCards([row('x', 'a'), row('y', 'c'), row('z', 'c')], sections));
+  assert.deepEqual(deck.sections, [{ slug: 'a', name: 'A', count: 1 }, { slug: 'c', name: 'C', count: 2 }]);
+  assert.deepEqual(Object.keys(deck.cards[0]), ['slug', 'term', 'scope', 'aliases', 'definition', 'note', 'section']);
+});
 
 test('slugify: the full form, lowercase ASCII, meaningful symbols spelled out', () => {
   for (const [term, slug] of [

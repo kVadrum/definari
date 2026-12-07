@@ -1,0 +1,495 @@
+/* Flash cards — the glossary's other object. A dictionary is compiled on
+   slips: one term written at the head of each, under the card's printed
+   header rule, the evidence below. So a card here is a slip on the desk:
+   paper a shade lighter than the page, a hairline edge, a close ink-tinted
+   shadow, and an indigo header rule across its full width. The headword
+   hangs at the top left the way it is written on a slip, not centred like a
+   quiz. Turning the slip over is the page's one motion. Tokens, fonts, grain
+   and the colophon come from styles.css. */
+
+.cards-page {
+  --slip-w: 42rem;
+  --slip-pad: clamp(1.25rem, 4.2vw, 2.5rem);
+  --slip-shadow: 0 1px 0 rgb(22 21 43 / 0.05), 0 14px 28px -18px rgb(22 21 43 / 0.45);
+  --turn: 0.55s;
+}
+@media (prefers-color-scheme: dark) {
+  .cards-page {
+    --slip-shadow: 0 1px 0 rgb(0 0 0 / 0.4), 0 16px 32px -18px rgb(0 0 0 / 0.85);
+  }
+}
+
+/* ───────────────────────────────  head  ─────────────────────────────── */
+
+.cards-head {
+  padding: clamp(1.5rem, 5vw, 2.5rem) 0 clamp(1.5rem, 4vw, 2.25rem);
+}
+.cards-head__home {
+  font-size: 1.35rem;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 18, "WONK" 1;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+.cards-head__home:hover {
+  color: var(--indigo);
+}
+.cards-head__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+  margin-top: clamp(1.25rem, 4vw, 2rem);
+}
+.cards-head__title {
+  margin: 0;
+  font-size: clamp(2.2rem, 7vw, 3.4rem);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.025em;
+}
+.cards-head__deck {
+  margin: 0.8rem 0 0;
+  max-width: 34rem;
+  color: var(--ink-soft);
+  text-wrap: pretty;
+}
+
+.pick {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+}
+.pick__label {
+  font-style: italic;
+  color: var(--ink-faint);
+}
+.pick__select {
+  min-height: 2.75rem;
+  max-width: min(22rem, 70vw);
+  padding: 0.35rem 2rem 0.35rem 0.1rem;
+  border: 0;
+  border-bottom: 1px solid var(--rule-strong);
+  border-radius: 0;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.02rem;
+  cursor: pointer;
+}
+.pick__select:hover {
+  border-bottom-color: var(--indigo);
+}
+/* The menu opens on the system's own colours; keep its text legible there. */
+.pick__select option {
+  background: var(--paper-raised);
+  color: var(--ink);
+}
+
+/* ───────────────────────────────  table  ────────────────────────────── */
+
+.study {
+  outline: none;
+  padding-bottom: clamp(2rem, 6vw, 3.5rem);
+}
+
+/* The slip, the slips under it and the end-of-round card share one cell, so
+   the table is as tall as whichever is showing. */
+.table {
+  position: relative;
+  display: grid;
+  width: min(100%, var(--slip-w));
+  margin: 0 auto 0.9rem;
+  perspective: 1800px;
+}
+.table > * {
+  grid-area: 1 / 1;
+}
+
+/* The deck under the card: one edge per card still to come after it, two at
+   most, none under the last. It says "more to come" without a progress bar. */
+.stack {
+  position: relative;
+  pointer-events: none;
+}
+.stack span {
+  position: absolute;
+  inset: 0 0.9% -6px;
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: var(--paper-raised);
+  box-shadow: var(--slip-shadow);
+  visibility: hidden;
+}
+.stack span + span {
+  inset: 0 1.8% -12px;
+  z-index: -1;
+}
+.table[data-stack="1"] .stack span:first-child,
+.table[data-stack="2"] .stack span {
+  visibility: visible;
+}
+
+/* ───────────────────────────────  slip  ─────────────────────────────── */
+
+.slip {
+  position: relative;
+  touch-action: pan-y;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.slip.is-dragging {
+  cursor: grabbing;
+}
+.slip.is-springing {
+  transition: transform 0.3s var(--ease);
+}
+.slip__inner {
+  display: grid;
+  height: 100%;
+  transform-style: preserve-3d;
+  transition: transform var(--turn) var(--ease);
+}
+.slip.is-turned .slip__inner {
+  transform: rotateY(180deg);
+}
+.slip.is-instant .slip__inner {
+  transition: none;
+}
+
+.face {
+  grid-area: 1 / 1;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-width: 0;
+  min-height: 15rem;
+  aspect-ratio: 5 / 3;
+  margin: 0;
+  padding: 0 var(--slip-pad) calc(var(--slip-pad) * 0.8);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: var(--paper-raised);
+  box-shadow: var(--slip-shadow);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.face--front {
+  cursor: pointer;
+}
+.face--back {
+  transform: rotateY(180deg);
+  cursor: pointer;
+}
+.face:focus-visible {
+  outline-offset: 5px;
+}
+@media (max-width: 40rem) {
+  .face {
+    aspect-ratio: auto;
+    min-height: min(26rem, 58svh);
+  }
+}
+
+/* The header rule: the printed line across the top of an index card, under
+   which the catchword is written. It runs to both edges of the slip. */
+.slip__head {
+  display: block;
+  margin: 0 calc(var(--slip-pad) * -1);
+  padding: calc(var(--slip-pad) * 1.05) var(--slip-pad) 0.7rem;
+  border-bottom: 1.5px solid var(--indigo);
+}
+.slip__term {
+  font-size: clamp(2.3rem, 7.4vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+  overflow-wrap: break-word;
+  hyphens: manual;
+}
+/* Long headwords step down by length class (set in cards.js), so "reinforcement
+   learning with verifiable rewards" sets as two or three lines, not a column. */
+.slip__term.is-long {
+  font-size: clamp(1.9rem, 5.8vw, 2.8rem);
+}
+.slip__term.is-longest {
+  font-size: clamp(1.55rem, 4.6vw, 2.2rem);
+}
+.slip__scope {
+  margin-left: 0.35rem;
+  font-size: clamp(1.05rem, 2.6vw, 1.3rem);
+  font-style: italic;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+.slip__scope:empty {
+  display: none;
+}
+
+/* The foot sits on the card's last row on both faces; the front has no body
+   row, so it is placed there rather than left to fall into the middle. */
+.slip__foot {
+  grid-row: 3;
+  align-self: end;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+  margin: 0;
+  padding-top: 1rem;
+}
+.slip__section {
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  color: var(--ink-faint);
+}
+.slip__turn {
+  font-style: italic;
+  font-size: 0.95rem;
+  color: var(--ink-faint);
+}
+.face:hover .slip__turn {
+  color: var(--indigo);
+}
+
+.slip__head--small .slip__term {
+  font-size: clamp(1.25rem, 3.2vw, 1.5rem);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.slip__head--small .slip__scope {
+  font-size: 1rem;
+}
+.slip__body {
+  padding-top: 1.1rem;
+  max-width: 36rem;
+}
+.slip__def {
+  margin: 0;
+  font-size: clamp(1.06rem, 2.4vw, 1.2rem);
+  line-height: 1.62;
+  text-wrap: pretty;
+}
+.slip__aka,
+.slip__note {
+  margin: 0.7rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.98rem;
+}
+.slip__aka {
+  font-style: italic;
+}
+.slip__aka i {
+  font-style: normal;
+}
+.slip__link {
+  font-size: 0.98rem;
+}
+
+/* A graded card leaves toward its side: right for "Got it", left for "Study
+   again". It is a copy drawn over the slip, which already shows the next card. */
+.slip.is-leaving {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 2;
+  pointer-events: none;
+  animation: leave 0.42s var(--ease) forwards;
+}
+.slip.is-leaving.to-left {
+  --away: -1;
+}
+.slip.is-leaving.to-right {
+  --away: 1;
+}
+@keyframes leave {
+  to {
+    opacity: 0;
+    transform: translateX(calc(var(--away) * 70%)) rotate(calc(var(--away) * 5deg));
+  }
+}
+
+/* ─────────────────────────────  end of round  ───────────────────────── */
+
+.summary {
+  position: relative;
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: 1.4rem;
+  min-height: 15rem;
+  aspect-ratio: 5 / 3;
+  padding: var(--slip-pad);
+  border: 1px solid var(--rule);
+  border-radius: 3px;
+  background: var(--paper-raised);
+  box-shadow: var(--slip-shadow);
+}
+@media (max-width: 40rem) {
+  .summary {
+    aspect-ratio: auto;
+    min-height: min(26rem, 58svh);
+  }
+}
+.summary[hidden] {
+  display: none;
+}
+.summary__line {
+  margin: 0;
+  font-size: clamp(1.7rem, 5vw, 2.4rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+.summary__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+.summary__actions:empty {
+  display: none;
+}
+
+/* ──────────────────────────────  controls  ──────────────────────────── */
+
+.tally {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: min(100%, var(--slip-w));
+  min-height: 2.75rem;
+  margin: 0 auto;
+}
+.tally__count {
+  margin: 0;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+.tally__undo {
+  min-height: 2.75rem;
+  padding: 0 0.2rem;
+  border: 0;
+  background: none;
+  color: var(--indigo);
+  font: inherit;
+  font-style: italic;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  cursor: pointer;
+}
+.tally__undo:hover {
+  color: var(--indigo-bright);
+}
+
+.grade {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  width: min(100%, var(--slip-w));
+  margin: 0.4rem auto 0;
+}
+.grade[hidden] {
+  display: none;
+}
+/* The two grades carry equal weight. "Study again" is what studying is for,
+   not a wrong answer, so neither is coloured as a verdict. */
+.grade__btn,
+.summary__actions button {
+  min-height: 3rem;
+  padding: 0 1.4rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 2px;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: border-color 0.15s var(--ease), color 0.15s var(--ease), background-color 0.15s var(--ease);
+}
+.grade__btn {
+  flex: 1 1 0;
+  max-width: 15rem;
+}
+.grade__btn:hover,
+.summary__actions button:hover {
+  border-color: var(--indigo);
+  color: var(--indigo);
+  background: var(--indigo-tint);
+}
+.grade__btn:active,
+.summary__actions button:active {
+  background: color-mix(in srgb, var(--indigo-tint) 60%, var(--rule-soft));
+}
+
+.keys {
+  width: min(100%, var(--slip-w));
+  margin: 1.6rem auto 0;
+  color: var(--ink-faint);
+  font-size: 0.88rem;
+  font-style: italic;
+  text-align: center;
+}
+.keys kbd {
+  display: inline-block;
+  min-width: 1.5em;
+  padding: 0 0.35em;
+  border: 1px solid var(--rule-strong);
+  border-radius: 3px;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  font-style: normal;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+/* No keyboard to speak of: the card and the buttons say everything. */
+@media (hover: none) {
+  .keys {
+    display: none;
+  }
+}
+
+.cards-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.cards-page .colophon {
+  border-top-color: var(--rule);
+}
+
+/* ────────────────────────────  reduced motion  ──────────────────────── */
+
+/* No turn and no throw: the faces swap with a short fade, and a graded card
+   is simply replaced. The fade overrides styles.css's blanket near-zero
+   duration on purpose; an opacity change is not motion. */
+@media (prefers-reduced-motion: reduce) {
+  .slip.is-turned .slip__inner,
+  .face--back {
+    transform: none;
+  }
+  .face {
+    transition: opacity 0.18s linear, visibility 0s linear 0.18s !important;
+  }
+  .face[aria-hidden="true"] {
+    opacity: 0;
+    visibility: hidden;
+  }
+  .face:not([aria-hidden="true"]) {
+    transition-delay: 0s !important;
+  }
+  .slip.is-leaving {
+    display: none;
+  }
+}

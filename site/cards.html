@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flash cards — Definari</title>
+    <meta
+      name="description"
+      content="Study the Definari glossary as flash cards: read a term, turn the card over for its plain-language definition, and go over the ones you missed."
+    />
+    <link rel="canonical" href="https://definari.com/cards" />
+    <!-- Same icon set as index.html; the comment there says why the .ico is declared 32x32. -->
+    <link rel="icon" href="./favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <meta name="theme-color" content="#f2eee6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0c17" media="(prefers-color-scheme: dark)" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Definari" />
+    <meta property="og:url" content="https://definari.com/cards" />
+    <meta property="og:title" content="Flash cards — Definari" />
+    <meta
+      property="og:description"
+      content="Study the glossary one term at a time: read the term, turn the card, and go over the ones you missed."
+    />
+    <meta property="og:image" content="https://definari.com/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preload" href="./fonts/fraunces-roman-latin-v38.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./fonts/plex-mono-400-latin-v23.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="./cards.json" as="fetch" crossorigin />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./cards.css" />
+  </head>
+  <body class="cards-page">
+    <a class="skip" href="#study">Skip to the card</a>
+
+    <div class="sheet">
+      <header class="cards-head">
+        <a class="cards-head__home" href="./">Definari</a>
+        <div class="cards-head__row">
+          <div>
+            <h1 class="cards-head__title">Flash cards</h1>
+            <p class="cards-head__deck">
+              Read the term, turn the card over, and say whether you knew it.
+              The ones you didn’t come back at the end.
+            </p>
+          </div>
+          <div class="pick">
+            <label class="pick__label" for="deck">Deck</label>
+            <select class="pick__select" id="deck" disabled>
+              <option>All sections</option>
+            </select>
+          </div>
+        </div>
+      </header>
+
+      <main class="study" id="study" tabindex="-1">
+        <div class="table" id="table" data-stack="0">
+          <div class="stack" aria-hidden="true"><span></span><span></span></div>
+
+          <article class="slip" id="slip" hidden>
+            <div class="slip__inner">
+              <button class="face face--front" id="front" type="button">
+                <span class="slip__head">
+                  <span class="slip__term" id="front-term"></span>
+                  <span class="slip__scope" id="front-scope"></span>
+                </span>
+                <span class="slip__foot">
+                  <span class="slip__section" id="front-section"></span>
+                  <span class="slip__turn">Turn over</span>
+                </span>
+              </button>
+
+              <div class="face face--back" id="back" tabindex="-1" role="group" aria-labelledby="back-term" aria-describedby="back-def" inert aria-hidden="true">
+                <p class="slip__head slip__head--small">
+                  <span class="slip__term" id="back-term"></span>
+                  <span class="slip__scope" id="back-scope"></span>
+                </p>
+                <div class="slip__body">
+                  <p class="slip__def" id="back-def"></p>
+                  <p class="slip__aka" id="back-aka" hidden></p>
+                  <p class="slip__note" id="back-note" hidden></p>
+                </div>
+                <p class="slip__foot">
+                  <a class="slip__link" id="back-link" href="./">Read in the glossary</a>
+                  <span class="slip__turn">Turn back</span>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <section class="summary" id="summary" aria-live="polite" hidden>
+            <p class="summary__line" id="summary-line">Loading the cards…</p>
+            <div class="summary__actions" id="summary-actions"></div>
+          </section>
+        </div>
+
+        <div class="tally">
+          <p class="tally__count" id="count"></p>
+          <button class="tally__undo" id="undo" type="button" hidden>Undo</button>
+        </div>
+
+        <div class="grade" id="grade" hidden>
+          <button class="grade__btn" id="again" type="button">Study again</button>
+          <button class="grade__btn" id="knew" type="button">Got it</button>
+        </div>
+
+        <p class="keys">
+          Keys: <kbd>Space</kbd> turns the card, <kbd>←</kbd> marks it to study again,
+          <kbd>→</kbd> marks it as known, and <kbd>U</kbd> undoes.
+        </p>
+
+        <p class="cards-sr" id="live" aria-live="polite"></p>
+
+        <noscript>
+          <p class="summary__line">Flash cards need JavaScript turned on. The <a href="./">glossary</a> works without it.</p>
+        </noscript>
+      </main>
+
+      <footer class="colophon">
+        <p class="colophon__legal">
+          Text licensed
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY&nbsp;4.0</a>
+          · <a href="./">the full glossary</a> ·
+          <a href="https://kemek.com">KeMeK Network</a> © 2026
+        </p>
+      </footer>
+    </div>
+
+    <script type="module" src="./cards.js"></script>
+  </body>
+</html>
