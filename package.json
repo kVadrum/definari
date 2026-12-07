@@ -1,7 +1,7 @@
 {
   "name": "definari",
   "private": true,
-  "version": "1.5.2",
+  "version": "1.5.3",
   "type": "module",
   "description": "Definari — a public, vendor-neutral glossary of AI, agentic engineering, and frontier-technology terms.",
   "scripts": {

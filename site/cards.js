@@ -249,9 +249,9 @@ ui.menu.addEventListener('change', () => {
 
 document.addEventListener('keydown', (e) => {
   if (!round || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey) return;
-  // The deck menu keeps its keys except ← and →, which the page offers for
-  // grading: in a closed menu on Windows and Linux they would switch the deck
-  // and throw the round away.
+  // The deck menu keeps its keys except ← and → during a round, which the
+  // page offers for grading: in a closed menu on Windows and Linux they would
+  // switch the deck and throw the round away.
   const inMenu = e.target === ui.menu;
   if (inMenu ? e.key !== 'ArrowLeft' && e.key !== 'ArrowRight' : e.target.closest?.('select, input, textarea')) return;
   const onControl = e.target.closest?.('button, a');
@@ -265,9 +265,12 @@ document.addEventListener('keydown', (e) => {
       break;
     case 'ArrowRight':
     case 'ArrowLeft':
-      if (inMenu) e.preventDefault();
-      if (isDone(round) || e.repeat) return;
+      // With the round over there is nothing to grade, and a focused menu
+      // gets its arrows back. A held key is still taken, so its repeats
+      // cannot reach the menu and switch the deck mid-round.
+      if (isDone(round)) return;
       e.preventDefault();
+      if (e.repeat) return;
       gradeCurrent(e.key === 'ArrowRight' ? 'knew' : 'again');
       break;
     case 'u':

@@ -5,7 +5,7 @@
   "section": "reinforcement-learning",
   "subsection": "methods",
   "status": "established",
-  "definition": "a class of reinforcement learning algorithms for neural networks with stochastic units, whose outputs are random. They adjust the weights, on average along the gradient of expected reward, in immediate-reward and some delayed-reward tasks, without explicitly computing gradient estimates.",
+  "definition": "a class of reinforcement learning algorithms for neural networks with stochastic units, whose outputs are random. They adjust the weights, on average along the gradient of expected reward, in immediate-reward and some delayed-reward tasks.",
   "note": null,
   "origin": "Williams, 1992",
   "sources": [
