@@ -10,7 +10,8 @@ import { tmpdir } from 'node:os';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { buildSite, GENERATED, VERSION_LINE } from './build.mjs';
+import { buildSite, GENERATED, TERM_DIR, VERSION_LINE } from './build.mjs';
+import { pageContext, renderSitemap, renderTermMarkdown, renderTermPage } from './pages.mjs';
 import { canonical, loadStore, renderCards, renderLlms, serializePublic, toPublic } from './terms.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -19,13 +20,14 @@ const files = (dir) => readdirSync(dir, { recursive: true, withFileTypes: true }
 
 // ── the real site ────────────────────────────────────────────────────────────
 
-test('dist/ is site/ verbatim, plus the generated files and the version', () => {
+test('dist/ is site/ verbatim, plus the generated files, the term pages and the version', () => {
   const out = join(mkdtempSync(join(tmpdir(), 'definari-dist-')), 'dist');
   try {
     const { errors } = buildSite(root, out);
     assert.deepEqual(errors, []);
     const site = files(join(root, 'site'));
-    assert.deepEqual(files(out), [...site, ...GENERATED].sort(), 'dist/ holds a file site/ does not, or lacks one');
+    const pages = toPublic(loadStore(root)).flatMap((t) => [`${TERM_DIR}/${t.slug}.html`, `${TERM_DIR}/${t.slug}.md`]);
+    assert.deepEqual(files(out), [...site, ...GENERATED, ...pages].sort(), 'dist/ holds a file site/ does not, or lacks one'); 
     for (const f of site) {
       if (f === 'app.js') continue;
       assert.ok(readFileSync(join(out, f)).equals(readFileSync(join(root, 'site', f))), `${f} changed on the way to dist/`);
@@ -52,6 +54,15 @@ test('dist/ is site/ verbatim, plus the generated files and the version', () => 
     const termFiles = readdirSync(join(root, 'data', 'terms'));
     assert.equal(JSON.parse(readFileSync(join(out, 'terms.json'), 'utf8')).length, termFiles.length,
       'terms.json lost or gained an entry on the way from data/terms/');
+    // The same count for the pages, and each page is its row's rendering.
+    assert.equal(readdirSync(join(out, TERM_DIR)).filter((f) => f.endsWith('.html')).length, termFiles.length,
+      'a term file has no page, or a page has no term file');
+    const ctx = pageContext(rows, store.sections);
+    for (const t of rows) {
+      assert.equal(readFileSync(join(out, TERM_DIR, `${t.slug}.html`), 'utf8'), renderTermPage(t, ctx), `term/${t.slug}.html`);
+      assert.equal(readFileSync(join(out, TERM_DIR, `${t.slug}.md`), 'utf8'), renderTermMarkdown(t, ctx), `term/${t.slug}.md`);
+    }
+    assert.equal(readFileSync(join(out, 'sitemap.xml'), 'utf8'), renderSitemap(rows));
   } finally {
     rmSync(dirname(out), { recursive: true, force: true });
   }
@@ -84,7 +95,7 @@ function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION
   const dir = mkdtempSync(join(tmpdir(), 'definari-build-'));
   try {
     for (const d of ['data/terms', 'scripts', 'site']) mkdirSync(join(dir, d), { recursive: true });
-    for (const f of ['build.mjs', 'terms.mjs']) copyFileSync(join(root, 'scripts', f), join(dir, 'scripts', f));
+    for (const f of ['build.mjs', 'terms.mjs', 'pages.mjs']) copyFileSync(join(root, 'scripts', f), join(dir, 'scripts', f));
     writeFileSync(join(dir, 'package.json'), '{"version": "9.8.7"}\n');
     writeFileSync(join(dir, 'site', 'app.js'), appJs);
     writeFileSync(join(dir, 'data', 'sections.json'), JSON.stringify(SECTIONS));
@@ -95,7 +106,10 @@ function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION
     const unverified = slugs.filter((s) => terms[s].verified === null).sort();
     writeFileSync(join(dir, 'data', 'unverified.txt'), unverified.map((s) => `${s}\n`).join(''));
     writeFileSync(join(dir, 'data', 'unverified-snapshot.txt'), unverified.map((s) => `${s}\n`).join(''));
-    for (const [f, text] of Object.entries(extra)) writeFileSync(join(dir, f), text);
+    for (const [f, text] of Object.entries(extra)) {
+      mkdirSync(dirname(join(dir, f)), { recursive: true });
+      writeFileSync(join(dir, f), text);
+    }
     // prior: the last good build in dist/. leftover: the same build stranded in
     // dist.old by a crash mid-swap, with no dist/.
     if (prior || leftover) {
@@ -151,6 +165,10 @@ test('the build writes its artifacts from a clean store', () => {
   assert.equal(JSON.parse(run.dist['terms.json']).length, 2);
   assert.match(run.dist['llms.txt'], /^- \*\*alpha\*\*: the letter alpha\.$/m);
   assert.equal(run.dist['legacy-anchors.json'], '{}\n');
+  for (const slug of ['alpha', 'beta']) {
+    assert.ok(run.distFiles.includes(`term/${slug}.html`) && run.distFiles.includes(`term/${slug}.md`), `no page for ${slug}`);
+    assert.match(run.dist['sitemap.xml'], new RegExp(`<loc>https://definari\\.com/term/${slug}</loc>`));
+  }
 });
 
 test('the build writes package.json\'s version into app.js', () => {
@@ -192,6 +210,12 @@ test('the build refuses an app.js without the version placeholder', () => {
 
 test('the build refuses a generated file left in site/', () => {
   refused(runBuild({ extra: { 'site/terms.json': '[]\n' } }), /site\/terms\.json exists, but the build generates it/);
+});
+
+test('the build refuses a term page left in site/', () => {
+  // A hand-made term/ would be copied in and then written over page by page,
+  // leaving any page for a slug the store no longer has.
+  refused(runBuild({ extra: { 'site/term/alpha.html': '<p>stale</p>\n' } }), /site\/term exists, but the build generates it/);
 });
 
 test('the build refuses a version that is not X.Y.Z', () => {

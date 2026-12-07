@@ -116,7 +116,7 @@ function fill(card) {
   }
   ui.note.hidden = !card.note;
   ui.note.textContent = card.note ?? '';
-  ui.link.href = `./#${card.slug}`;
+  ui.link.href = `./term/${card.slug}`;
 }
 
 // The face that is not showing is inert and hidden from assistive tech, so

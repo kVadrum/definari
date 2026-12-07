@@ -597,6 +597,18 @@ dt {
 .headword {
   transition: color 0.2s var(--ease);
 }
+/* A headword is the link to its term's page. It stays ink, as a printed
+   headword is, turns indigo with its row, and underlines only under the
+   pointer or the keyboard. */
+a.headword {
+  color: inherit;
+  text-decoration: none;
+}
+a.headword:hover,
+a.headword:focus-visible {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+}
 
 .scope {
   font-family: var(--mono);

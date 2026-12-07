@@ -20,7 +20,7 @@ The definitions are licensed CC BY 4.0, so you may reuse them with attribution (
 
 ## Run it locally
 
-Needs Node (CI runs 24) and Python 3.
+Needs Node (CI runs 24).
 There are no dependencies to install.
 
 ```sh
@@ -31,7 +31,8 @@ npm test           # the store and build checks, via node:test
 ```
 
 Set `DEFINARI_HOST` to bind the dev server to an address other than localhost.
-The dev server is not Cloudflare: it ignores `_headers`, and it serves the flash cards at `/cards.html`, where Cloudflare serves them at `/cards`, so the glossary's link to them is a 404 locally.
+The dev server (`scripts/serve.mjs`) serves pages at the URLs Cloudflare does, so `/cards` and `/term/<slug>` work locally, and `/cards.html` redirects to `/cards`.
+It also sends the headers in `_headers`, so a change the Content-Security-Policy refuses fails locally first.
 
 ## Add or change a term
 
@@ -83,10 +84,13 @@ The build refuses a store with any problem: a duplicate term or alias, a broken 
 - `data/` is the source of truth: the term files, the sections, the unverified list and the legacy anchors.
 - `scripts/terms.mjs` reads and checks them.
   Every file in `data/terms/` is either an entry or a reported problem, so the count of files equals the count of entries served.
-- `scripts/build.mjs` writes `dist/`, the entire served site: `site/` copied as is, plus `terms.json`, `llms.txt`, `cards.json` and `legacy-anchors.json` rendered from `data/`, plus the version from `package.json`.
+- `scripts/build.mjs` writes `dist/`, the entire served site: `site/` copied as is, plus `terms.json`, `llms.txt`, `cards.json`, `sitemap.xml` and `legacy-anchors.json` rendered from `data/`, plus the version from `package.json`.
+  It also writes a page per term, `term/<slug>.html`, which Cloudflare serves at `/term/<slug>`, and its Markdown twin, `term/<slug>.md`; `scripts/pages.mjs` renders both, and the sitemap.
   It writes nothing when the store has a problem.
 - `site/` holds the hand-written files:
   - `index.html`, `styles.css` and `app.js` make up the page, which renders `terms.json` in the browser.
+    Each headword links to its term's page.
+  - `term.css` styles the term pages, which need no script.
   - `cards.html`, `cards.css`, `cards.js` and `deck.js` make up the flash cards at `/cards`, which read `cards.json`: the fields a card shows, without the sources `terms.json` carries.
     `deck.js` holds a round's bookkeeping with no page code in it, so `scripts/deck.test.mjs` tests it under Node.
   - `fonts/` holds the Fraunces and IBM Plex Mono subsets, self-hosted.
@@ -94,7 +98,7 @@ The build refuses a store with any problem: a duplicate term or alias, a broken 
   - `favicon.svg` is the site icon, and two raster copies are rendered from it, so a change to the SVG means rendering both again.
     `favicon.ico` (16, 32 and 48 px) is for software that asks for that file by name.
     `apple-touch-icon.png` (180 px, square, because iOS rounds the corners itself) is the icon iOS shows on a home screen.
-  - `robots.txt`, `sitemap.xml` and `og.png` (the social card) complete the set.
+  - `robots.txt` and `og.png` (the social card) complete the set.
 - `scripts/og-card.html` is the source for `site/og.png`, the social card for both the site and the repository.
 - `wrangler.jsonc` deploys `dist/` as a Cloudflare Workers static-assets site.
 

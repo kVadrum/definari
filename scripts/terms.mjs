@@ -433,6 +433,8 @@ export function renderLlms(rows, sections) {
     'Definitions aim to be short, correct, and jargon-light, and to describe the',
     'field rather than any one vendor. This file is generated from the glossary',
     'source and contains every term in full — no further fetches needed.',
+    'Each term also has its own page, https://definari.com/term/<slug>, and a',
+    'Markdown copy at the same address plus .md, which lists its sources.',
     '',
     // A Markdown link, not a bare URL: the llms.txt spec is a list of links, and
     // Lighthouse fails a file with no `[text](url)` in it at all.

@@ -95,7 +95,11 @@ function entryNode(t, i, q) {
   row.id = t.slug;
   row.style.setProperty('--i', Math.min(i, 24));
 
-  const dt = el('dt', '', el('span', 'headword', highlight(headword(t), q)));
+  // The headword opens the term's own page; the # beside it stays the link to
+  // this row of the list.
+  const word = el('a', 'headword', highlight(headword(t), q));
+  word.href = `./term/${t.slug}`;
+  const dt = el('dt', '', word);
   if (t.scope) dt.append(el('span', 'scope', t.scope));
 
   const anchor = el('a', 'anchor', '#');

@@ -1,13 +1,13 @@
 {
   "name": "definari",
   "private": true,
-  "version": "1.5.4",
+  "version": "1.6.0",
   "type": "module",
   "description": "Definari — a public, vendor-neutral glossary of AI, agentic engineering, and frontier-technology terms.",
   "scripts": {
     "build": "node scripts/build.mjs",
     "fmt": "node scripts/fmt.mjs",
     "test": "node --test",
-    "dev": "node scripts/build.mjs && python3 -m http.server 5196 --bind ${DEFINARI_HOST:-127.0.0.1} --directory dist"
+    "dev": "node scripts/build.mjs && node scripts/serve.mjs"
   }
 }

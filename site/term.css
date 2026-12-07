@@ -1,0 +1,207 @@
+/* A term page: one entry of the glossary set at full size, the way a
+   dictionary prints it. The headword at display size is the page's one bold
+   move. The definition is the lede, under the indigo header rule the flash
+   cards use. The apparatus below it (note, origin, sources, links, dates) is a
+   definition list whose italic labels hang in the left margin on a wide screen,
+   as the glossary hangs its headwords, and sit above their text on a narrow
+   one. No script. Tokens, fonts, grain and the colophon come from styles.css. */
+
+.term-page {
+  --hang: 10rem;
+  --hang-gap: 2.25rem;
+}
+
+/* ───────────────────────────────  head  ─────────────────────────────── */
+
+.term-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  padding-top: clamp(1.5rem, 5vw, 2.5rem);
+}
+.term-head__home {
+  font-size: 1.35rem;
+  font-weight: 600;
+  font-variation-settings: "SOFT" 18, "WONK" 1;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-decoration: none;
+}
+.term-head__home:hover {
+  color: var(--indigo);
+}
+.term-head__study {
+  font-style: italic;
+  color: var(--ink-faint);
+}
+
+#entry:focus {
+  outline: none;
+}
+
+/* ───────────────────────────────  entry  ────────────────────────────── */
+
+.lemma {
+  padding: clamp(2.5rem, 9vw, 5.5rem) 0 clamp(3rem, 8vw, 5rem);
+}
+
+.lemma__where {
+  margin: 0 0 1.1rem;
+  font-family: var(--mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-faint);
+}
+
+.lemma__term {
+  margin: 0;
+  font-size: clamp(2.75rem, 10vw, 5.75rem);
+  font-weight: 560;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+  /* A long compound ("retrieval-augmented generation") has to break somewhere
+     at display size on a phone, and a hyphenated break reads as printed. */
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+.lemma__scope {
+  margin: 1rem 0 0;
+}
+
+.lemma__aka {
+  margin: 0.9rem 0 0;
+  font-size: 1.15rem;
+  color: var(--ink-soft);
+}
+.lemma__aka i {
+  color: var(--ink-faint);
+}
+.lemma__aka b {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.lemma__def {
+  max-width: 38rem;
+  margin: clamp(1.75rem, 4vw, 2.5rem) 0 0;
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--indigo);
+  font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+  line-height: 1.42;
+  color: var(--ink);
+  text-wrap: pretty;
+}
+
+/* ─────────────────────────────  apparatus  ──────────────────────────── */
+
+.apparatus {
+  margin-top: clamp(2.5rem, 6vw, 3.75rem);
+}
+.apparatus dt {
+  display: block;
+  padding-top: 1.1rem;
+  border-top: 1px solid var(--rule-soft);
+  font-size: 0.98rem;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.5;
+  color: var(--ink-faint);
+}
+.apparatus dd {
+  max-width: 40rem;
+  padding: 0.2rem 0 1.1rem;
+  font-size: 1rem;
+}
+
+.sources {
+  display: grid;
+  gap: 0.9rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.source__title {
+  color: var(--ink);
+  font-weight: 500;
+  text-decoration-color: var(--rule-strong);
+}
+.source__title:hover {
+  color: var(--indigo-bright);
+  text-decoration-color: currentColor;
+}
+.source__by {
+  display: block;
+  color: var(--ink-faint);
+}
+.source__kind {
+  margin-left: 0.3rem;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  color: var(--ink-faint);
+}
+
+/* One click selects the whole citation, so copying it needs no script. */
+.cite {
+  display: block;
+  padding: 0.7rem 0.9rem;
+  background: var(--paper-raised);
+  border: 1px solid var(--rule-soft);
+  font-size: 0.95rem;
+  color: var(--ink);
+  user-select: all;
+  overflow-wrap: anywhere;
+}
+
+.lemma__tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.75rem;
+  margin: 2.5rem 0 0;
+}
+
+/* Wide enough for a margin: the labels hang in it, right-aligned against the
+   text they head, and the rules run under the text column only. */
+@media (min-width: 48rem) {
+  .lemma {
+    display: grid;
+    grid-template-columns: var(--hang) minmax(0, 1fr);
+    column-gap: var(--hang-gap);
+  }
+  .lemma > * {
+    grid-column: 2;
+  }
+  .lemma > .apparatus {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: var(--hang) minmax(0, 1fr);
+    column-gap: var(--hang-gap);
+  }
+  .apparatus dt {
+    grid-column: 1;
+    padding-bottom: 1.1rem;
+    border-top: 0;
+    text-align: right;
+  }
+  .apparatus dd {
+    grid-column: 2;
+    padding-top: 1.1rem;
+    border-top: 1px solid var(--rule-soft);
+  }
+}
+
+@media print {
+  .term-head__study,
+  .lemma__tools {
+    display: none;
+  }
+  .cite {
+    border: 0;
+    padding: 0;
+  }
+}
