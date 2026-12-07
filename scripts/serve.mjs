@@ -47,6 +47,11 @@ export async function route(root, rawPath) {
   let path;
   try { path = decodeURIComponent(rawPath); } catch { return { status: 400 }; }
   if (path.includes('\0') || !path.startsWith('/')) return { status: 400 };
+  // A decoded path starting "//" (sent as /%2F...) would make the redirects
+  // below protocol-relative: Location: //evil.example is another site. A raw
+  // "//" never gets here: the handler's URL parser reads it as a host, or
+  // refuses it.
+  if (path.startsWith('//')) return { status: 400 };
   const full = resolvePath(root, `.${path}`);
   if (full !== root && !full.startsWith(root + sep)) return { status: 403 };
 
@@ -60,23 +65,41 @@ export async function route(root, rawPath) {
   return { status: 404 };
 }
 
+// The request handler. An exception in an async listener is an unhandled
+// rejection, which ends the Node process: one request ("GET //", which no URL
+// parser accepts, or a file a rebuild swaps away mid-read) would stop the server
+// for everyone. So nothing escapes it: a URL that does not parse is a 400, and
+// anything else that fails is a 500. The file is read before any header is
+// written, so a failed read can still answer.
+export function handler(root, rules) {
+  return async (req, res) => {
+    try {
+      let url = null;
+      try { url = new URL(req.url, 'http://localhost'); } catch { /* answered as 400 below */ }
+      const r = url ? await route(root, url.pathname) : { status: 400 };
+      if (r.redirect) {
+        res.writeHead(307, { Location: `${encodeURI(r.redirect)}${url.search}` }).end();
+      } else if (r.file) {
+        const body = await readFile(r.file);
+        for (const [name, value] of headersFor(rules, url.pathname)) res.setHeader(name, value);
+        res.writeHead(200, { 'Content-Type': TYPES[extname(r.file)] ?? 'application/octet-stream' });
+        res.end(body);
+      } else {
+        res.writeHead(r.status, { 'Content-Type': 'text/plain; charset=utf-8' }).end(`${r.status}\n`);
+      }
+    } catch (err) {
+      console.error(err);
+      if (res.headersSent) res.destroy();
+      else res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' }).end('500\n');
+    }
+    console.log(`${res.statusCode} ${req.method} ${req.url}`);
+  };
+}
+
 function serve(root, host, port) {
   const headersFile = join(root, '_headers');
   const rules = existsSync(headersFile) ? parseHeaders(readFileSync(headersFile, 'utf8')) : [];
-  createServer(async (req, res) => {
-    const { pathname, search } = new URL(req.url, 'http://localhost');
-    const r = await route(root, pathname);
-    if (r.redirect) {
-      res.writeHead(307, { Location: `${encodeURI(r.redirect)}${search}` }).end();
-    } else if (r.file) {
-      for (const [name, value] of headersFor(rules, pathname)) res.setHeader(name, value);
-      res.writeHead(200, { 'Content-Type': TYPES[extname(r.file)] ?? 'application/octet-stream' });
-      res.end(await readFile(r.file));
-    } else {
-      res.writeHead(r.status, { 'Content-Type': 'text/plain; charset=utf-8' }).end(`${r.status}\n`);
-    }
-    console.log(`${res.statusCode} ${req.method} ${req.url}`);
-  }).listen(port, host, () => console.log(`serving ${root} at http://${host}:${port}/`));
+  createServer(handler(root, rules)).listen(port, host, () => console.log(`serving ${root} at http://${host}:${port}/`));
 }
 
 const entry = process.argv[1] && existsSync(process.argv[1]) ? realpathSync(process.argv[1]) : null;

@@ -5,7 +5,7 @@
 // page is the one output a browser parses, and the rule could be loosened
 // without anyone remembering this file depends on it.
 
-import { senseName } from './terms.mjs';
+import { nameKey, senseName } from './terms.mjs';
 
 export const SITE = 'https://definari.com';
 const REPO = 'https://github.com/kVadrum/definari';
@@ -49,7 +49,7 @@ export function pageContext(rows, sections) {
   const bySlug = new Map(rows.map((t) => [t.slug, t]));
   const senses = new Map();
   for (const t of rows) {
-    const key = t.term.toLowerCase();
+    const key = nameKey(t.term);
     senses.set(key, [...(senses.get(key) ?? []), t]);
   }
   const sectionBySlug = new Map(sections.map((s) => [s.slug, s]));
@@ -67,7 +67,7 @@ function placeName(t, ctx) {
 // The links to other entries, in the order both renderers print them, each
 // list left out when it is empty.
 function crossRefs(t, ctx) {
-  const others = (ctx.senses.get(t.term.toLowerCase()) ?? []).filter((o) => o.slug !== t.slug);
+  const others = (ctx.senses.get(nameKey(t.term)) ?? []).filter((o) => o.slug !== t.slug);
   const entries = (slugs) => slugs.map((s) => ctx.bySlug.get(s));
   return [['Other senses', others], ['See also', entries(t.related)], ['Not to be confused with', entries(t.distinct_from)]]
     .filter(([, list]) => list.length);
@@ -83,9 +83,10 @@ const isHttps = (u) => typeof u === 'string' && /^https:\/\/[^\s]+$/.test(u);
 
 function sourceItem(s) {
   const title = isHttps(s.url) ? `<a class="source__title" href="${esc(s.url)}">${esc(s.title)}</a>` : `<span class="source__title">${esc(s.title)}</span>`;
+  const by = byline(s);
   return `<li class="source">
                   ${title}
-                  <span class="source__by">${esc(byline(s))}. <span class="source__kind">${esc(s.kind)}</span></span>
+                  <span class="source__by">${by ? `${esc(by)}. ` : ''}<span class="source__kind">${esc(s.kind)}</span></span>
                 </li>`;
 }
 
@@ -216,9 +217,12 @@ export function renderTermPage(t, ctx) {
 // ── the Markdown twin ────────────────────────────────────────────────────────
 
 // Link text may hold brackets (a source title quoted as its page gives it), and
-// a URL may hold parentheses, so both are written in the forms Markdown keeps literal.
+// a URL may hold parentheses, so both are written in the forms Markdown keeps
+// literal. Inside <...> a URL ends at its first ">" (or a "\" escaping one), and
+// the store's URL check lets both through, so they are percent-encoded: a source
+// URL cannot close its link early and append a link of its own.
 const mdText = (s) => String(s).replace(/[\\[\]]/g, '\\$&');
-const mdLink = (text, url) => `[${mdText(text)}](<${url}>)`;
+const mdLink = (text, url) => `[${mdText(text)}](<${url.replace(/[<>\\]/g, (c) => encodeURIComponent(c))}>)`;
 
 export function renderTermMarkdown(t, ctx) {
   const where = placeName(t, ctx);
@@ -232,7 +236,14 @@ export function renderTermMarkdown(t, ctx) {
   if (t.note) lines.push(t.note, '');
   lines.push('## Sources', '');
   if (t.sources.length) {
-    for (const s of t.sources) lines.push(`- ${isHttps(s.url) ? mdLink(s.title, s.url) : mdText(s.title)}. ${byline(s)}. (${s.kind})`);
+    for (const s of t.sources) {
+      // A title that ends a sentence itself ("What is data science?") takes no
+      // second stop, and a source with neither publisher nor year gets no
+      // empty byline between two stops.
+      const stop = /[.?!]$/.test(s.title) ? '' : '.';
+      const by = byline(s);
+      lines.push(`- ${isHttps(s.url) ? mdLink(s.title, s.url) : mdText(s.title)}${stop}${by ? ` ${by}.` : ''} (${s.kind})`);
+    }
   } else {
     lines.push('None yet: this entry predates the two-source rule and is waiting to be checked.');
   }

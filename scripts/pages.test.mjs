@@ -27,18 +27,50 @@ test('JSON in a script block cannot close the block', () => {
 });
 
 test('a hostile row renders as text everywhere on its page', () => {
+  // Every field the page prints carries a tag of its own (<x-…> is never page
+  // markup), and so does the entry it links to, so a field printed without esc()
+  // shows up here by name.
   const t = row('evil', {
     term: '<img src=x onerror=alert(1)>',
     definition: 'a "quote" </script><script>alert(1)</script> & more.',
     aliases: ['<b>x</b>'],
+    scope: '<x-scope>',
+    note: '<x-note>',
     origin: '<i>o</i>',
-    sources: [{ url: 'javascript:alert(1)', title: '<script>t</script>', publisher: 'P', year: 2020, kind: 'primary' }],
+    related: ['evil-two'],
+    sources: [{ url: 'javascript:alert(1)', title: '<script>t</script>', publisher: '<x-publisher>', year: 2020, kind: '<x-kind>' }],
   });
-  const html = page(t);
+  const linked = row('evil-two', { term: '<x-linked-name>' });
+  const html = page(t, [t, linked]);
   assert.ok(!/<img|<script>alert|<b>x<\/b>|<i>o<\/i>|<script>t/.test(html), 'markup from a field reached the page unescaped');
+  assert.deepEqual(html.match(/<x-[a-z-]+>/g) ?? [], [], 'a field reached the page unescaped');
+  assert.ok(html.includes('&lt;x-linked-name&gt;'), 'the linked entry was not printed at all');
   assert.ok(!html.includes('href="javascript:'), 'a non-https source became a link');
   assert.equal((html.match(/<\/script>/g) ?? []).length, 1, 'only the JSON-LD block may close a script');
-  assert.ok(!md(t).includes('](<javascript:'), 'a non-https source became a Markdown link');
+  assert.ok(!md(t, [t, linked]).includes('](<javascript:'), 'a non-https source became a Markdown link');
+});
+
+test('a source URL cannot close its Markdown link early', () => {
+  const url = 'https://a.example/x>)[c](javascript:alert(1)';
+  const out = md(row('alpha', { sources: [{ url, title: 'T', publisher: 'P', year: 2020, kind: 'primary' }] }));
+  // A <...> destination ends at its first ">", so the whole URL must sit before
+  // it, its own ">" encoded: what looks like a second link is inert text in the URL.
+  const dest = out.match(/^- \[T\]\(<([^>]*)>\)\. P, 2020\. \(primary\)$/m);
+  assert.ok(dest, out);
+  assert.equal(dest[1], 'https://a.example/x%3E)[c](javascript:alert(1)');
+});
+
+test('a source with no publisher or year, or a title that ends a sentence, gets no stray stop', () => {
+  const t = row('alpha', { sources: [
+    { url: 'https://e.org/a', title: 'A spec', publisher: null, year: null, kind: 'primary' },
+    { url: 'https://e.org/b', title: 'What is a spec?', publisher: 'Pub', year: 2001, kind: 'secondary' },
+  ] });
+  const html = page(t);
+  assert.match(html, /<span class="source__by"><span class="source__kind">primary<\/span><\/span>/);
+  assert.match(html, /<span class="source__by">Pub, 2001\. <span class="source__kind">secondary<\/span><\/span>/);
+  const out = md(t);
+  assert.match(out, /^- \[A spec\]\(<https:\/\/e\.org\/a>\)\. \(primary\)$/m);
+  assert.match(out, /^- \[What is a spec\?\]\(<https:\/\/e\.org\/b>\) Pub, 2001\. \(secondary\)$/m);
 });
 
 test('the meta description is the first sentence, and an abbreviation does not end it', () => {
@@ -93,6 +125,13 @@ test('two senses of one word link to each other, and links use the other entry\'
   assert.match(page(b, rows), /<dt>See also<\/dt>\s*<dd><a href="\/term\/alpha">alpha<\/a><\/dd>/);
   assert.ok(!/Other senses/.test(page(c, rows)), 'a word with one sense lists other senses');
   assert.match(md(b, rows), /## See also\n\n- \[alpha\]\(<https:\/\/definari\.com\/term\/alpha>\)/);
+});
+
+test('two spellings of one word are listed as its senses, as the store treats them', () => {
+  const a = row('fine-tuning', { term: 'fine-tuning' });
+  const b = row('fine-tuning-x', { term: 'Fine tuning', scope: 'x' });
+  assert.match(page(a, [a, b]), /<dt>Other senses<\/dt>\s*<dd><a href="\/term\/fine-tuning-x">Fine tuning \(x\)<\/a><\/dd>/);
+  assert.match(page(b, [a, b]), /<dt>Other senses<\/dt>\s*<dd><a href="\/term\/fine-tuning">fine-tuning<\/a><\/dd>/);
 });
 
 test('the section line names the section and the subsection', () => {

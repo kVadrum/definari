@@ -128,7 +128,8 @@ To measure it again, open [PageSpeed Insights](https://pagespeed.web.dev/analysi
 
 - Sections run from foundations to the frontier: machine learning, language models, agents and agentic engineering, evaluation, safety and security, infrastructure and governance, then quantum computing, robotics and neurotechnology.
 - New terms are added most days, each from two sources found and opened when it was written.
-- Next: a page for every term.
+- Every term has its own page at `definari.com/term/<slug>`, and a Markdown copy at the same address plus `.md`.
+- Next: a page for each section.
 
 `package.json` carries the version and the site's footer carries the live term count, so this section repeats neither.
 

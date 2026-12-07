@@ -1,13 +1,14 @@
 // The dev server's routing (scripts/serve.mjs): Cloudflare's URL shapes, and
-// no path that reaches outside dist/. It binds the tailnet when DEFINARI_HOST
-// is set, so a traversal would expose the repo (STATE.md included) there.
+// no path that reaches outside dist/. DEFINARI_HOST can bind it to a network
+// address, so a traversal would expose the whole working tree, untracked files
+// included, to that network.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
+import { chmodSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 
-import { headersFor, parseHeaders, route } from './serve.mjs';
+import { handler, headersFor, parseHeaders, route } from './serve.mjs';
 
 function fixture() {
   const top = realpathSync(mkdtempSync(join(tmpdir(), 'definari-serve-')));
@@ -45,6 +46,62 @@ test('no path reaches outside dist/, however it is encoded', async () => {
     assert.deepEqual(await route(root, '/%E0%A4%A'), { status: 400 });
     assert.deepEqual(await route(root, '/a%00b'), { status: 400 });
   } finally {
+    rmSync(top, { recursive: true, force: true });
+  }
+});
+
+test('no redirect sends the browser to another site', async () => {
+  const { top, root } = fixture();
+  try {
+    // Positive control: the same shapes on a plain path do redirect, so the
+    // refusals below are the guard, not a route that never redirects.
+    assert.deepEqual(await route(root, '/evil.example/'), { redirect: '/evil.example' });
+    for (const p of ['/%2Fevil.example/', '/%2Fevil.example.html', '/%2Fevil.example/index.html', '/%2F%2Fevil.example/']) {
+      const r = await route(root, p);
+      assert.ok(!r.redirect?.startsWith('//'), `${p} redirects to ${r.redirect}`);
+      assert.deepEqual(r, { status: 400 }, p);
+    }
+  } finally {
+    rmSync(top, { recursive: true, force: true });
+  }
+});
+
+// A stand-in for http.ServerResponse: what the handler wrote, and nothing sent.
+function response() {
+  return {
+    statusCode: 200, headersSent: false, destroyed: false,
+    setHeader() {},
+    writeHead(status) { this.statusCode = status; this.headersSent = true; return this; },
+    end() { return this; },
+    destroy() { this.destroyed = true; },
+  };
+}
+
+test('no request stops the server: a URL that does not parse is a 400, a failed read a 500', async (t) => {
+  const { top, root } = fixture();
+  const quiet = [console.log, console.error];
+  console.log = console.error = () => {};
+  try {
+    const serve = handler(root, []);
+    // Positive control: the handler answers a plain request.
+    const ok = response();
+    await serve({ method: 'GET', url: '/term/alpha' }, ok);
+    assert.equal(ok.statusCode, 200);
+    for (const url of ['//', '//a:b']) {
+      const res = response();
+      await serve({ method: 'GET', url }, res); // a throw here fails the test, as it would end the process
+      assert.equal(res.statusCode, 400, url);
+    }
+    if (process.getuid?.() === 0) {
+      t.diagnostic('running as root, which can read a file with no read permission; the 500 case is not exercised');
+    } else {
+      chmodSync(join(root, 'term', 'alpha.html'), 0o000);
+      const res = response();
+      await serve({ method: 'GET', url: '/term/alpha' }, res);
+      assert.equal(res.statusCode, 500);
+    }
+  } finally {
+    [console.log, console.error] = quiet;
     rmSync(top, { recursive: true, force: true });
   }
 });

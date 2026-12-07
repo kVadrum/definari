@@ -66,6 +66,12 @@ const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
 // files, and a folded name does not match what is there.
 const fold = (s) => s.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ').trim();
 
+// Two names are one when their slugs are, so "chain of thought" and
+// "chain-of-thought" collide as they would in a URL, and the term pages list
+// them as senses of one word. A name with nothing to slug falls back to its
+// folded form rather than colliding with every other.
+export const nameKey = (s) => slugify(s) || fold(s);
+
 // A real calendar date: Date rolls 2026-02-30 over into March, so the round trip catches it.
 const isDate = (s) => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s)
   && !Number.isNaN(Date.parse(`${s}T00:00:00Z`)) && new Date(`${s}T00:00:00Z`).toISOString().startsWith(s);
@@ -265,10 +271,6 @@ export function checkStore({ entries, sections, unverified, unverifiedSnapshot =
   }
 
   const slugs = new Set(entries.map((x) => x.slug));
-  // Two names are one when their slugs are, so "chain of thought" and
-  // "chain-of-thought" collide here as they would in a URL. A name with nothing
-  // to slug falls back to its folded form rather than colliding with every other.
-  const nameKey = (s) => slugify(s) || fold(s);
   const senses = new Map(); // term + scope, keyed -> first slug
   const names = new Map(); // keyed term -> slugs carrying it as a term
   for (const { slug, entry } of sound) {
