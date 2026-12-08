@@ -94,7 +94,8 @@ The build refuses a store with any problem: a duplicate term or alias, a broken 
 - `site/` holds the hand-written files:
   - `index.html`, `styles.css` and `app.js` make up the page, which renders `terms.json` in the browser.
     Each headword links to its term's page.
-  - `term.css` styles the term pages, which need no script.
+  - `term.css` styles the term pages, whose only script is `theme.js`.
+  - `theme.js`, loaded in the head of every page, sets the theme before the page is drawn: dark unless the reader has chosen light with the switch at the top of the page.
   - `cards.html`, `cards.css`, `cards.js` and `deck.js` make up the flash cards at `/cards`, which read `cards.json`: the fields a card shows, without the sources `terms.json` carries.
     `deck.js` holds a round's bookkeeping with no page code in it, so `scripts/deck.test.mjs` tests it under Node.
   - `fonts/` holds the Fraunces and IBM Plex Mono subsets, self-hosted.

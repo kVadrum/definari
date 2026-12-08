@@ -49,12 +49,20 @@
   grid-area: theme;
 }
 @media (min-width: 48rem) {
+  /* The space between the three rides on the items, not the grid: a column
+     gap before the switch's track would stay when the switch is hidden (no
+     script) and leave the study link short of the edge. */
   .term-head {
     grid-template-columns: auto 1fr auto;
     grid-template-areas: "home study theme";
+    column-gap: 0;
   }
   .term-head__study {
     justify-self: end;
+    margin-inline-start: 2rem;
+  }
+  .term-head .theme {
+    margin-inline-start: 2rem;
   }
 }
 

@@ -22,11 +22,15 @@
     for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.themeChoice === theme));
   };
 
-  let stored = null;
-  try {
-    stored = localStorage.getItem(KEY);
-  } catch {}
-  apply(asTheme(stored));
+  const stored = () => {
+    try {
+      return asTheme(localStorage.getItem(KEY));
+    } catch {
+      return 'dark';
+    }
+  };
+
+  apply(stored());
 
   document.addEventListener('DOMContentLoaded', () => {
     buttons = [...document.querySelectorAll('[data-theme-choice]')];
@@ -46,5 +50,11 @@
   // Another tab changed it: follow, so two open pages never disagree.
   addEventListener('storage', (e) => {
     if (e.key === KEY) apply(asTheme(e.newValue));
+  });
+  // A storage event reaches only a live page, so one kept in the back-forward
+  // cache misses a choice made on the page the reader went on to. Back
+  // restores it as it was: read the choice again.
+  addEventListener('pageshow', (e) => {
+    if (e.persisted) apply(stored());
   });
 })();
