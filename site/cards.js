@@ -227,18 +227,21 @@ function gradeCurrent(g) {
 // The result takes the place of the card and its grade buttons, so after the
 // last grade it can sit above or below the screen whichever way the grade was
 // made: a click low on a short screen (the result is shorter than what it
-// replaced), or a key pressed in the header or footer. The whole result comes
-// into view, with room for the focus ring; where it cannot, its line and the
-// focused button (the first, which can sit above the other when they wrap);
-// where those cannot either, the focused button. One scroll, never a scroll
-// per part, since a smooth scroll that a second one starts is cut short.
+// replaced), or a key pressed in the header or footer. It comes into view as
+// fully as the screen allows, taking the first of these spans that fits: the
+// whole result with a margin; the whole result; its line and the focused
+// button (the first, which sits above the other when they wrap); that button.
+// Only the focused button needs room for its ring, which in one row is also the
+// result's bottom. One scroll, never a scroll per part, since a smooth scroll
+// that a second one starts is cut short.
 function revealResult() {
   const ring = 16;
   const room = document.documentElement.clientHeight;
-  const top = ui.line.getBoundingClientRect().top - ring;
-  const whole = ui.actions.getBoundingClientRect().bottom + ring;
-  const focused = ui.actions.querySelector('button').getBoundingClientRect().bottom + ring;
-  const bottom = whole - top <= room ? whole : focused;
+  const line = ui.line.getBoundingClientRect().top;
+  const focused = ui.actions.querySelector('button').getBoundingClientRect();
+  const whole = Math.max(ui.actions.getBoundingClientRect().bottom, focused.bottom + ring);
+  const spans = [[line - ring, whole + ring], [line, whole], [line, focused.bottom + ring], [focused.top - ring, focused.bottom + ring]];
+  const [top, bottom] = spans.find(([t, b]) => b - t <= room) ?? spans.at(-1);
   const by = bottom - top > room || bottom > room ? bottom - room : Math.min(top, 0);
   if (by) scrollBy({ top: by });
 }
