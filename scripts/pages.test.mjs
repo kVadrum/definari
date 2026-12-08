@@ -46,7 +46,9 @@ test('a hostile row renders as text everywhere on its page', () => {
   assert.deepEqual(html.match(/<x-[a-z-]+>/g) ?? [], [], 'a field reached the page unescaped');
   assert.ok(html.includes('&lt;x-linked-name&gt;'), 'the linked entry was not printed at all');
   assert.ok(!html.includes('href="javascript:'), 'a non-https source became a link');
-  assert.equal((html.match(/<\/script>/g) ?? []).length, 1, 'only the JSON-LD block may close a script');
+  assert.deepEqual(html.match(/<script\b[^>]*>/g), ['<script src="/theme.js">', '<script type="application/ld+json">'],
+    'a page carries the theme script and the JSON-LD block, and no other script');
+  assert.equal((html.match(/<\/script>/g) ?? []).length, 2, 'only the theme script and the JSON-LD block may close a script');
   assert.ok(!md(t, [t, linked]).includes('](<javascript:'), 'a non-https source became a Markdown link');
 });
 

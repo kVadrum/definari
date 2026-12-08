@@ -4,7 +4,8 @@
    cards use. The apparatus below it (note, origin, sources, links, dates) is a
    definition list whose italic labels hang in the left margin on a wide screen,
    as the glossary hangs its headwords, and sit above their text on a narrow
-   one. No script. Tokens, fonts, grain and the colophon come from styles.css. */
+   one. The only script is theme.js, which sets the theme and does nothing
+   else. Tokens, fonts, grain and the colophon come from styles.css. */
 
 .term-page {
   --hang: 10rem;
@@ -13,15 +14,21 @@
 
 /* ───────────────────────────────  head  ─────────────────────────────── */
 
+/* The name and the theme switch share the top line; the study link drops
+   below on a narrow screen and joins them, right of centre, on a wide one. */
 .term-head {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "home theme"
+    "study study";
   align-items: baseline;
-  justify-content: space-between;
   gap: 0.75rem 2rem;
   padding-top: clamp(1.5rem, 5vw, 2.5rem);
 }
 .term-head__home {
+  grid-area: home;
+  justify-self: start;
   font-size: 1.35rem;
   font-weight: 600;
   font-variation-settings: "SOFT" 18, "WONK" 1;
@@ -33,8 +40,22 @@
   color: var(--indigo);
 }
 .term-head__study {
+  grid-area: study;
+  justify-self: start;
   font-style: italic;
   color: var(--ink-faint);
+}
+.term-head .theme {
+  grid-area: theme;
+}
+@media (min-width: 48rem) {
+  .term-head {
+    grid-template-columns: auto 1fr auto;
+    grid-template-areas: "home study theme";
+  }
+  .term-head__study {
+    justify-self: end;
+  }
 }
 
 #entry:focus {

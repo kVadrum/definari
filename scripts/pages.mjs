@@ -154,8 +154,8 @@ export function renderTermPage(t, ctx) {
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <meta name="theme-color" content="#f2eee6" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0d0c17" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#0d0c17" />
+    <script src="/theme.js"></script>
 
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="Definari" />
@@ -182,6 +182,10 @@ export function renderTermPage(t, ctx) {
       <header class="term-head">
         <a class="term-head__home" href="/">Definari</a>
         <a class="term-head__study" href="/cards?deck=${esc(t.section)}">Study this section as flash cards</a>
+        <div class="theme" role="group" aria-label="Theme" hidden>
+          <button class="theme__choice" type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>
+          <button class="theme__choice" type="button" data-theme-choice="light" aria-pressed="false">Light</button>
+        </div>
       </header>
 
       <main id="entry" tabindex="-1">

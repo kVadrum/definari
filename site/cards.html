@@ -13,8 +13,10 @@
     <link rel="icon" href="./favicon.ico" sizes="32x32" />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <meta name="theme-color" content="#f2eee6" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0d0c17" media="(prefers-color-scheme: dark)" />
+    <!-- The plate's colour: the page opens dark. theme.js sets the light
+         theme, and this colour, before the first paint if the reader chose it. -->
+    <meta name="theme-color" content="#0d0c17" />
+    <script src="./theme.js"></script>
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Definari" />
@@ -41,7 +43,13 @@
 
     <div class="sheet">
       <header class="cards-head">
-        <a class="cards-head__home" href="./">Definari</a>
+        <div class="cards-head__top">
+          <a class="cards-head__home" href="./">Definari</a>
+          <div class="theme" role="group" aria-label="Theme" hidden>
+            <button class="theme__choice" type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>
+            <button class="theme__choice" type="button" data-theme-choice="light" aria-pressed="false">Light</button>
+          </div>
+        </div>
         <div class="cards-head__row">
           <div>
             <h1 class="cards-head__title">Flash cards</h1>

@@ -99,10 +99,16 @@
   --bar-clear: 8.5rem;
   --rail-w: 13rem;
   --ease: cubic-bezier(0.2, 0.65, 0.3, 1);
+  color-scheme: light;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
+/* On screen the plate is the default and paper is the reader's choice
+   (theme.js sets data-theme), whatever the system setting. The paper tokens
+   above stay the base so print never inherits light ink. Every dark-only rule
+   uses this same selector inside @media screen. */
+@media screen {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
     --paper: #0d0c17;
     --paper-raised: #15142a;
     --ink: #ebe6dc;
@@ -208,9 +214,16 @@ a:hover {
 /* ─────────────────────────────  masthead  ───────────────────────────── */
 
 .masthead {
+  position: relative;
   /* Tighter on a phone, so the first entry starts above the fold. */
   padding: clamp(3rem, 9vw, 5rem) 0 clamp(2rem, 5vw, 2.75rem);
   border-bottom: 1px solid var(--rule);
+}
+/* Up in the head margin, where a printed page carries its running head. */
+.masthead .theme {
+  position: absolute;
+  top: clamp(0.5rem, 2.5vw, 1.5rem);
+  right: 0;
 }
 
 .wordmark {
@@ -264,6 +277,60 @@ a:hover {
   margin: 1.1rem 0 0;
   font-style: italic;
   font-size: 1.02rem;
+}
+
+/* ───────────────────────────────  theme  ────────────────────────────── */
+
+/* The theme switch, on every page: two stocks shown the way a specimen book
+   shows them, each name beside a chip of its own ground. The stock in use is
+   set in ink and underscored in indigo; the other waits in italic. The chips
+   are the two grounds' literal colours, not tokens, so each always shows its
+   own stock whichever is in use. Hidden until theme.js wires it. */
+.theme {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+.theme[hidden] {
+  display: none;
+}
+.theme__choice {
+  margin: 0;
+  /* A 24px target at least, without moving the words off the line. */
+  padding: 0.2rem 0.1rem;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-style: italic;
+  color: var(--ink-faint);
+  text-decoration: underline 1px transparent;
+  text-underline-offset: 0.32em;
+  cursor: pointer;
+}
+.theme__choice::before {
+  content: "";
+  display: inline-block;
+  width: 0.7em;
+  height: 0.7em;
+  margin-right: 0.45em;
+  border: 1px solid var(--rule-strong);
+  border-radius: 1px;
+}
+.theme__choice[data-theme-choice="dark"]::before {
+  background: #0d0c17;
+}
+.theme__choice[data-theme-choice="light"]::before {
+  background: #f2eee6;
+}
+.theme__choice:hover {
+  color: var(--indigo);
+}
+.theme__choice[aria-pressed="true"] {
+  font-style: normal;
+  color: var(--ink);
+  text-decoration-color: var(--indigo);
+  cursor: default;
 }
 
 /* ─────────────────────────────  controls  ───────────────────────────── */
@@ -658,8 +725,8 @@ dd {
   max-width: 38rem;
   text-wrap: pretty;
 }
-@media (prefers-color-scheme: dark) {
-  dd {
+@media screen {
+  :root:not([data-theme="light"]) dd {
     font-weight: 400;
   }
 }
@@ -769,6 +836,7 @@ main.is-refiltering {
   .controls,
   .rail,
   .skip,
+  .theme,
   .anchor,
   body::after {
     display: none !important;
