@@ -38,14 +38,19 @@
 .term-head__home:hover {
   color: var(--indigo);
 }
-.term-head__study {
+/* The study link's line, not the link, takes the width, so only the words
+   are a link. */
+.term-head__line {
   order: 1;
   flex-basis: 100%;
+  margin: 0;
+}
+.term-head__study {
   font-style: italic;
   color: var(--ink-faint);
 }
 @media (min-width: 48rem) {
-  .term-head__study {
+  .term-head__line {
     order: 0;
     flex-basis: auto;
     margin-inline-start: auto;
@@ -211,7 +216,7 @@
 }
 
 @media print {
-  .term-head__study,
+  .term-head__line,
   .lemma__tools {
     display: none;
   }

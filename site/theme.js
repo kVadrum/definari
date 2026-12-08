@@ -22,20 +22,31 @@
     for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.themeChoice === theme));
   };
 
+  // null when storage cannot be read: the caller then keeps what it shows.
   const stored = () => {
     try {
       return asTheme(localStorage.getItem(KEY));
     } catch {
-      return 'dark';
+      return null;
     }
   };
   // Whether the page shows what storage holds. A choice that could not be
   // saved lives only on this page, and a return to it by Back keeps it.
   let synced = true;
+  const follow = () => {
+    const theme = stored();
+    if (theme) {
+      apply(theme);
+      synced = true;
+    }
+  };
 
-  apply(stored());
+  apply(stored() ?? 'dark');
 
-  document.addEventListener('DOMContentLoaded', () => {
+  // Set the switch up as soon as the page is parsed. DOMContentLoaded would
+  // wait for the module scripts (app.js, cards.js), and a switch shown that
+  // late moves the page under the reader wherever it takes a line of its own.
+  const init = () => {
     buttons = [...document.querySelectorAll('[data-theme-choice]')];
     for (const b of buttons) {
       b.addEventListener('click', () => {
@@ -51,20 +62,23 @@
     }
     for (const group of document.querySelectorAll('.theme')) group.hidden = false;
     apply(root.dataset.theme);
-  });
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('readystatechange', init, { once: true });
+  } else {
+    init();
+  }
 
   // Another tab changed it: follow, so two open pages never disagree. Read
   // storage, not the event: when two tabs change it at once, a queued event
   // can carry a value this tab has since replaced.
   addEventListener('storage', (e) => {
-    if (e.key !== KEY) return;
-    apply(stored());
-    synced = true;
+    if (e.key === KEY) follow();
   });
   // A storage event reaches only a live page, so one kept in the back-forward
   // cache misses a choice made on the page the reader went on to. Back
   // restores it as it was: read the choice again.
   addEventListener('pageshow', (e) => {
-    if (e.persisted && synced) apply(stored());
+    if (e.persisted && synced) follow();
   });
 })();

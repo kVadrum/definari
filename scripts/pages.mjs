@@ -181,7 +181,7 @@ export function renderTermPage(t, ctx) {
     <div class="sheet">
       <header class="term-head">
         <a class="term-head__home" href="/">Definari</a>
-        <a class="term-head__study" href="/cards?deck=${esc(t.section)}">Study this section as flash cards</a>
+        <p class="term-head__line"><a class="term-head__study" href="/cards?deck=${esc(t.section)}">Study this section as flash cards</a></p>
         <div class="theme" role="group" aria-label="Theme" hidden>
           <button class="theme__choice" type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>
           <button class="theme__choice" type="button" data-theme-choice="light" aria-pressed="false">Light</button>
