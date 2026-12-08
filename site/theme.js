@@ -9,29 +9,28 @@
 // some private modes); the theme then lasts only for the page.
 (() => {
   const KEY = 'definari-theme';
+  // The two grounds' --paper (styles.css): read here, before the stylesheet
+  // loads, so they cannot come from it. Change them with it.
   const PAPER = { dark: '#0d0c17', light: '#f2eee6' };
   const root = document.documentElement;
-
-  const stored = () => {
-    try {
-      return localStorage.getItem(KEY) === 'light' ? 'light' : 'dark';
-    } catch {
-      return 'dark';
-    }
-  };
+  const asTheme = (value) => (value === 'light' ? 'light' : 'dark');
+  let buttons = [];
 
   const apply = (theme) => {
     root.dataset.theme = theme;
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', PAPER[theme]);
-    for (const b of document.querySelectorAll('[data-theme-choice]')) {
-      b.setAttribute('aria-pressed', String(b.dataset.themeChoice === theme));
-    }
+    for (const b of buttons) b.setAttribute('aria-pressed', String(b.dataset.themeChoice === theme));
   };
 
-  apply(stored());
+  let stored = null;
+  try {
+    stored = localStorage.getItem(KEY);
+  } catch {}
+  apply(asTheme(stored));
 
   document.addEventListener('DOMContentLoaded', () => {
-    for (const b of document.querySelectorAll('[data-theme-choice]')) {
+    buttons = [...document.querySelectorAll('[data-theme-choice]')];
+    for (const b of buttons) {
       b.addEventListener('click', () => {
         const theme = b.dataset.themeChoice;
         try {
@@ -46,6 +45,6 @@
 
   // Another tab changed it: follow, so two open pages never disagree.
   addEventListener('storage', (e) => {
-    if (e.key === KEY) apply(stored());
+    if (e.key === KEY) apply(asTheme(e.newValue));
   });
 })();
