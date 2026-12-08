@@ -39,15 +39,17 @@ test('every section id the glossary page has served still opens its section', ()
   const own = sections.map((s) => `section-${pageSlug(s.name)}`);
   // Two names can differ only in what that slugify drops ("Foundations!").
   assert.equal(new Set(own).size, own.length, 'two sections share a page id (data/sections.json names)');
-  // The page renders only sections that hold an entry, so a former id opens only
-  // through one of those. A section's own id stays listed even with no entries:
-  // reserved, for a section waiting for its first entry. (A served section that
-  // empties keeps its id the same way; nothing here tells the two apart.)
+  // The page renders only sections that hold an entry, so an id opens only as
+  // one of those sections' own ids or formerly. A section waiting for its first
+  // entry renders nothing and has served nothing, so its id is not listed yet;
+  // a served section that empties stops opening, which this catches.
   const used = new Set(entries.map((e) => e.entry.section));
-  const kept = new Set([...own, ...sections.flatMap((s) => (used.has(s.slug) ? s.formerly ?? [] : []))]);
+  const rendered = sections.filter((s) => used.has(s.slug));
+  const shown = rendered.map((s) => `section-${pageSlug(s.name)}`);
+  const kept = new Set([...shown, ...rendered.flatMap((s) => s.formerly ?? [])]);
   const served = readFileSync(join(root, 'data', 'section-ids-served.txt'), 'utf8').split('\n').filter(Boolean);
-  for (const id of served) assert.ok(kept.has(id), `#${id} was served and now opens nothing: a renamed section lists its old id in its formerly, which opens only while that section holds entries (data/sections.json)`);
-  for (const id of own) assert.ok(served.includes(id), `#${id} is a section's id, so it belongs in data/section-ids-served.txt`);
+  for (const id of served) assert.ok(kept.has(id), `#${id} was served and now opens nothing: a renamed section lists its old id in its formerly, and a section that held entries keeps one, or goes, with its id in the formerly of the section its entries joined (data/sections.json)`);
+  for (const id of shown) assert.ok(served.includes(id), `#${id} is a section's id on the page, so it belongs in data/section-ids-served.txt`);
   for (const id of sections.flatMap((s) => s.formerly ?? [])) assert.ok(!own.includes(id) && served.includes(id), `#${id} in a formerly is a section's own id, or one never served`);
 });
 

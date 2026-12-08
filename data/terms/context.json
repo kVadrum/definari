@@ -5,7 +5,7 @@
   "section": "language-models",
   "subsection": "context-decoding",
   "status": "established",
-  "definition": "in language models, the tokens a model takes into account when generating the next one: in left-to-right models, every earlier token in its context window. In prompting, the word is also used for extra information supplied in a prompt.",
+  "definition": "in language models, the tokens a model takes into account when it predicts a token: in left-to-right models, every earlier token in its context window. In prompting, the word is also used for extra information supplied in a prompt.",
   "note": null,
   "origin": null,
   "sources": [

@@ -7,7 +7,7 @@
   "section": "evaluation",
   "subsection": "statistical-practice",
   "status": "established",
-  "definition": "a statistical method that weighs a claim, the null hypothesis, such as that one model is no better than another, against sample data, rejecting the claim when the data would be unlikely if it were true.",
+  "definition": "a statistical method that weighs a claim, the null hypothesis, such as that one model is no better than another, against sample data, rejecting it when results at least as extreme as those observed would be unlikely were it true.",
   "note": null,
   "origin": null,
   "sources": [

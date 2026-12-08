@@ -227,15 +227,18 @@ function gradeCurrent(g) {
 // The result takes the place of the card and its grade buttons, so after the
 // last grade it can sit above or below the screen whichever way the grade was
 // made: a click low on a short screen (the result is shorter than what it
-// replaced), or a key pressed in the header or footer. Its line and its focused
-// button come into view together, with room for the focus ring; on a screen
-// too short for both, the button does. One scroll, never a scroll per part,
-// since a smooth scroll that a second one starts is cut short.
+// replaced), or a key pressed in the header or footer. The whole result comes
+// into view, with room for the focus ring; where it cannot, its line and the
+// focused button (the first, which can sit above the other when they wrap);
+// where those cannot either, the focused button. One scroll, never a scroll
+// per part, since a smooth scroll that a second one starts is cut short.
 function revealResult() {
   const ring = 16;
-  const top = ui.line.getBoundingClientRect().top - ring;
-  const bottom = ui.actions.getBoundingClientRect().bottom + ring;
   const room = document.documentElement.clientHeight;
+  const top = ui.line.getBoundingClientRect().top - ring;
+  const whole = ui.actions.getBoundingClientRect().bottom + ring;
+  const focused = ui.actions.querySelector('button').getBoundingClientRect().bottom + ring;
+  const bottom = whole - top <= room ? whole : focused;
   const by = bottom - top > room || bottom > room ? bottom - room : Math.min(top, 0);
   if (by) scrollBy({ top: by });
 }
@@ -306,7 +309,12 @@ document.addEventListener('keydown', (e) => {
       // pressed outside the study (a footer link, on a short screen) may leave
       // the new card out of view. Only a key can come from outside: a click or
       // a swipe starts at the card. The round's result brings itself into view.
-      if (!isDone(round) && !ui.study.contains(e.target)) ui.front.scrollIntoView({ block: 'nearest' });
+      // A card taller than the screen (with its 16px scroll margins) shows its
+      // top, where the headword is; 'nearest' would show the end nearer the key.
+      if (!isDone(round) && !ui.study.contains(e.target)) {
+        const tall = ui.front.getBoundingClientRect().height + 32 > document.documentElement.clientHeight;
+        ui.front.scrollIntoView({ block: tall ? 'start' : 'nearest' });
+      }
       break;
     case 'u':
     case 'U':
