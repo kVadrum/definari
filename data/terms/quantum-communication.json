@@ -1,0 +1,37 @@
+{
+  "term": "quantum communication",
+  "aliases": [
+    "quantum communications"
+  ],
+  "scope": null,
+  "section": "quantum-computing",
+  "subsection": "communication-cryptography",
+  "status": "established",
+  "definition": "the transfer of information encoded in quantum states, such as qubits, between nearby or distant systems. It can achieve some tasks, such as secure key distribution, that ordinary, non-quantum signals achieve far less efficiently or not at all.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.nist.gov/ctl/smart-connected-systems-division/quantum-information-networks",
+      "title": "Quantum Information Networks",
+      "publisher": "National Institute of Standards and Technology (NIST), Communications Technology Laboratory",
+      "year": 2009,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/quant-ph/0703255",
+      "title": "Quantum Communication",
+      "publisher": "arXiv; published in Nature Photonics 1, 165-171 (Gisin, Thew)",
+      "year": 2007,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

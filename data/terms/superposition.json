@@ -1,0 +1,46 @@
+{
+  "term": "superposition",
+  "aliases": [
+    "quantum superposition"
+  ],
+  "scope": null,
+  "section": "quantum-computing",
+  "subsection": "quantum-foundations",
+  "status": "established",
+  "definition": "in quantum mechanics, a state that is a weighted combination of several other states, such as a qubit's combination of 0 and 1. A measurement that tells those states apart yields just one of them, each with some probability.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.nist.gov/pml/quantum-measurement/quantum-networks-nist/quantum-networks-nist-glossary",
+      "title": "Quantum Networks at NIST: Glossary",
+      "publisher": "National Institute of Standards and Technology (NIST), Physical Measurement Laboratory",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://uwaterloo.ca/institute-for-quantum-computing/outreach/quantum-101/glossary",
+      "title": "Quantum 101 glossary",
+      "publisher": "Institute for Quantum Computing, University of Waterloo",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1907.09415",
+      "title": "Quantum Computing: Lecture Notes",
+      "publisher": "QuSoft, CWI and University of Amsterdam (de Wolf), arXiv",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

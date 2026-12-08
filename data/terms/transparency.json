@@ -1,0 +1,35 @@
+{
+  "term": "transparency",
+  "aliases": [],
+  "scope": null,
+  "section": "governance",
+  "subsection": "responsible-ai-fairness",
+  "status": "established",
+  "definition": "in AI governance, the extent to which information about an AI system and its outputs, from design decisions and training data to intended uses and limitations, is available to the people who use or interact with it.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/recital-27",
+      "title": "AI Act, Recital 27",
+      "publisher": "European Commission, AI Act Service Desk (Regulation (EU) 2024/1689)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

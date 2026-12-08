@@ -1,0 +1,44 @@
+{
+  "term": "quantum teleportation",
+  "aliases": [],
+  "scope": null,
+  "section": "quantum-computing",
+  "subsection": "communication-cryptography",
+  "status": "established",
+  "definition": "a protocol that transfers an unknown quantum state to a distant particle using a pre-shared pair of entangled particles, whose states are linked, plus an ordinary message. The original is destroyed, so the state is moved, not copied.",
+  "note": null,
+  "origin": "Bennett, Brassard, Crépeau, Jozsa, Peres and Wootters, 1993",
+  "sources": [
+    {
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.70.1895",
+      "title": "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels",
+      "publisher": "Physical Review Letters (Bennett, Brassard, Crépeau, Jozsa, Peres, Wootters)",
+      "year": 1993,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/quant-ph/0703255",
+      "title": "Quantum Communication",
+      "publisher": "arXiv; published in Nature Photonics 1, 165-171 (Gisin, Thew)",
+      "year": 2007,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1907.09415",
+      "title": "Quantum Computing: Lecture Notes",
+      "publisher": "QuSoft, CWI and University of Amsterdam (de Wolf), arXiv",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

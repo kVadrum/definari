@@ -1,0 +1,35 @@
+{
+  "term": "smoothing",
+  "aliases": [],
+  "scope": null,
+  "section": "robotics",
+  "subsection": "perception-estimation",
+  "status": "established",
+  "definition": "in state estimation, estimating the state of a changing system, such as a robot's position, at a given time from measurements that extend past that time. Filtering, by contrast, estimates the current state from measurements up to that point.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://users.aalto.fi/~ssarkka/pub/cup_book_online_20131111.pdf",
+      "title": "Bayesian Filtering and Smoothing",
+      "publisher": "Cambridge University Press, IMS Textbooks (Särkkä); author-hosted PDF",
+      "year": 2013,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://stat153.berkeley.edu/spring-2026/state-space-models-2-notes",
+      "title": "Lecture 22 Notes - State Space Models Part 2",
+      "publisher": "University of California, Berkeley, Stat 153/248 course notes (Hamilton)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

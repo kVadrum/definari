@@ -1,0 +1,47 @@
+{
+  "term": "activation patching",
+  "aliases": [
+    "causal tracing",
+    "interchange intervention"
+  ],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "mechanistic",
+  "status": "established",
+  "definition": "an interpretability technique that runs a model on one input while overwriting the values computed by one internal component with those it computed on a different input, then measures how the output changes, to judge that component's role.",
+  "note": null,
+  "origin": "Meng et al., 2022, under the name causal tracing; Zhang and Nanda credit the technique to Vig et al. (2020)",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2202.05262",
+      "title": "Locating and Editing Factual Associations in GPT",
+      "publisher": "arXiv (Meng, Bau, Andonian, Belinkov); NeurIPS 2022",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2309.16042v2",
+      "title": "Towards Best Practices of Activation Patching in Language Models: Metrics and Methods",
+      "publisher": "arXiv (Zhang, Nanda)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.14082v3",
+      "title": "Mechanistic Interpretability for AI Safety -- A Review (v3)",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

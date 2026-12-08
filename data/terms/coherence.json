@@ -1,0 +1,46 @@
+{
+  "term": "coherence",
+  "aliases": [
+    "quantum coherence"
+  ],
+  "scope": null,
+  "section": "quantum-computing",
+  "subsection": "quantum-foundations",
+  "status": "established",
+  "definition": "in quantum physics, a system's ability to maintain its quantum properties, such as a qubit holding a weighted combination of 0 and 1 (a superposition). Noise, often from unwanted interaction with the environment, erodes it, a process called decoherence.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1310.1897",
+      "title": "Circuit QED - Lecture Notes, ch. 5: Noise and decoherence",
+      "publisher": "arXiv (Langford); lecture notes for a third-year undergraduate course at Royal Holloway, University of London",
+      "year": 2013,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://uwaterloo.ca/institute-for-quantum-computing/quantum-101/quantum-101-glossary",
+      "title": "Quantum 101 glossary",
+      "publisher": "Institute for Quantum Computing, University of Waterloo (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://sydneyquantum.org/12080-2/",
+      "title": "Quantum 101 Glossary",
+      "publisher": "Sydney Quantum Academy (partnership of Macquarie University, UNSW, the University of Sydney and UTS; reference glossary)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

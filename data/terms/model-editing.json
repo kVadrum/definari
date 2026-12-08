@@ -1,0 +1,44 @@
+{
+  "term": "model editing",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "fine-tuning",
+  "status": "established",
+  "definition": "efficiently changing a trained model's behavior on particular inputs, for example to correct a wrong or outdated output, while aiming to leave its behavior on other inputs unchanged.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://inst.eecs.berkeley.edu/~cs188/sp25/assets/lectures/cs188-sp25-lec27.pdf",
+      "title": "CS 188 (Spring 2025), lecture 27: AI Interpretability (guest lecture, April 29, 2025)",
+      "publisher": "UC Berkeley, CS 188 Introduction to Artificial Intelligence (Akshat Gupta, guest lecturer; course slides)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://aclanthology.org/2023.emnlp-main.632/",
+      "title": "Editing Large Language Models: Problems, Methods, and Opportunities",
+      "publisher": "EMNLP 2023, ACL Anthology (Yao, Wang, Tian, Cheng, Li, Deng, Chen, Zhang)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2110.11309",
+      "title": "Fast Model Editing at Scale",
+      "publisher": "arXiv (Mitchell, Lin, Bosselut, Finn, Manning); ICLR 2022",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

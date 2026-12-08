@@ -1,0 +1,35 @@
+{
+  "term": "feature visualization",
+  "aliases": [],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "mechanistic",
+  "status": "established",
+  "definition": "a set of interpretability techniques that generate synthetic inputs, such as images, optimized to activate a chosen neuron or other part of a neural network, to show what that part responds to.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://christophm.github.io/interpretable-ml-book/cnn-features.html",
+      "title": "Interpretable Machine Learning, chapter 27: Learned Features",
+      "publisher": "Christoph Molnar (textbook, open online edition)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.14082v3",
+      "title": "Mechanistic Interpretability for AI Safety -- A Review (v3)",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

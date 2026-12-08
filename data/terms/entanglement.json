@@ -1,0 +1,44 @@
+{
+  "term": "entanglement",
+  "aliases": [],
+  "scope": null,
+  "section": "quantum-computing",
+  "subsection": "quantum-foundations",
+  "status": "established",
+  "definition": "a quantum phenomenon in which the joint state of two or more systems, such as qubits, cannot be described as separate states of each, so measurement outcomes on one are correlated with those on another, even when far apart.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.nist.gov/pml/quantum-measurement/quantum-networks-nist/quantum-networks-nist-glossary",
+      "title": "Quantum Networks at NIST: Glossary",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://homepages.cwi.nl/~rdewolf/qcnotes.pdf",
+      "title": "Quantum Computing: Lecture Notes (arXiv:1907.09415v6)",
+      "publisher": "Ronald de Wolf, QuSoft, CWI and University of Amsterdam (lecture notes from his University of Amsterdam course)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://uwaterloo.ca/institute-for-quantum-computing/quantum-101/quantum-101-glossary",
+      "title": "Quantum 101 glossary",
+      "publisher": "Institute for Quantum Computing, University of Waterloo (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

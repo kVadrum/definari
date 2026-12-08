@@ -1,0 +1,46 @@
+{
+  "term": "quantum key distribution",
+  "aliases": [
+    "QKD"
+  ],
+  "scope": null,
+  "section": "quantum-computing",
+  "subsection": "communication-cryptography",
+  "status": "established",
+  "definition": "a method for distant parties to agree on shared secret keys by sending quantum states between them, with security based on quantum physics, such as the impossibility of perfectly copying or measuring an unknown quantum state.",
+  "note": null,
+  "origin": "Bennett and Brassard, 1984 (BB84, the first protocol for quantum cryptography)",
+  "sources": [
+    {
+      "url": "https://etsi.org/deliver/etsi_gr/QKD/001_099/007/01.02.01_60/gr_qkd007v010201p.pdf",
+      "title": "ETSI GR QKD 007 V1.2.1 (2026-01): Quantum Key Distribution (QKD); Vocabulary",
+      "publisher": "ETSI (European Telecommunications Standards Institute), Industry Specification Group QKD",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.nist.gov/pml/quantum-measurement/quantum-networks-nist/quantum-networks-nist-glossary",
+      "title": "Quantum Networks at NIST: Glossary",
+      "publisher": "National Institute of Standards and Technology (NIST), Physical Measurement Laboratory",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/quant-ph/0703255",
+      "title": "Quantum Communication",
+      "publisher": "arXiv; published in Nature Photonics 1, 165-171 (Gisin, Thew)",
+      "year": 2007,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}
