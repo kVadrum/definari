@@ -218,9 +218,26 @@ function gradeCurrent(g) {
   ui.slip.style.transform = '';
   round = grade(round, g);
   render({ focusCard: focusOnCard });
+  if (isDone(round)) revealResult();
   // Focus stayed on a grade button, so the new card is not read out by
   // moving to it; say which card it is instead.
   if (!focusOnCard && !isDone(round)) announce(`${current(round).term}, card ${ui.count.textContent}`);
+}
+
+// The result takes the place of the card and its grade buttons, so after the
+// last grade it can sit above or below the screen whichever way the grade was
+// made: a click low on a short screen (the result is shorter than what it
+// replaced), or a key pressed in the header or footer. Its line and its focused
+// button come into view together, with room for the focus ring; on a screen
+// too short for both, the button does. One scroll, never a scroll per part,
+// since a smooth scroll that a second one starts is cut short.
+function revealResult() {
+  const ring = 16;
+  const top = ui.line.getBoundingClientRect().top - ring;
+  const bottom = ui.actions.getBoundingClientRect().bottom + ring;
+  const room = document.documentElement.clientHeight;
+  const by = bottom - top > room || bottom > room ? bottom - room : Math.min(top, 0);
+  if (by) scrollBy({ top: by });
 }
 
 function undoLast() {
@@ -264,9 +281,11 @@ document.addEventListener('keydown', (e) => {
     case 'Enter':
       // A held Enter repeats, and each repeat presses a focused button again:
       // on a grade button, which keeps focus, that grades every card dealt
-      // under it, unseen. So a repeat presses nothing.
+      // under it, unseen. So a repeat presses nothing. Nor may it scroll: the
+      // first Space turns the card and focuses its face, which is no control,
+      // and there each repeated Space would page the card off the screen.
       if (e.repeat) {
-        if (onControl) e.preventDefault();
+        if (onControl || !isDone(round)) e.preventDefault();
         return;
       }
       // A focused button or link answers these keys itself (the card's front is one).
@@ -285,9 +304,9 @@ document.addEventListener('keydown', (e) => {
       gradeCurrent(e.key === 'ArrowRight' ? 'knew' : 'again');
       // Focus moves without scrolling, which suits a reader at the card. A key
       // pressed outside the study (a footer link, on a short screen) may leave
-      // the new card, or the round's result, out of view. Only a key can come
-      // from outside: a click or a swipe starts at the card.
-      if (!ui.study.contains(e.target)) (isDone(round) ? ui.summary : ui.front).scrollIntoView({ block: 'nearest' });
+      // the new card out of view. Only a key can come from outside: a click or
+      // a swipe starts at the card. The round's result brings itself into view.
+      if (!isDone(round) && !ui.study.contains(e.target)) ui.front.scrollIntoView({ block: 'nearest' });
       break;
     case 'u':
     case 'U':

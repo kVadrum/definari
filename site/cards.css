@@ -164,6 +164,9 @@
 }
 
 .face {
+  /* Room for the focus ring (2px, offset 5px) when a key from outside the
+     cards scrolls the new card into view. */
+  scroll-margin: 16px;
   grid-area: 1 / 1;
   display: grid;
   grid-template-rows: auto 1fr auto;

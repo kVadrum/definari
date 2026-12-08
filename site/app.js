@@ -291,7 +291,7 @@ async function flashTarget({ instant = false } = {}) {
   if (target?.classList.contains('group')) {
     if (standIn) {
       target.scrollIntoView({ block: 'start', behavior: instant ? 'instant' : 'auto' });
-      startKeysAt(target, focusWas);
+      startKeysAt(target.querySelector('.group__head'), focusWas);
     }
     return;
   }
@@ -303,8 +303,12 @@ async function flashTarget({ instant = false } = {}) {
   if (standIn) startKeysAt(target, focusWas);
 }
 
-// Focusing is the one way a script can move the starting point. A section or an
-// entry is not otherwise focusable, so it is made focusable for that one focus.
+// Focusing is the one way a script can move the starting point. A section's
+// heading or an entry is not otherwise focusable, so it is made focusable for
+// that one focus. A section starts at its heading rather than the section
+// itself: a focused container can set a screen reader reading all of it, and
+// the heading is the section's first child, so Tab and Shift+Tab go on from the
+// same place.
 function startKeysAt(el, focusWas) {
   if (document.activeElement !== focusWas) return;
   el.tabIndex = -1;
@@ -344,6 +348,12 @@ searchEl.addEventListener('input', () => {
 // page carries no inline handlers and stays servable under a strict CSP.
 document.getElementById('find').addEventListener('submit', (e) => e.preventDefault());
 
+// `/` is a single-character shortcut that works anywhere on the page, which
+// WCAG 2.1.4 asks to be switchable or limited to a focused part of the page.
+// It stays page-wide on purpose: it moves focus to the search box and selects
+// what is in it, changing nothing else; Esc clears the box and puts the page
+// back where it was; and it is the key readers of a search-led site reach for. The flash cards' U, which changes
+// the round, is limited to the cards.
 addEventListener('keydown', (e) => {
   const typing = /^(INPUT|TEXTAREA)$/.test(e.target.tagName);
   if (e.key === '/' && !typing && !e.metaKey && !e.ctrlKey) {
