@@ -409,8 +409,9 @@ export function loadStore(root) {
   // A missing page is a problem, never an empty id list: the slug check would
   // pass on nothing, and the deploy would have no page at `/`.
   const index = join(root, 'site', 'index.html');
-  if (!existsSync(index)) problems.push('site/index.html is missing: the glossary page, whose ids no slug may reuse');
-  const pageIds = existsSync(index) ? [...readFileSync(index, 'utf8').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]) : [];
+  let pageIds = [];
+  if (existsSync(index)) pageIds = [...readFileSync(index, 'utf8').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+  else problems.push('site/index.html is missing: the glossary page, whose ids no slug may reuse');
   problems.push(...checkStore({ entries, sections, unverified, unverifiedSnapshot, legacyAnchors, pageIds }));
   return { entries, sections, unverified, unverifiedSnapshot, legacyAnchors, pageIds, problems };
 }

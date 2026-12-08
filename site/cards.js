@@ -207,7 +207,7 @@ function throwSlip(direction) {
   setTimeout(remove, 1000);
 }
 
-function gradeCurrent(g, from) {
+function gradeCurrent(g) {
   if (!round || isDone(round)) return;
   // Focus stays on a grade button that was pressed; from anywhere outside the
   // study (the page, a header link, the deck menu) it moves to the new card,
@@ -218,12 +218,6 @@ function gradeCurrent(g, from) {
   ui.slip.style.transform = '';
   round = grade(round, g);
   render({ focusCard: focusOnCard });
-  // Focus moves without scrolling, which suits a reader at the card. A key
-  // pressed outside the study (a footer link, on a short screen) may leave the
-  // new card, or the round's result, out of view. `from` is where the grade came
-  // from: a click or a swipe starts at the card, and focus cannot say so, since
-  // Safari does not focus a clicked button.
-  if (!ui.study.contains(from)) (isDone(round) ? ui.summary : ui.front).scrollIntoView({ block: 'nearest' });
   // Focus stayed on a grade button, so the new card is not read out by
   // moving to it; say which card it is instead.
   if (!focusOnCard && !isDone(round)) announce(`${current(round).term}, card ${ui.count.textContent}`);
@@ -248,8 +242,8 @@ ui.slip.addEventListener('click', (e) => {
   if ((swiped && e.detail !== 0) || e.target.closest('a')) return;
   turn();
 });
-ui.again.addEventListener('click', (e) => gradeCurrent('again', e.currentTarget));
-ui.knew.addEventListener('click', (e) => gradeCurrent('knew', e.currentTarget));
+ui.again.addEventListener('click', () => gradeCurrent('again'));
+ui.knew.addEventListener('click', () => gradeCurrent('knew'));
 ui.undo.addEventListener('click', undoLast);
 ui.menu.addEventListener('change', () => {
   deckSlug = ui.menu.value || null;
@@ -288,13 +282,18 @@ document.addEventListener('keydown', (e) => {
       if (isDone(round)) return;
       e.preventDefault();
       if (e.repeat) return;
-      gradeCurrent(e.key === 'ArrowRight' ? 'knew' : 'again', e.target);
+      gradeCurrent(e.key === 'ArrowRight' ? 'knew' : 'again');
+      // Focus moves without scrolling, which suits a reader at the card. A key
+      // pressed outside the study (a footer link, on a short screen) may leave
+      // the new card, or the round's result, out of view. Only a key can come
+      // from outside: a click or a swipe starts at the card.
+      if (!ui.study.contains(e.target)) (isDone(round) ? ui.summary : ui.front).scrollIntoView({ block: 'nearest' });
       break;
     case 'u':
     case 'U':
       // A letter key acts only where the study is (WCAG 2.1.4), so a U from
       // speech input or a stray key on the header or footer undoes nothing.
-      if (!e.repeat && e.target.closest?.('#study')) undoLast();
+      if (!e.repeat && ui.study.contains(e.target)) undoLast();
       break;
   }
 });
@@ -337,7 +336,7 @@ function endDrag(e) {
   ui.slip.classList.remove('is-dragging');
   const threshold = Math.min(120, ui.slip.offsetWidth * 0.28);
   if (e.type === 'pointerup' && Math.abs(dx) >= threshold) {
-    gradeCurrent(dx > 0 ? 'knew' : 'again', ui.slip);
+    gradeCurrent(dx > 0 ? 'knew' : 'again');
     return;
   }
   // Not far enough: the card springs back to the table.
