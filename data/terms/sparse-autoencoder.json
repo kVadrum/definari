@@ -7,7 +7,7 @@
   "section": "neural-networks",
   "subsection": "generative-architectures",
   "status": "established",
-  "definition": "an autoencoder trained with a penalty that keeps each hidden unit inactive most of the time. Interpretability research uses it to split a model's internal activations into sparsely active features that can be easier to interpret than individual neurons.",
+  "definition": "an autoencoder constrained, for example by a training penalty, to keep each hidden unit inactive most of the time. In interpretability it splits a model's activations into sparsely active features that can be easier to interpret than individual neurons.",
   "note": null,
   "origin": null,
   "sources": [

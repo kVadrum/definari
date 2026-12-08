@@ -14,21 +14,20 @@
 
 /* ───────────────────────────────  head  ─────────────────────────────── */
 
-/* The name and the theme switch share the top line; the study link drops
-   below on a narrow screen and joins them, right of centre, on a wide one. */
+/* The name and the theme switch share the top line, the switch dropping below
+   the name when large text leaves no room for both. The study link takes a
+   line of its own on a narrow screen and joins them, right of centre, on a
+   wide one. A flex gap falls only between the items there are, so a switch
+   hidden for want of script leaves no space behind. */
 .term-head {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  grid-template-areas:
-    "home theme"
-    "study study";
+  display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
+  justify-content: space-between;
   gap: 0.75rem 2rem;
   padding-top: clamp(1.5rem, 5vw, 2.5rem);
 }
 .term-head__home {
-  grid-area: home;
-  justify-self: start;
   font-size: 1.35rem;
   font-weight: 600;
   font-variation-settings: "SOFT" 18, "WONK" 1;
@@ -40,29 +39,16 @@
   color: var(--indigo);
 }
 .term-head__study {
-  grid-area: study;
-  justify-self: start;
+  order: 1;
+  flex-basis: 100%;
   font-style: italic;
   color: var(--ink-faint);
 }
-.term-head .theme {
-  grid-area: theme;
-}
 @media (min-width: 48rem) {
-  /* The space between the three rides on the items, not the grid: a column
-     gap before the switch's track would stay when the switch is hidden (no
-     script) and leave the study link short of the edge. */
-  .term-head {
-    grid-template-columns: auto 1fr auto;
-    grid-template-areas: "home study theme";
-    column-gap: 0;
-  }
   .term-head__study {
-    justify-self: end;
-    margin-inline-start: 2rem;
-  }
-  .term-head .theme {
-    margin-inline-start: 2rem;
+    order: 0;
+    flex-basis: auto;
+    margin-inline-start: auto;
   }
 }
 

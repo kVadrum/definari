@@ -5,7 +5,7 @@
   "section": "robotics",
   "subsection": "perception-estimation",
   "status": "established",
-  "definition": "an algorithm that estimates the hidden state of a changing system, such as a vehicle's position and speed, from noisy measurements, updating its estimate as each measurement arrives. It is exact for linear systems with Gaussian, or bell-shaped, noise.",
+  "definition": "an algorithm that estimates the hidden state of a changing system, such as a vehicle's position and speed, from noisy measurements, updating its estimate as each arrives. For linear systems with Gaussian, or bell-shaped, uncertainty, it needs no approximation.",
   "note": null,
   "origin": "Kalman, 1960",
   "sources": [

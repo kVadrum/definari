@@ -29,6 +29,9 @@
       return 'dark';
     }
   };
+  // Whether the page shows what storage holds. A choice that could not be
+  // saved lives only on this page, and a return to it by Back keeps it.
+  let synced = true;
 
   apply(stored());
 
@@ -39,7 +42,10 @@
         const theme = b.dataset.themeChoice;
         try {
           localStorage.setItem(KEY, theme);
-        } catch {}
+          synced = true;
+        } catch {
+          synced = false;
+        }
         apply(theme);
       });
     }
@@ -47,14 +53,18 @@
     apply(root.dataset.theme);
   });
 
-  // Another tab changed it: follow, so two open pages never disagree.
+  // Another tab changed it: follow, so two open pages never disagree. Read
+  // storage, not the event: when two tabs change it at once, a queued event
+  // can carry a value this tab has since replaced.
   addEventListener('storage', (e) => {
-    if (e.key === KEY) apply(asTheme(e.newValue));
+    if (e.key !== KEY) return;
+    apply(stored());
+    synced = true;
   });
   // A storage event reaches only a live page, so one kept in the back-forward
   // cache misses a choice made on the page the reader went on to. Back
   // restores it as it was: read the choice again.
   addEventListener('pageshow', (e) => {
-    if (e.persisted) apply(stored());
+    if (e.persisted && synced) apply(stored());
   });
 })();

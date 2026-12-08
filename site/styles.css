@@ -219,11 +219,23 @@ a:hover {
   padding: clamp(3rem, 9vw, 5rem) 0 clamp(2rem, 5vw, 2.75rem);
   border-bottom: 1px solid var(--rule);
 }
-/* Up in the head margin, where a printed page carries its running head. */
+/* Up in the head margin, where a printed page carries its running head. The
+   switch is about 8em wide and the page keeps 1.5em at each side, so below
+   13em of screen (a phone with very large text: em in a media query follows
+   the reader's font size) it would wrap down into the wordmark; there it
+   takes a line of its own instead. */
 .masthead .theme {
-  position: absolute;
-  top: clamp(0.5rem, 2.5vw, 1.5rem);
-  right: 0;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}
+@media (min-width: 13em) {
+  .masthead .theme {
+    position: absolute;
+    top: clamp(0.5rem, 2.5vw, 1.5rem);
+    right: 0;
+    margin-bottom: 0;
+  }
 }
 
 .wordmark {

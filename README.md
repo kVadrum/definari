@@ -65,7 +65,7 @@ A later sense of a word already defined adds its scope to the slug: `<slug>-<sco
 
 - `section` and `subsection` come from `data/sections.json`.
 - `status` is `established`, `emerging`, `contested` or `historical`.
-- A verified entry has at least two sources, one of them primary: the paper, standard or specification that defines the term.
+- A verified entry has at least two sources, one of them primary: the paper that introduced the term, a standard or specification, a university course or textbook that defines it, or official documentation that defines it neutrally.
   The other is independent of it.
 - A paywalled journal article is cited by its DOI (`https://doi.org/…`), with the journal and the authors' surnames in `publisher` and its year in `year`.
 - `related` and `distinct_from` hold the slugs of other entries.
