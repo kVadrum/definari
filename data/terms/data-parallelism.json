@@ -1,0 +1,35 @@
+{
+  "term": "data parallelism",
+  "aliases": [],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "compute-scaling",
+  "status": "established",
+  "definition": "a way of spreading training or inference across several devices that each hold a full copy of the model and process a different part of each batch of data. In training, their gradients are combined at every step.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_computational-performance/multiple-gpus.html",
+      "title": "Dive into Deep Learning, 13.5 Multi-GPU from First Principles",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary: data parallelism",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

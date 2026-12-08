@@ -1,0 +1,35 @@
+{
+  "term": "explainability",
+  "aliases": [],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "explainability",
+  "status": "contested",
+  "definition": "the extent to which an AI system's workings, such as how it reached a decision, can be made clear to people through details or reasons suited to them. Some use it interchangeably with interpretability; others distinguish the two.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0), NIST AI 100-1, section 3.5 Explainable and Interpretable",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1910.10045",
+      "title": "Explainable Artificial Intelligence (XAI): Concepts, Taxonomies, Opportunities and Challenges toward Responsible AI",
+      "publisher": "arXiv (Barredo Arrieta, Díaz-Rodríguez, Del Ser, Bennetot, Tabik, Barbado, García, Gil-López, Molina, Benjamins, Chatila, Herrera); published in Information Fusion",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

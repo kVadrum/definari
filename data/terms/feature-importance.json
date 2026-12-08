@@ -1,0 +1,37 @@
+{
+  "term": "feature importance",
+  "aliases": [
+    "variable importance"
+  ],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "attribution",
+  "status": "established",
+  "definition": "a set of scores indicating how much each input feature matters to a model's predictions. Measures differ; one, permutation importance, shuffles a feature's values and records how much the model's error rises.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://christophm.github.io/interpretable-ml-book/feature-importance.html",
+      "title": "Interpretable Machine Learning (3rd ed.), chapter 23: Permutation Feature Importance",
+      "publisher": "Christoph Molnar (textbook, open online edition)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary: variable importances; permutation variable importances",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

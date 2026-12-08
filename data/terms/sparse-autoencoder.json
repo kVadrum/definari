@@ -1,0 +1,46 @@
+{
+  "term": "sparse autoencoder",
+  "aliases": [
+    "SAE"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "an autoencoder trained with a penalty that keeps each hidden unit inactive most of the time. Interpretability research uses it to split a model's internal activations into sparsely active features that can be easier to interpret than individual neurons.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs294a/sparseAutoencoder.pdf",
+      "title": "CS294A Lecture notes: Sparse autoencoder",
+      "publisher": "Stanford University (Ng, CS294A course notes)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.08600",
+      "title": "Sparse Autoencoders Find Highly Interpretable Features in Language Models",
+      "publisher": "arXiv (Cunningham, Ewart, Riggs, Huben, Sharkey)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.14082v3",
+      "title": "Mechanistic Interpretability for AI Safety -- A Review (v3)",
+      "publisher": "arXiv (Bereska, Gavves); accepted to TMLR",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

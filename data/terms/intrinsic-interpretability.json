@@ -1,0 +1,37 @@
+{
+  "term": "intrinsic interpretability",
+  "aliases": [
+    "interpretability by design"
+  ],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "explainability",
+  "status": "established",
+  "definition": "interpretability built into a model through its design or training, as with logistic regression or a decision tree, so the model itself can be interpreted, unlike post-hoc interpretability, whose methods analyze a model after training.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://christophm.github.io/interpretable-ml-book/overview.html",
+      "title": "Interpretable Machine Learning (3rd ed.), chapter 4: Methods Overview",
+      "publisher": "Christoph Molnar (textbook, open online edition)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.14082v3",
+      "title": "Mechanistic Interpretability for AI Safety -- A Review (v3)",
+      "publisher": "arXiv (Bereska, Gavves); accepted to TMLR",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

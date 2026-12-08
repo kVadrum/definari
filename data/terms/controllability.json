@@ -1,0 +1,35 @@
+{
+  "term": "controllability",
+  "aliases": [],
+  "scope": null,
+  "section": "robotics",
+  "subsection": "planning-control",
+  "status": "established",
+  "definition": "in control theory, the property of a dynamic system that suitable inputs can drive it from any starting state, the values describing it at an instant, to any chosen state within a finite time.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://people.engr.tamu.edu/spb/courses/linearsystems/ECEN605Lecture09.pdf",
+      "title": "ECEN 605 Linear Systems, Lecture 9: Structure of LTI Systems I – Controllability",
+      "publisher": "Texas A&M University (course lecture slides)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://see.stanford.edu/materials/lsoeldsee263/18-contr.pdf",
+      "title": "EE263 Lecture 18: Controllability and state transfer",
+      "publisher": "Stanford University (Boyd, EE263 lecture slides, Autumn 2007-08)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

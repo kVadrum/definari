@@ -1,0 +1,44 @@
+{
+  "term": "induction head",
+  "aliases": [],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "mechanistic",
+  "status": "established",
+  "definition": "an attention head in a transformer that completes repeated patterns: if token A was earlier followed by B, when A recurs it attends to that B and raises the probability that B comes next. It may help explain in-context learning.",
+  "note": null,
+  "origin": "Elhage et al., 2021, who named them; formally defined by Olsson et al., 2022",
+  "sources": [
+    {
+      "url": "https://transformer-circuits.pub/2022/in-context-learning-and-induction-heads/index.html",
+      "title": "In-context Learning and Induction Heads",
+      "publisher": "Transformer Circuits Thread (Olsson, Elhage, Nanda, et al.; Anthropic)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "title": "A Mathematical Framework for Transformer Circuits",
+      "publisher": "Transformer Circuits Thread (Elhage, Nanda, Olsson, Henighan, Joseph, et al.; Anthropic)",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/10.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, Aug 2026), Chapter 10: Interpretability",
+      "publisher": "Jurafsky & Martin, Stanford University (textbook)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}
