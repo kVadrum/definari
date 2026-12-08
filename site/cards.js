@@ -231,16 +231,19 @@ function gradeCurrent(g) {
 // fully as the screen allows, taking the first of these spans that fits: the
 // whole result with a margin; the whole result; its line and the focused
 // button (the first, which sits above the other when they wrap); that button.
-// Only the focused button needs room for its ring, which in one row is also the
-// result's bottom. One scroll, never a scroll per part, since a smooth scroll
-// that a second one starts is cut short.
+// The margin is only a preference, so the first span alone has it. What every
+// span keeps is room for the focused button's ring (styles.css :focus-visible,
+// a 2px outline 3px out), which in one row is also the result's bottom.
+// One scroll, never a scroll per part, since a smooth scroll that a second
+// one starts is cut short.
 function revealResult() {
-  const ring = 16;
+  const margin = 16;
+  const ring = 5;
   const room = document.documentElement.clientHeight;
   const line = ui.line.getBoundingClientRect().top;
   const focused = ui.actions.querySelector('button').getBoundingClientRect();
   const whole = Math.max(ui.actions.getBoundingClientRect().bottom, focused.bottom + ring);
-  const spans = [[line - ring, whole + ring], [line, whole], [line, focused.bottom + ring], [focused.top - ring, focused.bottom + ring]];
+  const spans = [[line - margin, whole + margin], [line, whole], [line, focused.bottom + ring], [focused.top - ring, focused.bottom + ring]];
   const [top, bottom] = spans.find(([t, b]) => b - t <= room) ?? spans.at(-1);
   const by = bottom - top > room || bottom > room ? bottom - room : Math.min(top, 0);
   if (by) scrollBy({ top: by });
