@@ -1,0 +1,37 @@
+{
+  "term": "linear dynamical system",
+  "aliases": [
+    "LDS"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a system whose state, a list of numbers, evolves by linear equations: its rate of change, or in discrete time its next value, is a linear function of the current state and any inputs, as are its outputs.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://see.stanford.edu/materials/lsoeldsee263/01-overview.pdf",
+      "title": "EE263 Lecture 1: Overview (Introduction to Linear Dynamical Systems)",
+      "publisher": "Stanford University (Stephen Boyd)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://compneuro.neuromatch.io/tutorials/W2D3_LinearSystems/student/W2D3_Tutorial1.html",
+      "title": "Tutorial 1: Linear dynamical systems (Computational Neuroscience, Week 2 Day 3)",
+      "publisher": "Neuromatch Academy (Bing Wen Brunton, Alice Schwarze)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

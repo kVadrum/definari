@@ -1,0 +1,46 @@
+{
+  "term": "expectation",
+  "aliases": [
+    "expected value"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "the average of the values a random variable can take, each weighted by its probability and summed; for a continuous variable, an integral weighted by the probability density replaces the sum. It is also called the expected value or mean.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://chrispiech.github.io/probabilityForComputerScientists/en/part2/expectation/",
+      "title": "Expectation, Probability for Computer Scientists (course reader for Stanford CS109, Chris Piech)",
+      "publisher": "Stanford University (Chris Piech)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://math.dartmouth.edu/~prob/prob/prob.pdf",
+      "title": "Grinstead and Snell's Introduction to Probability, ch. 6 Expected Value and Variance (Definitions 6.1 and 6.4)",
+      "publisher": "American Mathematical Society (Grinstead, Snell); free edition hosted by Dartmouth College",
+      "year": 2006,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://chrispiech.github.io/probabilityForComputerScientists/en/part2/continuous/",
+      "title": "Continuous Distribution, Probability for Computer Scientists (Chris Piech)",
+      "publisher": "Stanford University (Chris Piech)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

@@ -1,0 +1,38 @@
+{
+  "term": "Dirac delta function",
+  "aliases": [
+    "Dirac delta",
+    "delta function"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a mathematical object that is zero everywhere except at zero yet integrates to one, so that integrating a function against it picks out that function's value at zero. No ordinary function behaves this way; formally it is a generalized function.",
+  "note": null,
+  "origin": "an informal version was popularized by the physicist Paul Dirac in The Principles of Quantum Mechanics (1930)",
+  "sources": [
+    {
+      "url": "https://dlmf.nist.gov/1.17",
+      "title": "NIST Digital Library of Mathematical Functions, §1.17 Integral and Series Representations of the Dirac Delta",
+      "publisher": "U.S. National Institute of Standards and Technology",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://math.mit.edu/~stevenj/18.303/delta-notes.pdf",
+      "title": "When functions have no value(s): Delta functions and distributions (MIT course 18.303 notes, updated March 8, 2017)",
+      "publisher": "MIT (Steven G. Johnson)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

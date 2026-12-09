@@ -1,0 +1,35 @@
+{
+  "term": "frequentist statistics",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "an approach to statistics that takes probability to mean long-run frequency in repeatable experiments, so it treats unknown parameters as fixed, assigning them no probabilities, and draws inferences without prior beliefs, using tools such as p-values and confidence intervals.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class17-prep-a.pdf",
+      "title": "18.05 Reading 17a: The Frequentist School of Statistics (Spring 2022)",
+      "publisher": "MIT OpenCourseWare (Jeremy Orloff and Jonathan Bloom)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/statistics/",
+      "title": "Philosophy of Statistics (Stanford Encyclopedia of Philosophy), sec. 2.1",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "year": 2014,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "model checking",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "an automated method for verifying a system, such as a hardware or software design: it systematically checks whether a model of the system meets a precisely stated property and, if not, produces a counterexample, an execution that breaks it.",
+  "note": null,
+  "origin": "founded by seminal papers in 1981 by Edmund M. Clarke and E. Allen Emerson in the USA and, working independently, Joseph Sifakis in France (ACM Turing Award citation)",
+  "sources": [
+    {
+      "url": "https://verimag.univ-grenoble-alpes.fr/PEOPLE/Joseph.Sifakis/TuringAwardPaper-Apr14.pdf",
+      "title": "Model Checking: Algorithmic Verification and Debugging (ACM 2007 Turing Award lecture)",
+      "publisher": "Verimag, author-hosted (Clarke, Emerson, Sifakis)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www-i2.moves.rwth-aachen.de/i2/fileadmin/user_upload/documents/Introduction_to_Model_Checking/mc_lec1.pdf",
+      "title": "Introduction, Lecture #1 of Model Checking",
+      "publisher": "RWTH Aachen University (Joost-Pieter Katoen)",
+      "year": 2007,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

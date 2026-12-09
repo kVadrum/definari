@@ -1,0 +1,37 @@
+{
+  "term": "description logic",
+  "aliases": [
+    "DL"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "any of a family of logic-based knowledge representation languages, describing a domain with concepts, or classes of individuals, and roles, binary relations between individuals, under a formal semantics that supports well-defined reasoning. Ontology languages such as OWL build on them.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://assets.cambridge.org/97805218/73611/excerpt/9780521873611_excerpt.pdf",
+      "title": "An Introduction to Description Logic, chapter 1 excerpt (Franz Baader, Ian Horrocks, Carsten Lutz, Ulrike Sattler)",
+      "publisher": "Cambridge University Press",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://artint.info/html1e/ArtInt_317.html",
+      "title": "Artificial Intelligence: Foundations of Computational Agents, 13.3.1 Description Logic (David Poole and Alan Mackworth)",
+      "publisher": "Cambridge University Press / artint.info",
+      "year": 2010,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

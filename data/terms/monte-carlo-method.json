@@ -1,0 +1,37 @@
+{
+  "term": "Monte Carlo method",
+  "aliases": [
+    "Monte Carlo sampling"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a way of learning about a system, or estimating a quantity such as an average, by simulating it with random sampling, often where exact calculation is impractical.",
+  "note": null,
+  "origin": "the name dates from the 1940s and early 1950s, taken from the casino at Monte Carlo (Owen; Geyer)",
+  "sources": [
+    {
+      "url": "https://artowen.su.domains/mc/Ch-intro.pdf",
+      "title": "Monte Carlo theory, methods and examples, Chapter 1: Introduction",
+      "publisher": "Art B. Owen (Stanford University)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.mcmchandbook.net/HandbookChapter1.pdf",
+      "title": "Introduction to Markov Chain Monte Carlo (Handbook of Markov Chain Monte Carlo, ch. 1)",
+      "publisher": "Chapman & Hall/CRC (Charles J. Geyer)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

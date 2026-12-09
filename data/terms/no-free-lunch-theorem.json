@@ -1,0 +1,37 @@
+{
+  "term": "no free lunch theorem",
+  "aliases": [
+    "NFL theorem"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "any of several theorems showing that no optimization or learning algorithm does well on every problem: better performance on one class of problems is offset on another, so a learner needs prior knowledge about its task to succeed.",
+  "note": null,
+  "origin": "Wolpert and Macready proved several no free lunch theorems for optimization in 1997 (IEEE Transactions on Evolutionary Computation)",
+  "sources": [
+    {
+      "url": "https://research.ibm.com/publications/no-free-lunch-theorems-for-optimization",
+      "title": "No free lunch theorems for optimization",
+      "publisher": "IEEE Transactions on Evolutionary Computation (Wolpert, Macready)",
+      "year": 1997,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "title": "Understanding Machine Learning: From Theory to Algorithms, 5.1 The No-Free-Lunch Theorem",
+      "publisher": "Cambridge University Press (Shalev-Shwartz, Ben-David)",
+      "year": 2014,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

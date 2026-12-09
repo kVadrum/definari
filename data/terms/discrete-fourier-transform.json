@@ -1,0 +1,37 @@
+{
+  "term": "discrete Fourier transform",
+  "aliases": [
+    "DFT"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a transform that breaks a sequence of N numbers, such as samples of a signal, into a sum of periodic components at N evenly spaced frequencies: the discrete counterpart of the Fourier transform, which does this for continuous functions.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ccrma.stanford.edu/~jos/mdft/DFT_Definition.html",
+      "title": "DFT Definition, Mathematics of the Discrete Fourier Transform (DFT), with Audio Applications, second edition (Julius O. Smith III)",
+      "publisher": "Stanford University, CCRMA (author-hosted textbook)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://numpy.org/doc/stable/reference/routines.fft.html",
+      "title": "Discrete Fourier Transform (numpy.fft), NumPy reference: Background information and Implementation details",
+      "publisher": "NumPy Developers (official documentation)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "stochastic optimization",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "optimization in the presence of randomness, either in the problem, such as noisy measurements or a random objective or constraints, or in the method's own random search choices. Usage varies: some count only randomness in the problem.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.jhuapl.edu/SPSA/Comp_Stat_handbook_2nd-edition_Spall.pdf",
+      "title": "Stochastic Optimization, chapter 7 of Handbook of Computational Statistics, 2nd ed. (James C. Spall)",
+      "publisher": "Springer; author-hosted, Johns Hopkins University Applied Physics Laboratory",
+      "year": 2012,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://sites.stat.columbia.edu/liam/teaching/compstat-spr15/lauren-notes.pdf",
+      "title": "Stochastic Optimization (Lauren A. Hannah)",
+      "publisher": "Columbia University, Department of Statistics (course materials)",
+      "year": 2014,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

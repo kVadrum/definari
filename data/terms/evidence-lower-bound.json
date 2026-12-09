@@ -1,0 +1,37 @@
+{
+  "term": "evidence lower bound",
+  "aliases": [
+    "ELBO"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a lower bound on the log-probability of observed data, the evidence, in a model with hidden variables, computed with an approximate distribution over them; the gap is the KL divergence between that approximation and their distribution given the data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes (Tengyu Ma and Andrew Ng), ch. 11 EM algorithms (11.3 and 11.3.1 Other interpretation of ELBO)",
+      "publisher": "Stanford University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1601.00670",
+      "title": "Variational Inference: A Review for Statisticians (arXiv 1601.00670v9), sec. 2.2 The evidence lower bound",
+      "publisher": "arXiv (Blei, Kucukelbir, McAuliffe; Columbia University, UC Berkeley); published in the Journal of the American Statistical Association",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "importance sampling",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a technique for estimating, from random samples, an average under one probability distribution while sampling from another, weighting each sample by the ratio of its probabilities under the two. Done well, it can greatly reduce the estimate's variance.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://artowen.su.domains/mc/Ch-var-is.pdf",
+      "title": "Monte Carlo theory, methods and examples, ch. 9: Importance sampling",
+      "publisher": "Stanford University (Art B. Owen, book chapter hosted by the author)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://sites.stat.washington.edu/mmp/courses/403/sp25/handouts/LecIII_Importance.pdf",
+      "title": "STAT/Q SCI 403 Introduction to Resampling Methods, Lecture 4: Importance Sampling and Rejection Sampling (Spring 2025)",
+      "publisher": "University of Washington (course notes courtesy of Yen-Chi Chen)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

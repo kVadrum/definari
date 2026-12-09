@@ -1,0 +1,35 @@
+{
+  "term": "covariance",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a measure of how two random variables vary together: the long-run average of the product of their deviations from their means. It is positive when both tend to be large together; its scale depends on their units, which correlation removes.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class07-prep-b.pdf",
+      "title": "Covariance and Correlation, Class 7, 18.05 (Jeremy Orloff and Jonathan Bloom)",
+      "publisher": "MIT OpenCourseWare",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://cs229.stanford.edu/section/cs229-prob.pdf",
+      "title": "Review of Probability Theory, 3.7 Expectation and covariance (Arian Maleki and Tom Do)",
+      "publisher": "Stanford University, CS229",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

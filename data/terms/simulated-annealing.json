@@ -1,0 +1,35 @@
+{
+  "term": "simulated annealing",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "an optimization method that makes random changes to a candidate solution, sometimes accepting a worse one so it can escape solutions that are only locally best, but less often as a temperature parameter is lowered, as in annealing metals.",
+  "note": null,
+  "origin": "Kirkpatrick, Gelatt and Vecchi, 1983",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1126/science.220.4598.671",
+      "title": "Optimization by Simulated Annealing",
+      "publisher": "Science (Kirkpatrick, Gelatt, Vecchi)",
+      "year": 1983,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://optimization.cbe.cornell.edu/index.php?title=Simulated_annealing",
+      "title": "Simulated annealing, Cornell University Computational Optimization Open Textbook (ChemE 6800, Fall 2024)",
+      "publisher": "Cornell University",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

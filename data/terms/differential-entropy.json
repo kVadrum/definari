@@ -1,0 +1,35 @@
+{
+  "term": "differential entropy",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "the counterpart of entropy for a continuous random variable, obtained by replacing entropy's sum over separate values with an integral over the variable's probability density function. Unlike entropy, it can be negative, since a density can exceed 1.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html",
+      "title": "Dive into Deep Learning, appendix: Information Theory (25.1.4.1 Differential Entropy)",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~kedart/ee376a_winter1617/Lecture_14.pdf",
+      "title": "EE/Stats 376A: Information Theory, Lecture 14 (Winter 2017; lecturer David Tse; scribes Sagnik M, Vivek B)",
+      "publisher": "Stanford University",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

@@ -1,0 +1,46 @@
+{
+  "term": "electrocorticography",
+  "aliases": [
+    "ECoG"
+  ],
+  "scope": null,
+  "section": "neurotechnology",
+  "subsection": "recording-imaging",
+  "status": "established",
+  "definition": "recording the brain's electrical activity through electrodes implanted directly on its surface, beneath the skull, rather than on the scalp as in EEG. It is used clinically to locate where epileptic seizures begin, and in brain-computer interfaces.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://doi.org/10.3791/3993",
+      "title": "Recording human electrocorticographic (ECoG) signals for neuroscientific research and real-time functional cortical mapping",
+      "publisher": "Journal of Visualized Experiments (Hill, Gupta, Brunner, Gunduz, Adamo, Ritaccio, Schalk)",
+      "year": 2012,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2019.00804/full",
+      "title": "Direct Electrical Stimulation in Electrocorticographic Brain-Computer Interfaces: Enabling Technologies for Input to Cortex",
+      "publisher": "Frontiers in Neuroscience (Caldwell, Ojemann, Rao)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://ico.org.uk/about-the-ico/research-reports-impact-and-evaluation/research-and-reports/technology-and-innovation/tech-horizons-and-ico-tech-futures/ico-tech-futures-neurotechnology/annex-d-key-technologies/",
+      "title": "ICO tech futures: neurotechnology, Annex D: key technologies",
+      "publisher": "Information Commissioner's Office (UK)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

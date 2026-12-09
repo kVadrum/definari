@@ -1,0 +1,35 @@
+{
+  "term": "program synthesis",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the automatic generation of a program that meets a given specification of what it should do, such as input-output examples, a formal specification or a description in natural language.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://people.csail.mit.edu/asolar/SynthesisCourse/Lecture1.htm",
+      "title": "Introduction to Program Synthesis, Lecture 1 (Armando Solar-Lezama)",
+      "publisher": "MIT CSAIL (course notes)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/program-synthesis/",
+      "title": "Program Synthesis (Sumit Gulwani, Oleksandr Polozov, Rishabh Singh), Foundations and Trends in Programming Languages",
+      "publisher": "Microsoft Research (now Publishers)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

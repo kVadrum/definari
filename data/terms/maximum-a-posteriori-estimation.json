@@ -1,0 +1,37 @@
+{
+  "term": "maximum a posteriori estimation",
+  "aliases": [
+    "MAP estimation"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a method for estimating a model's parameters by choosing the values that are most probable given the observed data, combining how well they explain the data with a prior distribution that says how plausible each value was beforehand.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote04.html",
+      "title": "Lecture 4: Estimating Probabilities from data (CS4780 Machine Learning, Fall 2018)",
+      "publisher": "Cornell University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cmu.edu/~10315-s25/notes/10315_S25_Notes_MAP.pdf",
+      "title": "10-315 Notes: Maximum a posteriori Estimation",
+      "publisher": "Carnegie Mellon University, Machine Learning Department",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

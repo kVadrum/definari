@@ -1,0 +1,35 @@
+{
+  "term": "mutual information",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a measure of how much two random variables depend on each other: how much knowing one reduces uncertainty, or entropy, about the other. It is symmetric, never negative, and zero exactly when the variables are independent.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/ee276/files/lectures/lecture2.pdf",
+      "title": "EE276 Information Theory, Lecture 2: Entropy, Relative Entropy, and Mutual Information",
+      "publisher": "Stanford University (Tsachy Weissman)",
+      "year": 2024,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://home.ttic.edu/~madhurt/courses/infotheory2025/l3.pdf",
+      "title": "Information and Coding Theory, Lecture 3",
+      "publisher": "Toyota Technological Institute at Chicago (Madhur Tulsiani)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

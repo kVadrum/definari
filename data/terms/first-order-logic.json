@@ -1,0 +1,38 @@
+{
+  "term": "first-order logic",
+  "aliases": [
+    "predicate logic",
+    "FOL"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a formal logic for reasoning about objects: it adds to the connectives of propositional logic, such as \"and\" and \"not\", predicates describing properties of objects or relations between them, and quantifiers for claims about all objects or some object.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/archive/cs/cs103/cs103.1272/lectures/04/Condensed%20Lecture%20Slides.pdf",
+      "title": "CS103 Lecture 04: First-Order Logic, Part 1 of 2 (slides)",
+      "publisher": "Stanford University (CS103 Mathematical Foundations of Computing)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.utexas.edu/~isil/cs311h/lecture2.pdf",
+      "title": "CS311H Discrete Mathematics: Introduction to First-Order Logic (slides)",
+      "publisher": "The University of Texas at Austin (instructor Işıl Dillig)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

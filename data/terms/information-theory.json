@@ -1,0 +1,35 @@
+{
+  "term": "information theory",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "the mathematical study of how much information data contains and how efficiently and reliably it can be compressed and transmitted, including over noisy channels. Its measures, such as entropy, also describe fundamental limits in signal processing and machine learning.",
+  "note": null,
+  "origin": "Founded by Claude Shannon's 1948 paper \"A Mathematical Theory of Communication\"",
+  "sources": [
+    {
+      "url": "https://assets.cambridge.org/97811084/27135/excerpt/9781108427135_excerpt.pdf",
+      "title": "Information-Theoretic Methods in Data Science, ch. 1: Introduction to Information Theory and Data Science (publisher's excerpt)",
+      "publisher": "Cambridge University Press (Rodrigues, Draper, Bajwa, Eldar)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cmu.edu/~aarti/Class/10704_Fall16/lec1.pdf",
+      "title": "10-704: Information Processing and Learning, Lecture 1 (Fall 2016)",
+      "publisher": "Carnegie Mellon University (lecturer Aarti Singh)",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

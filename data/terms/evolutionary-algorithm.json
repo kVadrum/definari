@@ -1,0 +1,37 @@
+{
+  "term": "evolutionary algorithm",
+  "aliases": [
+    "EA"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "an algorithm, inspired by natural selection, that keeps a population of candidate solutions, favors the fitter ones by a quality measure, and breeds further candidates by altering one (mutation) or combining two (recombination), repeating over generations.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://people.cs.gmu.edu/~sean/book/metaheuristics/Essentials.pdf",
+      "title": "Essentials of Metaheuristics, second edition, online version 2.4, ch. 3 Population Methods (Sean Luke)",
+      "publisher": "George Mason University (Sean Luke; undergraduate lecture notes, also published by Lulu)",
+      "year": 2013,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/cs/0511004",
+      "title": "Evolutionary Computing (A. E. Eiben and Marc Schoenauer)",
+      "publisher": "arXiv (Vrije Universiteit Amsterdam; INRIA)",
+      "year": 2005,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

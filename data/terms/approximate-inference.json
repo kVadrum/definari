@@ -1,0 +1,35 @@
+{
+  "term": "approximate inference",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "computing what a probabilistic model implies about unobserved variables given observed ones, such as their probabilities, only approximately, because exact computation is often too costly. Its two broad families are sampling methods and variational methods, which fit a simpler distribution.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ermongroup.github.io/cs228-notes/inference/variational/",
+      "title": "Variational inference, CS228 Probabilistic Graphical Models course notes",
+      "publisher": "Stanford University, CS228 (Ermon group course notes)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.vision.rwth-aachen.de/media/course/WS/2016/advanced-machine-learning/ml2_16-part06-approximate_inference.pdf",
+      "title": "Advanced Machine Learning, Lecture 6: Approximate Inference (Bastian Leibe)",
+      "publisher": "RWTH Aachen University",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

@@ -1,0 +1,44 @@
+{
+  "term": "heuristic",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a quick, simple method for solving a problem that usually, but not always, works or gives a nearly right answer. In search algorithms, it also names a function that estimates the cost of reaching a goal from a given node.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch3.S6.html",
+      "title": "Artificial Intelligence: Foundations of Computational Agents, 3rd ed., sec. 3.6 Informed (Heuristic) Search",
+      "publisher": "Cambridge University Press; free HTML by the authors (Poole and Mackworth, University of British Columbia)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://xlinux.nist.gov/dads/HTML/heuristic.html",
+      "title": "Dictionary of Algorithms and Data Structures: heuristic",
+      "publisher": "NIST (Dictionary of Algorithms and Data Structures)",
+      "year": 2004,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary: heuristic",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

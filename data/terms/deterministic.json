@@ -1,0 +1,35 @@
+{
+  "term": "deterministic",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "describing an algorithm whose behavior is completely predictable from its input, so the same input always yields the same computations and output. An algorithm that uses random numbers is usually not considered one.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://xlinux.nist.gov/dads/HTML/deterministicAlgorithm.html",
+      "title": "deterministic algorithm, Dictionary of Algorithms and Data Structures (Paul E. Black, ed.; entry modified 14 January 2009)",
+      "publisher": "U.S. National Institute of Standards and Technology",
+      "year": 2009,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://docs.pytorch.org/docs/2.15/generated/torch.use_deterministic_algorithms.html",
+      "title": "torch.use_deterministic_algorithms, PyTorch 2.15 documentation",
+      "publisher": "PyTorch (official documentation)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

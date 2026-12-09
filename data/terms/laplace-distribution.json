@@ -1,0 +1,37 @@
+{
+  "term": "Laplace distribution",
+  "aliases": [
+    "double exponential distribution"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a continuous probability distribution, symmetric about a central value, whose density falls off exponentially with the absolute distance from that center. It is also called the double exponential distribution.",
+  "note": null,
+  "origin": "follows from Laplace's first law of errors, from 1774 (NumPy documentation)",
+  "sources": [
+    {
+      "url": "https://numpy.org/doc/stable/reference/random/generated/numpy.random.laplace.html",
+      "title": "numpy.random.laplace",
+      "publisher": "NumPy documentation (NumPy Developers)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda366c.htm",
+      "title": "Double Exponential Distribution, NIST/SEMATECH e-Handbook of Statistical Methods",
+      "publisher": "NIST",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

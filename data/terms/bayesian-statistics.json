@@ -1,0 +1,35 @@
+{
+  "term": "Bayesian statistics",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "an approach to statistics that, unlike frequentist statistics, describes all uncertainty with probability: unknown quantities, such as a model's parameters, are treated as random variables, with a prior distribution before the data are seen and a posterior after.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.stat.umn.edu/geyer/5102/slides/s4.pdf",
+      "title": "Stat 5102 Lecture Slides, Deck 4: Bayesian Inference (Charles J. Geyer)",
+      "publisher": "University of Minnesota, School of Statistics",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.open.edu/openlearn/science-maths-technology/bayesian-statistics/content-section-0",
+      "title": "Bayesian statistics (free course), Introduction",
+      "publisher": "The Open University, OpenLearn",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

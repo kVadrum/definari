@@ -1,0 +1,38 @@
+{
+  "term": "functional magnetic resonance imaging",
+  "aliases": [
+    "fMRI",
+    "functional MRI"
+  ],
+  "scope": null,
+  "section": "neurotechnology",
+  "subsection": "recording-imaging",
+  "status": "established",
+  "definition": "a brain-imaging technique that uses magnetic resonance imaging (MRI) to measure the small changes in blood flow that accompany brain activity, showing which parts of the brain are working. It is noninvasive.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.radiologyinfo.org/en/info/fmribrain",
+      "title": "Functional MRI (fMRI) - Brain",
+      "publisher": "RadiologyInfo.org (Radiological Society of North America and American College of Radiology)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://ico.org.uk/about-the-ico/research-reports-impact-and-evaluation/research-and-reports/technology-and-innovation/tech-horizons-and-ico-tech-futures/ico-tech-futures-neurotechnology/annex-d-key-technologies/",
+      "title": "ICO tech futures: neurotechnology, Annex D: key technologies",
+      "publisher": "Information Commissioner's Office (UK)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

@@ -1,0 +1,44 @@
+{
+  "term": "expert system",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a computer system that solves problems in a specialized domain, such as medical diagnosis, by applying an inference engine, a reasoning algorithm, to human knowledge, often elicited from experts, that is stored separately in a knowledge base.",
+  "note": null,
+  "origin": "came to prominence in the 1970s and 1980s; Heuristic DENDRAL, begun at Stanford University in 1965, is one of the first systems associated with the phrase",
+  "sources": [
+    {
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch1.S2.html",
+      "title": "Artificial Intelligence: Foundations of Computational Agents, 3rd edition, 1.2 A Brief History of Artificial Intelligence (David L. Poole and Alan K. Mackworth)",
+      "publisher": "Cambridge University Press / artint.info",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.ru.nl/P.Lucas/eolss.pdf",
+      "title": "Expert Systems (Peter Lucas), chapter for the Encyclopedia of Life Support Systems (EOLSS); author-hosted",
+      "publisher": "Radboud University Nijmegen (Peter Lucas)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nbsir82-2505.pdf",
+      "title": "An Overview of Expert Systems, NBSIR 82-2505 (William B. Gevarter, May 1982, prepared for NASA)",
+      "publisher": "U.S. National Bureau of Standards (now NIST)",
+      "year": 1982,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

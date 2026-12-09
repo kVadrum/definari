@@ -1,0 +1,37 @@
+{
+  "term": "empirical risk",
+  "aliases": [
+    "empirical error"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a model's average loss over a sample of examples, usually its training set. Unlike its risk, the expected loss over the whole distribution the data come from, it can be computed, and it serves as an estimate of the risk.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "title": "Understanding Machine Learning: From Theory to Algorithms (Shalev-Shwartz and Ben-David), sec. 2.2 and 3.2.1",
+      "publisher": "Cambridge University Press; author-hosted PDF, The Hebrew University",
+      "year": 2014,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes (Tengyu Ma and Andrew Ng), learning theory chapter",
+      "publisher": "Stanford University",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

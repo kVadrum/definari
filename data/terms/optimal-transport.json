@@ -1,0 +1,37 @@
+{
+  "term": "optimal transport",
+  "aliases": [
+    "OT"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "the problem of moving one probability distribution, pictured as a pile of sand, onto another at the least total cost, given the cost of moving a unit of mass between any two points. It gives a way to compare distributions.",
+  "note": null,
+  "origin": "dates back to Gaspard Monge in 1781, with significant advances by Leonid Kantorovich in 1942 (Thorpe)",
+  "sources": [
+    {
+      "url": "https://www.damtp.cam.ac.uk/research/cia/files/teaching/Optimal_Transport_Notes.pdf",
+      "title": "Introduction to Optimal Transport (lecture notes)",
+      "publisher": "University of Cambridge (Matthew Thorpe)",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.00567",
+      "title": "Computational Optimal Transport",
+      "publisher": "Foundations and Trends in Machine Learning (Peyré, Cuturi)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

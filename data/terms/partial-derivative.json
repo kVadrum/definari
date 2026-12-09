@@ -1,0 +1,35 @@
+{
+  "term": "partial derivative",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the rate at which a function of several variables changes as one of those variables changes, with all the others held constant. For a function of x and y, the one taken with respect to x treats y as fixed.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://openstax.org/books/calculus-volume-3/pages/4-3-partial-derivatives",
+      "title": "Calculus Volume 3, section 4.3 Partial Derivatives (Gilbert Strang, Edwin Herman)",
+      "publisher": "OpenStax (Rice University)",
+      "year": 2016,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (entry 'partial derivative')",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "nat",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a unit of information, used when quantities such as entropy are computed with natural logarithms, base e, rather than base-2 logarithms, which give bits. One bit equals about 0.693 nats.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/information-theory.html",
+      "title": "Dive into Deep Learning: Entropy, Cross-Entropy, and KL Divergence",
+      "publisher": "Dive into Deep Learning (d2l.ai)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://mathworld.wolfram.com/Nat.html",
+      "title": "Nat",
+      "publisher": "MathWorld (Eric W. Weisstein)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

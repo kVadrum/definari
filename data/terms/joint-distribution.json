@@ -1,0 +1,35 @@
+{
+  "term": "joint distribution",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "the probability distribution of two or more random variables taken together, describing how likely each combination of their values is. Each variable's own distribution, its marginal distribution, can be recovered from it, for example by summing over the others.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/section/cs229-prob.pdf",
+      "title": "Review of Probability Theory (CS229 section notes), sec. 3.1 Joint and marginal distributions",
+      "publisher": "Stanford University (Arian Maleki and Tom Do)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://ocw.mit.edu/courses/18-600-probability-and-random-variables-fall-2019/79a42fd8297d4afaca276b7e938876f9_MIT18_600F19_lec21.pdf",
+      "title": "18.600 Lecture 21: Joint distributions functions (Fall 2019)",
+      "publisher": "MIT OpenCourseWare (Scott Sheffield)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

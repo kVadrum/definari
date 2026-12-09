@@ -1,0 +1,35 @@
+{
+  "term": "exponential family",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a class of probability distributions whose density is a fixed weight per outcome times an exponential whose exponent is the parameters multiplied by features of the data, minus a normalizing term. It includes the Gaussian, binomial, Poisson and gamma distributions.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://people.eecs.berkeley.edu/~jordan/courses/260-spring10/other-readings/chapter8.pdf",
+      "title": "Chapter 8: The exponential family: Basics (course reading, Stat 260, Spring 2010)",
+      "publisher": "University of California, Berkeley (Michael I. Jordan, course reading from his book draft)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_mdl-probability-statistics/mdl-exponential-family.html",
+      "title": "Dive into Deep Learning, sec. 24.4: The Exponential Family",
+      "publisher": "d2l.ai, Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

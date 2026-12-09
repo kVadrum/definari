@@ -1,0 +1,35 @@
+{
+  "term": "hyperplane",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a flat, infinite surface with one dimension fewer than the space it sits in, such as a line in a plane or a plane in three-dimensional space, defined by a single linear equation. It divides the space into two halves.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://people.eecs.berkeley.edu/~jrs/189/lec/02.pdf",
+      "title": "CS 189 lecture notes 2: Linear Classifiers and Perceptrons",
+      "publisher": "University of California, Berkeley (Jonathan Richard Shewchuk)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary: hyperplane",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

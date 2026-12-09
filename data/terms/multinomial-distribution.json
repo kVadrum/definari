@@ -1,0 +1,35 @@
+{
+  "term": "multinomial distribution",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a probability distribution of how many times each of several possible outcomes occurs in a fixed number of independent trials, when each outcome has the same probability in every trial. It generalizes the binomial distribution, which covers two outcomes.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.stat.purdue.edu/~mlevins/docs/stat516/lecture_notes/multinomial.pdf",
+      "title": "STAT 516: Multivariate case: multinomial distribution",
+      "publisher": "Purdue University (Michael Levine)",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.mathworks.com/help/stats/multinomial-distribution.html",
+      "title": "Multinomial Distribution (Statistics and Machine Learning Toolbox documentation)",
+      "publisher": "MathWorks",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

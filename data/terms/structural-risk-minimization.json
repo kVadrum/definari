@@ -1,0 +1,37 @@
+{
+  "term": "structural risk minimization",
+  "aliases": [
+    "SRM"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a learning principle that balances fitting the training data against keeping the model simple: it picks the model minimizing a bound on its error on unseen data, its training error plus a penalty for its model class's complexity.",
+  "note": null,
+  "origin": "Vapnik and Chervonenkis, 1974; Vapnik, 1995",
+  "sources": [
+    {
+      "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "title": "Understanding Machine Learning: From Theory to Algorithms, sec. 7.2 Structural Risk Minimization (Shai Shalev-Shwartz, Shai Ben-David)",
+      "publisher": "Cambridge University Press; author-hosted PDF, The Hebrew University",
+      "year": 2014,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (entry 'structural risk minimization (SRM)')",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

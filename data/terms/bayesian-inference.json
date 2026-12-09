@@ -1,0 +1,35 @@
+{
+  "term": "Bayesian inference",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "drawing conclusions from data by using Bayes' theorem to update probabilities of hypotheses or unknown parameters: a prior probability, held before the data, is combined with how probable the data are under each hypothesis, giving a posterior probability.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class20-prep.pdf",
+      "title": "Comparison of frequentist and Bayesian inference, Class 20, 18.05 (Jeremy Orloff and Jonathan Bloom)",
+      "publisher": "MIT OpenCourseWare",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.stat.umn.edu/geyer/5102/slides/s4.pdf",
+      "title": "Stat 5102 Lecture Slides, Deck 4: Bayesian Inference (Charles J. Geyer)",
+      "publisher": "University of Minnesota, School of Statistics",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

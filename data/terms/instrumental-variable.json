@@ -1,0 +1,37 @@
+{
+  "term": "instrumental variable",
+  "aliases": [
+    "IV"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "in causal inference, a variable that affects a treatment of interest but influences the outcome only through that treatment and is unrelated to hidden factors affecting both. Its naturally occurring variation lets the treatment's causal effect be estimated without intervening.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://compneuro.neuromatch.io/tutorials/W3D5_NetworkCausality/student/W3D5_Tutorial4.html",
+      "title": "Neuromatch Academy Computational Neuroscience, W3D5 Tutorial 4: Instrumental Variables",
+      "publisher": "Neuromatch Academy (course materials)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://mixtape.scunning.com/07-instrumental_variables",
+      "title": "Causal Inference: The Remix, ch. 7: Instrumental Variables",
+      "publisher": "Scott Cunningham (textbook, author's site)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

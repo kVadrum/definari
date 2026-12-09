@@ -1,0 +1,35 @@
+{
+  "term": "latent variable",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a variable in a statistical model that is never observed directly but is assumed to influence the variables that are, so its values must be inferred from them. An example is the hidden cluster each data point belongs to.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ermongroup.github.io/cs228-notes/learning/latent/",
+      "title": "Learning in latent variable models (CS228 Probabilistic Graphical Models course notes)",
+      "publisher": "Stanford University CS228 (Ermon group)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.lancaster.ac.uk/fas/psych/glossary/path_analysis/latent_factor-score-variable",
+      "title": "Latent factor/score/variable, Lancaster Glossary of Child Development",
+      "publisher": "Lancaster University (Brian Hopkins)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

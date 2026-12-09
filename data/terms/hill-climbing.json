@@ -1,0 +1,46 @@
+{
+  "term": "hill climbing",
+  "aliases": [
+    "greedy ascent"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "a search method that starts from a candidate solution and repeatedly moves to a neighboring candidate that improves the objective, stopping when none does, which can leave it at a local optimum: better than its neighbors but not best overall.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch4.S6.html",
+      "title": "Artificial Intelligence: Foundations of Computational Agents, 3rd ed., sec. 4.6 Local Search (4.6.1 Iterative Best Improvement)",
+      "publisher": "Cambridge University Press; free HTML by the authors (Poole and Mackworth, University of British Columbia)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/search/local.html",
+      "title": "CS188 Introduction to Artificial Intelligence, course textbook: 1.5 Local Search",
+      "publisher": "University of California, Berkeley (CS188 course notes)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary: hill climbing",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "probability",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a number from 0 to 1 measuring how likely an event is: 0 means it can never happen and 1 that it always happens. It can be read as how often the event occurs over many repetitions of an experiment.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology",
+      "title": "Introductory Statistics 2e, section 3.1 Terminology",
+      "publisher": "OpenStax (Rice University)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://math.dartmouth.edu/~prob/prob/prob.pdf",
+      "title": "Grinstead and Snell's Introduction to Probability (Charles M. Grinstead, J. Laurie Snell; version by Peter G. Doyle)",
+      "publisher": "Dartmouth College (free edition; American Mathematical Society 2nd ed.)",
+      "year": 2006,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

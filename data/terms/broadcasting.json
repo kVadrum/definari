@@ -1,0 +1,44 @@
+{
+  "term": "broadcasting",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "in array computing, the rule that lets an operation combine arrays of different but compatible shapes by stretching the smaller, virtually repeating it along length-one or missing dimensions, as when a vector is added to every row of a matrix.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+      "title": "Broadcasting, NumPy user guide",
+      "publisher": "NumPy Developers",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_preliminaries/ndarray.html",
+      "title": "Data Manipulation, Broadcasting, Dive into Deep Learning",
+      "publisher": "Zhang, Lipton, Li, Smola (Dive into Deep Learning)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary#broadcasting",
+      "title": "Machine Learning Glossary: broadcasting",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

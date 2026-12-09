@@ -1,0 +1,38 @@
+{
+  "term": "Bayes' theorem",
+  "aliases": [
+    "Bayes' rule",
+    "Bayes' formula"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a formula for inverting a conditional probability, the chance of one event given another: the probability of B given A equals that of A given B, times the probability of B, divided by that of A.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class03-prep.pdf",
+      "title": "Conditional Probability, Independence and Bayes' Theorem, Class 3, 18.05 (Jeremy Orloff and Jonathan Bloom)",
+      "publisher": "MIT OpenCourseWare",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://cs229.stanford.edu/section/cs229-prob.pdf",
+      "title": "Review of Probability Theory, 3.5 Bayes's rule (Arian Maleki and Tom Do)",
+      "publisher": "Stanford University, CS229",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

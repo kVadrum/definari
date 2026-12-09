@@ -1,0 +1,35 @@
+{
+  "term": "decision theory",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the study of the reasoning behind an agent's choices, such as how to trade off the desirability of outcomes against their probabilities. Its orthodox normative version, expected utility theory, favors, under uncertainty, the option whose probability-weighted average desirability is highest.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch12.html",
+      "title": "Artificial Intelligence: Foundations of Computational Agents, 3rd edition, Chapter 12: Planning with Uncertainty (David L. Poole and Alan K. Mackworth)",
+      "publisher": "Cambridge University Press / artint.info",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/decision-theory/",
+      "title": "Decision Theory, Stanford Encyclopedia of Philosophy (Katie Steele and H. Orri Stefánsson; first published 2015, substantive revision 2025)",
+      "publisher": "Stanford Encyclopedia of Philosophy, Stanford University",
+      "year": 2015,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

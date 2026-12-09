@@ -1,0 +1,46 @@
+{
+  "term": "abduction",
+  "aliases": [
+    "abductive reasoning"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "reasoning from observations to a hypothesis that would explain them; unlike deduction, true premises do not guarantee its conclusion. Usage varies: it can mean generating possible explanations, choosing the most plausible one, or both.",
+  "note": null,
+  "origin": "the term was coined by Charles Sanders Peirce (1839-1914) to set this reasoning apart from deduction and induction (Poole and Mackworth)",
+  "sources": [
+    {
+      "url": "https://artint.info/2e/html2e/ArtInt2e.Ch5.S7.html",
+      "title": "Artificial Intelligence: Foundations of Computational Agents, 2nd edition, 5.7 Abduction (David Poole and Alan Mackworth)",
+      "publisher": "Poole and Mackworth (Cambridge University Press; free online edition, artint.info)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/abduction/",
+      "title": "Abduction (Stanford Encyclopedia of Philosophy, first published 2011, substantive revision 2025)",
+      "publisher": "Stanford Encyclopedia of Philosophy (Igor Douven)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.08016",
+      "title": "Wiring the 'Why': A Unified Taxonomy and Survey of Abductive Reasoning in LLMs",
+      "publisher": "arXiv (Salimi, Adim, Parnian, Alighardashi, Jafari Siavoshani, Rohban)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

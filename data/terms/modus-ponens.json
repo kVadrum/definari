@@ -1,0 +1,37 @@
+{
+  "term": "modus ponens",
+  "aliases": [
+    "conditional elimination"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a rule of logical inference: from a conditional statement, if A then B, together with A itself, conclude B. Logic-based AI systems can apply it repeatedly to derive further facts from stored facts and if-then rules.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://forallx.openlogicproject.org/forallxyyc.pdf",
+      "title": "forall x: Calgary. An Introduction to Formal Logic, 17.4 Conditional",
+      "publisher": "Open Logic Project (Magnus, Button, Trueman, Zach)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://stanford-cs221.github.io/autumn2023-extra/modules/logic/propositional-modus-ponens.pdf",
+      "title": "Logic: modus ponens with Horn clauses (CS221 Artificial Intelligence)",
+      "publisher": "Stanford University CS221",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

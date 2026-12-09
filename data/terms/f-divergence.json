@@ -1,0 +1,35 @@
+{
+  "term": "f-divergence",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a family of measures of how one probability distribution differs from another: the ratio of their probabilities at each outcome is passed through a chosen convex function and averaged under the second distribution. KL divergence is one member.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_mdl-information-theory/mdl-divergences-distances.html",
+      "title": "Dive into Deep Learning, sec. 25.3: f-Divergences (25.3.1.2 The f-Divergence Template)",
+      "publisher": "d2l.ai, Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://parimal.ece.iisc.ac.in/courses/ml/2025/lecture-19.pdf",
+      "title": "Lecture-19: Divergence (machine learning course, 2025), sec. 3 f-divergence",
+      "publisher": "Indian Institute of Science, Bangalore (course notes, Parimal Parag's course page)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

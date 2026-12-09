@@ -1,0 +1,35 @@
+{
+  "term": "prediction",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "in machine learning, a model's output for a given input: its guess at the correct answer, such as a class from a classification model or a number from a regression model.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://introml.mit.edu/notes/dev/regression.html",
+      "title": "6.390 Intro to Machine Learning, course notes, chapter 2 Regression",
+      "publisher": "Massachusetts Institute of Technology",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (entry 'prediction')",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

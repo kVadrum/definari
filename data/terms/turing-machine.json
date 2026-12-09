@@ -1,0 +1,35 @@
+{
+  "term": "Turing machine",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "an abstract model of computation: a machine that reads and writes symbols on an unbounded tape, one cell at a time, moving step by step under a finite set of rules. It is a formal way to describe algorithms.",
+  "note": null,
+  "origin": "Alan Turing, 1936–37",
+  "sources": [
+    {
+      "url": "https://theory.cs.princeton.edu/complexity/book.pdf",
+      "title": "Computational Complexity: A Modern Approach, draft, section 1.2.1 The Turing Machine (Sanjeev Arora, Boaz Barak)",
+      "publisher": "Princeton University (authors' draft)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/turing-machine/",
+      "title": "Turing Machines",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

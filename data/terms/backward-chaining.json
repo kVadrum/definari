@@ -1,0 +1,35 @@
+{
+  "term": "backward chaining",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a goal-driven reasoning method for rule-based systems: starting from the conclusion to be proved, it finds rules that conclude it and tries to prove their conditions in turn as subgoals, until it reaches known facts.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.mit.edu/6.034/wwwbob/rules-notes11.pdf",
+      "title": "Rule-based systems: Forward and Backward Chaining Notes, 6.034 Artificial Intelligence (Bob Berwick)",
+      "publisher": "MIT, Department of Electrical Engineering and Computer Science",
+      "year": 2011,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://courses.cs.umbc.edu/471/spring23/02/notes/09_KB/9.4/9.4.2.pdf",
+      "title": "9.4.2 Logical Inference 2: Rule-based reasoning, CMSC 471",
+      "publisher": "University of Maryland, Baltimore County",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "categorical distribution",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "the probability distribution of a random variable that takes one of a fixed number of categories, each with its own probability, such as one roll of a die. It generalizes the Bernoulli distribution from two outcomes to any number.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://mlg.eng.cam.ac.uk/teaching/4f13/2526/discrete.pdf",
+      "title": "Discrete Categorical Distribution, 4F13 Probabilistic Machine Learning (Ayush Tewari, adapted from Carl Edward Rasmussen)",
+      "publisher": "University of Cambridge, Department of Engineering",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://cs.umd.edu/~jbg/teaching/CSCI_3022/04d.pdf",
+      "title": "Probability Distributions: Discrete, Introduction to Data Science Algorithms (Jordan Boyd-Graber and Michael Paul)",
+      "publisher": "Jordan Boyd-Graber, University of Maryland (course slides)",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

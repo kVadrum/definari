@@ -1,0 +1,37 @@
+{
+  "term": "central limit theorem",
+  "aliases": [
+    "CLT"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a theorem stating that the sum or average of many independent random variables with the same distribution, of finite standard deviation, is approximately normal, or bell-shaped, even when that distribution is not, and more closely as their number grows.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class06-prep-b.pdf",
+      "title": "Central Limit Theorem and the Law of Large Numbers, Class 6, 18.05 (Jeremy Orloff and Jonathan Bloom)",
+      "publisher": "MIT OpenCourseWare",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://openstax.org/books/introductory-statistics-2e/pages/7-introduction",
+      "title": "Introductory Statistics 2e, Chapter 7: The Central Limit Theorem, Introduction (Barbara Illowsky and Susan Dean)",
+      "publisher": "OpenStax, Rice University",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

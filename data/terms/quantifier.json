@@ -1,0 +1,35 @@
+{
+  "term": "quantifier",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "in logic, an operator that states for how many objects a statement about a variable must hold: the universal one (∀, read \"for all\") requires every object, the existential one (∃, \"there exists\") at least one.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/H.pdf",
+      "title": "Speech and Language Processing, Appendix H: Logical Representations of Sentence Meaning, H.3.2 Variables and Quantifiers (Daniel Jurafsky, James H. Martin)",
+      "publisher": "Stanford University (textbook draft)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://builds.openlogicproject.org/courses/sets-logic-computation/slc-screen.pdf",
+      "title": "Sets, Logic, Computation: An Open Introduction to Metalogic (Open Logic Project, remixed by Richard Zach)",
+      "publisher": "Open Logic Project (University of Calgary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

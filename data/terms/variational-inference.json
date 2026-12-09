@@ -1,0 +1,37 @@
+{
+  "term": "variational inference",
+  "aliases": [
+    "VI"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "a method that approximates a probability distribution that is hard to compute, especially in Bayesian statistics, by optimization: it picks a family of simpler distributions and finds the member closest to the target, measured by Kullback–Leibler divergence.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ermongroup.github.io/cs228-notes/inference/variational/",
+      "title": "CS228 course notes: Variational inference (Volodymyr Kuleshov, Stefano Ermon)",
+      "publisher": "Stanford University CS228 (Ermon group)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1601.00670",
+      "title": "Variational Inference: A Review for Statisticians (David M. Blei, Alp Kucukelbir, Jon D. McAuliffe)",
+      "publisher": "arXiv; Journal of the American Statistical Association",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

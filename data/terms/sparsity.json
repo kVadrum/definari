@@ -1,0 +1,35 @@
+{
+  "term": "sparsity",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the property of a vector or matrix of having mostly zero entries, or the share of its entries that are zero. In machine learning it can describe a model's input features or its weights.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~boyd/vmls/vmls.pdf",
+      "title": "Introduction to Applied Linear Algebra: Vectors, Matrices, and Least Squares, section 1.1 (Stephen Boyd, Lieven Vandenberghe)",
+      "publisher": "Stanford University / UCLA (Cambridge University Press; author-hosted PDF)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (entries 'sparsity', 'sparse vector', 'sparse feature')",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

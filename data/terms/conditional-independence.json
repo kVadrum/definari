@@ -1,0 +1,35 @@
+{
+  "term": "conditional independence",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a relationship in which two random variables, or events, are independent once a third is known: given the third's value, learning one gives no additional information about the other. It neither implies nor follows from ordinary independence.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.stats.ox.ac.uk/~evans/gms/_book/ci.html",
+      "title": "Graphical Models, Chapter 2: Conditional Independence",
+      "publisher": "University of Oxford, Department of Statistics (course notes)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.probabilitycourse.com/chapter1/1_4_4_conditional_independence.php",
+      "title": "1.4.4 Conditional Independence, Introduction to Probability, Statistics, and Random Processes",
+      "publisher": "probabilitycourse.com (Hossein Pishro-Nik)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

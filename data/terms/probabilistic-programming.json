@@ -1,0 +1,35 @@
+{
+  "term": "probabilistic programming",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "an approach to statistical modeling in which a model is written as a program that draws random values and constrains some variables to observed data, and the language's own tools then work out the probability distribution that results.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1809.10756",
+      "title": "An Introduction to Probabilistic Programming (Jan-Willem van de Meent, Brooks Paige, Hongseok Yang, Frank Wood)",
+      "publisher": "arXiv (University of Amsterdam, UCL, KAIST, University of British Columbia)",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/probabilistic-programming/",
+      "title": "Probabilistic Programming (Andrew D. Gordon, Thomas A. Henzinger, Aditya V. Nori, Sriram K. Rajamani), Future of Software Engineering 2014",
+      "publisher": "Microsoft Research",
+      "year": 2014,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

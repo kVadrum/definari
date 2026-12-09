@@ -1,0 +1,38 @@
+{
+  "term": "cumulative distribution function",
+  "aliases": [
+    "CDF",
+    "distribution function"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a function giving, for each value x, the probability that a random variable takes a value less than or equal to x. It never decreases, approaching 0 for very small x and 1 for very large x.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class04-prep-a.pdf",
+      "title": "Discrete Random Variables, Class 4, 18.05, 2.6 The cumulative distribution function (Jeremy Orloff and Jonathan Bloom)",
+      "publisher": "MIT OpenCourseWare",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://cs229.stanford.edu/section/cs229-prob.pdf",
+      "title": "Review of Probability Theory, 2.1 Cumulative distribution functions (Arian Maleki and Tom Do)",
+      "publisher": "Stanford University, CS229",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

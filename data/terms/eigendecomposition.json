@@ -1,0 +1,37 @@
+{
+  "term": "eigendecomposition",
+  "aliases": [
+    "eigenvalue decomposition"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a factorization of a square matrix into its eigenvectors, nonzero vectors that the matrix only multiplies by a number, and those numbers, its eigenvalues. It exists only when the matrix has as many linearly independent eigenvectors as it has rows.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_appendix-mathematics-for-deep-learning/eigendecomposition.html",
+      "title": "Dive into Deep Learning, appendix: Eigendecompositions (21.3.1.3 Diagonalization)",
+      "publisher": "d2l.ai (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.bu.edu/fac/snyder/cs132-book/L18Diagonalization.html",
+      "title": "Diagonalization, Linear Algebra, Geometry, and Computation (course book for BU CS 132, by Mark Crovella)",
+      "publisher": "Boston University (Mark Crovella)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

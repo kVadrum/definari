@@ -1,0 +1,37 @@
+{
+  "term": "Occam's razor",
+  "aliases": [
+    "Ockham's razor"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the principle that, other things being equal, simpler explanations or theories are to be preferred. In machine learning, it favors the hypothesis with the shorter description when two fit the training data equally well.",
+  "note": null,
+  "origin": "named after William of Ockham, a 14th-century English logician believed to have been the first to phrase it explicitly (Shalev-Shwartz and Ben-David)",
+  "sources": [
+    {
+      "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "title": "Understanding Machine Learning: From Theory to Algorithms, 7.3.1 Occam's Razor",
+      "publisher": "Cambridge University Press (Shalev-Shwartz, Ben-David)",
+      "year": 2014,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/simplicity/",
+      "title": "Simplicity (Stanford Encyclopedia of Philosophy)",
+      "publisher": "Stanford Encyclopedia of Philosophy (Alan Baker)",
+      "year": 2004,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

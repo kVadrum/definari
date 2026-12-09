@@ -1,0 +1,35 @@
+{
+  "term": "statistical learning theory",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the theoretical study of learning from data: it analyzes the problem of estimating a function from a finite set of examples and the conditions under which the result generalizes to unseen data. Support vector machines grew out of it.",
+  "note": null,
+  "origin": "introduced in the late 1960s, according to Vapnik (1999)",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1109/72.788640",
+      "title": "An overview of statistical learning theory",
+      "publisher": "IEEE Transactions on Neural Networks (Vapnik)",
+      "year": 1999,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/0810.4752",
+      "title": "Statistical Learning Theory: Models, Concepts, and Results (Ulrike von Luxburg, Bernhard Schoelkopf)",
+      "publisher": "arXiv",
+      "year": 2008,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

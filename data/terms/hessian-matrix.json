@@ -1,0 +1,37 @@
+{
+  "term": "Hessian matrix",
+  "aliases": [
+    "Hessian"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "the square matrix of a function's second partial derivatives, one for each pair of inputs. It describes how the function curves near a point, playing the role for functions of many inputs that the second derivative plays for one.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/section/cs229-linalg.pdf",
+      "title": "Linear Algebra Review and Reference, sec. 4.2 The Hessian (CS229 section notes)",
+      "publisher": "Stanford University (Zico Kolter, updated by Chuong Do)",
+      "year": 2015,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_mdl-calculus/mdl-multivariable-calculus.html",
+      "title": "Dive into Deep Learning, sec. 22.2: Multivariable Calculus",
+      "publisher": "d2l.ai, Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

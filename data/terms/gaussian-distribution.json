@@ -1,0 +1,46 @@
+{
+  "term": "Gaussian distribution",
+  "aliases": [
+    "normal distribution"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a continuous probability distribution whose density curve is a symmetric bell shape, set by two parameters: the mean, which fixes its center, and the variance, which sets its width. Sums of many independent random quantities tend to follow it.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/section/cs229-prob.pdf",
+      "title": "Review of Probability Theory (CS229 section notes)",
+      "publisher": "Stanford University (Arian Maleki and Tom Do)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_mdl-probability-statistics/mdl-distributions.html",
+      "title": "Dive into Deep Learning, sec. 24.3.2.3: Gaussian",
+      "publisher": "d2l.ai, Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/eda/section3/eda3661.htm",
+      "title": "NIST/SEMATECH e-Handbook of Statistical Methods: Normal Distribution",
+      "publisher": "NIST",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

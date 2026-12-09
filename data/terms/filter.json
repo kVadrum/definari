@@ -1,0 +1,35 @@
+{
+  "term": "filter",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "convolutional",
+  "status": "established",
+  "definition": "in convolutional neural networks, a small array of learned weights, also called a kernel, that is slid across an input such as an image, computing a weighted sum at each position to detect a local pattern wherever it appears.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs231n.github.io/convolutional-networks/",
+      "title": "CS231n: Convolutional Neural Networks (Convolutional Layer)",
+      "publisher": "Stanford University (CS231n course notes)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://introml.mit.edu/notes/convolutional_neural_networks.html",
+      "title": "6.390 Intro to Machine Learning, ch. 7: Convolutional Neural Networks",
+      "publisher": "Massachusetts Institute of Technology (6.390 course notes)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

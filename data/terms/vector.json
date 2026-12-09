@@ -1,0 +1,35 @@
+{
+  "term": "vector",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "an ordered list of numbers, each identified by its position, such as the coordinates of a point in space or the features describing one item of data. The number of entries is its size, or dimension.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~boyd/vmls/vmls.pdf",
+      "title": "Introduction to Applied Linear Algebra: Vectors, Matrices, and Least Squares, section 1.1 Vectors (Stephen Boyd, Lieven Vandenberghe)",
+      "publisher": "Stanford University / UCLA (Cambridge University Press; author-hosted PDF)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.deeplearningbook.org/contents/linear_algebra.html",
+      "title": "Deep Learning, chapter 2 Linear Algebra (Ian Goodfellow, Yoshua Bengio, Aaron Courville)",
+      "publisher": "MIT Press (deeplearningbook.org)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

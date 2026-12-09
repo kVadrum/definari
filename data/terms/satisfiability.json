@@ -1,0 +1,35 @@
+{
+  "term": "satisfiability",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the property of a logical formula, or set of formulas, that some interpretation makes true, such as an assignment of true or false to its variables. Deciding it for formulas written as an AND of ORs is the problem SAT.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://theory.cs.princeton.edu/complexity/book.pdf",
+      "title": "Computational Complexity: A Modern Approach, draft, section 2.3 (Sanjeev Arora, Boaz Barak)",
+      "publisher": "Princeton University (authors' draft)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://builds.openlogicproject.org/courses/sets-logic-computation/slc-screen.pdf",
+      "title": "Sets, Logic, Computation: An Open Introduction to Metalogic, Definition 7.26 Satisfiability (Open Logic Project, remixed by Richard Zach)",
+      "publisher": "Open Logic Project (University of Calgary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

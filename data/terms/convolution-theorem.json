@@ -1,0 +1,35 @@
+{
+  "term": "convolution theorem",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a theorem stating that the Fourier transform, which describes a function by its frequencies, turns the convolution of two functions into the product of their transforms, so a convolution can often be computed more efficiently with Fourier transforms.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.ma.imperial.ac.uk/~jdg/ee2maft.pdf",
+      "title": "EE2 Mathematics: Fourier and Laplace Transforms, 1.5 The Fourier Convolution Theorem (J. D. Gibbon)",
+      "publisher": "Imperial College London, Department of Mathematics",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.roe.ac.uk/~jap/teaching/fourier/fourier_lectures_part3.pdf",
+      "title": "Fourier Analysis lecture notes, part 3 (Lectures 11-14), 6.2 The convolution theorem",
+      "publisher": "Royal Observatory Edinburgh, University of Edinburgh (course notes)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

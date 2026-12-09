@@ -1,0 +1,37 @@
+{
+  "term": "stationary distribution",
+  "aliases": [
+    "equilibrium distribution"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a probability distribution over the states of a Markov chain that one step of the chain leaves unchanged: if the current state is drawn from it, so is the next. Under certain conditions, a chain settles into it over time.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://pages.uoregon.edu/dlevin/MARKOV/markovmixing.pdf",
+      "title": "Markov Chains and Mixing Times, second edition, section 1.5 Stationary Distributions (David A. Levin, Yuval Peres, with Elizabeth L. Wilmer)",
+      "publisher": "University of Oregon (author-hosted; American Mathematical Society)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://www.deeplearningbook.org/contents/monte_carlo.html",
+      "title": "Deep Learning, chapter 17 Monte Carlo Methods (Ian Goodfellow, Yoshua Bengio, Aaron Courville)",
+      "publisher": "MIT Press (deeplearningbook.org)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

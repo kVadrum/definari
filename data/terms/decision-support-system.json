@@ -1,0 +1,37 @@
+{
+  "term": "decision support system",
+  "aliases": [
+    "DSS"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "an information system that helps people, usually managers, make a specific decision or set of decisions, especially semi-structured ones, in which most of the needed factors are known but human experience may still affect the decision.",
+  "note": null,
+  "origin": "first used by Gorry and Scott-Morton in a 1971 Sloan Management Review article, for information systems supporting semi-structured and unstructured decisions",
+  "sources": [
+    {
+      "url": "https://eng.libretexts.org/Courses/Delta_College/Introduction_to_Information_Systems/07%3A_Information_Systems_-_Does_IT_Matter/7.07%3A_Using_Information_Systems_for_Competitive_Advantage/7.7.02%3A_Decision_Support_Systems",
+      "title": "7.7.2: Decision Support Systems, Introduction to Information Systems (Delta College), adapted from Information Systems for Business and Beyond (David T. Bourgeois)",
+      "publisher": "LibreTexts (open textbook, CC BY-SA)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://dssresources.com/history/dsshistory.html",
+      "title": "A Brief History of Decision Support Systems, version 4.0 (D. J. Power)",
+      "publisher": "DSSResources.COM (D. J. Power, University of Northern Iowa)",
+      "year": 2007,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

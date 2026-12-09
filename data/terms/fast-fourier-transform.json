@@ -1,0 +1,37 @@
+{
+  "term": "fast Fourier transform",
+  "aliases": [
+    "FFT"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "an algorithm that computes the discrete Fourier transform, which turns a list of evenly spaced samples, such as a signal over time, into its frequency components, in time proportional to n log n for n values.",
+  "note": null,
+  "origin": "Popularized by Cooley and Tukey in 1965; first described in full generality by Gauss around 1805",
+  "sources": [
+    {
+      "url": "https://jeffe.cs.illinois.edu/teaching/algorithms/notes/A-fft.pdf",
+      "title": "Algorithms, Appendix A: Fast Fourier Transforms",
+      "publisher": "University of Illinois Urbana-Champaign (Jeff Erickson, textbook chapter)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://xlinux.nist.gov/dads/HTML/fastFourierTransform.html",
+      "title": "Dictionary of Algorithms and Data Structures: fast Fourier transform",
+      "publisher": "NIST (Dictionary of Algorithms and Data Structures)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

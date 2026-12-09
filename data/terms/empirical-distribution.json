@@ -1,0 +1,35 @@
+{
+  "term": "empirical distribution",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "the probability distribution that assigns equal probability, one divided by the number of observations, to each observation in a data sample, such as a training set. It serves as an estimate of the unknown distribution that produced the data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.stat.berkeley.edu/~stark/Teach/S240/Notes/ch8.pdf",
+      "title": "Statistics 240 Lecture Notes, Part 8: Resampling Methods (P.B. Stark, revised 23 April 2008)",
+      "publisher": "University of California, Berkeley (Philip B. Stark)",
+      "year": 2008,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes (Tengyu Ma and Andrew Ng), ch. 8, footnote 1",
+      "publisher": "Stanford University",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}

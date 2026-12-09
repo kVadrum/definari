@@ -1,0 +1,38 @@
+{
+  "term": "Karush-Kuhn-Tucker conditions",
+  "aliases": [
+    "KKT conditions",
+    "Kuhn-Tucker conditions"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "conditions on a constrained optimization problem's solution: the constraints hold, the Lagrange multipliers of inequality constraints are nonnegative and zero unless their constraint is tight, and the Lagrangian's gradient is zero. For convex problems they are generally equivalent to optimality.",
+  "note": null,
+  "origin": "First published by Kuhn and Tucker in 1951; Karush had them in his unpublished master's thesis of 1939",
+  "sources": [
+    {
+      "url": "https://www.stat.cmu.edu/~ryantibs/convexopt/lectures/kkt.pdf",
+      "title": "Convex Optimization 10-725: Karush-Kuhn-Tucker Conditions (lecture slides)",
+      "publisher": "Carnegie Mellon University (Ryan Tibshirani)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-08",
+      "archived": null
+    },
+    {
+      "url": "https://cs229.stanford.edu/section/cs229-cvxopt2.pdf",
+      "title": "Convex Optimization Overview (cnt’d), sec. 1.6 The KKT conditions (CS229 section notes)",
+      "publisher": "Stanford University (Chuong B. Do)",
+      "year": 2009,
+      "kind": "secondary",
+      "opened": "2026-12-08",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-08",
+  "verified": "2026-12-08"
+}
