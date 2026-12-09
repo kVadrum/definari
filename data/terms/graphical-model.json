@@ -1,0 +1,38 @@
+{
+  "term": "graphical model",
+  "aliases": [
+    "probabilistic graphical model",
+    "PGM"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "a probabilistic model that uses a graph to describe a probability distribution over many random variables: each node stands for a variable, and the edges, directed or undirected, encode the conditional independence relationships among them.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://sailinglab.github.io/pgm-spring-2019/notes/lecture-01/",
+      "title": "Lecture 1: Introduction to Graphical Models, 10-708 Probabilistic Graphical Models",
+      "publisher": "Carnegie Mellon University (10-708)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://statistics.berkeley.edu/sites/default/files/tech-reports/649.pdf",
+      "title": "Graphical models, exponential families, and variational inference (Technical Report 649)",
+      "publisher": "Department of Statistics, University of California, Berkeley (Wainwright, Jordan)",
+      "year": 2003,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

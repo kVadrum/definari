@@ -1,0 +1,47 @@
+{
+  "term": "directed graphical model",
+  "aliases": [
+    "Bayesian network",
+    "belief network"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "a probabilistic model represented by a directed graph without cycles, whose nodes are random variables: each variable has a probability distribution conditioned on its parents, the nodes with arrows into it, and the joint distribution is the product of these.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ermongroup.github.io/cs228-notes/representation/directed/",
+      "title": "CS228 course notes: Bayesian networks",
+      "publisher": "Stanford University, CS228 Probabilistic Graphical Models course notes (Ermon group)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://sailinglab.github.io/pgm-spring-2019/notes/lecture-02/",
+      "title": "10-708 Probabilistic Graphical Models, Spring 2019, Lecture 2: Bayesian Networks",
+      "publisher": "Carnegie Mellon University (SAILING lab course site)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch9.S3.html",
+      "title": "Artificial Intelligence: Foundations of Computational Agents, 3rd ed., sec. 9.3 Belief Networks",
+      "publisher": "Cambridge University Press; free HTML by the authors (Poole and Mackworth, University of British Columbia)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "Viterbi algorithm",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "a dynamic programming algorithm that finds the most likely sequence of hidden states in a hidden Markov model given a sequence of observations, without checking every possible sequence. It is also used to decode error-correcting codes.",
+  "note": null,
+  "origin": "Viterbi, 1967, in information theory; variants were discovered independently in several fields, and Vintsyuk, 1968, first applied it to speech recognition",
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/A.pdf",
+      "title": "Appendix A: Hidden Markov Models, Speech and Language Processing (3rd ed. draft of August 19, 2026), section A.4 Decoding: The Viterbi Algorithm",
+      "publisher": "Daniel Jurafsky and James H. Martin (Stanford University)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://xlinux.nist.gov/dads/HTML/viterbiAlgorithm.html",
+      "title": "Viterbi algorithm, Dictionary of Algorithms and Data Structures",
+      "publisher": "NIST",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

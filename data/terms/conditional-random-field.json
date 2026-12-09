@@ -1,0 +1,37 @@
+{
+  "term": "conditional random field",
+  "aliases": [
+    "CRF"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "a probabilistic model that predicts many interdependent labels together, such as the part-of-speech tags of a sentence's words: it assigns a probability to the whole output given the whole input, computed directly from weighted features of both.",
+  "note": null,
+  "origin": "Lafferty, McCallum and Pereira, 2001",
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/18.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft), ch. 18 Sequence Labeling for Parts of Speech and Named Entities, sec. 18.5 Conditional Random Fields (CRFs)",
+      "publisher": "Jurafsky and Martin (Stanford University; University of Colorado), draft of August 19, 2026",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1011.4088",
+      "title": "An Introduction to Conditional Random Fields",
+      "publisher": "arXiv (Sutton, McCallum)",
+      "year": 2010,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

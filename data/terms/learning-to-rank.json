@@ -1,0 +1,46 @@
+{
+  "term": "learning to rank",
+  "aliases": [
+    "ranking"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "supervised-methods",
+  "status": "established",
+  "definition": "the machine learning task of training a model to arrange a set of items, such as the results of a search query, into an ordered list by their relevance.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://xgboost.readthedocs.io/en/stable/tutorials/learning_to_rank.html",
+      "title": "Learning to Rank (XGBoost documentation, tutorial)",
+      "publisher": "XGBoost project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://www.jstage.jst.go.jp/article/transinf/E94.D/10/E94.D_10_1854/_article",
+      "title": "A Short Introduction to Learning to Rank",
+      "publisher": "IEICE Transactions on Information and Systems (Li)",
+      "year": 2011,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary, entry 'ranking'",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

@@ -1,0 +1,39 @@
+{
+  "term": "undirected graphical model",
+  "aliases": [
+    "Markov random field",
+    "MRF",
+    "Markov network"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "a probabilistic model that represents random variables as nodes of a graph whose links have no direction, and scores each fully connected group of nodes with a nonnegative function; the normalized product of these scores gives the joint distribution.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.cmu.edu/~epxing/Class/10708-19/notes/lecture-03",
+      "title": "Lecture 3: Undirected Graphical Models (10-708 Probabilistic Graphical Models, Spring 2019, course notes)",
+      "publisher": "Carnegie Mellon University",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://ermongroup.github.io/cs228-notes/representation/undirected/",
+      "title": "Markov random fields (CS228 Probabilistic Graphical Models course notes)",
+      "publisher": "Stanford University",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

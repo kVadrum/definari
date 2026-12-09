@@ -1,0 +1,35 @@
+{
+  "term": "forward algorithm",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "an algorithm that computes the probability of a sequence of observations under a hidden Markov model by working forward through it, keeping for each hidden state the probability of the observations so far and that state.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/A.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft), Appendix A: Hidden Markov Models, sec. Likelihood Computation: The Forward Algorithm",
+      "publisher": "Jurafsky and Martin (Stanford University; University of Colorado), draft of August 19, 2026",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://inst.eecs.berkeley.edu/~cs188/sp23/assets/notes/cs188-sp23-note20.pdf",
+      "title": "CS 188 Introduction to Artificial Intelligence, Spring 2023, Note 20: Hidden Markov Models",
+      "publisher": "University of California, Berkeley",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

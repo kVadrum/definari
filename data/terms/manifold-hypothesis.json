@@ -1,0 +1,35 @@
+{
+  "term": "manifold hypothesis",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the assumption that high-dimensional data typically lie on or near a lower-dimensional manifold: a possibly curved shape that looks like ordinary flat space up close. It is the basis of manifold learning, which fits such manifolds to data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.math.csi.cuny.edu/~mvj/GC-DataViz-S23/lectures/L12.html",
+      "title": "Data Visualization S23, Lecture 12: Manifolds, Dimensionality Reduction",
+      "publisher": "City University of New York, course pages of Prof. Mikael Vejdemo-Johansson (math.csi.cuny.edu)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1310.0425",
+      "title": "Testing the Manifold Hypothesis",
+      "publisher": "arXiv (Fefferman, Mitter, Narayanan)",
+      "year": 2013,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

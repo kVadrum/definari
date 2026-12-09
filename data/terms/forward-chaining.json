@@ -1,0 +1,35 @@
+{
+  "term": "forward chaining",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a reasoning method that starts from known facts and repeatedly applies if-then rules whose conditions are met, adding their conclusions to the facts, until no more rules apply. It works forward from what is known, not backward from a query.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch5.S3.html",
+      "title": "Artificial Intelligence: Foundations of Computational Agents, 3rd ed., sec. 5.3 (Bottom-Up Proof Procedure)",
+      "publisher": "Cambridge University Press; free HTML by the authors (Poole and Mackworth, University of British Columbia)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://web.mit.edu/6.034/wwwbob/rules-notes11.pdf",
+      "title": "6.034 Artificial Intelligence, Recitation 1: Rule-based systems: Forward and Backward Chaining Notes (Fall 2011)",
+      "publisher": "Massachusetts Institute of Technology (Prof. Bob Berwick)",
+      "year": 2011,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

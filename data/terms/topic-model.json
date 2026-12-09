@@ -1,0 +1,46 @@
+{
+  "term": "topic model",
+  "aliases": [
+    "probabilistic topic model"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "a statistical model that discovers the themes, or topics, running through a collection of documents by analyzing their words, without labels. A topic is a probability distribution over a vocabulary, and a document can mix several topics.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cl.cam.ac.uk/teaching/1516/L101/clark_lecs/notes_5.pdf",
+      "title": "Machine Learning for Language Processing, Lecture 5: Topic Modelling and LDA (course notes)",
+      "publisher": "University of Cambridge (Stephen Clark)",
+      "year": 2015,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.columbia.edu/~blei/papers/Blei2012.pdf",
+      "title": "Probabilistic Topic Models (author's copy)",
+      "publisher": "Communications of the ACM (Blei)",
+      "year": 2012,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/decomposition.html",
+      "title": "2.5. Decomposing signals in components (scikit-learn User Guide), section Latent Dirichlet Allocation (LDA)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

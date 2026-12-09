@@ -1,0 +1,37 @@
+{
+  "term": "annealed importance sampling",
+  "aliases": [
+    "AIS"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "an importance sampling method that uses Markov chain steps to move from a tractable starting distribution to a target distribution through a sequence of intermediate ones. It can estimate normalizing constants, which make a model's probabilities sum to one.",
+  "note": null,
+  "origin": "Neal, 1998",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/physics/9803008",
+      "title": "Annealed Importance Sampling",
+      "publisher": "arXiv (Neal); Technical Report 9805, Department of Statistics, University of Toronto",
+      "year": 1998,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2012.07823",
+      "title": "Annealed Importance Sampling with q-Paths",
+      "publisher": "arXiv (Brekelmans, Masrani, Bui, Wood, Galstyan, Ver Steeg, Nielsen)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

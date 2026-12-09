@@ -1,0 +1,35 @@
+{
+  "term": "agglomerative clustering",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "unsupervised-methods",
+  "status": "established",
+  "definition": "a clustering method that builds a tree of nested clusters from the bottom up: each example starts as its own cluster, and the closest clusters are repeatedly merged, with closeness measured, for example, by the average distance between their members.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/clustering.html",
+      "title": "Clustering, sec. Hierarchical clustering (scikit-learn User Guide)",
+      "publisher": "scikit-learn developers",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/clustering",
+      "title": "Machine Learning Glossary: Clustering (entries 'agglomerative clustering' and 'hierarchical clustering')",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

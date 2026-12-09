@@ -1,0 +1,35 @@
+{
+  "term": "factor analysis",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "a statistical model that treats observed variables as a linear transformation of unobserved Gaussian variables, called factors, plus Gaussian noise independent for each observed variable, so that the factors capture the dependencies among the observed variables.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.deeplearningbook.org/contents/linear_factors.html",
+      "title": "Deep Learning, chapter 13 Linear Factor Models, sec. 13.1 Probabilistic PCA and Factor Analysis",
+      "publisher": "Goodfellow, Bengio and Courville (MIT Press, author-hosted HTML)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/decomposition.html",
+      "title": "Decomposing signals in components, sec. Factor Analysis (scikit-learn User Guide)",
+      "publisher": "scikit-learn developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

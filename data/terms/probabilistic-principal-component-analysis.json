@@ -1,0 +1,47 @@
+{
+  "term": "probabilistic principal component analysis",
+  "aliases": [
+    "probabilistic PCA",
+    "PPCA"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "principal component analysis recast as a probability model fitted by maximum likelihood: each data point is generated from a few Gaussian hidden variables through a linear map, plus Gaussian noise equal in every direction.",
+  "note": null,
+  "origin": "Tipping and Bishop, 1999",
+  "sources": [
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/probabilistic-principal-component-analysis/",
+      "title": "Probabilistic Principal Component Analysis",
+      "publisher": "Journal of the Royal Statistical Society, Series B (Tipping, Bishop); abstract page at Microsoft Research",
+      "year": 1999,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.00734",
+      "title": "Factor Analysis, Probabilistic Principal Component Analysis, Variational Inference, and Variational Autoencoder: Tutorial and Survey",
+      "publisher": "arXiv (Ghojogh, Ghodsi, Karray, Crowley)",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.utoronto.ca/~urtasun/courses/CSC2515/07pca-2515.pdf",
+      "title": "CSC2515 Introduction to Machine Learning (Fall 2015), Lecture 7: Continuous Latent Variable Models",
+      "publisher": "University of Toronto",
+      "year": 2015,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

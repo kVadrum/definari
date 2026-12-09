@@ -1,0 +1,38 @@
+{
+  "term": "principle of maximum entropy",
+  "aliases": [
+    "maximum entropy principle",
+    "maximum entropy"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "the principle that, among all probability distributions consistent with what is known, such as observed averages, one should choose the one with the highest entropy: the most uniform, which adds no assumptions beyond those constraints.",
+  "note": null,
+  "origin": "Berger, Della Pietra and Della Pietra trace it to Laplace's principle of insufficient reason and call E. T. Jaynes a more recent pioneer",
+  "sources": [
+    {
+      "url": "https://ocw.mit.edu/courses/6-050j-information-and-entropy-spring-2008/68255db8d8287bce4a465b036ac37771_MIT6_050JS08_chapter9.pdf",
+      "title": "Information and Entropy course notes, Chapter 9: Principle of Maximum Entropy (6.050J)",
+      "publisher": "MIT OpenCourseWare",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://aclanthology.org/J96-1002.pdf",
+      "title": "A Maximum Entropy Approach to Natural Language Processing (Adam L. Berger, Stephen A. Della Pietra, Vincent J. Della Pietra)",
+      "publisher": "Computational Linguistics (ACL Anthology)",
+      "year": 1996,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "kernel method",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "supervised-methods",
+  "status": "established",
+  "definition": "any of a class of machine learning methods, such as support vector machines, that work through a kernel: a function giving two inputs' inner product in a feature space, so that methods linear in that space can learn nonlinear functions.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/notes2020fall/notes2020fall/cs229-notes3.pdf",
+      "title": "CS229 Lecture Notes, Part V: Kernel Methods (Tengyu Ma and Andrew Ng)",
+      "publisher": "Stanford University CS229",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0701907",
+      "title": "Kernel methods in machine learning (Thomas Hofmann, Bernhard Schölkopf, Alexander J. Smola)",
+      "publisher": "arXiv; Annals of Statistics",
+      "year": 2008,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

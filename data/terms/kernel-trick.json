@@ -1,0 +1,35 @@
+{
+  "term": "kernel trick",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "features",
+  "status": "established",
+  "definition": "a technique for algorithms that use examples only through inner products: each is replaced by a kernel function, equal to an inner product in a high-dimensional feature space, so the algorithm works in that space without computing its vectors.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ocw.mit.edu/courses/15-097-prediction-machine-learning-and-statistics-spring-2012/c80897854282a1fb65c3c99488f6ae50_MIT15_097S12_lec13.pdf",
+      "title": "Kernels, MIT 15.097 Course Notes (Cynthia Rudin)",
+      "publisher": "MIT OpenCourseWare",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4780/2018fa/lectures/lecturenote13.html",
+      "title": "Lecture 13: Kernels (CS4780 lecture notes)",
+      "publisher": "Cornell University",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

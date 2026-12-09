@@ -1,0 +1,35 @@
+{
+  "term": "mixture model",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "a probabilistic model that treats data as drawn from a weighted combination of component distributions, such as Gaussians, with nonnegative weights summing to one; equivalently, each observation comes from one component, picked at random by the weights.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1705.01505",
+      "title": "Introduction to finite mixtures (a chapter for the Handbook of Mixture Analysis), arXiv:1705.01505v4",
+      "publisher": "arXiv (Peter J. Green, University of Bristol and UTS Sydney)",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://www.stat.cmu.edu/~cshalizi/uADA/16/lectures/19.pdf",
+      "title": "Chapter 19: Mixture Models, Advanced Data Analysis from an Elementary Point of View (draft of 26 March 2016)",
+      "publisher": "Cosma Rohilla Shalizi, Carnegie Mellon University",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

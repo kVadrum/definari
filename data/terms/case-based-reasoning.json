@@ -1,0 +1,37 @@
+{
+  "term": "case-based reasoning",
+  "aliases": [
+    "CBR"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "an approach to problem solving that stores past problems and their solutions as cases and solves a fresh problem by retrieving similar cases, adapting them to it, evaluating and revising the solution, and deciding whether to store the fresh case.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://artint.info/2e/html2e/ArtInt2e.Ch7.S7.html",
+      "title": "Artificial Intelligence: Foundations of Computational Agents, 2nd ed., sec. 7.7 Case-Based Reasoning",
+      "publisher": "Cambridge University Press; free HTML by the authors (Poole and Mackworth, University of British Columbia)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://www.aiai.ed.ac.uk/project/cbr/cbrintro.html",
+      "title": "Introduction to Case-Based Reasoning (Stuart Aitken)",
+      "publisher": "Artificial Intelligence Applications Institute, University of Edinburgh",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

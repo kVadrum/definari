@@ -1,0 +1,35 @@
+{
+  "term": "linear model",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "supervised-methods",
+  "status": "contested",
+  "definition": "a model that is linear in its parameters, predicting from a weighted sum of the inputs, or of fixed functions of them, plus a constant. Usage varies: some include models, like logistic regression, that transform that sum.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://bookdown.org/peter_neal/math4081-lectures/Sec_LinearI.html",
+      "title": "Chapter 16: Introduction to Linear Models, MATH4081 Foundations of Statistics lecture notes",
+      "publisher": "University of Nottingham (Peter Neal)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary#linear-model",
+      "title": "Machine Learning Glossary: linear model",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

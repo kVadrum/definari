@@ -1,0 +1,37 @@
+{
+  "term": "t-SNE",
+  "aliases": [
+    "t-distributed stochastic neighbor embedding"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "unsupervised-methods",
+  "status": "established",
+  "definition": "a method for visualizing high-dimensional data by giving each data point a location in a two- or three-dimensional map, placed so that points likely to be neighbors in the original data are likely to be neighbors in the map.",
+  "note": null,
+  "origin": "van der Maaten and Hinton, 2008, as a variation of stochastic neighbor embedding (Hinton and Roweis, 2002)",
+  "sources": [
+    {
+      "url": "https://jmlr.org/papers/v9/vandermaaten08a.html",
+      "title": "Visualizing Data using t-SNE",
+      "publisher": "Journal of Machine Learning Research (van der Maaten, Hinton)",
+      "year": 2008,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/manifold.html",
+      "title": "2.2. Manifold learning (scikit-learn User Guide), section t-distributed Stochastic Neighbor Embedding (t-SNE)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

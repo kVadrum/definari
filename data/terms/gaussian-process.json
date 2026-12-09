@@ -1,0 +1,37 @@
+{
+  "term": "Gaussian process",
+  "aliases": [
+    "GP"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "probabilistic-models",
+  "status": "established",
+  "definition": "a collection of random variables, any finite number of which have a joint Gaussian distribution, completely specified by a mean function and a covariance function. In machine learning it serves as a distribution over functions, used for regression and classification.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://gaussianprocess.org/gpml/chapters/RW2.pdf",
+      "title": "Gaussian Processes for Machine Learning, Chapter 2: Regression",
+      "publisher": "MIT Press (Rasmussen, Williams)",
+      "year": 2006,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_gaussian-processes/gp-intro.html",
+      "title": "Introduction to Gaussian Processes, Dive into Deep Learning",
+      "publisher": "Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}

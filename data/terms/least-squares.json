@@ -1,0 +1,37 @@
+{
+  "term": "least squares",
+  "aliases": [
+    "least squares estimation"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a method for fitting a model to data by choosing the parameter values that minimize the sum of the squared differences between the observed values and the model's predictions. It applies to both linear and nonlinear models.",
+  "note": null,
+  "origin": "discovered independently by Carl Friedrich Gauss and Adrien-Marie Legendre around the beginning of the 19th century (Boyd and Vandenberghe)",
+  "sources": [
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd431.htm",
+      "title": "4.4.3.1. Least Squares, NIST/SEMATECH e-Handbook of Statistical Methods",
+      "publisher": "NIST",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-09",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~boyd/vmls/vmls.pdf",
+      "title": "Introduction to Applied Linear Algebra: Vectors, Matrices, and Least Squares, Chapter 12: Least squares",
+      "publisher": "Stephen Boyd (Stanford University) and Lieven Vandenberghe (UCLA)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-09",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-09",
+  "verified": "2026-12-09"
+}
