@@ -5,7 +5,7 @@
   "section": "foundations",
   "subsection": "probability-statistics",
   "status": "established",
-  "definition": "a method that estimates the score, the gradient of the log probability density, of noise-corrupted data; with Gaussian noise, its training target points each noisy point back toward its original. As noise shrinks, the estimate nears the clean data's score.",
+  "definition": "a method estimating the score, the gradient of the log-density, of noise-corrupted data; with Gaussian noise equal in every direction, its training target points each noisy point at its original. As noise shrinks, the estimate nears the clean data's score.",
   "note": null,
   "origin": "Vincent, 2011",
   "sources": [
