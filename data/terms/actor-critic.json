@@ -1,0 +1,37 @@
+{
+  "term": "actor-critic",
+  "aliases": [
+    "actor-critic methods"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "a family of reinforcement learning methods with two interacting parts: an actor, which improves the policy that chooses actions, and a critic, which estimates the value of that policy, its expected future reward, to guide the actor.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://sites.ualberta.ca/~szepesva/papers/RLAlgsInMDPs.pdf",
+      "title": "Algorithms for Reinforcement Learning, section 4.4: Actor-critic methods (author's draft of the Synthesis Lectures volume)",
+      "publisher": "Morgan & Claypool, Synthesis Lectures on Artificial Intelligence and Machine Learning (Szepesvári); author-hosted at the University of Alberta",
+      "year": 2009,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://web.mit.edu/6.7920/www/lectures/lec_14.pdf",
+      "title": "Actor-critic Methods: Bringing together value-based and policy-based RL (lecture 14 slides)",
+      "publisher": "MIT 6.7920 Reinforcement Learning: Foundations and Methods (Wu)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

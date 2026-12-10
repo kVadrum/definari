@@ -1,0 +1,37 @@
+{
+  "term": "inverse reinforcement learning",
+  "aliases": [
+    "IRL"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "the problem of inferring the reward function an agent is optimizing, the rule scoring how good its actions are, from its observed behavior or policy, often assumed optimal. Many different reward functions can fit the same behavior.",
+  "note": null,
+  "origin": "characterized informally by Russell, 1998, as cited by Ng and Russell, 2000",
+  "sources": [
+    {
+      "url": "https://aima.eecs.berkeley.edu/~russell/papers/ml00-irl.pdf",
+      "title": "Algorithms for Inverse Reinforcement Learning",
+      "publisher": "Proceedings of the Seventeenth International Conference on Machine Learning, ICML 2000 (Ng, Russell); author-hosted at UC Berkeley",
+      "year": 2000,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1806.06877",
+      "title": "A Survey of Inverse Reinforcement Learning: Challenges, Methods and Progress",
+      "publisher": "arXiv; published in Artificial Intelligence (Arora, Doshi)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "Monte Carlo tree search",
+  "aliases": [
+    "MCTS"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "an algorithm that chooses an action by growing a search tree selectively: each round it descends the tree to a leaf, adds a node, simulates play to the end, often at random, and passes the result back up.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/games/monte-carlo.html",
+      "title": "3.5 Monte Carlo Tree Search",
+      "publisher": "UC Berkeley, CS 188 Introduction to Artificial Intelligence (course textbook)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://web.mit.edu/6.7920/www/lectures/lec_20.pdf",
+      "title": "Monte Carlo Tree Search and Go (lecture 20 slides)",
+      "publisher": "MIT 6.7920 Reinforcement Learning: Foundations and Methods (Wu)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

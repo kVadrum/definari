@@ -1,0 +1,35 @@
+{
+  "term": "environment",
+  "aliases": [],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "fundamentals",
+  "status": "established",
+  "definition": "in reinforcement learning, the world an agent interacts with: at each step it takes the agent's action and responds with an observation of its state, possibly partial, and a reward, a number signaling how well the agent is doing.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://davidstarsilver.wordpress.com/wp-content/uploads/2025/04/intro_rl.pdf",
+      "title": "Lecture 1: Introduction to Reinforcement Learning (slides), 'Agent and Environment'",
+      "publisher": "UCL Course on Reinforcement Learning (Silver); author-hosted",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+      "title": "Part 1: Key Concepts in RL",
+      "publisher": "Spinning Up in Deep RL (educational documentation)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

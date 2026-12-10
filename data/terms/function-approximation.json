@@ -1,0 +1,35 @@
+{
+  "term": "function approximation",
+  "aliases": [],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "in reinforcement learning, representing a value function, an estimate of future reward, as a function with learned parameters, like a neural network, instead of a table listing a value for every state, so large state spaces can be handled.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://sites.ualberta.ca/~szepesva/papers/RLAlgsInMDPs.pdf",
+      "title": "Algorithms for Reinforcement Learning, chapter 1: Overview (author's draft of the Synthesis Lectures volume)",
+      "publisher": "Morgan & Claypool, Synthesis Lectures on Artificial Intelligence and Machine Learning (Szepesvári); author-hosted at the University of Alberta",
+      "year": 2009,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://introml.mit.edu/notes/reinforcement_learning.html",
+      "title": "12 Reinforcement Learning, section 12.2: Q-learning with function approximation",
+      "publisher": "MIT 6.390 Introduction to Machine Learning (course notes)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

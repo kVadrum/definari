@@ -1,0 +1,46 @@
+{
+  "term": "value-based reinforcement learning",
+  "aliases": [
+    "value-based methods"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "reinforcement learning methods that learn a value function, estimating the future reward of each state or action, rather than a separate policy; the agent typically acts by picking the action with the highest estimated value, as in Q-learning.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://introml.mit.edu/notes/reinforcement_learning.html",
+      "title": "12 Reinforcement Learning, section 12.1.1: Model-free methods",
+      "publisher": "MIT 6.390 Introduction to Machine Learning (course notes)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://www.ias.tu-darmstadt.de/uploads/Site/EditPublication/PolicySearchReview.pdf",
+      "title": "A Survey on Policy Search for Robotics, section 1.1",
+      "publisher": "Foundations and Trends in Robotics (Deisenroth, Neumann, Peters); author-hosted at TU Darmstadt",
+      "year": 2013,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://davidstarsilver.wordpress.com/wp-content/uploads/2025/04/intro_rl.pdf",
+      "title": "Lecture 1: Introduction to Reinforcement Learning (slides), 'Categorizing RL agents (1)'",
+      "publisher": "UCL Course on Reinforcement Learning (Silver); author-hosted",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

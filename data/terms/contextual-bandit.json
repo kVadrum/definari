@@ -1,0 +1,35 @@
+{
+  "term": "contextual bandit",
+  "aliases": [],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "exploration",
+  "status": "established",
+  "definition": "a multi-armed bandit problem in which, before each choice, the learner observes side information, called the context, such as details about a user, that may help predict each action's reward; the best action can differ from one context to another.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://tor-lattimore.com/downloads/book/book.pdf",
+      "title": "Bandit Algorithms (free online edition), chapter 18: Contextual Bandits",
+      "publisher": "Cambridge University Press (Lattimore, Szepesvári)",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1003.0146",
+      "title": "A Contextual-Bandit Approach to Personalized News Article Recommendation",
+      "publisher": "Proceedings of WWW 2010 / arXiv (Li, Chu, Langford, Schapire)",
+      "year": 2010,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

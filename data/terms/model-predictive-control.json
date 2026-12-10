@@ -1,0 +1,38 @@
+{
+  "term": "model predictive control",
+  "aliases": [
+    "MPC",
+    "receding horizon control"
+  ],
+  "scope": null,
+  "section": "robotics",
+  "subsection": "planning-control",
+  "status": "established",
+  "definition": "a control method that, at each time step, uses a model to plan the system's inputs over a fixed number of steps ahead, minimizing a cost, then applies only the first planned input and repeats from the newly measured state.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://underactuated.mit.edu/trajopt.html",
+      "title": "Underactuated Robotics, Ch. 10 Trajectory Optimization, section 'Model-Predictive Control'",
+      "publisher": "MIT course notes (Tedrake)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/class/ee364b/lectures/mpc_slides.pdf",
+      "title": "Model Predictive Control (lecture slides)",
+      "publisher": "Stanford University, EE364b Convex Optimization II (Boyd)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

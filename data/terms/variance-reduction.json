@@ -1,0 +1,35 @@
+{
+  "term": "variance reduction",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "methods that make a Monte Carlo estimate less variable from run to run without taking more samples, by recasting the problem as one with the same answer but lower variance, such as stratification and control variates.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://artowen.su.domains/mc/Ch-var-basic.pdf",
+      "title": "Monte Carlo theory, methods and examples, chapter 8: Variance reduction",
+      "publisher": "Art B. Owen, author-hosted book (Stanford University)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://www.jmlr.org/papers/v5/greensmith04a.html",
+      "title": "Variance Reduction Techniques for Gradient Estimates in Reinforcement Learning",
+      "publisher": "Journal of Machine Learning Research 5 (Greensmith, Bartlett, Baxter)",
+      "year": 2004,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

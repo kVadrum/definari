@@ -1,0 +1,35 @@
+{
+  "term": "policy search",
+  "aliases": [],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "methods in reinforcement learning and control that give a policy adjustable parameters and search those parameters directly for values that perform well, typically without learning a value function, an estimate of future reward. Policy gradient methods are one kind.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://underactuated.mit.edu/policy_search.html",
+      "title": "Underactuated Robotics, Ch. 11 Policy Search",
+      "publisher": "MIT course notes (Tedrake)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://www.ias.tu-darmstadt.de/uploads/Site/EditPublication/PolicySearchReview.pdf",
+      "title": "A Survey on Policy Search for Robotics",
+      "publisher": "Foundations and Trends in Robotics (Deisenroth, Neumann, Peters); author-hosted at TU Darmstadt",
+      "year": 2013,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

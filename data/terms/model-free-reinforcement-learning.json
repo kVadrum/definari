@@ -1,0 +1,47 @@
+{
+  "term": "model-free reinforcement learning",
+  "aliases": [
+    "model-free RL",
+    "model-free methods"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "reinforcement learning in which the agent learns what states and actions are worth, or a policy, directly from experience, without learning a model of its environment that predicts the next state and reward each action leads to, as in Q-learning.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://inst.eecs.berkeley.edu/~cs188/textbook/rl/rl.html",
+      "title": "5.1 Reinforcement Learning",
+      "publisher": "UC Berkeley, CS 188 Introduction to Artificial Intelligence (course textbook)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://introml.mit.edu/notes/reinforcement_learning.html",
+      "title": "12 Reinforcement Learning, section 12.1.1: Model-free methods",
+      "publisher": "MIT 6.390 Introduction to Machine Learning (course notes)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://davidstarsilver.wordpress.com/wp-content/uploads/2025/04/intro_rl.pdf",
+      "title": "Lecture 1: Introduction to Reinforcement Learning (slides), 'Categorizing RL agents (2)'",
+      "publisher": "UCL Course on Reinforcement Learning (Silver); author-hosted",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

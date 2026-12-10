@@ -1,0 +1,37 @@
+{
+  "term": "SARSA",
+  "aliases": [
+    "state–action–reward–state–action"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "a reinforcement learning method that learns how much each action is worth in each state, updating each estimate toward the reward received plus the estimated worth of the next action the agent takes, unlike Q-learning, which uses the highest-valued action.",
+  "note": null,
+  "origin": "Rummery and Niranjan, 1994; the name comes from the current state, current action, next reward, next state and next action each update uses (Szepesvári)",
+  "sources": [
+    {
+      "url": "https://sites.ualberta.ca/~szepesva/papers/RLAlgsInMDPs.pdf",
+      "title": "Algorithms for Reinforcement Learning, section 4.4.1: Implementing a critic (author's draft of the Synthesis Lectures volume)",
+      "publisher": "Morgan & Claypool, Synthesis Lectures on Artificial Intelligence and Machine Learning (Szepesvári); author-hosted at the University of Alberta",
+      "year": 2009,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://web.mit.edu/6.7920/www/lectures/lec_9.pdf",
+      "title": "Model-free Policy Learning (lecture 9 slides), 'Terminology: on-policy vs off-policy learning'",
+      "publisher": "MIT 6.7920 Reinforcement Learning: Foundations and Methods (Wu)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

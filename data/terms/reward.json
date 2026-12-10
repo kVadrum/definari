@@ -1,0 +1,35 @@
+{
+  "term": "reward",
+  "aliases": [],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "fundamentals",
+  "status": "established",
+  "definition": "in reinforcement learning, the number an agent receives from its environment after each action, signaling how well it is doing at that step; the agent's goal is to maximize the expected sum of these numbers over time.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://davidstarsilver.wordpress.com/wp-content/uploads/2025/04/intro_rl.pdf",
+      "title": "Lecture 1: Introduction to Reinforcement Learning (slides), 'Rewards'",
+      "publisher": "UCL Course on Reinforcement Learning (Silver); author-hosted",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+      "title": "Part 1: Key Concepts in RL",
+      "publisher": "Spinning Up in Deep RL (educational documentation)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

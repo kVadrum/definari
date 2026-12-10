@@ -1,0 +1,37 @@
+{
+  "term": "Thompson sampling",
+  "aliases": [
+    "posterior sampling"
+  ],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "exploration",
+  "status": "established",
+  "definition": "an algorithm for sequential decisions under uncertainty, such as bandit problems: each round it samples a possible environment from its posterior, its beliefs updated by the data so far, and takes the action that would be best there.",
+  "note": null,
+  "origin": "proposed by Thompson in 1933, as the first algorithm for bandits (Lattimore and Szepesvári)",
+  "sources": [
+    {
+      "url": "https://tor-lattimore.com/downloads/book/book.pdf",
+      "title": "Bandit Algorithms (free online edition), chapter 36: Thompson Sampling",
+      "publisher": "Cambridge University Press (Lattimore, Szepesvári)",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1707.02038",
+      "title": "A Tutorial on Thompson Sampling",
+      "publisher": "Foundations and Trends in Machine Learning (Russo, Van Roy, Kazerouni, Osband, Wen)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}
