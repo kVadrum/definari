@@ -1,0 +1,35 @@
+{
+  "term": "parallel scan",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a parallel algorithm computing all running totals of a sequence, under addition or any operation where grouping does not matter, in time logarithmic in its length given enough processors. It lets linear recurrent networks run in parallel over a sequence.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.cmu.edu/~guyb/papers/Ble93.pdf",
+      "title": "Prefix Sums and Their Applications",
+      "publisher": "Carnegie Mellon University (Guy E. Blelloch; author-hosted book chapter)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1709.04057",
+      "title": "Parallelizing Linear Recurrent Neural Nets Over Sequence Length",
+      "publisher": "arXiv (Martin, Cundy; UC Berkeley); ICLR 2018",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

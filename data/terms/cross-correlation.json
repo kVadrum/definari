@@ -1,0 +1,35 @@
+{
+  "term": "cross-correlation",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "convolutional",
+  "status": "established",
+  "definition": "an operation that slides one array, such as a kernel, across another, such as an image, summing the products of the overlapping values at each position. Strict convolution flips the kernel; deep learning's convolutional layers often compute this operation instead.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_convolutional-neural-networks/conv-layer.html",
+      "title": "6.2 Convolutions for Images, Dive into Deep Learning",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.05133",
+      "title": "Lecture Notes: Neural Network Architectures",
+      "publisher": "arXiv (Evelyn Herberg, Heidelberg University)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

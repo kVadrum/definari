@@ -1,0 +1,37 @@
+{
+  "term": "contractive autoencoder",
+  "aliases": [
+    "CAE"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "an autoencoder trained to reconstruct its input while also minimizing how sensitive its encoded representation is to small input changes, measured by squared partial derivatives, which encourages features robust to such changes.",
+  "note": null,
+  "origin": "Rifai, Vincent, Muller, Glorot and Bengio, 2011",
+  "sources": [
+    {
+      "url": "https://icml.cc/2011/papers/455_icmlpaper.pdf",
+      "title": "Contractive Auto-Encoders: Explicit Invariance During Feature Extraction",
+      "publisher": "Proceedings of the 28th International Conference on Machine Learning (Rifai, Vincent, Muller, Glorot, Bengio)",
+      "year": 2011,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2003.05991",
+      "title": "Autoencoders",
+      "publisher": "arXiv (Bank, Koenigstein, Giryes; Tel Aviv University)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

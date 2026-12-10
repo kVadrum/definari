@@ -1,0 +1,37 @@
+{
+  "term": "transposed convolution",
+  "aliases": [
+    "fractionally strided convolution"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "convolutional",
+  "status": "established",
+  "definition": "an operation in neural networks that increases, or upsamples, the spatial size of its input, going the opposite way to a convolution with the same pattern of connections. Its name comes from multiplying by the transpose of that convolution's matrix.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_computer-vision/transposed-conv.html",
+      "title": "Dive into Deep Learning, 20.10 Transposed Convolution",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1603.07285",
+      "title": "A guide to convolution arithmetic for deep learning",
+      "publisher": "arXiv (Dumoulin, Visin; MILA, Université de Montréal and Politecnico di Milano)",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

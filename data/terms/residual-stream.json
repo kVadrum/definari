@@ -1,0 +1,35 @@
+{
+  "term": "residual stream",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "attention-transformers",
+  "status": "established",
+  "definition": "in a transformer, the vector carried through the layers at each token position, starting as the token's embedding: each attention and feedforward layer reads its input from it and adds its output back.",
+  "note": null,
+  "origin": "Elhage et al., 2021",
+  "sources": [
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "title": "A Mathematical Framework for Transformer Circuits",
+      "publisher": "Transformer Circuits Thread (Elhage, Nanda, Olsson, et al.)",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/7.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, August 19, 2026), Chapter 7: Transformers and Pretraining, section 7.2 Transformer Blocks",
+      "publisher": "Stanford University (Daniel Jurafsky and James H. Martin)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

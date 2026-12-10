@@ -1,0 +1,37 @@
+{
+  "term": "denoising autoencoder",
+  "aliases": [
+    "DAE"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "an autoencoder trained to reconstruct each clean input from a deliberately corrupted copy of it, for example with random noise added or some values set to zero, which pushes it to learn features useful for undoing the corruption.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://jmlr.org/papers/v11/vincent10a.html",
+      "title": "Stacked Denoising Autoencoders: Learning Useful Representations in a Deep Network with a Local Denoising Criterion",
+      "publisher": "Journal of Machine Learning Research (Vincent, Larochelle, Lajoie, Bengio, Manzagol)",
+      "year": 2010,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2003.05991",
+      "title": "Autoencoders",
+      "publisher": "arXiv (Bank, Koenigstein, Giryes; Tel Aviv University)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

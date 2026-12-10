@@ -1,0 +1,35 @@
+{
+  "term": "linear attention",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "attention-transformers",
+  "status": "established",
+  "definition": "a variant of attention that replaces softmax similarity with a dot product of queries and keys, each often first transformed by a chosen function, so matrix products can be reordered and cost grows linearly with sequence length, not quadratically.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2006.16236",
+      "title": "Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention (ICML 2020)",
+      "publisher": "arXiv (Katharopoulos, Vyas, Pappas, Fleuret)",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2312.06635",
+      "title": "Gated Linear Attention Transformers with Hardware-Efficient Training",
+      "publisher": "arXiv (Yang, Wang, Shen, Panda, Kim; MIT and MIT-IBM Watson AI Lab)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "receptive field",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "convolutional",
+  "status": "established",
+  "definition": "in a convolutional neural network, the region of the input image, or of an earlier layer, whose values can influence a given unit's output. It widens as layers are stacked; the term is borrowed from neurophysiology.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_convolutional-neural-networks/conv-layer.html",
+      "title": "Dive into Deep Learning, 6.2 Convolutions for Images (6.2.4 Feature Maps and Receptive Fields)",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://cs231n.github.io/convolutional-networks/",
+      "title": "CS231n Convolutional Neural Networks for Visual Recognition: Convolutional Neural Networks (course notes)",
+      "publisher": "Stanford University CS231n",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

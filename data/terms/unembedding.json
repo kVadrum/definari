@@ -1,0 +1,38 @@
+{
+  "term": "unembedding",
+  "aliases": [
+    "unembedding layer",
+    "unembedding matrix"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "attention-transformers",
+  "status": "established",
+  "definition": "in a transformer language model, the final linear layer that maps each position's output vector back onto the vocabulary, giving one score, or logit, for every possible token. Its weights are often the transposed embedding matrix.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/7.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, August 19, 2026), Chapter 7: Transformers and Pretraining, section 7.5 The Language Modeling Head",
+      "publisher": "Stanford University (Daniel Jurafsky and James H. Martin)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "title": "A Mathematical Framework for Transformer Circuits",
+      "publisher": "Transformer Circuits Thread (Elhage, Nanda, Olsson, et al.)",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

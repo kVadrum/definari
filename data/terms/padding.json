@@ -1,0 +1,35 @@
+{
+  "term": "padding",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "convolutional",
+  "status": "established",
+  "definition": "in convolutional neural networks, adding extra values, usually zeros, around the border of an input, such as an image, before a convolution, so that its edges are not trimmed away and the output can keep the input's size.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_convolutional-neural-networks/padding-and-strides.html",
+      "title": "Dive into Deep Learning, 6.3 Padding, Stride, and Dilation (6.3.1 Padding)",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1603.07285",
+      "title": "A guide to convolution arithmetic for deep learning",
+      "publisher": "arXiv (Dumoulin, Visin; MILA, Université de Montréal and Politecnico di Milano)",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

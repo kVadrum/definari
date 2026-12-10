@@ -1,0 +1,37 @@
+{
+  "term": "radial basis function network",
+  "aliases": [
+    "RBF network"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "graph-other",
+  "status": "established",
+  "definition": "a feedforward neural network, typically with one hidden layer, whose hidden units each apply a radial basis function, such as a Gaussian, to the input's distance from the unit's center, and whose outputs are weighted sums of those values.",
+  "note": null,
+  "origin": "Broomhead and Lowe, 1988, and Moody and Darken, 1989 (first to use radial basis functions in designing neural networks)",
+  "sources": [
+    {
+      "url": "https://users.metu.edu.tr/halici/543LectureNotes/presentation-pdf/ch9P.pdf",
+      "title": "EE543 Artificial Neural Networks, Chapter IX: Radial Basis Function Networks (lecture notes, 12/12/2005)",
+      "publisher": "Middle East Technical University, Department of Electrical and Electronics Engineering (Ugur Halici)",
+      "year": 2005,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://johnbullinaria.github.io/INC/l13.pdf",
+      "title": "Radial Basis Function Networks: Introduction, Neural Computation Lecture 13",
+      "publisher": "John A. Bullinaria (author-hosted course notes)",
+      "year": 2015,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "discriminator",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "in a generative adversarial network, the network trained to tell real data from samples made by the generator, its rival network, by estimating the probability that an input is real; the generator is trained to make it err.",
+  "note": null,
+  "origin": "Goodfellow et al., 2014, as part of the generative adversarial network",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1406.2661",
+      "title": "Generative Adversarial Networks",
+      "publisher": "arXiv (Goodfellow, Pouget-Abadie, Mirza, Xu, Warde-Farley, Ozair, Courville, Bengio)",
+      "year": 2014,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary: discriminator",
+      "publisher": "Google for Developers (Machine Learning Education)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

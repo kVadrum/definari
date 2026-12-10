@@ -1,0 +1,35 @@
+{
+  "term": "wake-sleep algorithm",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "an unsupervised learning algorithm for a layered network whose units fire at random, with bottom-up recognition and top-down generative connections: in a wake phase, recognition drives the units and the generative connections learn; in a sleep phase, the reverse.",
+  "note": null,
+  "origin": "Hinton, Dayan, Frey and Neal, 1995",
+  "sources": [
+    {
+      "url": "https://www.cs.toronto.edu/~hinton/absps/ws.pdf",
+      "title": "The wake-sleep algorithm for unsupervised neural networks (author's copy of the paper published in Science 268, 1995)",
+      "publisher": "Geoffrey E. Hinton, University of Toronto (author-hosted; Hinton, Dayan, Frey, Neal)",
+      "year": 1995,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1406.2751",
+      "title": "Reweighted Wake-Sleep",
+      "publisher": "arXiv (Bornschein, Bengio; University of Montreal); ICLR 2015",
+      "year": 2015,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

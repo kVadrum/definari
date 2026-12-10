@@ -1,0 +1,37 @@
+{
+  "term": "energy-based model",
+  "aliases": [
+    "EBM"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "a model that assigns each configuration of its variables a number, its energy, lower for more compatible or more probable configurations. Unlike most probabilistic models, it need not make its scores sum to one, a normalization that can be intractable.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs.nyu.edu/~yann/2011f-G22-2565-001/diglib/lecun-06.pdf",
+      "title": "A Tutorial on Energy-Based Learning (v1.0, in Predicting Structured Data, MIT Press)",
+      "publisher": "LeCun, Chopra, Hadsell, Ranzato, Huang; Courant Institute, New York University (author-hosted)",
+      "year": 2006,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2101.03288",
+      "title": "How to Train Your Energy-Based Models",
+      "publisher": "arXiv (Song, Kingma)",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

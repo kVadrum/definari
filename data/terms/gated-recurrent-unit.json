@@ -1,0 +1,37 @@
+{
+  "term": "gated recurrent unit",
+  "aliases": [
+    "GRU"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "sequence-models",
+  "status": "established",
+  "definition": "a recurrent neural network unit with two gates: a reset gate sets how much of the previous state enters a candidate state, and an update gate blends the two. Unlike long short-term memory, it has no separate memory cell.",
+  "note": null,
+  "origin": "Cho et al., 2014",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1412.3555",
+      "title": "Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling",
+      "publisher": "arXiv (Chung, Gulcehre, Cho, Bengio)",
+      "year": 2014,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_recurrent-modern/gru.html",
+      "title": "12.1 Gated Recurrent Networks (12.1.3 Gated Recurrent Units), Dive into Deep Learning",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

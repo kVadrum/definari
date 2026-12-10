@@ -1,0 +1,35 @@
+{
+  "term": "score matching",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a method for fitting a probability model whose density is known only up to a constant factor: it minimizes the expected squared distance between the model's and the data's score, the gradient of the log-density with respect to the data.",
+  "note": null,
+  "origin": "Hyvärinen, 2005",
+  "sources": [
+    {
+      "url": "https://jmlr.org/papers/v6/hyvarinen05a.html",
+      "title": "Estimation of Non-Normalized Statistical Models by Score Matching",
+      "publisher": "Journal of Machine Learning Research 6 (Hyvärinen)",
+      "year": 2005,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_mdl-information-theory/mdl-scores.html",
+      "title": "Dive into Deep Learning, 25.5 Score-Based Comparisons (25.5.2.1 Score Matching)",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

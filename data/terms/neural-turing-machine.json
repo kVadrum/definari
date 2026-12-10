@@ -1,0 +1,37 @@
+{
+  "term": "neural Turing machine",
+  "aliases": [
+    "NTM"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "sequence-models",
+  "status": "established",
+  "definition": "a neural network coupled to an external memory that it reads from and writes to through attention, which keeps the system differentiable, so it can be trained by gradient descent. It can learn simple algorithms, such as sorting, from examples.",
+  "note": null,
+  "origin": "Graves, Wayne and Danihelka, 2014",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1410.5401",
+      "title": "Neural Turing Machines",
+      "publisher": "arXiv (Graves, Wayne, Danihelka)",
+      "year": 2014,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2312.06141",
+      "title": "Survey on Memory-Augmented Neural Networks: Cognitive Insights to AI Applications",
+      "publisher": "arXiv (Khosla, Zhu, He; University of Illinois Urbana-Champaign)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

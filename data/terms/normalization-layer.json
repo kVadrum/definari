@@ -1,0 +1,35 @@
+{
+  "term": "normalization layer",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "building-blocks",
+  "status": "established",
+  "definition": "a neural network layer that rescales the values passing through it, typically to zero mean and unit variance, with the mean and variance taken over a chosen group of entries, such as a minibatch or one example's features.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_convolutional-modern/batch-norm.html",
+      "title": "Dive into Deep Learning, 7.3 Normalization Layers (7.3.4 Normalization without Batch Statistics)",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2507.04709",
+      "title": "Spooky Action at a Distance: Normalization Layers Enable Side-Channel Spatial Communication",
+      "publisher": "arXiv (Pfrommer, Ma, Huang, Sojoudi; University of California, Berkeley)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

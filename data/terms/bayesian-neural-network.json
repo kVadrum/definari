@@ -1,0 +1,44 @@
+{
+  "term": "Bayesian neural network",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "graph-other",
+  "status": "established",
+  "definition": "a neural network that treats its weights as uncertain, with a probability distribution over their values rather than fixed values; Bayesian inference updates it with the training data, and predictions average over it, giving a measure of uncertainty.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://glizen.com/radfordneal/ftp/thesis.pdf",
+      "title": "Bayesian Learning for Neural Networks (PhD thesis)",
+      "publisher": "Radford M. Neal, University of Toronto (author-hosted thesis)",
+      "year": 1995,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2007.06823",
+      "title": "Hands-on Bayesian Neural Networks -- a Tutorial for Deep Learning Users",
+      "publisher": "arXiv (Jospin, Buntine, Boussaid, Laga, Bennamoun); IEEE Computational Intelligence Magazine 17(2), 2022",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary: Bayesian neural network",
+      "publisher": "Google for Developers (Machine Learning Education)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

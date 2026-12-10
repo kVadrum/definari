@@ -1,0 +1,35 @@
+{
+  "term": "denoising score matching",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a method that estimates the score, the gradient of the log probability density, of noise-corrupted data; with Gaussian noise, a model learns to point noisy points back toward their originals. As noise shrinks, this nears the clean data's score.",
+  "note": null,
+  "origin": "Vincent, 2011",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1162/NECO_a_00142",
+      "title": "A connection between score matching and denoising autoencoders",
+      "publisher": "Neural Computation (Vincent)",
+      "year": 2011,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1907.05600",
+      "title": "Generative Modeling by Estimating Gradients of the Data Distribution (NeurIPS 2019)",
+      "publisher": "arXiv (Song, Ermon; Stanford University)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

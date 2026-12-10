@@ -1,0 +1,37 @@
+{
+  "term": "echo state network",
+  "aliases": [
+    "ESN"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "sequence-models",
+  "status": "established",
+  "definition": "a recurrent neural network whose internal connections, often sparse and random, form a fixed reservoir of dynamics; its input and internal weights stay untrained, and only the output weights are learned, typically by linear regression, making training fast.",
+  "note": null,
+  "origin": "Jaeger, 2001",
+  "sources": [
+    {
+      "url": "https://www.ai.rug.nl/minds/uploads/EchoStatesTechRep.pdf",
+      "title": "The “echo state” approach to analysing and training recurrent neural networks – with an Erratum note (corrected version of GMD Report 148, 2001)",
+      "publisher": "Herbert Jaeger, German National Research Center for Information Technology (GMD Report 148); hosted by the MINDS group, University of Groningen",
+      "year": 2001,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1808.04962",
+      "title": "Recent Advances in Physical Reservoir Computing: A Review",
+      "publisher": "arXiv (Tanaka, Yamane, Héroux, Nakane, Kanazawa, Takeda, Numata, Nakano, Hirose; University of Tokyo and IBM Research – Tokyo); Neural Networks 115, 2019",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

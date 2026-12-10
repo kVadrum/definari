@@ -1,0 +1,37 @@
+{
+  "term": "sequence-to-sequence learning",
+  "aliases": [
+    "sequence transduction"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "sequence-models",
+  "status": "established",
+  "definition": "learning to map an input sequence to an output sequence of possibly different length, whose positions need not line up, as in translating a sentence or transcribing speech. It is often done with an encoder-decoder model.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_recurrent-modern/seq2seq.html",
+      "title": "Dive into Deep Learning, 12.2 Sequence-to-Sequence Learning",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1409.3215",
+      "title": "Sequence to Sequence Learning with Neural Networks",
+      "publisher": "arXiv (Sutskever, Vinyals, Le)",
+      "year": 2014,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

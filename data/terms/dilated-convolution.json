@@ -1,0 +1,37 @@
+{
+  "term": "dilated convolution",
+  "aliases": [
+    "atrous convolution"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "convolutional",
+  "status": "established",
+  "definition": "a convolution whose filter is applied to input values spaced a fixed step apart, the dilation factor or rate, instead of adjacent ones, so it covers a wider region without more weights; a factor of 1 gives ordinary convolution.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1511.07122",
+      "title": "Multi-Scale Context Aggregation by Dilated Convolutions (ICLR 2016)",
+      "publisher": "arXiv (Yu, Koltun)",
+      "year": 2015,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1603.07285",
+      "title": "A guide to convolution arithmetic for deep learning",
+      "publisher": "arXiv (Dumoulin, Visin; Université de Montréal and Politecnico di Milano)",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "vector quantization",
+  "aliases": [
+    "VQ"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "unsupervised-methods",
+  "status": "established",
+  "definition": "representing each data vector by the nearest of a fixed, finite set of vectors, called codewords, that form a codebook, so that only the codeword's index needs to be stored or sent. It is closely related to k-means clustering.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.stats.ox.ac.uk/~teh/teaching/MS1b/l03c-vq.pdf",
+      "title": "MS1b Statistical Data Mining, lecture slides: Vector Quantisation",
+      "publisher": "University of Oxford, Department of Statistics (Yee Whye Teh)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://web.engr.oregonstate.edu/~thinhq/teaching/ece499/spring06/vector_quantization.pdf",
+      "title": "Lecture 13: Vector Quantization (ECE 499, Spring 2006)",
+      "publisher": "Oregon State University (Thinh Nguyen)",
+      "year": 2006,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}
