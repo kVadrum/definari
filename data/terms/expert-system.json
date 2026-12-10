@@ -7,7 +7,7 @@
   "status": "established",
   "definition": "a computer system that solves problems in a specialized domain, such as medical diagnosis, by applying an inference engine, a reasoning algorithm, to human knowledge, often elicited from experts, that is stored separately in a knowledge base.",
   "note": null,
-  "origin": "came to prominence in the 1970s and 1980s; Heuristic DENDRAL, begun at Stanford University in 1965, is one of the first systems associated with the phrase",
+  "origin": "came to prominence in the 1970s and 1980s; Heuristic DENDRAL, from a project begun at Stanford University in 1965, is one of the first systems associated with the phrase",
   "sources": [
     {
       "url": "https://artint.info/3e/html/ArtInt3e.Ch1.S2.html",
