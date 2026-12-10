@@ -7,7 +7,7 @@
   "section": "reinforcement-learning",
   "subsection": "methods",
   "status": "established",
-  "definition": "an algorithm that chooses an action by growing a search tree selectively: each round it descends the tree to a leaf, adds a node, simulates play to the end, often at random, and passes the result back up.",
+  "definition": "an algorithm that chooses an action by growing a search tree selectively, repeatedly descending to a leaf, adding a node, evaluating it by simulated play to the end or a learned value function, and passing the result back up.",
   "note": null,
   "origin": null,
   "sources": [
