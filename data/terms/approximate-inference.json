@@ -5,7 +5,7 @@
   "section": "classical-ml",
   "subsection": "probabilistic-models",
   "status": "established",
-  "definition": "computing what a probabilistic model implies about unobserved variables given observed ones, such as their probabilities, only approximately, because exact computation is often too costly. Its two broad families are sampling methods and variational methods, which fit a simpler distribution.",
+  "definition": "computing what a probabilistic model implies about unobserved variables given observed ones, such as their probabilities, only approximately, because exact computation is often too costly. Common approaches include sampling methods and variational methods, which fit a simpler distribution.",
   "note": null,
   "origin": null,
   "sources": [

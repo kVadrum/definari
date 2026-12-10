@@ -7,7 +7,7 @@
   "section": "foundations",
   "subsection": "probability-statistics",
   "status": "established",
-  "definition": "a continuous probability distribution whose density curve is a symmetric bell shape, set by two parameters: the mean, which fixes its center, and the variance, which sets its width. Sums of many independent random quantities tend to follow it.",
+  "definition": "a continuous probability distribution whose density curve is a symmetric bell shape, set by two parameters: the mean, which fixes its center, and the variance, which sets its width. Sums of many independent, finite-variance random quantities tend toward it.",
   "note": null,
   "origin": null,
   "sources": [

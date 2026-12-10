@@ -8,7 +8,7 @@
   "section": "classical-ml",
   "subsection": "probabilistic-models",
   "status": "established",
-  "definition": "a probabilistic model that uses a graph to describe a probability distribution over many random variables: each node stands for a variable, and the edges, directed or undirected, encode the conditional independence relationships among them.",
+  "definition": "a probabilistic model that uses a graph to describe a probability distribution over many random variables: nodes typically stand for the variables, and the edges, directed or undirected, encode the conditional independence relationships among them.",
   "note": null,
   "origin": null,
   "sources": [

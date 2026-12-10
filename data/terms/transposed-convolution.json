@@ -7,7 +7,7 @@
   "section": "neural-networks",
   "subsection": "convolutional",
   "status": "established",
-  "definition": "an operation in neural networks that increases, or upsamples, the spatial size of its input, going the opposite way to a convolution with the same pattern of connections. Its name comes from multiplying by the transpose of that convolution's matrix.",
+  "definition": "an operation in neural networks that reverses the shape change of a convolution with the same pattern of connections, often to upsample, or enlarge, its input. Its name comes from multiplying by the transpose of that convolution's matrix.",
   "note": null,
   "origin": null,
   "sources": [

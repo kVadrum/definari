@@ -8,7 +8,7 @@
   "section": "foundations",
   "subsection": "optimization",
   "status": "established",
-  "definition": "conditions on a constrained optimization problem's solution: the constraints hold, the Lagrange multipliers of inequality constraints are nonnegative and zero unless their constraint is tight, and the Lagrangian's gradient is zero. For convex problems they are generally equivalent to optimality.",
+  "definition": "conditions on a constrained optimization problem's solution: constraints hold, inequality constraints' Lagrange multipliers are nonnegative, each zero unless its constraint is tight, and the Lagrangian's gradient vanishes. For convex problems they suffice for optimality, and are necessary under mild conditions.",
   "note": null,
   "origin": "First published by Kuhn and Tucker in 1951; Karush had them in his unpublished master's thesis of 1939",
   "sources": [
