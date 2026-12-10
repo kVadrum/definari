@@ -5,7 +5,7 @@
   "section": "reinforcement-learning",
   "subsection": "fundamentals",
   "status": "established",
-  "definition": "in reinforcement learning, the number an agent receives from its environment after each action, signaling how well it is doing at that step; the agent's goal is to maximize the expected sum of these numbers over time.",
+  "definition": "in reinforcement learning, the number an agent receives from its environment after each action, signaling how well it is doing at that step; the agent's goal is to maximize the expected sum of these numbers over time, often discounted.",
   "note": null,
   "origin": null,
   "sources": [

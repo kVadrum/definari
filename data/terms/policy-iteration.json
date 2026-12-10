@@ -5,7 +5,7 @@
   "section": "reinforcement-learning",
   "subsection": "methods",
   "status": "established",
-  "definition": "a method for finding an optimal policy in a Markov decision process by repeating two steps until the policy stops changing: compute each state's expected future reward under the current policy, then pick each state's best action by those values.",
+  "definition": "a method for finding an optimal policy in a Markov decision process: score each action in each state by its expected future reward under the current policy, switch to the best-scoring actions, and repeat until the policy stops changing.",
   "note": null,
   "origin": null,
   "sources": [

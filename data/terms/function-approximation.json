@@ -5,7 +5,7 @@
   "section": "reinforcement-learning",
   "subsection": "methods",
   "status": "established",
-  "definition": "in reinforcement learning, representing a value function, an estimate of future reward, as a function with learned parameters, like a neural network, instead of a table listing a value for every state, so large state spaces can be handled.",
+  "definition": "in reinforcement learning, representing a function the agent learns, such as a value function, as one with learned parameters, like a neural network, instead of a table with an entry for every state, so large state spaces can be handled.",
   "note": null,
   "origin": null,
   "sources": [

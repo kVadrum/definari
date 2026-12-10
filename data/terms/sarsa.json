@@ -7,7 +7,7 @@
   "section": "reinforcement-learning",
   "subsection": "methods",
   "status": "established",
-  "definition": "a reinforcement learning method that learns how much each action is worth in each state, updating each estimate toward the reward received plus the estimated worth of the next action the agent takes, unlike Q-learning, which uses the highest-valued action.",
+  "definition": "a reinforcement learning method that learns each action's worth in each state, updating each estimate toward the reward received plus the discounted estimated worth of the next action the agent takes, unlike Q-learning, which uses the highest-valued action.",
   "note": null,
   "origin": "Rummery and Niranjan, 1994; the name comes from the current state, current action, next reward, next state and next action each update uses (Szepesvári)",
   "sources": [

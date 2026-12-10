@@ -8,7 +8,7 @@
   "section": "reinforcement-learning",
   "subsection": "methods",
   "status": "established",
-  "definition": "reinforcement learning in which the agent learns what states and actions are worth, or a policy, directly from experience, without learning a model of its environment that predicts the next state and reward each action leads to, as in Q-learning.",
+  "definition": "reinforcement learning in which the agent learns what states and actions are worth, or a policy, directly from experience, without using a model of its environment that predicts the next state and reward each action leads to, as in Q-learning.",
   "note": null,
   "origin": null,
   "sources": [

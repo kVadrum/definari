@@ -8,7 +8,7 @@
   "section": "robotics",
   "subsection": "planning-control",
   "status": "established",
-  "definition": "a control method that, at each time step, uses a model to plan the system's inputs over a fixed number of steps ahead, minimizing a cost, then applies only the first planned input and repeats from the newly measured state.",
+  "definition": "a control method that, at each time step, uses a model to plan the system's inputs over a fixed number of steps ahead, minimizing a cost, then applies only the first planned input and repeats from the system's new state.",
   "note": null,
   "origin": null,
   "sources": [
