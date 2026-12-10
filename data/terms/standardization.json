@@ -1,0 +1,46 @@
+{
+  "term": "standardization",
+  "aliases": [
+    "z-score normalization"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "features",
+  "status": "established",
+  "definition": "rescaling each feature of a dataset to a mean of zero and a standard deviation of one, by subtracting the feature's mean from every value and dividing by its standard deviation, a measure of how spread out the values are.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+      "title": "8.3. Preprocessing data, 8.3.1 Standardization, or mean removal and variance scaling (scikit-learn User Guide)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft), Chapter 4 Logistic Regression and Text Classification (Daniel Jurafsky, James H. Martin)",
+      "publisher": "Stanford University (author-hosted draft textbook)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (entry 'Z-score normalization')",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

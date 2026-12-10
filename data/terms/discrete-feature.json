@@ -1,0 +1,35 @@
+{
+  "term": "discrete feature",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "features",
+  "status": "established",
+  "definition": "a feature that can take only one of a finite set of separate values, such as animal, vegetable or mineral, unlike one that can take any value in a range. Many models need such values encoded as numbers first.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://introml.mit.edu/notes/feature_representation.html",
+      "title": "Feature Representation, 5.3.1 Discrete features (6.390 Intro to Machine Learning lecture notes)",
+      "publisher": "Massachusetts Institute of Technology",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/fundamentals",
+      "title": "Machine Learning Glossary: ML Fundamentals, discrete feature",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

@@ -1,0 +1,44 @@
+{
+  "term": "structured data",
+  "aliases": [],
+  "scope": null,
+  "section": "data",
+  "subsection": "datasets-splits",
+  "status": "established",
+  "definition": "data that has a predefined data model or is organized in a predefined way, such as records viewed as the rows of a table, with data elements in the cells, as in a relational database.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1500-1r2.pdf",
+      "title": "NIST Big Data Interoperability Framework: Volume 1, Definitions (NIST SP 1500-1r2, Version 3), glossary and sec. 3.2.5 Structured and Unstructured Data Types",
+      "publisher": "National Institute of Standards and Technology (NIST Big Data Public Working Group)",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/21.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft), Chapter 21 Information Extraction: Relations, Events, and Time (Daniel Jurafsky, James H. Martin)",
+      "publisher": "Stanford University (author-hosted draft textbook)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2312.10997",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey (Gao et al.)",
+      "publisher": "arXiv (Tongji University, Fudan University)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

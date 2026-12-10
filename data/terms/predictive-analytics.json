@@ -1,0 +1,35 @@
+{
+  "term": "predictive analytics",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the use of statistical modeling, data mining, machine learning and other analytical techniques to forecast future outcomes, such as product demand or equipment failures, from patterns found in historical data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://openstax.org/books/foundations-information-systems/pages/8-2-foundations-of-business-intelligence-and-analytics",
+      "title": "Foundations of Information Systems, 8.2 Foundations of Business Intelligence and Analytics (Mahesh S. Raisinghani)",
+      "publisher": "OpenStax, Rice University (open textbook)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://repub.eur.nl/pub/25837",
+      "title": "Predictive Analytics in Information Systems Research",
+      "publisher": "MIS Quarterly (Shmueli, Koppius); Erasmus University Rotterdam repository record with free full text",
+      "year": 2011,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "outlier detection",
+  "aliases": [],
+  "scope": null,
+  "section": "data",
+  "subsection": "quality-leakage",
+  "status": "established",
+  "definition": "identifying outliers, observations far from most of the others, within a dataset, such as a training set, often to clean the data. It is contrasted with novelty detection, which checks whether fresh observations are unusual compared with clean training data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/outlier_detection.html",
+      "title": "2.7. Novelty and Outlier Detection (scikit-learn User Guide)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (entries 'outlier detection', 'outliers')",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

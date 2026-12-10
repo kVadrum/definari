@@ -1,0 +1,35 @@
+{
+  "term": "analytics",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the systematic processing and manipulation of data to uncover patterns, relationships and historical trends, and to attempt predictions of future behaviors and events. Its kinds include descriptive, about past events; predictive, about the future; and prescriptive, advising decisions.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1500-1r2.pdf",
+      "title": "NIST Big Data Interoperability Framework: Volume 1, Definitions (Version 3), NIST Special Publication 1500-1r2",
+      "publisher": "National Institute of Standards and Technology (NIST Big Data Public Working Group)",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://www.informs.org/About-INFORMS/What-is-Analytics",
+      "title": "Operations Research & Analytics (What is Analytics)",
+      "publisher": "INFORMS (Institute for Operations Research and the Management Sciences)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

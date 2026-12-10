@@ -1,0 +1,35 @@
+{
+  "term": "feature selection",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "features",
+  "status": "established",
+  "definition": "choosing a subset of the available features, the input variables describing each example, for a model to use, aiming to improve its predictions, make it faster and cheaper, or give a better understanding of the process that produced the data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.huji.ac.il/~shais/UnderstandingMachineLearning/understanding-machine-learning-theory-algorithms.pdf",
+      "title": "Understanding Machine Learning: From Theory to Algorithms, chapter 25, Feature Selection and Generation",
+      "publisher": "Cambridge University Press (Shalev-Shwartz, Ben-David); authors' official free copy",
+      "year": 2014,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://www.jmlr.org/papers/volume3/guyon03a/guyon03a.pdf",
+      "title": "An Introduction to Variable and Feature Selection",
+      "publisher": "Journal of Machine Learning Research 3 (Guyon, Elisseeff)",
+      "year": 2003,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

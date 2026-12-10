@@ -1,0 +1,35 @@
+{
+  "term": "ground truth",
+  "aliases": [],
+  "scope": null,
+  "section": "data",
+  "subsection": "labeling",
+  "status": "established",
+  "definition": "information known to be true from direct observation and measurement, rather than inference. In machine learning, the actual outcomes, often recorded as labels, against which a model's quality is judged; these records can themselves contain errors.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.nist.gov/glossary-term/46756",
+      "title": "ground truth (OSAC Lexicon entry, from ASB Technical Report 071, Forensic Document Examination: Terms and Definitions)",
+      "publisher": "National Institute of Standards and Technology, OSAC Lexicon (definition from the AAFS Academy Standards Board)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/fundamentals",
+      "title": "Machine Learning Glossary: ML Fundamentals, ground truth",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

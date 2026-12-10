@@ -1,0 +1,35 @@
+{
+  "term": "data",
+  "aliases": [],
+  "scope": null,
+  "section": "data",
+  "subsection": null,
+  "status": "established",
+  "definition": "representations of facts, concepts or instructions, usually as sequences of meaningful symbols, in a form suitable for communication, interpretation or processing, whether by people or by machines.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-160v1r1.pdf",
+      "title": "Engineering Trustworthy Secure Systems, NIST Special Publication 800-160 Volume 1 Revision 1 (glossary)",
+      "publisher": "National Institute of Standards and Technology (Ross, Winstead, McEvilley)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc4949",
+      "title": "RFC 4949: Internet Security Glossary, Version 2",
+      "publisher": "Internet Engineering Task Force (Shirey)",
+      "year": 2007,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

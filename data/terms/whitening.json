@@ -1,0 +1,37 @@
+{
+  "term": "whitening",
+  "aliases": [
+    "sphering"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "features",
+  "status": "established",
+  "definition": "a linear transformation of variables, such as a dataset's features, that makes them uncorrelated and gives each a variance, or spread, of one. Infinitely many such transformations exist, including ones based on principal component analysis.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs231n.github.io/neural-networks-2/",
+      "title": "CS231n Deep Learning for Computer Vision: Neural Networks Part 2 (Data Preprocessing)",
+      "publisher": "Stanford University, CS231n (course notes)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1512.00809",
+      "title": "Optimal whitening and decorrelation",
+      "publisher": "arXiv; The American Statistician 72(4) (Kessy, Lewin, Strimmer)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

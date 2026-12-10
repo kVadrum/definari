@@ -1,0 +1,44 @@
+{
+  "term": "selection bias",
+  "aliases": [],
+  "scope": null,
+  "section": "data",
+  "subsection": "quality-leakage",
+  "status": "established",
+  "definition": "an error in a study's results or conclusions that arises when the way its participants or data are selected makes them differ systematically from the population the conclusions are meant to describe.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://stacks.cdc.gov/view/cdc/134912/cdc_134912_DS1.pdf",
+      "title": "Principles of Epidemiology in Public Health Practice, Third Edition: Glossary (entry 'bias, selection')",
+      "publisher": "Centers for Disease Control and Prevention (CDC Stacks archive of the course glossary)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://catalogofbias.org/biases/selection-bias/",
+      "title": "Selection bias (Catalogue of Bias)",
+      "publisher": "Centre for Evidence-Based Medicine, University of Oxford (Nunan, Bankhead, Aronson)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (entry 'selection bias')",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

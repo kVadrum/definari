@@ -1,0 +1,37 @@
+{
+  "term": "out-of-distribution",
+  "aliases": [
+    "OOD"
+  ],
+  "scope": null,
+  "section": "data",
+  "subsection": "quality-leakage",
+  "status": "established",
+  "definition": "describing data that do not follow the distribution of the data a model was trained on, for example data collected at a different time, under different conditions or in a different environment. Detecting such inputs matters for reliability and safety.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations, NIST AI 100-2e2025 (glossary)",
+      "publisher": "National Institute of Standards and Technology",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2110.11334",
+      "title": "Generalized Out-of-Distribution Detection: A Survey",
+      "publisher": "arXiv (Yang, Zhou, Li, Liu)",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

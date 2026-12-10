@@ -1,0 +1,37 @@
+{
+  "term": "data fusion",
+  "aliases": [
+    "information fusion"
+  ],
+  "scope": null,
+  "section": "data",
+  "subsection": null,
+  "status": "established",
+  "definition": "integrating data and information from several sources, such as multiple sensors, by filtering, correlating, associating and combining them, for purposes such as recognizing and tracking objects or assessing a situation.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication1011-I-2.0.pdf",
+      "title": "Autonomy Levels for Unmanned Systems (ALFUS) Framework, Volume I: Terminology, Version 2.0, NIST Special Publication 1011-I-2.0",
+      "publisher": "National Institute of Standards and Technology (ed. Huang)",
+      "year": 2008,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://doi.org/10.1155/2013/704504",
+      "title": "A Review of Data Fusion Techniques",
+      "publisher": "The Scientific World Journal (Castanedo)",
+      "year": 2013,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

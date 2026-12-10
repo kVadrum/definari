@@ -1,0 +1,46 @@
+{
+  "term": "binning",
+  "aliases": [
+    "bucketing"
+  ],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "features",
+  "status": "established",
+  "definition": "converting a feature that takes any value in a range into one with a fixed number of values, by dividing the range into intervals, called bins, and replacing each value with its bin, often as one binary feature per bin.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/preprocessing.html",
+      "title": "Preprocessing data, Discretization (scikit-learn user guide)",
+      "publisher": "scikit-learn developers",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary: binning, bucketing",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://ai.stanford.edu/~ronnyk/disc.pdf",
+      "title": "Supervised and Unsupervised Discretization of Continuous Features",
+      "publisher": "Proceedings of the Twelfth International Conference on Machine Learning, Morgan Kaufmann (Dougherty, Kohavi, Sahami); authors' copy",
+      "year": 1995,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

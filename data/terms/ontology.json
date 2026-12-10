@@ -1,0 +1,35 @@
+{
+  "term": "ontology",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "in computer and information science, a set of precise statements describing a domain of knowledge, typically defining its classes of things, their attributes and the relationships among them, which can help different systems share and integrate data.",
+  "note": null,
+  "origin": "The term comes from philosophy, the study of being or existence (Gruber, Encyclopedia of Database Systems, 2009).",
+  "sources": [
+    {
+      "url": "https://www.w3.org/TR/owl2-primer/",
+      "title": "OWL 2 Web Ontology Language Primer (Second Edition), W3C Recommendation",
+      "publisher": "World Wide Web Consortium (W3C)",
+      "year": 2012,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://tomgruber.org/writing/ontology-definition-2007.htm",
+      "title": "Ontology (entry in the Encyclopedia of Database Systems, ed. Liu and Özsu)",
+      "publisher": "Springer-Verlag (Gruber); author's copy",
+      "year": 2009,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}

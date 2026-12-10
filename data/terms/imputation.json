@@ -1,0 +1,35 @@
+{
+  "term": "imputation",
+  "aliases": [],
+  "scope": null,
+  "section": "data",
+  "subsection": "quality-leakage",
+  "status": "established",
+  "definition": "replacing missing values in a dataset with estimates inferred from the data that are present, such as a feature's mean or a model's prediction. Multiple imputation creates several completed versions of the data to reflect uncertainty about the missing values.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/impute.html",
+      "title": "Imputation of missing values (scikit-learn user guide, section 8.4)",
+      "publisher": "scikit-learn developers",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-10",
+      "archived": null
+    },
+    {
+      "url": "https://stefvanbuuren.name/fimd/sec-nutshell.html",
+      "title": "Flexible Imputation of Missing Data, 1.4 Multiple imputation in a nutshell",
+      "publisher": "Chapman & Hall/CRC (van Buuren); author's online edition",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-10",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-10",
+  "verified": "2026-12-10"
+}
