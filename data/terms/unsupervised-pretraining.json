@@ -1,0 +1,37 @@
+{
+  "term": "unsupervised pretraining",
+  "aliases": [
+    "unsupervised pre-training"
+  ],
+  "scope": null,
+  "section": "training",
+  "subsection": "pretraining",
+  "status": "established",
+  "definition": "training a neural network's layers on unlabeled data, classically one layer at a time on the outputs of the layer below, to find good initial weights that supervised fine-tuning on a labeled task then adjusts.",
+  "note": null,
+  "origin": "introduced with deep belief networks (Hinton and colleagues, 2006) and stacked autoencoders (2007)",
+  "sources": [
+    {
+      "url": "https://www.cs.toronto.edu/~hinton/coursera/lecture14/lec14.pdf",
+      "title": "Neural Networks for Machine Learning, Lecture 14: Learning layers of features by stacking RBMs",
+      "publisher": "University of Toronto course slides (Hinton)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://jmlr.org/papers/v11/erhan10a.html",
+      "title": "Why Does Unsupervised Pre-training Help Deep Learning?",
+      "publisher": "Journal of Machine Learning Research (Erhan, Bengio, Courville, Manzagol, Vincent, Bengio)",
+      "year": 2010,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

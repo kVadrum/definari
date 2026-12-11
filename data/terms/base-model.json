@@ -1,0 +1,35 @@
+{
+  "term": "base model",
+  "aliases": [],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "model-classes",
+  "status": "established",
+  "definition": "a model that has been pretrained but has not yet had further training, such as instruction tuning or alignment with human preferences; it can serve as the starting point for fine-tuning toward specific tasks or applications.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/8.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft), Chapter 8: Post-training",
+      "publisher": "Stanford University (Jurafsky, Martin)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/generative",
+      "title": "Machine Learning Glossary: Generative AI, base model",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

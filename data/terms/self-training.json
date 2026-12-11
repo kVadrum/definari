@@ -1,0 +1,44 @@
+{
+  "term": "self-training",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "a semi-supervised learning method in which a model trained on the labeled examples labels the unlabeled ones itself; its predictions, typically only the most confident, join the training data as pseudo-labels, and it is retrained, in repeated rounds.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.mcgill.ca/~jpineau/comp551/Lectures/18Semisupervised.pdf",
+      "title": "COMP 551 Applied Machine Learning, Lecture 18: Semi-supervised learning",
+      "publisher": "McGill University course slides (Pineau)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.12040",
+      "title": "Self-Training: A Survey",
+      "publisher": "arXiv (Amini, Feofanov, Pauletto, Hadjadj, Devijver, Maximov)",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://pages.cs.wisc.edu/~jerryzhu/pub/ssl_survey.pdf",
+      "title": "Semi-Supervised Learning Literature Survey (Computer Sciences TR 1530), section 3: Self-Training",
+      "publisher": "University of Wisconsin-Madison (Zhu)",
+      "year": 2008,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "term": "online learning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "a machine learning setting in which examples arrive one at a time: the learner predicts on each, then receives feedback such as the correct answer and learns from it, interleaving learning with prediction instead of training once beforehand.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.huji.ac.il/~shais/papers/OLsurvey.pdf",
+      "title": "Online Learning and Online Convex Optimization",
+      "publisher": "Foundations and Trends in Machine Learning, author-hosted at the Hebrew University of Jerusalem (Shalev-Shwartz)",
+      "year": 2012,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.02871",
+      "title": "Online Learning: A Comprehensive Survey",
+      "publisher": "arXiv (Hoi, Sahoo, Lu, Zhao)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4787/2021sp/notebooks/Slides25.html",
+      "title": "Lecture 25: Online Learning (CS4787 Principles of Large-Scale Machine Learning Systems)",
+      "publisher": "Cornell University course notes",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "contrastive learning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "a representation learning approach that trains a model to give similar representations to related examples, such as two altered versions of the same image, and dissimilar ones to unrelated examples. It often needs no labels.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://introml.mit.edu/notes/representation.html",
+      "title": "6.390 Intro to Machine Learning course notes, 8 Representation Learning, 8.3.3 Contrastive and multimodal learning",
+      "publisher": "Massachusetts Institute of Technology (MIT 6.390 staff)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2011.00362",
+      "title": "A Survey on Contrastive Self-supervised Learning",
+      "publisher": "arXiv (Jaiswal, Babu, Zadeh, Banerjee, Makedon)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "invariant risk minimization",
+  "aliases": [
+    "IRM"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a learning principle that, given data from several training distributions, learns a data representation on which one classifier is optimal for all of them, aiming to rely on correlations that hold across them and generalize out of distribution.",
+  "note": null,
+  "origin": "Arjovsky, Bottou, Gulrajani and Lopez-Paz, 2019",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1907.02893",
+      "title": "Invariant Risk Minimization",
+      "publisher": "arXiv (Arjovsky, Bottou, Gulrajani, Lopez-Paz)",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2010.05761",
+      "title": "The Risks of Invariant Risk Minimization",
+      "publisher": "arXiv (Rosenfeld, Ravikumar, Risteski); ICLR 2021",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

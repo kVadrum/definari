@@ -1,0 +1,35 @@
+{
+  "term": "rejection sampling",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a method for sampling from a target distribution: draw candidates from a proposal distribution that, scaled by a constant, lies above the target everywhere, and accept each with probability equal to the target's density there divided by the scaled proposal's.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.stat.ubc.ca/~bouchard/courses/stat535-sp2017-18/files/notes2_doucet.pdf",
+      "title": "Advanced Simulation Methods, Chapter 2: Inversion Method, Transformation Methods and Rejection Sampling (course notes, STAT 535)",
+      "publisher": "University of British Columbia course page; notes by Doucet",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://sites.stat.washington.edu/mmp/courses/403/sp25/handouts/l7-apr16.pdf",
+      "title": "Lecture Notes III: Importance sampling and rejection sampling (STAT 403)",
+      "publisher": "University of Washington, Department of Statistics (Meila)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

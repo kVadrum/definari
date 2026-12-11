@@ -1,0 +1,35 @@
+{
+  "term": "reparameterization trick",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "a technique that writes a random sample as a differentiable function of its distribution's parameters and independent noise, such as a mean plus a scale times standard normal noise, so gradients with respect to those parameters can pass through sampling.",
+  "note": null,
+  "origin": "Kingma and Welling, 2013, in the paper introducing the variational autoencoder",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1312.6114",
+      "title": "Auto-Encoding Variational Bayes",
+      "publisher": "arXiv; ICLR 2014 (Kingma, Welling)",
+      "year": 2013,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://deepgenerativemodels.github.io/notes/vae/",
+      "title": "Variational Autoencoders (course notes, CS236 Deep Generative Models)",
+      "publisher": "Stanford University course notes (Grover)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

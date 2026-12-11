@@ -1,0 +1,37 @@
+{
+  "term": "contrastive divergence",
+  "aliases": [
+    "CD"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "a method for training models such as restricted Boltzmann machines that approximates the likelihood gradient by starting a Markov chain at the training data and running it only a few steps, as few as one, rather than to equilibrium.",
+  "note": null,
+  "origin": "Hinton, 2000",
+  "sources": [
+    {
+      "url": "https://www.cs.toronto.edu/~hinton/absps/tr00-004.pdf",
+      "title": "Training Products of Experts by Minimizing Contrastive Divergence (GCNU TR 2000-004)",
+      "publisher": "Gatsby Computational Neuroscience Unit, University College London (Hinton); published in Neural Computation 14(8), 2002",
+      "year": 2000,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://www.deeplearningbook.org/contents/partition.html",
+      "title": "Deep Learning, Chapter 18: Confronting the Partition Function, 18.2 Stochastic Maximum Likelihood and Contrastive Divergence",
+      "publisher": "MIT Press (Goodfellow, Bengio, Courville)",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

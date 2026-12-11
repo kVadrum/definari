@@ -1,0 +1,35 @@
+{
+  "term": "double descent",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "a pattern in which a model's error on unseen data, as the model grows, first falls, then rises, as the bias-variance tradeoff predicts, then falls again once the model is big enough to fit its training data exactly.",
+  "note": null,
+  "origin": "Belkin, Hsu, Ma and Mandal, 2018 preprint (published in PNAS, 2019)",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1812.11118",
+      "title": "Reconciling modern machine learning practice and the bias-variance trade-off",
+      "publisher": "arXiv (Belkin, Hsu, Ma, Mandal); published in PNAS, doi 10.1073/pnas.1903070116",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1912.02292",
+      "title": "Deep Double Descent: Where Bigger Models and More Data Hurt",
+      "publisher": "arXiv (Nakkiran, Kaplun, Bansal, Yang, Barak, Sutskever)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

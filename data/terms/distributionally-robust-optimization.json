@@ -1,0 +1,37 @@
+{
+  "term": "distributionally robust optimization",
+  "aliases": [
+    "DRO"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "an approach to optimization that, when the probability distribution of uncertain quantities is itself uncertain, chooses the decision, such as a model's parameters, minimizing the worst-case expected loss over a set of plausible distributions, called the ambiguity set.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://hsnamkoong.github.io/assets/html/b9145/lecture-materials/02-dro.pdf",
+      "title": "B9145 Topics in Trustworthy AI, Lecture 2: Distributionally Robust Optimization (scribed lecture notes, Spring 2025)",
+      "publisher": "Columbia University (lecturer Hongseok Namkoong; scribes Samuel Deng, Rachitesh Kumar)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.02549",
+      "title": "Distributionally Robust Optimization",
+      "publisher": "arXiv (Kuhn, Shafiee, Wiesemann); published in Acta Numerica 34 (2025)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

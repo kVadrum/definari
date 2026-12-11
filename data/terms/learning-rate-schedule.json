@@ -1,0 +1,44 @@
+{
+  "term": "learning rate schedule",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "a rule for changing the learning rate from step to step during training instead of holding it fixed, for example decaying it toward zero, often after a warmup in which it ramps up from zero to a peak.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_optimization/lr-scheduler.html",
+      "title": "Dive into Deep Learning, 9.7 Schedules",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://github.com/google-research/tuning_playbook",
+      "title": "Deep Learning Tuning Playbook",
+      "publisher": "Google Research (Godbole, Dahl, Gilmer, Shallue, Nado)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://cs231n.github.io/neural-networks-3/",
+      "title": "CS231n course notes: Learning and Evaluation (section 'Annealing the learning rate')",
+      "publisher": "Stanford University CS231n",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

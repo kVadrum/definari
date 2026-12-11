@@ -1,0 +1,35 @@
+{
+  "term": "adaptive learning rate",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "an approach to gradient-based training in which the optimizer adjusts the learning rate automatically as training proceeds, typically giving each parameter its own rate based on its past gradients, as AdaGrad, RMSProp and Adam do.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs231n.github.io/neural-networks-3/",
+      "title": "CS231n course notes: Neural Networks Part 3 (Learning and Evaluation), Per-parameter adaptive learning rate methods",
+      "publisher": "CS231n: Deep Learning for Computer Vision, Stanford University",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_optimization/adam.html",
+      "title": "Dive into Deep Learning, 9.5 Adam and AdamW, 9.5.1 Per-Coordinate Adaptive Learning Rates",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Alexander J. Smola; 1st ed. Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

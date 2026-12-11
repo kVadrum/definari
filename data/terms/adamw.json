@@ -1,0 +1,37 @@
+{
+  "term": "AdamW",
+  "aliases": [
+    "Adam with decoupled weight decay"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "a variant of the Adam optimizer that shrinks the weights by weight decay as a separate step at each update, rather than adding a penalty on squared weights to the loss, which Adam would rescale along with the loss gradients.",
+  "note": null,
+  "origin": "Loshchilov and Hutter, 2019",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1711.05101",
+      "title": "Decoupled Weight Decay Regularization",
+      "publisher": "International Conference on Learning Representations 2019 (Loshchilov, Hutter)",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_optimization/adam.html",
+      "title": "Dive into Deep Learning, 9.5 Adam and AdamW, 9.5.3 Decoupled Weight Decay (AdamW)",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Alexander J. Smola; 1st ed. Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

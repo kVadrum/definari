@@ -1,0 +1,35 @@
+{
+  "term": "zero-shot learning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "the problem of recognizing classes that had no examples in training, using other knowledge about each class, such as a list of its properties or how its name is used in text, to relate unseen classes to seen ones.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://proceedings.neurips.cc/paper/2009/hash/1543843a4723ed2ab08e18053ae6dc5b-Abstract.html",
+      "title": "Zero-shot Learning with Semantic Output Codes",
+      "publisher": "Advances in Neural Information Processing Systems 22 (Palatucci, Pomerleau, Hinton, Mitchell)",
+      "year": 2009,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper/2013/hash/2d6cc4b2d139a53512fb8cbb3086ae2e-Abstract.html",
+      "title": "Zero-Shot Learning Through Cross-Modal Transfer",
+      "publisher": "Advances in Neural Information Processing Systems 26 (Socher, Ganjoo, Manning, Ng)",
+      "year": 2013,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

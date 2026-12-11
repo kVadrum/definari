@@ -1,0 +1,35 @@
+{
+  "term": "co-training",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "a semi-supervised learning method for data whose features split into two views, each sufficient for predicting the label: a classifier is trained on each view, and the labels each assigns to unlabeled examples enlarge the other's training set.",
+  "note": null,
+  "origin": "Blum and Mitchell, 1998",
+  "sources": [
+    {
+      "url": "https://www.cs.cmu.edu/~avrim/Papers/cotrain.pdf",
+      "title": "Combining Labeled and Unlabeled Data with Co-Training",
+      "publisher": "Proceedings of the 11th Annual Conference on Computational Learning Theory (Blum, Mitchell); extended version on the author's Carnegie Mellon page",
+      "year": 1998,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary, co-training",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

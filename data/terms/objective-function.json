@@ -1,0 +1,37 @@
+{
+  "term": "objective function",
+  "aliases": [
+    "objective"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "the function an optimization problem seeks to minimize or maximize, possibly subject to constraints. In training a model it is usually a loss to be minimized, though some goals, such as accuracy, are maximized.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxbook.pdf",
+      "title": "Convex Optimization, section 1.1: Mathematical optimization",
+      "publisher": "Cambridge University Press, author-hosted at Stanford (Boyd, Vandenberghe)",
+      "year": 2004,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/metrics",
+      "title": "Machine Learning Glossary: Metrics — objective function",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

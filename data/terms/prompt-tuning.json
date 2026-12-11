@@ -1,0 +1,35 @@
+{
+  "term": "prompt tuning",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "fine-tuning",
+  "status": "established",
+  "definition": "a parameter-efficient way to adapt a pretrained language model to a task: a soft prompt, a sequence of trainable vectors rather than words, is prepended to the input and learned by backpropagation while the model's weights stay frozen.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://aclanthology.org/2021.emnlp-main.243/",
+      "title": "The Power of Scale for Parameter-Efficient Prompt Tuning",
+      "publisher": "EMNLP 2021, ACL Anthology (Lester, Al-Rfou, Constant)",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.06085",
+      "title": "A Survey on Prompt Tuning",
+      "publisher": "arXiv (Li, Su, Collier)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

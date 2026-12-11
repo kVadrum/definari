@@ -1,0 +1,37 @@
+{
+  "term": "noise-contrastive estimation",
+  "aliases": [
+    "NCE"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a way to fit a probability model whose normalizing constant, which makes its probabilities sum to one, is hard to compute: the model is trained as a classifier telling observed data from artificial noise, learning the constant as a parameter.",
+  "note": null,
+  "origin": "Gutmann and Hyvärinen, 2010",
+  "sources": [
+    {
+      "url": "https://proceedings.mlr.press/v9/gutmann10a.html",
+      "title": "Noise-contrastive estimation: A new estimation principle for unnormalized statistical models",
+      "publisher": "Proceedings of Machine Learning Research, AISTATS 2010 (Gutmann, Hyvärinen)",
+      "year": 2010,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://aclanthology.org/D18-1405/",
+      "title": "Noise Contrastive Estimation and Negative Sampling for Conditional Models: Consistency and Statistical Efficiency",
+      "publisher": "EMNLP 2018, ACL Anthology (Ma, Collins)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

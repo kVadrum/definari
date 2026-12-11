@@ -1,0 +1,44 @@
+{
+  "term": "loss landscape",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "a model's loss viewed as a surface over the space of its possible weight values, with the loss as height, which training tries to descend. For a neural network it is non-convex, with many points of zero slope and plateaus.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs231n.github.io/optimization-1/",
+      "title": "CS231n course notes: Optimization: Stochastic Gradient Descent (sections 'Visualizing the loss function' and 'Summary')",
+      "publisher": "Stanford University CS231n",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_optimization/optimization-intro.html",
+      "title": "Dive into Deep Learning, 9.1 Optimization and Deep Learning (9.1.2 Critical Points, Saddle Points, and Plateaus)",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper/2018/hash/a41b3bb3e6b050b6c9067c67f663b915-Abstract.html",
+      "title": "Visualizing the Loss Landscape of Neural Nets",
+      "publisher": "Advances in Neural Information Processing Systems 31, NeurIPS 2018 (Li, Xu, Taylor, Studer, Goldstein)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

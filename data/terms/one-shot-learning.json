@@ -1,0 +1,35 @@
+{
+  "term": "one-shot learning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "the problem of learning to recognize a class from a single labeled example of it, typically by drawing on knowledge from other classes learned before. Zero-shot learning, by contrast, has no examples of the class to learn from.",
+  "note": null,
+  "origin": "early work by Fei-Fei and colleagues, 2003 to 2006",
+  "sources": [
+    {
+      "url": "https://vision.stanford.edu/documents/Fei-FeiFergusPerona2006.pdf",
+      "title": "One-Shot Learning of Object Categories",
+      "publisher": "IEEE Transactions on Pattern Analysis and Machine Intelligence, author-hosted by the Stanford Vision Lab (Fei-Fei, Fergus, Perona)",
+      "year": 2006,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cmu.edu/~rsalakhu/papers/oneshot1.pdf",
+      "title": "Siamese Neural Networks for One-shot Image Recognition",
+      "publisher": "ICML 2015 Deep Learning Workshop, author-hosted (Koch, Zemel, Salakhutdinov)",
+      "year": 2015,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "random search",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "a hyperparameter optimization method that evaluates settings sampled independently at random from the space of possible values until a budget, such as a number of trials, runs out, then keeps the best, rather than evaluating a fixed grid.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_hyperparameter-optimization/hyperopt-intro.html",
+      "title": "Dive into Deep Learning: What Is Hyperparameter Optimization? (Random Search)",
+      "publisher": "Dive into Deep Learning, open textbook (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://jmlr.org/papers/v13/bergstra12a.html",
+      "title": "Random Search for Hyper-Parameter Optimization",
+      "publisher": "Journal of Machine Learning Research (Bergstra, Bengio)",
+      "year": 2012,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

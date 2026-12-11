@@ -1,0 +1,44 @@
+{
+  "term": "L0 regularization",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "a regularization method that penalizes a model by the number of its weights that are not zero, encouraging many to be exactly zero. Because that count jumps rather than changing smoothly, gradient-based training cannot minimize it directly.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ubc-mds.github.io/DSCI_573_feat-model-select/lectures/06_L2-L1-regularization.html",
+      "title": "DSCI 573 Feature and Model Selection, Lecture 6: L2- and L1-Regularization (section 'How to quantify model complexity?')",
+      "publisher": "University of British Columbia, Master of Data Science, DSCI 573 (Varada Kolhatkar; adapted from CPSC 340 notes)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (entry 'L0 regularization')",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.01312",
+      "title": "Learning Sparse Neural Networks through L0 Regularization",
+      "publisher": "arXiv (Louizos, Welling, Kingma); ICLR 2018",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

@@ -1,0 +1,53 @@
+{
+  "term": "shrinkage",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "pulling a model's estimated coefficients toward zero, typically through a penalty on their size, which introduces bias but can significantly reduce their variance; ridge regression is an example. In gradient boosting, it is scaling down each added model's contribution.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/stats202/notes/Model-selection/Shrinkage.html",
+      "title": "Shrinkage methods (STATS 202 course notes)",
+      "publisher": "Stanford University course notes (Bacallado, Taylor)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://www.stats.ox.ac.uk/~cucuring/CDT_18b_Regression_LASSO_Ridge_FoDS.pdf",
+      "title": "Lecture 18(b): LASSO and Ridge regression (Foundations of Data Science)",
+      "publisher": "University of Oxford course slides (Cucuringu)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://scikit-learn.org/stable/modules/ensemble.html",
+      "title": "Ensembles: Gradient boosting, Shrinkage via learning rate",
+      "publisher": "scikit-learn documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/df",
+      "title": "Machine Learning Glossary: Decision Forests — shrinkage",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

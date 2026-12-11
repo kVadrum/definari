@@ -1,0 +1,35 @@
+{
+  "term": "pretext task",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "pretraining",
+  "status": "established",
+  "definition": "in self-supervised learning, a prediction task whose labels are generated automatically from the data, such as predicting a hidden part of an input, solved so that a model learns representations it can reuse on other tasks.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://introml.mit.edu/notes/representation.html",
+      "title": "8 Representation Learning, section 8.3.1: Pretext tasks: from supervised to self-supervised (6.390 Intro to Machine Learning)",
+      "publisher": "MIT course notes",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1902.06162",
+      "title": "Self-supervised Visual Feature Learning with Deep Neural Networks: A Survey",
+      "publisher": "arXiv; IEEE TPAMI (Jing, Tian)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "data cleaning",
+  "aliases": [
+    "data cleansing"
+  ],
+  "scope": null,
+  "section": "data",
+  "subsection": "quality-leakage",
+  "status": "established",
+  "definition": "finding and correcting errors and inconsistencies in data, for example by removing duplicates, handling missing values or fixing incorrect entries, to improve the data's quality. It usually comes before the data are analyzed or used to train a model.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://openstax.org/books/principles-data-science/pages/2-4-data-cleaning-and-preprocessing",
+      "title": "Principles of Data Science, 2.4 Data Cleaning and Preprocessing",
+      "publisher": "OpenStax, Rice University (Ault, Nam Liao, Musolino)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://ai.stanford.edu/~ronnyk/glossary.html",
+      "title": "Glossary of Terms (Special Issue on Applications of Machine Learning and the Knowledge Discovery Process)",
+      "publisher": "Machine Learning 30 (Kohavi, Provost)",
+      "year": 1998,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

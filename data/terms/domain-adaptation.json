@@ -1,0 +1,35 @@
+{
+  "term": "domain adaptation",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "learning-paradigms",
+  "status": "established",
+  "definition": "methods that let a model trained on data from one distribution, the source domain, perform well on a different one, the target domain, often with no target labels, for example by making the two domains' data look alike.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://visionbook.mit.edu/transfer_learning.html",
+      "title": "Foundations of Computer Vision, chapter 37 Transfer Learning and Adaptation, section 37.6 Domain Adaptation",
+      "publisher": "MIT Press (Torralba, Isola, Freeman; textbook, open online edition)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1901.05335",
+      "title": "A review of domain adaptation without target labels",
+      "publisher": "arXiv (Kouw, Loog); IEEE Transactions on Pattern Analysis and Machine Intelligence",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

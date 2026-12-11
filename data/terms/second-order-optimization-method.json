@@ -1,0 +1,37 @@
+{
+  "term": "second-order optimization method",
+  "aliases": [
+    "second-order method"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "an optimization method that uses not only the gradient of the function being optimized but also its curvature, given by the Hessian matrix of second derivatives or an approximation to it. Newton's and quasi-Newton methods are examples.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.mit.edu/~gfarina/2025/67220s25_L17_newton/L17.pdf",
+      "title": "Lecture 17: Hessians, preconditioning, and Newton's method (6.7220/15.084 Nonlinear Optimization, Spring 2025)",
+      "publisher": "MIT course notes (Farina)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1606.04838",
+      "title": "Optimization Methods for Large-Scale Machine Learning",
+      "publisher": "arXiv; SIAM Review (Bottou, Curtis, Nocedal)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "L2 regularization",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "established",
+  "definition": "a regularization method that adds to a model's loss a penalty proportional to the sum of the squares of its weights. It pushes weights, especially large ones, toward zero but tends not to make them exactly zero.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://ubc-mds.github.io/DSCI_573_feat-model-select/lectures/06_L2-L1-regularization.html",
+      "title": "DSCI 573 Feature and Model Selection, Lecture 6: L2- and L1-Regularization",
+      "publisher": "University of British Columbia, Master of Data Science, DSCI 573 (Varada Kolhatkar; adapted from CPSC 340 notes)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary (entry 'L2 regularization')",
+      "publisher": "Google for Developers (reference glossary)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

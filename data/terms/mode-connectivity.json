@@ -1,0 +1,35 @@
+{
+  "term": "mode connectivity",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "optimization",
+  "status": "established",
+  "definition": "the phenomenon that minima of a neural network's loss reached by separate training runs can be joined by a path of weight settings along which error stays low. Linear mode connectivity is when a straight path suffices.",
+  "note": null,
+  "origin": "Garipov, Izmailov, Podoprikhin, Vetrov and Wilson, 2018; Draxler et al., 2018",
+  "sources": [
+    {
+      "url": "https://proceedings.neurips.cc/paper/2018/file/be3087e74e9100d4bc4c6268cdbe8456-Paper.pdf",
+      "title": "Loss Surfaces, Mode Connectivity, and Fast Ensembling of DNNs",
+      "publisher": "Advances in Neural Information Processing Systems 31, NeurIPS 2018 (Garipov, Izmailov, Podoprikhin, Vetrov, Wilson)",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://proceedings.mlr.press/v119/frankle20a/frankle20a.pdf",
+      "title": "Linear Mode Connectivity and the Lottery Ticket Hypothesis",
+      "publisher": "Proceedings of the 37th International Conference on Machine Learning, PMLR 119 (Frankle, Dziugaite, Roy, Carbin)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}
