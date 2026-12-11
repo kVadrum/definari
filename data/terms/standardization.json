@@ -7,7 +7,7 @@
   "section": "classical-ml",
   "subsection": "features",
   "status": "established",
-  "definition": "rescaling each feature of a dataset to a mean of zero and, unless it is constant, a standard deviation of one, by subtracting its mean from every value and dividing by its standard deviation, a measure of spread.",
+  "definition": "rescaling each feature of a dataset to a mean of zero and, unless it is constant, a standard deviation of one: subtract its mean from every value, then divide by its standard deviation if that is not zero.",
   "note": null,
   "origin": null,
   "sources": [
@@ -39,7 +39,9 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "standard-deviation"
+  ],
   "distinct_from": [],
   "added": "2026-12-10",
   "verified": "2026-12-10"
