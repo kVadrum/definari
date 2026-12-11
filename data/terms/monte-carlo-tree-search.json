@@ -7,7 +7,7 @@
   "section": "reinforcement-learning",
   "subsection": "methods",
   "status": "established",
-  "definition": "an algorithm that chooses an action by repeatedly descending a search tree, favoring branches that scored well or were rarely tried, adding a node at the leaf, evaluating it, often by simulated play, and updating the scores along the path.",
+  "definition": "an algorithm that chooses an action by repeatedly descending a search tree, favoring promising or rarely tried branches, adding a node at the leaf, evaluating it, often by simulated play, and updating each node on the path with the result.",
   "note": null,
   "origin": null,
   "sources": [
