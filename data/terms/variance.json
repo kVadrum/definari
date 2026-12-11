@@ -5,7 +5,7 @@
   "section": "foundations",
   "subsection": "probability-statistics",
   "status": "established",
-  "definition": "a measure of how spread out data, or a random variable's values, are around their mean: roughly the average of the squared distances from the mean. Its square root is the standard deviation, which is in the data's own units.",
+  "definition": "a measure of spread around the mean: for a random variable, the probability-weighted average of the squared distances from its mean; for data, roughly the average squared distance. Its square root is the standard deviation.",
   "note": null,
   "origin": null,
   "sources": [
@@ -37,7 +37,9 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "standard-deviation"
+  ],
   "distinct_from": [],
   "added": "2026-12-10",
   "verified": "2026-12-10"

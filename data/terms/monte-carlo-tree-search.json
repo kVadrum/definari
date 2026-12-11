@@ -7,8 +7,8 @@
   "section": "reinforcement-learning",
   "subsection": "methods",
   "status": "established",
-  "definition": "an algorithm that chooses an action by repeatedly descending a search tree, favoring branches that scored well or were rarely tried, adding a node at the leaf, evaluating it, and updating each node's score on the path with the result.",
-  "note": "The classic evaluation is a simulated play-out to the end, which gives the method its name; some programs use a learned value function instead.",
+  "definition": "an algorithm that chooses an action by repeatedly descending a search tree, favoring branches that scored well or were rarely tried, adding a leaf, scoring it, classically by simulated play, and updating each node on the path with that score.",
+  "note": "The simulated play, often with random moves, gives the method its name; some programs score a leaf with a learned value function instead.",
   "origin": null,
   "sources": [
     {

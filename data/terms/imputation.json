@@ -5,7 +5,7 @@
   "section": "data",
   "subsection": "quality-leakage",
   "status": "established",
-  "definition": "replacing missing values in a dataset with estimates inferred from the data that are present, such as a feature's mean or a model's prediction. Multiple imputation creates several completed versions of the data to reflect uncertainty about the missing values.",
+  "definition": "replacing missing values in a dataset with substitutes, usually estimates based on the observed data, such as a feature's mean or a model's prediction. Multiple imputation creates several completed versions of the data to reflect uncertainty about the missing values.",
   "note": null,
   "origin": null,
   "sources": [

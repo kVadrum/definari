@@ -7,7 +7,7 @@
   "section": "classical-ml",
   "subsection": "features",
   "status": "established",
-  "definition": "a linear transformation of variables, such as a dataset's features, that makes them uncorrelated and gives each a variance, or spread, of one. Infinitely many such transformations exist, including ones based on principal component analysis.",
+  "definition": "a linear transformation of variables, such as a dataset's features, that makes them uncorrelated and gives each a variance of one. When the variables are linearly independent, infinitely many such transformations exist, including ones based on principal component analysis.",
   "note": null,
   "origin": null,
   "sources": [

@@ -5,7 +5,7 @@
   "section": "data",
   "subsection": "datasets-splits",
   "status": "established",
-  "definition": "data that lacks a predefined data model or is not organized in a predefined way, such as text, images and video. Semi-structured data, such as JSON files, has an overall structure whose individual elements are unstructured.",
+  "definition": "data that lacks a predefined data model or is not organized in a predefined way, such as text, images and video.",
   "note": null,
   "origin": null,
   "sources": [
