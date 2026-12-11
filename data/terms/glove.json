@@ -1,0 +1,37 @@
+{
+  "term": "GloVe",
+  "aliases": [
+    "Global Vectors"
+  ],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "tokens-embeddings",
+  "status": "established",
+  "definition": "a method for learning word embeddings, vectors of numbers that represent words, by fitting them to statistics of how often pairs of words occur together across a whole corpus, rather than training on separate local context windows.",
+  "note": null,
+  "origin": "Pennington, Socher and Manning, Stanford University, EMNLP 2014",
+  "sources": [
+    {
+      "url": "https://aclanthology.org/D14-1162.pdf",
+      "title": "GloVe: Global Vectors for Word Representation",
+      "publisher": "Proceedings of EMNLP 2014, ACL Anthology (Pennington, Socher, Manning; Stanford University)",
+      "year": 2014,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_natural-language-processing-pretraining/glove.html",
+      "title": "Dive into Deep Learning, Word Embedding with Global Vectors (GloVe)",
+      "publisher": "Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

@@ -1,0 +1,44 @@
+{
+  "term": "reasoning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "contested",
+  "definition": "the process of using facts, evidence and logic to arrive at a conclusion or answer; kinds include deduction, induction and abduction. Usage varies: some mean only logical deduction, and whether language models truly reason is debated.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs224n/slides/cs224n-spr2024-lecture14-agents-shikhar.pdf",
+      "title": "CS224N Lecture 14: Reasoning and Agents (Spring 2024)",
+      "publisher": "Stanford University (course slides, Shikhar Murty; reasoning slides credited to Graham Neubig, CMU 11-711)",
+      "year": 2024,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://aclanthology.org/2023.findings-acl.67.pdf",
+      "title": "Towards Reasoning in Large Language Models: A Survey",
+      "publisher": "Findings of ACL 2023, ACL Anthology (Huang, Chang; University of Illinois at Urbana-Champaign)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.columbia.edu/~djhsu/coms6998-s25/reason-slides.pdf",
+      "title": "Reasoning, COMS 6998-7 (Spring 2025)",
+      "publisher": "Columbia University (course slides, Daniel Hsu)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "next-token prediction",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "pretraining",
+  "status": "established",
+  "definition": "the task of predicting the next token in a sequence from all the tokens before it. Large language models are typically trained on it, and generate text by repeating it one token at a time.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs3780/2026sp/notes/24-lm_transformer_lecture.pdf",
+      "title": "Lecture 24: Language Models and Transformers, CS 3780/5780 (Spring 2026)",
+      "publisher": "Cornell University (course notes, Sarah Dean)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://proceedings.mlr.press/v235/bachmann24a.html",
+      "title": "The Pitfalls of Next-Token Prediction",
+      "publisher": "Proceedings of the 41st International Conference on Machine Learning, PMLR 235 (Bachmann, Nagarajan)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

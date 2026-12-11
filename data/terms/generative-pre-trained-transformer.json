@@ -1,0 +1,46 @@
+{
+  "term": "generative pre-trained transformer",
+  "aliases": [
+    "GPT"
+  ],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "model-classes",
+  "status": "established",
+  "definition": "a family of machine learning models that generate text, built on the transformer architecture and pre-trained through self-supervised learning on large sets of unlabeled text. Usage varies: some use the name only for one developer's family of models.",
+  "note": null,
+  "origin": "the name of a family of transformer-based large language models developed by OpenAI (Google Machine Learning Glossary)",
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/glossary/term/generative_pre_trained_transformer",
+      "title": "Glossary: generative pre-trained transformer (GPT), sourced from NIST AI 100-2e2025",
+      "publisher": "National Institute of Standards and Technology (NIST), Computer Security Resource Center",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.10435",
+      "title": "Generative Pre-trained Transformer: A Comprehensive Review on Enabling Technologies, Potential Applications, Emerging Challenges, and Future Directions",
+      "publisher": "arXiv (Yenduri, Ramalingam, Selvi, Supriya, Srivastava, Maddikunta, Raj, Jhaveri, Prabadevi, Wang, Vasilakos, Gadekallu)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/language",
+      "title": "Machine Learning Glossary: Language Evaluation, 'GPT (Generative Pre-trained Transformer)'",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

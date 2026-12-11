@@ -1,0 +1,35 @@
+{
+  "term": "skip-gram",
+  "aliases": [],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "tokens-embeddings",
+  "status": "established",
+  "definition": "a method for learning word embeddings in which a simple model learns to predict the words near each word in text, and its weights become the word vectors.",
+  "note": null,
+  "origin": "the word-embedding model: Mikolov, Chen, Corrado and Dean (Google), 2013, as the Continuous Skip-gram Model",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1301.3781",
+      "title": "Efficient Estimation of Word Representations in Vector Space",
+      "publisher": "arXiv (Mikolov, Chen, Corrado, Dean; Google)",
+      "year": 2013,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/5.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, August 19, 2026), Chapter 5: Embeddings",
+      "publisher": "Jurafsky & Martin, Stanford University / University of Colorado (textbook draft, author-hosted)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

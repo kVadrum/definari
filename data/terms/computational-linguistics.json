@@ -1,0 +1,44 @@
+{
+  "term": "computational linguistics",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "core-concepts",
+  "status": "established",
+  "definition": "the scientific study of human language from a computational perspective, building computational models of linguistic phenomena. Usage varies: it often names the same field as natural language processing, but is sometimes reserved for answering questions about language itself.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.aclweb.org/portal/what-is-cl",
+      "title": "What is Computational Linguistics?",
+      "publisher": "Association for Computational Linguistics (ACL)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/1.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, August 19, 2026), Chapter 1: Introduction",
+      "publisher": "Jurafsky & Martin, Stanford University / University of Colorado (textbook draft, author-hosted)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/computational-linguistics/",
+      "title": "Computational Linguistics (Stanford Encyclopedia of Philosophy)",
+      "publisher": "Stanford Encyclopedia of Philosophy, Stanford University",
+      "year": 2014,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

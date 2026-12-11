@@ -1,0 +1,35 @@
+{
+  "term": "knowledge boundary",
+  "aliases": [],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "failure-modes",
+  "status": "contested",
+  "definition": "the limit of the knowledge a language model holds, dividing questions it can answer correctly from those beyond it. Usage varies, for example on whether knowledge it shows only under some phrasings of a question lies within it.",
+  "note": null,
+  "origin": "proposed as a concept for evaluating language models' knowledge by Yin, Zhang, Ruan and Wan (Peking University), ACL 2024",
+  "sources": [
+    {
+      "url": "https://aclanthology.org/2024.acl-long.124.pdf",
+      "title": "Benchmarking Knowledge Boundary for Large Language Models: A Different Perspective on Model Evaluation",
+      "publisher": "Proceedings of ACL 2024 (Volume 1: Long Papers), ACL Anthology (Yin, Zhang, Ruan, Wan; Peking University)",
+      "year": 2024,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://aclanthology.org/2025.acl-long.256.pdf",
+      "title": "Knowledge Boundary of Large Language Models: A Survey",
+      "publisher": "Proceedings of ACL 2025 (Volume 1: Long Papers), ACL Anthology (Li, Zhao, Zhang, Li, Xie, Ng, Chua, Deng; National University of Singapore, Singapore Management University, SUTD, CUHK, University of Minnesota)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}

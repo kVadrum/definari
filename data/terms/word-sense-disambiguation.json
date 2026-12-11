@@ -1,0 +1,37 @@
+{
+  "term": "word sense disambiguation",
+  "aliases": [
+    "WSD"
+  ],
+  "scope": null,
+  "section": "language-models",
+  "subsection": null,
+  "status": "established",
+  "definition": "the task of determining which sense, or meaning, of a word is used in a particular context, such as whether bat means the animal or a baseball bat, typically by choosing from a predefined inventory of senses.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/I.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft, August 19, 2026), Appendix I: Word Senses and WordNet",
+      "publisher": "Jurafsky & Martin, Stanford University / University of Colorado (textbook draft, author-hosted)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-11",
+      "archived": null
+    },
+    {
+      "url": "https://aclanthology.org/E17-1010.pdf",
+      "title": "Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison",
+      "publisher": "Proceedings of EACL 2017, ACL Anthology (Raganato, Camacho-Collados, Navigli; Sapienza University of Rome)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-11",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-11",
+  "verified": "2026-12-11"
+}
