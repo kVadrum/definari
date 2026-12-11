@@ -7,7 +7,7 @@
   "section": "classical-ml",
   "subsection": "features",
   "status": "established",
-  "definition": "a linear transformation of variables, such as a dataset's features, that makes them uncorrelated and gives each a variance of one. Keeping all variables requires an invertible covariance matrix; principal component analysis gives one such transformation.",
+  "definition": "a linear transformation of variables, such as a dataset's features, that makes them uncorrelated and gives each a variance of one. Keeping all variables requires an invertible covariance matrix; one such transformation is based on principal component analysis.",
   "note": null,
   "origin": null,
   "sources": [
