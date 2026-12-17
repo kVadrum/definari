@@ -5,7 +5,7 @@
   "section": "foundations",
   "subsection": "learning-paradigms",
   "status": "established",
-  "definition": "a semi-supervised learning method for data whose features split into two views, each sufficient for predicting the label: a classifier is trained on each view, and the labels each assigns to unlabeled examples enlarge the other's training set.",
+  "definition": "a semi-supervised learning method for data whose features split into two views, each sufficient to predict the label: a classifier is trained on each view, and in repeated rounds some unlabeled examples each one labels join the other's training data.",
   "note": null,
   "origin": "Blum and Mitchell, 1998",
   "sources": [

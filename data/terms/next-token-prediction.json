@@ -5,7 +5,7 @@
   "section": "training",
   "subsection": "pretraining",
   "status": "established",
-  "definition": "the task of predicting the next token in a sequence from all the tokens before it. Large language models are typically trained on it, and generate text by repeating it one token at a time.",
+  "definition": "the task of predicting the next token in a sequence from the tokens before it. Large language models are typically trained on it, and generate text by repeating it one token at a time.",
   "note": null,
   "origin": null,
   "sources": [

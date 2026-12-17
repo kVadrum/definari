@@ -5,7 +5,7 @@
   "section": "training",
   "subsection": "training-practice",
   "status": "established",
-  "definition": "pulling a model's estimated coefficients toward zero, typically through a penalty on their size, which introduces bias but can significantly reduce their variance; ridge regression is an example. In gradient boosting, it is scaling down each added model's contribution.",
+  "definition": "pulling estimates, like a model's coefficients, toward a target value, usually zero, often by penalizing their size; this introduces bias but can significantly reduce variance, as in ridge regression. In gradient boosting, it is scaling down each added model's contribution.",
   "note": null,
   "origin": null,
   "sources": [

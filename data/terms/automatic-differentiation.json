@@ -9,7 +9,7 @@
   "section": "foundations",
   "subsection": "optimization",
   "status": "established",
-  "definition": "a family of techniques for computing exact derivatives of a function written as a computer program, by applying the chain rule to the elementary operations the program performs. It generalizes backpropagation.",
+  "definition": "a family of techniques for computing derivatives, exact up to rounding error, of a function written as a computer program, by applying the chain rule to the elementary operations the program performs. It generalizes backpropagation.",
   "note": null,
   "origin": null,
   "sources": [

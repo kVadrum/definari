@@ -5,8 +5,8 @@
   "section": "foundations",
   "subsection": "core-concepts",
   "status": "established",
-  "definition": "a pattern in which a model's error on unseen data, as the model grows, first falls, then rises, as the bias-variance tradeoff predicts, then falls again once the model is big enough to fit its training data exactly.",
-  "note": null,
+  "definition": "a pattern in which a model's error on unseen data first falls, then rises, as the bias-variance tradeoff predicts, then falls again: classically as the model grows, the second fall coming once it can fit its training data exactly.",
+  "note": "It has also been seen as one model trains for more epochs.",
   "origin": "Belkin, Hsu, Ma and Mandal, 2018 preprint (published in PNAS, 2019)",
   "sources": [
     {

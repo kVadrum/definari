@@ -7,7 +7,7 @@
   "section": "training",
   "subsection": "pretraining",
   "status": "established",
-  "definition": "training a neural network's layers on unlabeled data, classically one layer at a time on the outputs of the layer below, to find good initial weights that supervised fine-tuning on a labeled task then adjusts.",
+  "definition": "training a neural network's layers on unlabeled data, classically one layer at a time on the outputs of the layer below, to find good initial weights, which supervised training on a labeled task can then fine-tune.",
   "note": null,
   "origin": "introduced with deep belief networks (Hinton and colleagues, 2006) and stacked autoencoders (2007)",
   "sources": [

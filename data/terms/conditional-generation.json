@@ -7,7 +7,7 @@
   "section": "language-models",
   "subsection": "context-decoding",
   "status": "established",
-  "definition": "producing text from a model that computes each token's probability given some input, such as a prompt, a passage to summarize or a desired attribute, and the tokens generated so far. Prompting a language model is one case.",
+  "definition": "producing text conditioned on some input, such as a prompt, a passage to summarize or a desired attribute; a language model typically does it by computing each token's probability given that input and the earlier tokens. Prompting is one case.",
   "note": null,
   "origin": null,
   "sources": [
