@@ -5,8 +5,8 @@
   "section": "foundations",
   "subsection": "core-concepts",
   "status": "established",
-  "definition": "a pattern in which a model's error on unseen data falls, rises, then falls again. Classically this happens as the model grows: the bias-variance tradeoff's U-shape, then a second fall once the model can fit its training data exactly.",
-  "note": "It has also been seen as one model trains for more epochs.",
+  "definition": "a pattern in which a model's error on unseen data falls, rises, then falls again as its size or training time grows, the second fall coming once it fits its training data exactly.",
+  "note": "With model size, the first fall and rise are the U-shape the bias-variance tradeoff predicts.",
   "origin": "Belkin, Hsu, Ma and Mandal, 2018 preprint (published in PNAS, 2019)",
   "sources": [
     {
