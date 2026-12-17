@@ -5,7 +5,7 @@
   "section": "neural-networks",
   "subsection": "generative-architectures",
   "status": "established",
-  "definition": "in generative modeling, a loss that trains a model to fool a discriminator, a network trained to tell real data from generated data: the more surely the discriminator flags the model's outputs as generated, the higher the loss.",
+  "definition": "in generative modeling, a loss that trains a model to fool a discriminator, a network trained to tell real data from generated data, computed from the discriminator's judgments of the model's outputs.",
   "note": "It is often added to other losses, such as a reconstruction loss, in a weighted sum.",
   "origin": null,
   "sources": [

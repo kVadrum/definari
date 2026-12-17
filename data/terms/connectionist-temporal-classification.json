@@ -7,8 +7,8 @@
   "section": "neural-networks",
   "subsection": "sequence-models",
   "status": "established",
-  "definition": "a method for training a neural network to label sequences without a frame-to-label alignment: at each frame it gives probabilities for every label and a blank, and training raises the total probability of every frame-by-frame output collapsing to the target.",
-  "note": "An output collapses by merging repeated labels and then removing blanks, so a blank between two identical labels keeps both, as in a double letter. Speech recognition is a common use.",
+  "definition": "a method for training a neural network to label sequences without a frame-to-label alignment: at each frame it gives probabilities for every label and a blank, and training raises the summed probability of per-frame label-or-blank sequences collapsing to the target.",
+  "note": "A sequence collapses by merging repeated labels and then removing blanks, so a blank between two identical labels keeps both, as in a double letter. Speech recognition is a common use.",
   "origin": "Graves, Fernández, Gomez and Schmidhuber, 2006",
   "sources": [
     {
