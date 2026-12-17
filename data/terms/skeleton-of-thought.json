@@ -1,0 +1,37 @@
+{
+  "term": "skeleton-of-thought",
+  "aliases": [
+    "SoT"
+  ],
+  "scope": null,
+  "section": "prompting",
+  "subsection": "techniques",
+  "status": "established",
+  "definition": "a prompting technique that aims to make a language model answer faster: the model first writes a skeleton of the answer, an outline of its points, then all the points are expanded in parallel and the results joined.",
+  "note": null,
+  "origin": "Ning et al., 2023",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2307.15337",
+      "title": "Skeleton-of-Thought: Prompting LLMs for Efficient Parallel Generation",
+      "publisher": "arXiv (Ning, Lin, Zhou, Wang, Yang, Wang); ICLR 2024",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.06608",
+      "title": "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques (Schulhoff et al.; read in the PDF, v6 of 26 Feb 2025, section 2.2.3, Decomposition)",
+      "publisher": "arXiv (University of Maryland and others)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}

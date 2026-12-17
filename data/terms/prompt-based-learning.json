@@ -1,0 +1,46 @@
+{
+  "term": "prompt-based learning",
+  "aliases": [
+    "prompt learning"
+  ],
+  "scope": null,
+  "section": "prompting",
+  "subsection": "techniques",
+  "status": "contested",
+  "definition": "using a pretrained language model for a task by rewriting each input, with a template, as a prompt containing blanks, then deriving the answer from how the model fills them in. Usage varies: some mean any use of prompting techniques.",
+  "note": null,
+  "origin": "Liu et al., 2021",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2107.13586",
+      "title": "Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing",
+      "publisher": "arXiv (Liu, Yuan, Fu, Jiang, Hayashi, Neubig)",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.06608",
+      "title": "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques (Schulhoff et al.; read in the PDF, v6 of 26 Feb 2025, appendix A.2.3, Fine-Tuning Terms)",
+      "publisher": "arXiv (University of Maryland and others)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/generative",
+      "title": "Machine Learning Glossary: Generative AI, entry 'prompt-based learning'",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}

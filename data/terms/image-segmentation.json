@@ -1,0 +1,37 @@
+{
+  "term": "image segmentation",
+  "aliases": [
+    "segmentation"
+  ],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": "image-video",
+  "status": "established",
+  "definition": "partitioning an image into regions, groups of pixels that each represent a coherent entity, which depending on the task may be an object or an area of a single material. It need not name what each region is.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://visionbook.mit.edu/perceptual_organization.html",
+      "title": "Foundations of Computer Vision, Chapter 31: Perceptual Grouping, 31.3 Segments",
+      "publisher": "MIT Press (Torralba, Isola, Freeman; open online edition)",
+      "year": 2024,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_computer-vision/semantic-segmentation-and-dataset.html",
+      "title": "Dive into Deep Learning, Semantic Segmentation and the Dataset",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}

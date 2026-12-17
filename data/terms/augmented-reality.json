@@ -1,0 +1,37 @@
+{
+  "term": "augmented reality",
+  "aliases": [
+    "AR"
+  ],
+  "scope": null,
+  "section": "frontier",
+  "subsection": null,
+  "status": "established",
+  "definition": "technology that superimposes computer-generated content, such as text and graphics, onto a person's view of the real world, which reaches their eyes through glass or through cameras, giving a composite view.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://lavalle.pl/vr/vrch1.pdf",
+      "title": "Virtual Reality, Chapter 1: Introduction",
+      "publisher": "Virtual Reality (open textbook, lavalle.pl; LaValle, University of Oulu)",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/image",
+      "title": "Machine Learning Glossary: Image Models, 'augmented reality'",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}

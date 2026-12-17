@@ -1,0 +1,35 @@
+{
+  "term": "bounding box",
+  "aliases": [],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": "image-video",
+  "status": "established",
+  "definition": "a rectangle drawn around an object or other region of interest in an image, recorded by its coordinates, such as those of its upper-left and lower-right corners. Object detection usually uses one to give each object's location.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_computer-vision/bounding-box.html",
+      "title": "Dive into Deep Learning, 20.3 Object Detection and Bounding Boxes",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/image",
+      "title": "Machine Learning Glossary: Image Models, 'bounding box'",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}

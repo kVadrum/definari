@@ -1,0 +1,37 @@
+{
+  "term": "connectionist temporal classification",
+  "aliases": [
+    "CTC"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "sequence-models",
+  "status": "established",
+  "definition": "a method for training a neural network to label sequences, such as transcribing speech, without knowing which input frames match which labels: it outputs a label or a special blank at each time step, then merges repeats and removes blanks.",
+  "note": null,
+  "origin": "Graves, Fernández, Gomez and Schmidhuber, 2006",
+  "sources": [
+    {
+      "url": "https://www.cs.toronto.edu/~graves/icml_2006.pdf",
+      "title": "Connectionist Temporal Classification: Labelling Unsegmented Sequence Data with Recurrent Neural Networks",
+      "publisher": "Proceedings of the 23rd International Conference on Machine Learning (Graves, Fernández, Gomez, Schmidhuber; IDSIA, TU Munich)",
+      "year": 2006,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/16.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft), Chapter 16: Automatic Speech Recognition, 16.5 CTC",
+      "publisher": "Stanford University (Jurafsky, Martin)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}

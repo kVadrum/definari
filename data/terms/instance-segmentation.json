@@ -1,0 +1,37 @@
+{
+  "term": "instance segmentation",
+  "aliases": [
+    "simultaneous detection and segmentation"
+  ],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": "image-video",
+  "status": "established",
+  "definition": "the task of finding each object of given categories in an image and marking exactly which pixels belong to it. Unlike semantic segmentation, it tells apart separate objects of the same class, such as two dogs.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://visionbook.mit.edu/object_recognition_v3.html",
+      "title": "Foundations of Computer Vision, Chapter 50: Object Recognition, 50.6 Instance Segmentation",
+      "publisher": "The MIT Press (Torralba, Isola, Freeman), open online edition",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_computer-vision/semantic-segmentation-and-dataset.html",
+      "title": "Dive into Deep Learning, 20.9 Semantic Segmentation and the Dataset",
+      "publisher": "Dive into Deep Learning (open textbook, d2l.ai; Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}

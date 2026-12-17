@@ -1,0 +1,37 @@
+{
+  "term": "keypoint",
+  "aliases": [
+    "interest point"
+  ],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": "image-video",
+  "status": "established",
+  "definition": "a specific location in an image, recorded by its coordinates, that marks a particular feature, such as a corner or a part of an object, often chosen because it can be reliably found and matched in other images.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://uio.no/studier/emner/matnat/its/TEK5030/v24/lectures/06-feature-detection/keypoints_introduction-to-keypoint-features_2023.pdf",
+      "title": "Introduction to keypoint features (TEK5030 Computer Vision)",
+      "publisher": "University of Oslo, course slides (Haavardsholm)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/image",
+      "title": "Machine Learning Glossary: Image Models, 'keypoints'",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}

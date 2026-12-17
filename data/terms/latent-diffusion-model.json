@@ -1,0 +1,37 @@
+{
+  "term": "latent diffusion model",
+  "aliases": [
+    "LDM"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "a diffusion model that works on the compressed representations, or latents, produced by a pretrained autoencoder rather than directly on data such as image pixels: it generates latents, which the autoencoder's decoder turns back into data, cutting computation.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://diffusion.csail.mit.edu/2026/docs/20260128_Lecture_04_edited.pdf",
+      "title": "Lecture 04: Latent Spaces, Neural network architectures (6.S184, Introduction to Flow Matching and Diffusion Models)",
+      "publisher": "Massachusetts Institute of Technology, course slides (Holderrieth, Shprints)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2112.10752",
+      "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+      "publisher": "arXiv; CVPR 2022 (Rombach, Blattmann, Lorenz, Esser, Ommer)",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}

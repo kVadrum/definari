@@ -1,0 +1,37 @@
+{
+  "term": "discrete diffusion",
+  "aliases": [
+    "discrete diffusion model"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "generative-architectures",
+  "status": "established",
+  "definition": "a diffusion model for discrete data, such as text or protein sequences, whose noising process gradually corrupts the data, for example by replacing tokens at random or with a mask token, and which learns to reverse that corruption.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://diffusion.csail.mit.edu/2026/docs/20260130_Lecture_05.pdf",
+      "title": "Lecture 05: Discrete diffusion models and discrete flow matching (6.S184, Introduction to Flow Matching and Diffusion Models)",
+      "publisher": "Massachusetts Institute of Technology, course slides (Holderrieth, Shprints)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://kellyyutonghe.github.io/10799S26/assets/slides/Lecture12_Discrete_Diffusion.pdf",
+      "title": "Lecture 12: Discrete Diffusion & Masked Diffusion (10-799 Diffusion & Flow Matching)",
+      "publisher": "Carnegie Mellon University, course slides (Yutong He)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}

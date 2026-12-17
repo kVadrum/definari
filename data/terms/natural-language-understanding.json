@@ -1,0 +1,37 @@
+{
+  "term": "natural language understanding",
+  "aliases": [
+    "NLU"
+  ],
+  "scope": null,
+  "section": "language-models",
+  "subsection": null,
+  "status": "established",
+  "definition": "the part of natural language processing that interprets language input, such as a typed question or spoken command, working out its meaning or intent, often as structured information a computer can store or act on.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://opencourse.inf.ed.ac.uk/sites/default/files/https/opencourse.inf.ed.ac.uk/nlu-11/2024/l01-introduction.pdf",
+      "title": "Natural Language Understanding, Generation, and Machine Translation, Lecture 1: Introduction",
+      "publisher": "University of Edinburgh, School of Informatics, course slides (Birch, Cohen, Minervini)",
+      "year": 2024,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/language",
+      "title": "Machine Learning Glossary: Language Evaluation, 'natural language understanding'",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}

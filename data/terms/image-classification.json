@@ -1,0 +1,46 @@
+{
+  "term": "image classification",
+  "aliases": [
+    "image recognition"
+  ],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": "image-video",
+  "status": "established",
+  "definition": "the task of assigning an image one label, or sometimes several, from a fixed set of categories, such as cat, dog or mug, according to what it shows. Unlike object detection, it does not locate objects in the image.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs231n.github.io/classification/",
+      "title": "CS231n course notes: Image Classification",
+      "publisher": "Stanford University, CS231n: Deep Learning for Computer Vision",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/image",
+      "title": "Machine Learning Glossary: Image Models, 'image recognition'",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://visionbook.mit.edu/object_recognition_v3.html",
+      "title": "Foundations of Computer Vision, Chapter 50: Object Recognition",
+      "publisher": "The MIT Press (Torralba, Isola, Freeman), open online edition",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}

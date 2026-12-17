@@ -1,0 +1,38 @@
+{
+  "term": "automatic speech recognition",
+  "aliases": [
+    "ASR",
+    "speech recognition"
+  ],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": "speech-audio",
+  "status": "established",
+  "definition": "the task of converting spoken language into written words: a system takes speech, as an audio waveform, and determines what was said. It is used for transcription, such as captioning video, and for voice interfaces to computers.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/16.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft), Chapter 16: Automatic Speech Recognition",
+      "publisher": "Stanford University (Jurafsky, Martin)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-17",
+      "archived": null
+    },
+    {
+      "url": "https://www.nist.gov/glossary-term/18936",
+      "title": "OSAC Lexicon: Automatic Speech Recognition",
+      "publisher": "National Institute of Standards and Technology (OSAC Lexicon, citing ANSI/NIST-ITL 1-2011 Update:2015)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-17",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-17",
+  "verified": "2026-12-17"
+}
