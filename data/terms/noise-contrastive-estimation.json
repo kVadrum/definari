@@ -7,7 +7,7 @@
   "section": "foundations",
   "subsection": "probability-statistics",
   "status": "established",
-  "definition": "a way to fit a probability model whose normalizing constant, which makes its probabilities sum to one, is hard to compute: the model is trained as a classifier telling observed data from artificial noise, learning the constant as a parameter.",
+  "definition": "a way to fit a probability model whose normalizing constant, which makes its probabilities sum to one, is hard to compute: it is trained to tell observed data from artificial noise, and the constant can be learned as a parameter.",
   "note": null,
   "origin": "Gutmann and Hyvärinen, 2010",
   "sources": [

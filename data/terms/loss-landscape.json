@@ -5,7 +5,7 @@
   "section": "foundations",
   "subsection": "optimization",
   "status": "established",
-  "definition": "a model's loss viewed as a surface over the space of its possible weight values, with the loss as height, which training tries to descend. For a neural network it is non-convex, with many points of zero slope and plateaus.",
+  "definition": "a model's loss viewed as a surface over the space of its weight values, with the loss as height, which training tries to descend. For a deep neural network it is non-convex, with many points of zero slope and plateaus.",
   "note": null,
   "origin": null,
   "sources": [

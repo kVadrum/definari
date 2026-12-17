@@ -12,7 +12,7 @@
   "origin": "named after Broyden, Fletcher, Goldfarb and Shanno",
   "sources": [
     {
-      "url": "https://mdav.ece.gatech.edu/ece-6270-spring2026/notes/09-bfgs.pdf",
+      "url": "https://mdav.ece.gatech.edu/ece-6270/notes/09-bfgs.pdf",
       "title": "ECE 6270 course notes: Quasi-Newton Methods (BFGS)",
       "publisher": "Georgia Institute of Technology (Davenport, Romberg)",
       "year": 2026,
