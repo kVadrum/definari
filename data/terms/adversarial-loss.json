@@ -5,7 +5,7 @@
   "section": "neural-networks",
   "subsection": "generative-architectures",
   "status": "established",
-  "definition": "in generative modeling, a loss, computed from how a discriminator scores a model's outputs against real data, that trains the model to fool the discriminator. The discriminator, or critic, is a network trained to separate real data from generated data.",
+  "definition": "in generative modeling, a loss, computed from a discriminator's scores of how real a model's outputs look, that trains the model to fool the discriminator. The discriminator, or critic, is a network trained to tell real data from generated data.",
   "note": "It is often added to other losses, such as a reconstruction loss, in a weighted sum.",
   "origin": null,
   "sources": [
