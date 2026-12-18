@@ -1,0 +1,46 @@
+{
+  "term": "agentic offensive framework",
+  "aliases": [
+    "AOF"
+  ],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "red-teaming",
+  "status": "emerging",
+  "definition": "software that has a large language model plan and carry out stages of an attack on computer systems, running off-the-shelf security tools and acting on their results. Often built for authorized testing, it is also used by attackers.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
+      "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
+      "publisher": "UK National Cyber Security Centre (NCSC)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-18",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.11607",
+      "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
+      "publisher": "arXiv (Bellekens; Lupovis)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-18",
+      "archived": null
+    },
+    {
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "publisher": "US Cybersecurity and Infrastructure Security Agency (CISA)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-18",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-18",
+  "verified": "2026-12-18"
+}

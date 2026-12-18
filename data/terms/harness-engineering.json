@@ -1,0 +1,44 @@
+{
+  "term": "harness engineering",
+  "aliases": [],
+  "scope": null,
+  "section": "agentic-engineering",
+  "subsection": "harnesses-orchestration",
+  "status": "emerging",
+  "definition": "the practice of designing and improving the software, instructions, tools and checks around a model that make it an agent, for example adding an instruction or tool each time the agent errs so it does not repeat the mistake.",
+  "note": null,
+  "origin": "Mitchell Hashimoto, blog post \"My AI Adoption Journey\", February 2026; Barbaste et al. say the term was first used, in passing, by him",
+  "sources": [
+    {
+      "url": "https://mitchellh.com/writing/my-ai-adoption-journey",
+      "title": "My AI Adoption Journey",
+      "publisher": "Mitchell Hashimoto (personal blog)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-18",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.00006",
+      "title": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems",
+      "publisher": "arXiv (Barbaste, Darrigol, Vu, Wiltberger; Wavestone AI Lab, Inclusive Brains)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-18",
+      "archived": null
+    },
+    {
+      "url": "https://www.martinfowler.com/articles/exploring-gen-ai/harness-engineering-memo.html",
+      "title": "Harness Engineering - first thoughts",
+      "publisher": "martinfowler.com (Birgitta Böckeler, Thoughtworks)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-18",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-18",
+  "verified": "2026-12-18"
+}
