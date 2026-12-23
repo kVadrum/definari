@@ -145,6 +145,9 @@
   padding: 0;
   list-style: none;
 }
+.source {
+  min-width: 0;
+}
 .source__title {
   color: var(--ink);
   font-weight: 500;

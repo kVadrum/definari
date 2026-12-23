@@ -146,6 +146,8 @@ body {
   font-size: 1rem;
   line-height: 1.6;
   font-synthesis-weight: none;
+  /* A word longer than its line breaks rather than pushing the page sideways. */
+  overflow-wrap: break-word;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -664,6 +666,14 @@ dl {
   }
 }
 
+/* Flex items and list columns are otherwise never narrower than their longest
+   word, which at a large text size is wider than a phone. */
+.headword,
+.group__head span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
 dt {
   display: flex;
   flex-wrap: wrap;
@@ -706,7 +716,9 @@ a.headword:focus-visible {
   background: var(--indigo-tint);
   padding: 0.14rem 0.4rem;
   border-radius: 2px;
-  white-space: nowrap;
+  /* One box that moves to the next line whole, and wraps only when it is wider
+     than a line by itself. */
+  display: inline-block;
 }
 
 .anchor {
