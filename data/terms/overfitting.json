@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": null,
   "definition": "learning the training data too closely, noise included, so a model looks strong on examples it has seen and weak on new ones.",
   "note": null,

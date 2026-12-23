@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "logic-knowledge",
   "status": "established",
   "definition": "the property of a logical formula, or set of formulas, that some interpretation makes true, such as an assignment of true or false to its variables. Deciding it for formulas written as an AND of ORs is the problem SAT.",
   "note": null,

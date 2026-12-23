@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "a model with a fixed, finite number of parameters: once they are fitted to the training data, they capture everything the model uses to make predictions, so the data itself need not be kept. Linear regression is an example.",
   "note": null,

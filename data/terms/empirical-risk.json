@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "a model's average loss over a sample of examples, usually its training set. Unlike its risk, the expected loss over the whole distribution the data come from, it can be computed, and it serves as an estimate of the risk.",
   "note": null,

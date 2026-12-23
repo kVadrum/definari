@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "the difficulties that arise as data gains more dimensions, or features: the data needed to learn can grow exponentially with the dimension, and points tend to lie far apart at similar distances, undermining methods that rely on the closest examples.",
   "note": null,

@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "language-models",
-  "subsection": null,
+  "subsection": "language-tasks",
   "status": "established",
   "definition": "the task of classifying the attitude a writer expresses in a text toward something, such as a product, movie or political candidate, typically as positive or negative, often with neutral as a third class.",
   "note": null,

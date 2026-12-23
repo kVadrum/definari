@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "logic-knowledge",
   "status": "established",
   "definition": "a reasoning method that starts from known facts and repeatedly applies if-then rules whose conditions are met, adding their conclusions to the facts, until no more rules apply. It works forward from what is known, not backward from a query.",
   "note": null,

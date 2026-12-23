@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "language-models",
-  "subsection": null,
+  "subsection": "language-tasks",
   "status": "established",
   "definition": "a program that converses with people, mostly in typed messages but sometimes in speech, and may draw its replies from scripted rules, stored answers or a language model. Some authors reserve the term for open-ended chat rather than task-oriented dialogue.",
   "note": null,

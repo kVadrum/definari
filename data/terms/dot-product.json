@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "the number obtained by multiplying two equal-sized vectors entry by entry and summing the products. For nonzero vectors, it equals their lengths multiplied by the cosine of the angle between them, so it is zero for perpendicular vectors.",
   "note": null,

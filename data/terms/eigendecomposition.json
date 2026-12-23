@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "a factorization of a square matrix into its eigenvectors, nonzero vectors that the matrix only multiplies by a number, and those numbers, its eigenvalues. It exists only when the matrix has as many linearly independent eigenvectors as it has rows.",
   "note": null,

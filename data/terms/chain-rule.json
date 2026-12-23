@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "in calculus, the rule for differentiating a function built by applying one function to the output of another: the derivatives of the pieces multiply. Backpropagation applies it repeatedly to compute a neural network's gradients layer by layer.",
   "note": null,

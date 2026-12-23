@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "logic-knowledge",
   "status": "established",
   "definition": "in logic, an operator that states for how many objects a statement about a variable must hold: the universal one (∀, read \"for all\") requires every object, the existential one (∃, \"there exists\") at least one.",
   "note": null,

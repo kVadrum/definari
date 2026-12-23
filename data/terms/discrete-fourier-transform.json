@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "a transform that breaks a sequence of N numbers, such as samples of a signal, into a sum of periodic components at N evenly spaced frequencies: the discrete counterpart of the Fourier transform, which does this for continuous functions.",
   "note": null,

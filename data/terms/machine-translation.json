@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "language-models",
-  "subsection": null,
+  "subsection": "language-tasks",
   "status": "established",
   "definition": "the use of computers to translate text from one human language into another, typically by a machine learning model trained on texts paired with their translations.",
   "note": null,

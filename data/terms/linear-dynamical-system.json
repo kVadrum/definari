@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "a system whose state, a list of numbers, evolves by linear equations: its rate of change, or in discrete time its next value, is a linear function of the current state and any inputs, as are its outputs.",
   "note": null,

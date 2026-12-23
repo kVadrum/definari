@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "a learning principle that balances fitting the training data against keeping the model simple: it picks the model minimizing a bound on its error on unseen data, its training error plus a penalty for its model class's complexity.",
   "note": null,

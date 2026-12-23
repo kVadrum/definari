@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "logic-knowledge",
   "status": "established",
   "definition": "an approach to problem solving that stores past problems and their solutions as cases and solves a fresh problem by retrieving similar cases, adapting them to it, evaluating and revising the solution, and deciding whether to store the fresh case.",
   "note": null,

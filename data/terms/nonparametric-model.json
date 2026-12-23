@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "a model that cannot be described by a fixed, finite set of parameters: the amount of information it keeps about its training data grows as the data grows. Despite the name, it has parameters, in principle infinitely many.",
   "note": null,

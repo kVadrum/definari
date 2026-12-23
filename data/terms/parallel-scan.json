@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "algorithms-computation",
   "status": "established",
   "definition": "a parallel algorithm computing all running totals of a sequence, under addition or any operation where grouping does not matter, in time logarithmic in its length given enough processors. It lets linear recurrent networks run in parallel over a sequence.",
   "note": null,

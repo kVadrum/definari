@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "algorithms-computation",
   "status": "established",
   "definition": "describing an algorithm whose behavior is completely predictable from its input, so the same input always yields the same computations and output. An algorithm that uses random numbers is usually not considered one.",
   "note": null,

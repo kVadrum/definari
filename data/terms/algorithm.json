@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "algorithms-computation",
   "status": "established",
   "definition": "a computable set of steps for solving a problem or achieving a desired result, such as sorting a list, suited to being carried out by a computer.",
   "note": null,

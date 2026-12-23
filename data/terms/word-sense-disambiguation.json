@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "language-models",
-  "subsection": null,
+  "subsection": "language-tasks",
   "status": "established",
   "definition": "the task of determining which sense, or meaning, of a word is used in a particular context, such as whether bat means the animal or a baseball bat, typically by choosing from a predefined inventory of senses.",
   "note": null,

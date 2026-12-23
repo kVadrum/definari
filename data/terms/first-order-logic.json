@@ -6,7 +6,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "logic-knowledge",
   "status": "established",
   "definition": "a formal logic for reasoning about objects: it adds to the connectives of propositional logic, such as \"and\" and \"not\", predicates describing properties of objects or relations between them, and quantifiers for claims about all objects or some object.",
   "note": null,

@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "a function that measures a vector's length, or magnitude, as a nonnegative number: zero only for the zero vector, scaling in proportion when the vector is scaled, and never larger for a sum of vectors than their lengths added.",
   "note": null,

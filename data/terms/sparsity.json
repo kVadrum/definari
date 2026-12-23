@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "the property of a vector or matrix of having mostly zero entries, or the share of its entries that are zero. In machine learning it can describe a model's input features or its weights.",
   "note": null,

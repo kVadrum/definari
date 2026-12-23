@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "logic-knowledge",
   "status": "established",
   "definition": "a computer system that solves problems in a specialized domain, such as medical diagnosis, by applying an inference engine, a reasoning algorithm, to human knowledge, often elicited from experts, that is stored separately in a knowledge base.",
   "note": null,

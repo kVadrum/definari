@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "a factorization that writes any matrix as the product of three matrices: two orthogonal matrices, whose columns are perpendicular unit vectors, with a diagonal matrix of scaling factors, the singular values, between them.",
   "note": null,

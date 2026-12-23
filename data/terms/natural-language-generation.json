@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "language-models",
-  "subsection": null,
+  "subsection": "language-tasks",
   "status": "established",
   "definition": "the automatic production of text or speech in a human language by computer systems, aiming at output that is fluent, coherent and useful to people. Some sources restrict the term to output generated from non-linguistic input, such as data.",
   "note": null,

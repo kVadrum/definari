@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "algorithms-computation",
   "status": "established",
   "definition": "a quick, simple method for solving a problem that usually, but not always, works or gives a nearly right answer. In search algorithms, it also names a function that estimates the cost of reaching a goal from a given node.",
   "note": null,

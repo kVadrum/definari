@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "the assumption that high-dimensional data typically lie on or near a lower-dimensional manifold: a possibly curved shape that looks like ordinary flat space up close. It is the basis of manifold learning, methods that seek that lower-dimensional structure.",
   "note": null,

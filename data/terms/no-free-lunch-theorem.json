@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "any of several theorems showing that no optimization or learning algorithm does well on every problem: better performance on one class of problems is offset on another, so a learner needs prior knowledge about its task to succeed.",
   "note": null,

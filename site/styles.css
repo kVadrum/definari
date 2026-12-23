@@ -669,7 +669,7 @@ dl {
 /* Flex items and list columns are otherwise never narrower than their longest
    word, which at a large text size is wider than a phone. */
 .headword,
-.group__head span {
+.group__name {
   min-width: 0;
   overflow-wrap: anywhere;
 }
@@ -696,12 +696,18 @@ dt {
 /* A headword is the link to its term's page. It stays ink, as a printed
    headword is, turns indigo with its row, and underlines only under the
    pointer or the keyboard. */
-a.headword {
+a.headword,
+.group__name {
   color: inherit;
   text-decoration: none;
 }
+.group__name:hover {
+  color: var(--indigo);
+}
 a.headword:hover,
-a.headword:focus-visible {
+a.headword:focus-visible,
+.group__name:hover,
+.group__name:focus-visible {
   text-decoration: underline;
   text-decoration-thickness: 1px;
 }

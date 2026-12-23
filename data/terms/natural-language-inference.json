@@ -6,7 +6,7 @@
   ],
   "scope": null,
   "section": "language-models",
-  "subsection": null,
+  "subsection": "language-tasks",
   "status": "established",
   "definition": "the task of deciding whether one text, a hypothesis, can be inferred from another, a premise, is contradicted by it, or neither.",
   "note": null,

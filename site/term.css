@@ -4,7 +4,8 @@
    cards use. The apparatus below it (note, origin, sources, links, dates) is a
    definition list whose italic labels hang in the left margin on a wide screen,
    as the glossary hangs its headwords, and sit above their text on a narrow
-   one. The only script is theme.js, which sets the theme and does nothing
+   one. A section's page, at the end of this file, shares the head, the display
+   size and the colophon. The only script is theme.js, which sets the theme and does nothing
    else. Tokens, fonts, grain and the colophon come from styles.css. */
 
 .term-page {
@@ -73,6 +74,15 @@
   font-size: 0.74rem;
   letter-spacing: 0.04em;
   color: var(--ink-faint);
+}
+/* Printed as a running head, not as a pair of links, until pointed at. */
+.lemma__where a {
+  color: inherit;
+  text-decoration-color: var(--rule-strong);
+}
+.lemma__where a:hover {
+  color: var(--indigo);
+  text-decoration-color: currentColor;
 }
 
 .lemma__term {
@@ -218,7 +228,82 @@
   }
 }
 
+/* ──────────────────────────────  section  ───────────────────────────── */
+
+/* A section of the glossary set as a chapter: its name at display size, its
+   topics listed as a book lists a chapter's contents, then each topic's
+   entries, hung as the glossary hangs them (.entry, in styles.css). */
+.topics-head {
+  padding-top: clamp(2.5rem, 9vw, 5.5rem);
+}
+.topics-head__count {
+  margin: 1.1rem 0 0;
+  font-style: italic;
+  color: var(--ink-faint);
+}
+.contents {
+  margin-top: clamp(1.75rem, 4vw, 2.5rem);
+  padding-top: 1.1rem;
+  border-top: 2px solid var(--indigo);
+}
+.contents ul {
+  columns: 15rem 3;
+  column-gap: 2.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.contents li {
+  padding: 0.2rem 0;
+  break-inside: avoid;
+}
+.contents__n {
+  margin-left: 0.2rem;
+  color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+
+.topic {
+  padding-top: clamp(2.75rem, 7vw, 4rem);
+  scroll-margin-top: 0;
+}
+.topic__name {
+  margin: 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--rule-strong);
+  font-size: clamp(1.5rem, 3.4vw, 2rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.018em;
+}
+.topic .entry:last-child {
+  border-bottom: 0;
+}
+
+.turn {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+  margin-top: clamp(2.5rem, 7vw, 4rem);
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  font-size: 1.15rem;
+}
+.turn__next {
+  margin-inline-start: auto;
+  text-align: right;
+}
+.turn__label {
+  display: block;
+  font-size: 0.95rem;
+  font-style: italic;
+  color: var(--ink-faint);
+}
+
 @media print {
+  .contents,
+  .turn,
   .term-head__line,
   .lemma__tools {
     display: none;

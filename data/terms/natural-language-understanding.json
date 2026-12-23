@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "language-models",
-  "subsection": null,
+  "subsection": "language-tasks",
   "status": "established",
   "definition": "the part of natural language processing that interprets language input, such as a typed question or spoken command, working out its meaning or intent, often as structured information a computer can store or act on.",
   "note": null,

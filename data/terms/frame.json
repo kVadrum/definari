@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": "knowledge representation",
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "logic-knowledge",
   "status": "established",
   "definition": "in knowledge representation, a data structure describing a stereotyped object or situation, such as a living room or a birthday party, with slots for its parts and attributes that are filled with specific values or with defaults.",
   "note": null,

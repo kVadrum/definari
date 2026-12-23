@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "a learning principle that, given data from several training distributions, learns a data representation on which one predictor is optimal for all of them, aiming to rely on correlations that hold across them and generalize out of distribution.",
   "note": null,

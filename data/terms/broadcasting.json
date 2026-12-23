@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "in array computing, the rule that lets an operation combine arrays of different but compatible shapes by virtually repeating each along its length-one or missing dimensions to match, as when a vector is added to every row of a matrix.",
   "note": null,

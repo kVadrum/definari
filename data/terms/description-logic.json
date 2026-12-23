@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "logic-knowledge",
   "status": "established",
   "definition": "any of a family of logic-based knowledge representation languages, describing a domain with concepts, or classes of individuals, and roles, binary relations between individuals, under a formal semantics that supports well-defined reasoning. Ontology languages such as OWL build on them.",
   "note": null,

@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "data",
-  "subsection": "datasets-splits",
+  "subsection": "kinds-of-data",
   "status": "established",
   "definition": "data that has a predefined data model or is organized in a predefined way, such as records viewed as the rows of a table, with data elements in the cells, as in a relational database.",
   "note": null,

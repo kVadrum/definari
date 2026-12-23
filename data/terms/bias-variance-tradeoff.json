@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "the tension between two sources of model error: bias, from overly simple assumptions, and variance, from sensitivity to the particular training data. More complexity usually lowers bias but raises variance, though in large neural networks adding parameters can lower both.",
   "note": null,

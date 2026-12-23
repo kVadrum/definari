@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "algorithms-computation",
   "status": "established",
   "definition": "systematically exploring a graph, a set of nodes joined by edges, by following edges outward from a start node, usually to find a path to a goal node. Search strategies differ in which path they extend next.",
   "note": null,

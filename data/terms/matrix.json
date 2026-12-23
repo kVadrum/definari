@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "a rectangular grid of numbers arranged in rows and columns, described by its size: m rows by n columns. In linear algebra, it can represent a linear transformation, a function on vectors that preserves addition and scaling.",
   "note": null,

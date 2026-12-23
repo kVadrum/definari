@@ -10,8 +10,8 @@ import { tmpdir } from 'node:os';
 import { dirname, join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { buildSite, GENERATED, TERM_DIR, VERSION_LINE } from './build.mjs';
-import { pageContext, renderSitemap, renderTermMarkdown, renderTermPage } from './pages.mjs';
+import { buildSite, GENERATED, SECTION_DIR, TERM_DIR, VERSION_LINE } from './build.mjs';
+import { pageContext, renderSectionMarkdown, renderSectionPage, renderSitemap, renderTermMarkdown, renderTermPage } from './pages.mjs';
 import { canonical, loadStore, renderCards, renderLegacyAnchors, renderLlms, serializePublic, toPublic } from './terms.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -27,7 +27,10 @@ test('dist/ is site/ verbatim, plus the generated files, the term pages and the 
     assert.deepEqual(errors, []);
     const site = files(join(root, 'site'));
     const pages = toPublic(loadStore(root)).flatMap((t) => [`${TERM_DIR}/${t.slug}.html`, `${TERM_DIR}/${t.slug}.md`]);
-    assert.deepEqual(files(out), [...site, ...GENERATED, ...pages].sort(), 'dist/ holds a file site/ does not, or lacks one'); 
+    // A section has a page when a term file names it, read here without the loader.
+    const inUse = [...new Set(readdirSync(join(root, 'data', 'terms')).map((f) => JSON.parse(readFileSync(join(root, 'data', 'terms', f), 'utf8')).section))];
+    const sectionPages = inUse.flatMap((s) => [`${SECTION_DIR}/${s}.html`, `${SECTION_DIR}/${s}.md`]);
+    assert.deepEqual(files(out), [...site, ...GENERATED, ...pages, ...sectionPages].sort(), 'dist/ holds a file site/ does not, or lacks one'); 
     for (const f of site) {
       if (f === 'app.js') continue;
       assert.ok(readFileSync(join(out, f)).equals(readFileSync(join(root, 'site', f))), `${f} changed on the way to dist/`);
@@ -67,7 +70,20 @@ test('dist/ is site/ verbatim, plus the generated files, the term pages and the 
       assert.equal(readFileSync(join(out, TERM_DIR, `${t.slug}.html`), 'utf8'), renderTermPage(t, ctx), `term/${t.slug}.html`);
       assert.equal(readFileSync(join(out, TERM_DIR, `${t.slug}.md`), 'utf8'), renderTermMarkdown(t, ctx), `term/${t.slug}.md`);
     }
-    assert.equal(readFileSync(join(out, 'sitemap.xml'), 'utf8'), renderSitemap(rows));
+    assert.equal(readFileSync(join(out, 'sitemap.xml'), 'utf8'), renderSitemap(rows, store.sections));
+    // Every entry is on its section's page once, and no id repeats there: a
+    // subsection's id shares the page with the page's own.
+    const linked = [];
+    for (const s of ctx.used) {
+      const html = readFileSync(join(out, SECTION_DIR, `${s.slug}.html`), 'utf8');
+      assert.equal(html, renderSectionPage(s, ctx), `section/${s.slug}.html`);
+      assert.equal(readFileSync(join(out, SECTION_DIR, `${s.slug}.md`), 'utf8'), renderSectionMarkdown(s), `section/${s.slug}.md`);
+      linked.push(...[...html.matchAll(/class="headword" href="\/term\/([^"]+)"/g)].map((m) => `${m[1]}.json`));
+      const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+      assert.deepEqual(ids.filter((id, i) => ids.indexOf(id) !== i), [], `section/${s.slug}.html repeats an id`);
+      for (const [, id] of html.matchAll(/href="#([^"]+)"/g)) assert.ok(ids.includes(id), `section/${s.slug}.html links to #${id}, which is not on it`);
+    }
+    assert.deepEqual(linked.sort(), [...termFiles].sort(), 'the section pages lost or repeated an entry');
   } finally {
     rmSync(dirname(out), { recursive: true, force: true });
   }
@@ -222,6 +238,7 @@ test('the build refuses a term page left in site/', () => {
   // A hand-made term/ would be copied in and then written over page by page,
   // leaving any page for a slug the store no longer has.
   refused(runBuild({ extra: { 'site/term/alpha.html': '<p>stale</p>\n' } }), /site\/term exists, but the build generates it/);
+  refused(runBuild({ extra: { 'site/section/letters.html': '<p>stale</p>\n' } }), /site\/section exists, but the build generates it/);
 });
 
 test('the build refuses a version that is not X.Y.Z', () => {

@@ -146,11 +146,14 @@ function render() {
     const list = groups.get(cat);
     if (!list?.length) continue;
 
+    // The heading opens the section's own page, as a headword opens its term's.
+    const name = el('a', 'group__name', cat);
+    name.href = `./section/${list[0].section}`;
     const head = el(
       'h2',
       'group__head',
       el('span', 'group__n', numeral(ci)),
-      el('span', '', cat),
+      name,
       el('span', 'group__count', String(list.length))
     );
     const dl = el('dl');

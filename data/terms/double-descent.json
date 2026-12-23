@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "a pattern in which a model's error on unseen data falls, rises, then falls again as a quantity such as its size, its training time or the amount of training data grows.",
   "note": "With model size, the first fall and rise are the U-shape the bias-variance tradeoff predicts, and the peak comes around the size at which the model can first fit its training data exactly.",

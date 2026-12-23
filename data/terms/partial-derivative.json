@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "the rate at which a function of several variables changes as one of those variables changes, with all the others held constant. For a function of x and y, the one taken with respect to x treats y as fixed.",
   "note": null,

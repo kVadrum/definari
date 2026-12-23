@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": null,
   "definition": "a multi-dimensional array of numbers; the core data structure neural networks compute over.",
   "note": null,

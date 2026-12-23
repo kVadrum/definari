@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "the principle that, other things being equal, simpler explanations or theories are to be preferred. In machine learning, it favors the hypothesis with the shorter description when two fit the training data equally well.",
   "note": null,

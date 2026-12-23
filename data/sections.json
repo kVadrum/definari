@@ -15,12 +15,28 @@
         "name": "learning paradigms"
       },
       {
+        "slug": "learning-theory",
+        "name": "learning theory"
+      },
+      {
+        "slug": "mathematics",
+        "name": "mathematics"
+      },
+      {
         "slug": "probability-statistics",
         "name": "probability & statistics"
       },
       {
         "slug": "optimization",
         "name": "optimization"
+      },
+      {
+        "slug": "algorithms-computation",
+        "name": "algorithms & computation"
+      },
+      {
+        "slug": "logic-knowledge",
+        "name": "logic & knowledge representation"
       }
     ]
   },
@@ -107,6 +123,10 @@
     "name": "Data",
     "subsections": [
       {
+        "slug": "kinds-of-data",
+        "name": "kinds of data"
+      },
+      {
         "slug": "datasets-splits",
         "name": "datasets & splits"
       },
@@ -187,6 +207,10 @@
       {
         "slug": "failure-modes",
         "name": "failure modes"
+      },
+      {
+        "slug": "language-tasks",
+        "name": "language tasks"
       }
     ]
   },

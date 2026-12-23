@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "the theoretical study of learning from data: it analyzes the problem of estimating a function from a finite set of examples and the conditions under which the result generalizes to unseen data. Support vector machines grew out of it.",
   "note": null,

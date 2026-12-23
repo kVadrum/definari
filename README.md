@@ -31,7 +31,7 @@ npm test           # the store and build checks, via node:test
 ```
 
 Set `DEFINARI_HOST` to bind the dev server to an address other than localhost.
-The dev server (`scripts/serve.mjs`) serves pages at the URLs Cloudflare does, so `/cards` and `/term/<slug>` work locally, and `/cards.html` redirects to `/cards`.
+The dev server (`scripts/serve.mjs`) serves pages at the URLs Cloudflare does, so `/cards`, `/term/<slug>` and `/section/<slug>` work locally, and `/cards.html` redirects to `/cards`.
 It also sends the headers in `_headers`, so a change the Content-Security-Policy refuses fails locally first.
 
 ## Add or change a term
@@ -64,6 +64,9 @@ A later sense of a word already defined adds its scope to the slug: `<slug>-<sco
 ```
 
 - `section` and `subsection` come from `data/sections.json`.
+  A section's page is served at its slug, `/section/<slug>`, so a slug never changes; the names can.
+  A subsection is a heading on that page: one past 60 entries is split into parts of at least five, and five or more entries that share a subject and fit nowhere get one of their own.
+  An entry that fits none keeps `null` and is listed last.
 - `status` is `established`, `emerging`, `contested` or `historical`.
 - A verified entry has at least two sources, one of them primary: the paper that introduced the term, a standard or specification, a university course or textbook that defines it, or official documentation that defines it neutrally.
   The other is independent of it.
@@ -92,12 +95,13 @@ The build refuses a store with any problem: a duplicate term or alias, a broken 
 - `scripts/terms.mjs` reads and checks them.
   Every file in `data/terms/` is either an entry or a reported problem, so the count of files equals the count of entries served.
 - `scripts/build.mjs` writes `dist/`, the entire served site: `site/` copied as is, plus `terms.json`, `llms.txt`, `cards.json`, `sitemap.xml` and `legacy-anchors.json` rendered from `data/`, plus the version from `package.json`.
-  It also writes a page per term, `term/<slug>.html`, which Cloudflare serves at `/term/<slug>`, and its Markdown twin, `term/<slug>.md`; `scripts/pages.mjs` renders both, and the sitemap.
+  It also writes a page per term, `term/<slug>.html`, which Cloudflare serves at `/term/<slug>`, and its Markdown twin, `term/<slug>.md`; and the same pair per section that holds entries, `section/<slug>.html` and `.md`.
+  `scripts/pages.mjs` renders all four, and the sitemap.
   It writes nothing when the store has a problem.
 - `site/` holds the hand-written files:
   - `index.html`, `styles.css` and `app.js` make up the page, which renders `terms.json` in the browser.
-    Each headword links to its term's page.
-  - `term.css` styles the term pages, whose only script is `theme.js`.
+    Each headword links to its term's page, and each section heading to its section's.
+  - `term.css` styles the term and section pages, whose only script is `theme.js`.
   - `theme.js`, loaded in the head of every page, sets the theme before the page is drawn: dark unless the reader has chosen light with the switch at the top of the page.
   - `cards.html`, `cards.css`, `cards.js` and `deck.js` make up the flash cards at `/cards`, which read `cards.json`: the fields a card shows, without the sources `terms.json` carries.
     `deck.js` holds a round's bookkeeping with no page code in it, so `scripts/deck.test.mjs` tests it under Node.
@@ -136,8 +140,7 @@ To measure it again, open [PageSpeed Insights](https://pagespeed.web.dev/analysi
 
 - Sections run from foundations to the frontier: machine learning, language models, agents and agentic engineering, evaluation, safety and security, infrastructure and governance, then quantum computing, robotics and neurotechnology.
 - New terms are added most days, each from two sources found and opened when it was written.
-- Every term has its own page at `definari.com/term/<slug>`, and a Markdown copy at the same address plus `.md`.
-- Next: a page for each section.
+- Every section has its own page at `definari.com/section/<slug>`, and every term at `definari.com/term/<slug>`, each with a Markdown copy at the same address plus `.md`.
 
 `package.json` carries the version and the site's footer carries the live term count, so this section repeats neither.
 

@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "language-models",
-  "subsection": null,
+  "subsection": "language-tasks",
   "status": "established",
   "definition": "the task of analyzing a sentence's grammatical structure by dividing it into constituents, groups of words that act as single units, such as noun phrases, nested within one another in a parse tree.",
   "note": null,

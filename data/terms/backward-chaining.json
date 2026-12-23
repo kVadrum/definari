@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "logic-knowledge",
   "status": "established",
   "definition": "a goal-driven reasoning method for rule-based systems: starting from the conclusion to be proved, it finds rules that conclude it and tries to prove their conditions in turn as subgoals, until it reaches known facts.",
   "note": null,

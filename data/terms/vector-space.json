@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "a set of objects, called vectors, that can be added and multiplied by numbers, called scalars, with every result staying in the set and both operations following natural algebraic rules, such as addition giving the same answer in either order.",
   "note": null,

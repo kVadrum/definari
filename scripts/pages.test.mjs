@@ -5,7 +5,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
-import { citation, esc, firstSentence, jsonForScript, longDate, pageContext, renderSitemap, renderTermMarkdown, renderTermPage } from './pages.mjs';
+import { citation, esc, firstSentence, jsonForScript, longDate, pageContext, renderSectionMarkdown, renderSectionPage, renderSitemap, renderTermMarkdown, renderTermPage } from './pages.mjs';
 
 const SECTIONS = [{ slug: 'letters', name: 'Letters', subsections: [{ slug: 'greek', name: 'greek & roman' }] }];
 const row = (slug, extra = {}) => ({
@@ -137,13 +137,60 @@ test('two spellings of one word are listed as its senses, as the store treats th
 });
 
 test('the section line names the section and the subsection', () => {
-  assert.match(page(row('alpha', { subsection: 'greek' })), /<p class="lemma__where">Letters \/ greek &amp; roman<\/p>/);
+  assert.match(page(row('alpha', { subsection: 'greek' })), /<p class="lemma__where"><a href="\/section\/letters">Letters<\/a> \/ <a href="\/section\/letters#greek">greek &amp; roman<\/a><\/p>/);
+  assert.match(md(row('alpha', { subsection: 'greek' })), /^- Section: \[Letters\]\(<https:\/\/definari\.com\/section\/letters>\) \/ \[greek & roman\]\(<https:\/\/definari\.com\/section\/letters#greek>\)$/m);
 });
 
 test('the sitemap lists every term with the day it was last checked, or added', () => {
-  const xml = renderSitemap([row('alpha', { verified: '2026-12-07' }), row('beta')]);
+  const xml = renderSitemap([row('alpha', { verified: '2026-12-07' }), row('beta')], SECTIONS);
+  assert.match(xml, /<loc>https:\/\/definari\.com\/section\/letters<\/loc>\n {4}<lastmod>2026-12-07<\/lastmod>/);
   assert.match(xml, /<loc>https:\/\/definari\.com\/term\/alpha<\/loc>\n {4}<lastmod>2026-12-07<\/lastmod>/);
   assert.match(xml, /<loc>https:\/\/definari\.com\/term\/beta<\/loc>\n {4}<lastmod>2026-06-22<\/lastmod>/);
   assert.match(xml, /<loc>https:\/\/definari\.com\/<\/loc>/);
   assert.match(xml, /<loc>https:\/\/definari\.com\/cards<\/loc>/);
+});
+
+// ── section pages ────────────────────────────────────────────────────────────
+
+const sectionPage = (rows, sections = SECTIONS, at = 0) => {
+  const ctx = pageContext(rows, sections);
+  return renderSectionPage(ctx.used[at], ctx);
+};
+
+test('a section page lists its entries by subsection, the unplaced ones last', () => {
+  const rows = [row('alpha', { subsection: 'greek', aliases: ['A'] }), row('beta', { scope: 'x' })];
+  const html = sectionPage(rows);
+  assert.match(html, /<link rel="canonical" href="https:\/\/definari\.com\/section\/letters" \/>/);
+  assert.match(html, /<link rel="alternate" type="text\/markdown" href="\/section\/letters\.md"/);
+  assert.deepEqual([...html.matchAll(/<h2 [^>]*>(.*?)<\/h2>/g)].map((m) => m[1]), ['Greek &amp; roman', 'More in this section']);
+  assert.ok(html.indexOf('/term/alpha"') < html.indexOf('/term/beta"'));
+  assert.match(html, /href="\/term\/alpha">alpha \(A\)<\/a>/);
+  assert.match(html, /<span class="scope">x<\/span>/);
+  const ld = JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
+  assert.deepEqual(ld.hasDefinedTerm.map((t) => t['@id']), rows.map((t) => `https://definari.com/term/${t.slug}`));
+  const text = renderSectionMarkdown(pageContext(rows, SECTIONS).used[0]);
+  assert.match(text, /^## Greek & roman\n\n- \[alpha \(A\)\]\(<https:\/\/definari\.com\/term\/alpha>\): the letter alpha\.$/m);
+});
+
+test('a section whose entries are all unplaced has no topic headings and no contents list', () => {
+  const html = sectionPage([row('alpha')]);
+  assert.ok(!/<h2|class="contents"/.test(html), html);
+  assert.match(html, /href="\/term\/alpha"/);
+});
+
+test('a hostile row or section renders as text on the section page', () => {
+  const sections = [{ slug: 'letters', name: '<x-section>', subsections: [{ slug: 'greek', name: '<x-sub>' }] }];
+  const html = sectionPage([row('evil', { term: '<x-term>', aliases: ['<x-alias>'], scope: '<x-scope>', definition: '</script><x-def>', subsection: 'greek' }), row('beta')], sections);
+  assert.deepEqual(html.match(/<x-[a-z-]+>/g) ?? [], []);
+  assert.deepEqual(html.match(/<script\b[^>]*>/g), ['<script src="/theme.js">', '<script type="application/ld+json">']);
+  assert.equal((html.match(/<\/script>/g) ?? []).length, 2);
+});
+
+test('section pages lead to their neighbours in reading order, skipping empty sections', () => {
+  const sections = ['one', 'empty', 'two', 'three'].map((slug) => ({ slug, name: slug, subsections: [] }));
+  const rows = ['one', 'two', 'three'].map((section) => row(`t-${section}`, { section }));
+  const turns = (at) => [...sectionPage(rows, sections, at).matchAll(/rel="(prev|next)" href="([^"]+)"/g)].map((m) => [m[1], m[2]]);
+  assert.deepEqual(turns(0), [['next', '/section/two']]);
+  assert.deepEqual(turns(1), [['prev', '/section/one'], ['next', '/section/three']]);
+  assert.deepEqual(turns(2), [['prev', '/section/two']]);
 });

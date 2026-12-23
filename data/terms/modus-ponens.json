@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "logic-knowledge",
   "status": "established",
   "definition": "a rule of logical inference: from a conditional statement, if A then B, together with A itself, conclude B. Logic-based AI systems can apply it repeatedly to derive further facts from stored facts and if-then rules.",
   "note": null,

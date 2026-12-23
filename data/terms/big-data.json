@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "data",
-  "subsection": "datasets-splits",
+  "subsection": "kinds-of-data",
   "status": "contested",
   "definition": "datasets so large, fast-arriving, varied or changeable in rate or structure that storing and analyzing them efficiently requires scalable systems, typically spreading the work across many machines. There is no single agreed definition.",
   "note": null,

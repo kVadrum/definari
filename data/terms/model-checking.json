@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "logic-knowledge",
   "status": "established",
   "definition": "an automated method for verifying a system, such as a hardware or software design: it systematically checks whether a model of the system meets a precisely stated property and, if not, produces a counterexample, an execution that breaks it.",
   "note": null,

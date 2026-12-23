@@ -1,20 +1,24 @@
 // The pages the build pre-renders from the public rows: one HTML page and one
-// Markdown twin per term, and the sitemap that lists them. Pure: strings in,
+// Markdown twin per term and per section, and the sitemap that lists them. Pure: strings in,
 // strings out, nothing written. Entry prose is plain text by rule (terms.mjs
 // refuses markup and links), but every value is still escaped here, because a
 // page is the one output a browser parses, and the rule could be loosened
 // without anyone remembering this file depends on it.
 
-import { nameKey, senseName } from './terms.mjs';
+import { headword, nameKey, sectionsInUse, senseName } from './terms.mjs';
 
 export const SITE = 'https://definari.com';
 const REPO = 'https://github.com/kVadrum/definari';
 
-// The folder build.mjs writes the pages into, and the URL each is served at,
-// defined together so the two cannot drift apart.
+// The folders build.mjs writes the pages into, and the URL each is served at,
+// defined together so the two cannot drift apart. A section's address is its
+// slug, which its name can change without moving; the slug itself never does.
 export const TERM_DIR = 'term';
 export const termPath = (slug) => `/${TERM_DIR}/${slug}`;
 const termUrl = (slug) => `${SITE}${termPath(slug)}`;
+export const SECTION_DIR = 'section';
+export const sectionPath = (slug) => `/${SECTION_DIR}/${slug}`;
+const sectionUrl = (slug) => `${SITE}${sectionPath(slug)}`;
 
 const ENTITIES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ENTITIES[c]);
@@ -53,15 +57,18 @@ export function pageContext(rows, sections) {
     senses.set(key, [...(senses.get(key) ?? []), t]);
   }
   const sectionBySlug = new Map(sections.map((s) => [s.slug, s]));
-  return { bySlug, senses, sectionBySlug };
+  return { bySlug, senses, sectionBySlug, used: sectionsInUse(rows, sections) };
 }
 
-// "Section / subsection", or nothing for a section the sections file lacks.
-function placeName(t, ctx) {
+// Where an entry sits, as [name, path] steps: its section, then its subsection.
+// Nothing for a section the sections file lacks.
+function place(t, ctx) {
   const section = ctx.sectionBySlug.get(t.section);
-  if (!section) return '';
+  if (!section) return [];
   const sub = section.subsections?.find((s) => s.slug === t.subsection);
-  return sub ? `${section.name} / ${sub.name}` : section.name;
+  const steps = [[section.name, sectionPath(section.slug)]];
+  if (sub) steps.push([sub.name, `${sectionPath(section.slug)}#${sub.slug}`]);
+  return steps;
 }
 
 // The links to other entries, in the order both renderers print them, each
@@ -134,7 +141,7 @@ export function renderTermPage(t, ctx) {
   row('Entry', `Added ${time(t.added)}. ${t.verified ? `Checked against its sources ${time(t.verified)}.` : 'Not yet checked against sources.'}`);
   row('Cite it as', `<span class="cite">${esc(citation(t))}</span>`);
 
-  const where = esc(placeName(t, ctx));
+  const where = place(t, ctx).map(([label, to]) => `<a href="${esc(to)}">${esc(label)}</a>`).join(' / ');
   const head = [
     where && `<p class="lemma__where">${where}</p>`,
     `<h1 class="lemma__term">${esc(t.term)}</h1>`,
@@ -142,15 +149,110 @@ export function renderTermPage(t, ctx) {
     t.aliases.length > 0 && `<p class="lemma__aka"><i>also</i> ${t.aliases.map((a) => `<b>${esc(a)}</b>`).join(', ')}</p>`,
     `<p class="lemma__def">${esc(t.definition)}</p>`,
   ].filter(Boolean);
+  return shell({
+    path: termPath(t.slug), kind: 'entry', title: name, description, social: t.definition, ld, section: t.section, skip: 'Skip to the entry',
+    body: `<article class="lemma">
+          ${head.join('\n          ')}
+
+          <dl class="apparatus">
+            ${rows.join('\n            ')}
+          </dl>
+
+          <p class="lemma__tools">
+            <a href="${esc(issueUrl(t))}">Suggest a correction</a>
+            <a href="${esc(`${REPO}/commits/main/data/terms/${t.slug}.json`)}">See this entry’s history</a>
+            <a href="${esc(termPath(t.slug))}.md">Read it as Markdown</a>
+          </p>
+        </article>`,
+  });
+}
+
+// ── the section page ─────────────────────────────────────────────────────────
+
+// A section's rows under its subsections, in the sections file's order, with
+// the rows that have none last. A heading is printed only over entries, and the
+// unplaced ones get one only when there are others to tell them from.
+export function sectionGroups(s) {
+  const groups = (s.subsections ?? []).map((sub) => ({ slug: sub.slug, name: sub.name, rows: s.rows.filter((t) => t.subsection === sub.slug) }));
+  const placed = new Set(groups.flatMap((g) => g.rows));
+  const rest = s.rows.filter((t) => !placed.has(t));
+  const shown = groups.filter((g) => g.rows.length);
+  if (rest.length) shown.push(shown.length ? { slug: 'more', name: 'more in this section', rows: rest } : { slug: null, name: null, rows: rest });
+  return shown;
+}
+
+const sentenceCase = (name) => name[0].toUpperCase() + name.slice(1);
+const count = (n) => `${n} ${n === 1 ? 'term' : 'terms'}`;
+const sectionSummary = (s) => `${count(s.rows.length)} in ${s.name}, each defined in plain language, from Definari, a vendor-neutral glossary of AI and frontier technology.`;
+
+// `s` is one of ctx.used: a section that holds entries, with its rows.
+export function renderSectionPage(s, ctx) {
+  const url = sectionUrl(s.slug);
+  const groups = sectionGroups(s);
+  const ld = {
+    '@context': 'https://schema.org',
+    '@type': 'DefinedTermSet',
+    '@id': url,
+    url,
+    name: `${s.name} — Definari`,
+    isPartOf: { '@type': 'DefinedTermSet', '@id': `${SITE}/#glossary`, name: 'Definari', url: `${SITE}/` },
+    hasDefinedTerm: s.rows.map((t) => ({ '@type': 'DefinedTerm', '@id': termUrl(t.slug), url: termUrl(t.slug), name: senseName(t) })),
+  };
+  // Rows carry no id: an entry's slug may equal a subsection's ("planning").
+  const entry = (t) => `<div class="entry">
+              <dt><a class="headword" href="${esc(termPath(t.slug))}">${esc(headword(t))}</a>${t.scope ? `<span class="scope">${esc(t.scope)}</span>` : ''}</dt>
+              <dd>${esc(t.definition)}</dd>
+            </div>`;
+  const group = (g) => `<section class="topic"${g.slug ? ` id="${esc(g.slug)}" aria-labelledby="${esc(g.slug)}-name"` : ''}>
+          ${g.name ? `<h2 class="topic__name" id="${esc(g.slug)}-name">${esc(sentenceCase(g.name))}</h2>
+          ` : ''}<dl>
+            ${g.rows.map(entry).join('\n            ')}
+          </dl>
+        </section>`;
+  const contents = groups.length > 1 ? `
+          <nav class="contents" aria-label="In this section">
+            <ul>
+              ${groups.map((g) => `<li><a href="#${esc(g.slug)}">${esc(sentenceCase(g.name))}</a> <span class="contents__n">${g.rows.length}</span></li>`).join('\n              ')}
+            </ul>
+          </nav>` : '';
+  // The sections are in reading order, so each page leads to its neighbours.
+  const at = ctx.used.findIndex((o) => o.slug === s.slug);
+  const turn = [['Previous section', ctx.used[at - 1], 'prev'], ['Next section', ctx.used[at + 1], 'next']]
+    .filter(([, o]) => o)
+    .map(([label, o, rel]) => `<a class="turn__${rel}" rel="${rel}" href="${esc(sectionPath(o.slug))}"><span class="turn__label">${label}</span> ${esc(o.name)}</a>`);
+  return shell({
+    path: sectionPath(s.slug), kind: 'section', title: s.name, description: sectionSummary(s), social: sectionSummary(s), ld, section: s.slug, skip: 'Skip to the terms',
+    body: `<header class="topics-head">
+          <h1 class="lemma__term">${esc(s.name)}</h1>
+          <p class="topics-head__count">${count(s.rows.length)}</p>${contents}
+        </header>
+
+        ${groups.map(group).join('\n\n        ')}
+${turn.length ? `
+        <nav class="turn" aria-label="Neighbouring sections">
+          ${turn.join('\n          ')}
+        </nav>
+` : ''}
+        <p class="lemma__tools">
+          <a href="${esc(sectionPath(s.slug))}.md">Read it as Markdown</a>
+        </p>`,
+  });
+}
+
+// ── what every pre-rendered page shares ──────────────────────────────────────
+
+// `path` is where the page is served, its Markdown twin at the same path plus
+// ".md"; `body` is HTML already escaped; every other value is escaped here.
+function shell({ path, kind, title, description, social, ld, section, skip, body }) {
   return `<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>${esc(name)} — Definari</title>
+    <title>${esc(title)} — Definari</title>
     <meta name="description" content="${esc(description)}" />
-    <link rel="canonical" href="${esc(url)}" />
-    <link rel="alternate" type="text/markdown" href="${esc(termPath(t.slug))}.md" title="This entry as Markdown" />
+    <link rel="canonical" href="${esc(SITE + path)}" />
+    <link rel="alternate" type="text/markdown" href="${esc(path)}.md" title="This ${kind} as Markdown" />
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -159,9 +261,9 @@ export function renderTermPage(t, ctx) {
 
     <meta property="og:type" content="article" />
     <meta property="og:site_name" content="Definari" />
-    <meta property="og:url" content="${esc(url)}" />
-    <meta property="og:title" content="${esc(name)} — Definari" />
-    <meta property="og:description" content="${esc(t.definition)}" />
+    <meta property="og:url" content="${esc(SITE + path)}" />
+    <meta property="og:title" content="${esc(title)} — Definari" />
+    <meta property="og:description" content="${esc(social)}" />
     <meta property="og:image" content="${SITE}/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -176,12 +278,12 @@ export function renderTermPage(t, ctx) {
     <link rel="stylesheet" href="/term.css" />
   </head>
   <body class="term-page">
-    <a class="skip" href="#entry">Skip to the entry</a>
+    <a class="skip" href="#entry">${esc(skip)}</a>
 
     <div class="sheet">
       <header class="term-head">
         <a class="term-head__home" href="/">Definari</a>
-        <p class="term-head__line"><a class="term-head__study" href="/cards?deck=${esc(t.section)}">Study this section as flash cards</a></p>
+        <p class="term-head__line"><a class="term-head__study" href="/cards?deck=${esc(section)}">Study this section as flash cards</a></p>
         <div class="theme" role="group" aria-label="Theme" hidden>
           <button class="theme__choice" type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>
           <button class="theme__choice" type="button" data-theme-choice="light" aria-pressed="false">Light</button>
@@ -189,19 +291,7 @@ export function renderTermPage(t, ctx) {
       </header>
 
       <main id="entry" tabindex="-1">
-        <article class="lemma">
-          ${head.join('\n          ')}
-
-          <dl class="apparatus">
-            ${rows.join('\n            ')}
-          </dl>
-
-          <p class="lemma__tools">
-            <a href="${esc(issueUrl(t))}">Suggest a correction</a>
-            <a href="${esc(`${REPO}/commits/main/data/terms/${t.slug}.json`)}">See this entry’s history</a>
-            <a href="${esc(termPath(t.slug))}.md">Read it as Markdown</a>
-          </p>
-        </article>
+        ${body}
       </main>
 
       <footer class="colophon">
@@ -229,7 +319,7 @@ const mdText = (s) => String(s).replace(/[\\[\]]/g, '\\$&');
 const mdLink = (text, url) => `[${mdText(text)}](<${url.replace(/[<>\\]/g, (c) => encodeURIComponent(c))}>)`;
 
 export function renderTermMarkdown(t, ctx) {
-  const where = placeName(t, ctx);
+  const where = place(t, ctx).map(([label, to]) => mdLink(label, `${SITE}${to}`)).join(' / ');
   const lines = [`# ${senseName(t)}`, '', t.definition, ''];
   const facts = [];
   if (t.aliases.length) facts.push(`- Also called: ${t.aliases.join(', ')}`);
@@ -266,18 +356,31 @@ export function renderTermMarkdown(t, ctx) {
   return lines.join('\n');
 }
 
+export function renderSectionMarkdown(s) {
+  const lines = [`# ${s.name}`, '', sectionSummary(s), ''];
+  for (const g of sectionGroups(s)) {
+    if (g.name) lines.push(`## ${sentenceCase(g.name)}`, '');
+    lines.push(...g.rows.map((t) => `- ${mdLink(headword(t), termUrl(t.slug))}${t.scope ? ` (${t.scope})` : ''}: ${t.definition}`), '');
+  }
+  lines.push(`From Definari (${sectionUrl(s.slug)}), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).`, '');
+  return lines.join('\n');
+}
+
 // ── the sitemap ──────────────────────────────────────────────────────────────
 
 // Each term's lastmod is the day it was last checked against its sources, or
-// added when it has not been. Slugs are [a-z0-9-], so no URL here needs escaping.
-export function renderSitemap(rows) {
+// added when it has not been, and a section's is its newest term's. Slugs are
+// [a-z0-9-], so no URL here needs escaping.
+export function renderSitemap(rows, sections) {
+  const day = (t) => t.verified ?? t.added;
   const url = (loc, extra) => `  <url>\n    <loc>${loc}</loc>\n${extra}  </url>`;
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     url(`${SITE}/`, '    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n'),
     url(`${SITE}/cards`, '    <changefreq>weekly</changefreq>\n    <priority>0.6</priority>\n'),
-    ...rows.map((t) => url(termUrl(t.slug), `    <lastmod>${t.verified ?? t.added}</lastmod>\n`)),
+    ...sectionsInUse(rows, sections).map((s) => url(sectionUrl(s.slug), `    <lastmod>${s.rows.map(day).sort().at(-1)}</lastmod>\n`)),
+    ...rows.map((t) => url(termUrl(t.slug), `    <lastmod>${day(t)}</lastmod>\n`)),
     '</urlset>',
     '',
   ].join('\n');

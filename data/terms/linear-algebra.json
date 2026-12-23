@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "the branch of mathematics that studies vectors and linear maps, functions on vectors that preserve addition and scaling, often written as matrices. Machine learning uses it to express computations such as a network layer's weighted sums.",
   "note": null,

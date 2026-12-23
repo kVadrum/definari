@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "an algorithm that computes the discrete Fourier transform, which turns a list of evenly spaced samples, such as a signal over time, into its frequency components, in time proportional to n log n for n values.",
   "note": null,

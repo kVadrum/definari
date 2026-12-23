@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "algorithms-computation",
   "status": "established",
   "definition": "the automatic generation of a program that meets a given specification of what it should do, such as input-output examples, a formal specification or a description in natural language.",
   "note": null,

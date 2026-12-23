@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "a model's ability to make accurate predictions on examples it was not trained on, drawn from the same broader population as its training data. Its expected loss on a fresh example is called the generalization error.",
   "note": null,

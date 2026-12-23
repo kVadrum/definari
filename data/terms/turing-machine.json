@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "algorithms-computation",
   "status": "established",
   "definition": "an abstract model of computation: a machine that reads and writes symbols on an unbounded tape, one cell at a time, moving step by step under a finite set of rules. It is a formal way to describe algorithms.",
   "note": null,

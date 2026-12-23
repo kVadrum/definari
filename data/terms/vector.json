@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "an ordered list of numbers, each identified by its position, such as the coordinates of a point in space or the features describing one item of data. The number of entries is its size, or dimension.",
   "note": null,

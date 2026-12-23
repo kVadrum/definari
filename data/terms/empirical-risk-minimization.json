@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "learning-theory",
   "status": "established",
   "definition": "a learning principle that picks the model with the lowest average loss on the training data, its empirical risk, as a stand-in for its error on unseen data, which cannot be measured directly. Without care, it can overfit.",
   "note": null,

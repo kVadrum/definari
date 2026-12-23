@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "the rate at which a function changes as its input moves from a point in a chosen direction, given by a vector of length one. For a differentiable function, it is the gradient's projection onto that direction.",
   "note": null,

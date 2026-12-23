@@ -6,7 +6,7 @@
   ],
   "scope": null,
   "section": "foundations",
-  "subsection": "core-concepts",
+  "subsection": "mathematics",
   "status": "established",
   "definition": "a mathematical object that is zero everywhere except at zero yet integrates to one, so that integrating a function against it picks out that function's value at zero. No ordinary function behaves this way; formally it is a generalized function.",
   "note": null,
