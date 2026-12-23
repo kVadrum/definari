@@ -3,7 +3,7 @@
   "aliases": [],
   "scope": null,
   "section": "data",
-  "subsection": "kinds-of-data",
+  "subsection": "data-basics",
   "status": "established",
   "definition": "data that lacks a predefined data model or is not organized in a predefined way, such as text, images and video.",
   "note": null,

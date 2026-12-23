@@ -31,10 +31,10 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [
+  "related": [
     "natural-language-understanding"
   ],
+  "distinct_from": [],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

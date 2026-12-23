@@ -31,10 +31,10 @@
   "related": [
     "feature",
     "feature-importance",
-    "l1-regularization"
+    "l1-regularization",
+    "dimensionality-reduction"
   ],
   "distinct_from": [
-    "dimensionality-reduction",
     "feature-extraction"
   ],
   "added": "2026-12-10",

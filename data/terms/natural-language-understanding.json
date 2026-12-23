@@ -31,11 +31,11 @@
     }
   ],
   "related": [
-    "natural-language-processing"
+    "natural-language-processing",
+    "natural-language-inference"
   ],
   "distinct_from": [
-    "natural-language-generation",
-    "natural-language-inference"
+    "natural-language-generation"
   ],
   "added": "2026-12-17",
   "verified": "2026-12-17"

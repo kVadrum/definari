@@ -137,13 +137,13 @@ test('two spellings of one word are listed as its senses, as the store treats th
 });
 
 test('the section line names the section and the subsection', () => {
-  assert.match(page(row('alpha', { subsection: 'greek' })), /<p class="lemma__where"><a href="\/section\/letters">Letters<\/a> \/ <a href="\/section\/letters#greek">greek &amp; roman<\/a><\/p>/);
-  assert.match(md(row('alpha', { subsection: 'greek' })), /^- Section: \[Letters\]\(<https:\/\/definari\.com\/section\/letters>\) \/ \[greek & roman\]\(<https:\/\/definari\.com\/section\/letters#greek>\)$/m);
+  assert.match(page(row('alpha', { subsection: 'greek' })), /<p class="lemma__where"><a href="\/section\/letters">Letters<\/a> \/ <a href="\/section\/letters#topic-greek">greek &amp; roman<\/a><\/p>/);
+  assert.match(md(row('alpha', { subsection: 'greek' })), /^- Section: \[Letters\]\(<https:\/\/definari\.com\/section\/letters>\) \/ \[greek & roman\]\(<https:\/\/definari\.com\/section\/letters#topic-greek>\)$/m);
 });
 
 test('the sitemap lists every term with the day it was last checked, or added', () => {
   const xml = renderSitemap([row('alpha', { verified: '2026-12-07' }), row('beta')], SECTIONS);
-  assert.match(xml, /<loc>https:\/\/definari\.com\/section\/letters<\/loc>\n {4}<lastmod>2026-12-07<\/lastmod>/);
+  assert.match(xml, /<loc>https:\/\/definari\.com\/section\/letters<\/loc>\n {2}<\/url>/);
   assert.match(xml, /<loc>https:\/\/definari\.com\/term\/alpha<\/loc>\n {4}<lastmod>2026-12-07<\/lastmod>/);
   assert.match(xml, /<loc>https:\/\/definari\.com\/term\/beta<\/loc>\n {4}<lastmod>2026-06-22<\/lastmod>/);
   assert.match(xml, /<loc>https:\/\/definari\.com\/<\/loc>/);
@@ -193,4 +193,13 @@ test('section pages lead to their neighbours in reading order, skipping empty se
   assert.deepEqual(turns(0), [['next', '/section/two']]);
   assert.deepEqual(turns(1), [['prev', '/section/one'], ['next', '/section/three']]);
   assert.deepEqual(turns(2), [['prev', '/section/two']]);
+});
+
+test('a subsection slug that spells one of the page\'s own ids makes no second one', () => {
+  const subs = ['entry', 'more', 'greek', 'greek-name'].map((slug) => ({ slug, name: slug }));
+  const rows = [...subs.map((s) => row(`t-${s.slug}`, { subsection: s.slug })), row('loose')];
+  const html = sectionPage(rows, [{ slug: 'letters', name: 'Letters', subsections: subs.filter((s) => s.slug !== 'more') }]);
+  const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
+  assert.equal(new Set(ids).size, ids.length, ids.join(' '));
+  assert.match(html, /href="#topic-entry"/);
 });

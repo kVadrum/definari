@@ -19,6 +19,9 @@ const termUrl = (slug) => `${SITE}${termPath(slug)}`;
 export const SECTION_DIR = 'section';
 export const sectionPath = (slug) => `/${SECTION_DIR}/${slug}`;
 const sectionUrl = (slug) => `${SITE}${sectionPath(slug)}`;
+// A topic's id on its section's page, prefixed so that no subsection's slug can
+// equal an id the page already uses.
+const topicId = (slug) => `topic-${slug}`;
 
 const ENTITIES = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
 export const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ENTITIES[c]);
@@ -67,7 +70,7 @@ function place(t, ctx) {
   if (!section) return [];
   const sub = section.subsections?.find((s) => s.slug === t.subsection);
   const steps = [[section.name, sectionPath(section.slug)]];
-  if (sub) steps.push([sub.name, `${sectionPath(section.slug)}#${sub.slug}`]);
+  if (sub) steps.push([sub.name, `${sectionPath(section.slug)}#${topicId(sub.slug)}`]);
   return steps;
 }
 
@@ -203,8 +206,8 @@ export function renderSectionPage(s, ctx) {
               <dt><a class="headword" href="${esc(termPath(t.slug))}">${esc(headword(t))}</a>${t.scope ? `<span class="scope">${esc(t.scope)}</span>` : ''}</dt>
               <dd>${esc(t.definition)}</dd>
             </div>`;
-  const group = (g) => `<section class="topic"${g.slug ? ` id="${esc(g.slug)}" aria-labelledby="${esc(g.slug)}-name"` : ''}>
-          ${g.name ? `<h2 class="topic__name" id="${esc(g.slug)}-name">${esc(sentenceCase(g.name))}</h2>
+  const group = (g) => `<section class="topic"${g.slug ? ` id="${esc(topicId(g.slug))}" aria-labelledby="heading-${esc(g.slug)}"` : ''}>
+          ${g.name ? `<h2 class="topic__name" id="heading-${esc(g.slug)}">${esc(sentenceCase(g.name))}</h2>
           ` : ''}<dl>
             ${g.rows.map(entry).join('\n            ')}
           </dl>
@@ -212,7 +215,7 @@ export function renderSectionPage(s, ctx) {
   const contents = groups.length > 1 ? `
           <nav class="contents" aria-label="In this section">
             <ul>
-              ${groups.map((g) => `<li><a href="#${esc(g.slug)}">${esc(sentenceCase(g.name))}</a> <span class="contents__n">${g.rows.length}</span></li>`).join('\n              ')}
+              ${groups.map((g) => `<li><a href="#${esc(topicId(g.slug))}">${esc(sentenceCase(g.name))}</a> <span class="contents__n">${g.rows.length}</span></li>`).join('\n              ')}
             </ul>
           </nav>` : '';
   // The sections are in reading order, so each page leads to its neighbours.
@@ -369,18 +372,18 @@ export function renderSectionMarkdown(s) {
 // ── the sitemap ──────────────────────────────────────────────────────────────
 
 // Each term's lastmod is the day it was last checked against its sources, or
-// added when it has not been, and a section's is its newest term's. Slugs are
-// [a-z0-9-], so no URL here needs escaping.
+// added when it has not been. A section carries none: its page also changes when
+// a topic is renamed or a term moves, which no date in the store records. Slugs
+// are [a-z0-9-], so no URL here needs escaping.
 export function renderSitemap(rows, sections) {
-  const day = (t) => t.verified ?? t.added;
   const url = (loc, extra) => `  <url>\n    <loc>${loc}</loc>\n${extra}  </url>`;
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
     url(`${SITE}/`, '    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n'),
     url(`${SITE}/cards`, '    <changefreq>weekly</changefreq>\n    <priority>0.6</priority>\n'),
-    ...sectionsInUse(rows, sections).map((s) => url(sectionUrl(s.slug), `    <lastmod>${s.rows.map(day).sort().at(-1)}</lastmod>\n`)),
-    ...rows.map((t) => url(termUrl(t.slug), `    <lastmod>${day(t)}</lastmod>\n`)),
+    ...sectionsInUse(rows, sections).map((s) => url(sectionUrl(s.slug), '')),
+    ...rows.map((t) => url(termUrl(t.slug), `    <lastmod>${t.verified ?? t.added}</lastmod>\n`)),
     '</urlset>',
     '',
   ].join('\n');

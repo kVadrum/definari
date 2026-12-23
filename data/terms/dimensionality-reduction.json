@@ -43,11 +43,10 @@
     "curse-of-dimensionality",
     "unsupervised-learning",
     "principal-component-analysis",
-    "manifold-learning"
-  ],
-  "distinct_from": [
+    "manifold-learning",
     "feature-selection"
   ],
+  "distinct_from": [],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }

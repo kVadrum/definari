@@ -6,7 +6,7 @@
   ],
   "scope": null,
   "section": "data",
-  "subsection": "datasets-splits",
+  "subsection": "data-basics",
   "status": "established",
   "definition": "in machine learning, a single item of data, such as one photograph or patient record, described by its features and, in supervised learning, paired with a label. Models learn from some examples and are then applied to others.",
   "note": null,

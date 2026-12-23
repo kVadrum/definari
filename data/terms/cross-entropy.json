@@ -41,10 +41,10 @@
     "maximum-likelihood-estimation",
     "perplexity",
     "softmax",
-    "loss-function"
+    "loss-function",
+    "entropy"
   ],
   "distinct_from": [
-    "entropy",
     "kullback-leibler-divergence"
   ],
   "added": "2026-12-05",

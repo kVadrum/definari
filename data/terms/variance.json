@@ -40,11 +40,10 @@
   "related": [
     "standard-deviation",
     "expectation",
-    "bias-variance-tradeoff"
-  ],
-  "distinct_from": [
+    "bias-variance-tradeoff",
     "covariance"
   ],
+  "distinct_from": [],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

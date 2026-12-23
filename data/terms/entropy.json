@@ -40,11 +40,11 @@
   "related": [
     "information-theory",
     "nat",
-    "principle-of-maximum-entropy"
+    "principle-of-maximum-entropy",
+    "cross-entropy"
   ],
   "distinct_from": [
-    "differential-entropy",
-    "cross-entropy"
+    "differential-entropy"
   ],
   "added": "2026-12-05",
   "verified": "2026-12-05"

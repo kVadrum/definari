@@ -123,8 +123,8 @@
     "name": "Data",
     "subsections": [
       {
-        "slug": "kinds-of-data",
-        "name": "kinds of data"
+        "slug": "data-basics",
+        "name": "data basics"
       },
       {
         "slug": "datasets-splits",
