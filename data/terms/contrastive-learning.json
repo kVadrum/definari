@@ -28,8 +28,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "self-supervised-learning",
+    "representation-learning"
+  ],
+  "distinct_from": [
+    "noise-contrastive-estimation",
+    "contrastive-divergence"
+  ],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

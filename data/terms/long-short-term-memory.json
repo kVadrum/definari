@@ -30,8 +30,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "recurrent-neural-network",
+    "forget-gate",
+    "vanishing-gradient-problem"
+  ],
+  "distinct_from": [
+    "gated-recurrent-unit"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

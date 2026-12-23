@@ -9,7 +9,12 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
+  "related": [
+    "qubit",
+    "superposition",
+    "entanglement",
+    "quantum-algorithm"
+  ],
   "distinct_from": [],
   "added": "2026-12-04",
   "verified": null

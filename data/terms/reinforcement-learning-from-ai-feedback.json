@@ -39,8 +39,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "constitutional-ai"
+  ],
+  "distinct_from": [
+    "rlhf"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

@@ -30,8 +30,18 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "eigendecomposition",
+    "singular-value-decomposition",
+    "dimensionality-reduction",
+    "probabilistic-principal-component-analysis",
+    "whitening"
+  ],
+  "distinct_from": [
+    "linear-discriminant-analysis",
+    "independent-component-analysis",
+    "factor-analysis"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

@@ -29,7 +29,10 @@
     }
   ],
   "related": [],
-  "distinct_from": [],
+  "distinct_from": [
+    "convolution",
+    "correlation"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

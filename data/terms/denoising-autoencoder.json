@@ -30,8 +30,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "denoising-score-matching",
+    "autoencoder",
+    "denoising"
+  ],
+  "distinct_from": [
+    "contractive-autoencoder"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

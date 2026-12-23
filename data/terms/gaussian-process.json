@@ -30,8 +30,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "nonparametric-model",
+    "gaussian-distribution",
+    "bayesian-optimization",
+    "kernel-method"
+  ],
+  "distinct_from": [
+    "gaussian-mixture-model"
+  ],
   "added": "2026-12-09",
   "verified": "2026-12-09"
 }

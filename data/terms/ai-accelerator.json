@@ -40,7 +40,11 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "graphics-processing-unit",
+    "neuromorphic-computing",
+    "photonic-computing"
+  ],
   "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"

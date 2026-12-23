@@ -38,7 +38,9 @@
     }
   ],
   "related": [],
-  "distinct_from": [],
+  "distinct_from": [
+    "structured-data"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

@@ -37,8 +37,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "deep-neural-network",
+    "layer"
+  ],
+  "distinct_from": [
+    "output-layer"
+  ],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }

@@ -28,8 +28,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "bias-variance-tradeoff",
+    "generalization"
+  ],
+  "distinct_from": [
+    "overfitting"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

@@ -30,8 +30,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "bayesian-inference"
+  ],
+  "distinct_from": [
+    "maximum-likelihood-estimation"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

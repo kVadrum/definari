@@ -28,8 +28,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "batch",
+    "normalization-layer"
+  ],
+  "distinct_from": [
+    "normalization",
+    "layer-normalization"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

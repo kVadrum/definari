@@ -39,8 +39,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "central-limit-theorem",
+    "gaussian-mixture-model",
+    "gaussian-process"
+  ],
+  "distinct_from": [
+    "laplace-distribution"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

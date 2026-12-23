@@ -30,7 +30,11 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "fine-tuning",
+    "low-rank-adaptation",
+    "prompt-tuning"
+  ],
   "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"

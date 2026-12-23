@@ -37,8 +37,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "model",
+    "test-time-compute"
+  ],
+  "distinct_from": [
+    "training",
+    "bayesian-inference"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

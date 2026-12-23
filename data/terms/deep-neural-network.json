@@ -30,7 +30,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "deep-learning",
+    "hidden-layer"
+  ],
   "distinct_from": [],
   "added": "2026-12-10",
   "verified": "2026-12-10"

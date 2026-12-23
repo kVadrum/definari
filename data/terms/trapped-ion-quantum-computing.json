@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "qubit"
+  ],
+  "distinct_from": [
+    "superconducting-qubit"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

@@ -39,8 +39,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "attention",
+    "multi-head-attention",
+    "transformer",
+    "attention-mask"
+  ],
+  "distinct_from": [
+    "cross-attention"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

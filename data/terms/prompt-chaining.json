@@ -9,8 +9,14 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "task-decomposition",
+    "least-to-most-prompting",
+    "orchestration"
+  ],
+  "distinct_from": [
+    "chain-of-thought"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

@@ -28,7 +28,11 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "joint-distribution",
+    "graphical-model",
+    "naive-bayes"
+  ],
   "distinct_from": [],
   "added": "2026-12-08",
   "verified": "2026-12-08"

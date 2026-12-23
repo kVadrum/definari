@@ -30,8 +30,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "empirical-risk",
+    "statistical-learning-theory"
+  ],
+  "distinct_from": [
+    "structural-risk-minimization",
+    "invariant-risk-minimization",
+    "distributionally-robust-optimization"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

@@ -37,8 +37,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "bayesian-inference"
+  ],
+  "distinct_from": [
+    "directed-graphical-model"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

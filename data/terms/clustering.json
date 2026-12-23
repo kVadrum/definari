@@ -28,8 +28,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "unsupervised-learning",
+    "k-means-clustering",
+    "agglomerative-clustering"
+  ],
+  "distinct_from": [
+    "classification"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

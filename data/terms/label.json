@@ -28,8 +28,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "supervised-learning",
+    "active-learning",
+    "example",
+    "ground-truth"
+  ],
+  "distinct_from": [
+    "feature"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

@@ -40,8 +40,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "graphical-model",
+    "structure-learning"
+  ],
+  "distinct_from": [
+    "undirected-graphical-model",
+    "bayesian-neural-network"
+  ],
   "added": "2026-12-09",
   "verified": "2026-12-09"
 }

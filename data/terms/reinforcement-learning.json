@@ -11,8 +11,17 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "policy",
+    "reward",
+    "environment",
+    "markov-decision-process",
+    "optimal-control"
+  ],
+  "distinct_from": [
+    "supervised-learning",
+    "imitation-learning"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

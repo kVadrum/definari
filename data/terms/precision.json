@@ -28,8 +28,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "f1-score",
+    "false-positive"
+  ],
+  "distinct_from": [
+    "accuracy",
+    "recall"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

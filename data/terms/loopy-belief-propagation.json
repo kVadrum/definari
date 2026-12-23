@@ -30,8 +30,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "approximate-inference",
+    "graphical-model"
+  ],
+  "distinct_from": [
+    "junction-tree-algorithm"
+  ],
   "added": "2026-12-09",
   "verified": "2026-12-09"
 }

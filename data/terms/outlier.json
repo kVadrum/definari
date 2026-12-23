@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "outlier-detection"
+  ],
+  "distinct_from": [
+    "out-of-distribution"
+  ],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }

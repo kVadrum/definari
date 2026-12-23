@@ -28,8 +28,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "monte-carlo-method",
+    "annealed-importance-sampling"
+  ],
+  "distinct_from": [
+    "rejection-sampling"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

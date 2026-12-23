@@ -30,8 +30,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "probability-distribution"
+  ],
+  "distinct_from": [
+    "f-divergence"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

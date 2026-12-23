@@ -28,7 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "image-classification",
+    "object-detection",
+    "image-segmentation",
+    "convolutional-neural-network"
+  ],
   "distinct_from": [],
   "added": "2026-12-07",
   "verified": "2026-12-07"

@@ -11,8 +11,13 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "llm-as-a-judge",
+    "human-evaluation"
+  ],
+  "distinct_from": [
+    "benchmark"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

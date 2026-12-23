@@ -11,7 +11,10 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
+  "related": [
+    "coherence",
+    "fault-tolerance"
+  ],
   "distinct_from": [],
   "added": "2026-12-04",
   "verified": null

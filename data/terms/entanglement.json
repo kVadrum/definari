@@ -37,8 +37,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "quantum-computing",
+    "quantum-teleportation"
+  ],
+  "distinct_from": [
+    "superposition"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

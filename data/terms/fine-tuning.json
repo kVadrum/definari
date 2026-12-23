@@ -9,8 +9,20 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "transfer-learning",
+    "instruction-tuning",
+    "parameter-efficient-fine-tuning",
+    "supervised-fine-tuning",
+    "low-rank-adaptation"
+  ],
+  "distinct_from": [
+    "pretraining",
+    "model-editing",
+    "distillation",
+    "in-context-learning",
+    "retrieval-augmented-generation"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

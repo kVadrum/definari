@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "ai-safety"
+  ],
+  "distinct_from": [
+    "empirical-risk"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

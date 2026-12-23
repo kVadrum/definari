@@ -30,7 +30,11 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "abduction",
+    "first-order-logic",
+    "forward-chaining"
+  ],
   "distinct_from": [],
   "added": "2026-12-08",
   "verified": "2026-12-08"

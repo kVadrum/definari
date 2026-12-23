@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "prompt-chaining"
+  ],
+  "distinct_from": [
+    "chain-of-thought"
+  ],
   "added": "2026-12-17",
   "verified": "2026-12-17"
 }

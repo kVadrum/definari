@@ -9,8 +9,13 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "hallucination",
+    "retrieval-augmented-generation"
+  ],
+  "distinct_from": [
+    "ground-truth"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

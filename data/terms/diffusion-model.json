@@ -9,8 +9,16 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "denoising-score-matching",
+    "generative-model",
+    "latent-diffusion-model",
+    "denoising",
+    "discrete-diffusion"
+  ],
+  "distinct_from": [
+    "autoregressive"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

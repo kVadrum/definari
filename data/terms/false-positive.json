@@ -30,8 +30,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "confusion-matrix",
+    "precision"
+  ],
+  "distinct_from": [
+    "false-negative"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

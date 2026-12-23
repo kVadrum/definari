@@ -30,7 +30,11 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "newtons-method",
+    "hessian-matrix",
+    "optimization"
+  ],
   "distinct_from": [],
   "added": "2026-12-11",
   "verified": "2026-12-11"

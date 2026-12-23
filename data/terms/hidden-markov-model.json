@@ -39,8 +39,16 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "viterbi-algorithm",
+    "forward-algorithm",
+    "forward-backward-algorithm",
+    "partially-observable-markov-decision-process"
+  ],
+  "distinct_from": [
+    "markov-chain",
+    "conditional-random-field"
+  ],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }

@@ -9,8 +9,12 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "differential-privacy"
+  ],
+  "distinct_from": [
+    "data-parallelism"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

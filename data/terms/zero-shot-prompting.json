@@ -29,7 +29,10 @@
     }
   ],
   "related": [],
-  "distinct_from": [],
+  "distinct_from": [
+    "zero-shot-learning",
+    "few-shot-prompting"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

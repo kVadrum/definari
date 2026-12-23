@@ -37,8 +37,17 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "pretext-task",
+    "pretraining",
+    "contrastive-learning"
+  ],
+  "distinct_from": [
+    "supervised-learning",
+    "unsupervised-learning",
+    "semi-supervised-learning",
+    "self-training"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

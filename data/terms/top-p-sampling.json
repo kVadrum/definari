@@ -30,8 +30,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "sampling",
+    "temperature"
+  ],
+  "distinct_from": [
+    "top-k-sampling"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

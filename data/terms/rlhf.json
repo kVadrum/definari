@@ -9,8 +9,18 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "proximal-policy-optimization",
+    "post-training",
+    "reward-model",
+    "alignment",
+    "sycophancy"
+  ],
+  "distinct_from": [
+    "reinforcement-learning-from-ai-feedback",
+    "direct-preference-optimization",
+    "reinforcement-learning-with-verifiable-rewards"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

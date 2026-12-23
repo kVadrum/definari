@@ -9,8 +9,13 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "ai-control",
+    "red-teaming"
+  ],
+  "distinct_from": [
+    "alignment"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

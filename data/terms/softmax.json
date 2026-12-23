@@ -28,8 +28,17 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "categorical-distribution",
+    "cross-entropy",
+    "softmax-regression",
+    "output-layer",
+    "logits",
+    "temperature"
+  ],
+  "distinct_from": [
+    "sigmoid-function"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

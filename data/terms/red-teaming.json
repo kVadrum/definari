@@ -9,8 +9,13 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "ai-safety",
+    "jailbreak"
+  ],
+  "distinct_from": [
+    "agentic-offensive-framework"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

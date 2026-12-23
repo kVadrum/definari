@@ -39,8 +39,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "brain-computer-interface"
+  ],
+  "distinct_from": [
+    "electroencephalography"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

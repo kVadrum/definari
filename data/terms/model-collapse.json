@@ -9,8 +9,13 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "synthetic-data",
+    "feedback-loop"
+  ],
+  "distinct_from": [
+    "catastrophic-forgetting"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

@@ -30,8 +30,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "word-embedding"
+  ],
+  "distinct_from": [
+    "word2vec"
+  ],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

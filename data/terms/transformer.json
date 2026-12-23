@@ -9,8 +9,18 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "sequence-model",
+    "self-attention",
+    "transformer-block",
+    "positional-encoding",
+    "large-language-model",
+    "vision-transformer",
+    "attention"
+  ],
+  "distinct_from": [
+    "recurrent-neural-network"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

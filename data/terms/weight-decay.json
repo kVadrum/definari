@@ -37,8 +37,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "adamw",
+    "regularization"
+  ],
+  "distinct_from": [
+    "l2-regularization"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

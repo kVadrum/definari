@@ -28,7 +28,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "vector",
+    "vector-space"
+  ],
   "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"

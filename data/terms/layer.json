@@ -28,7 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "neural-network",
+    "hidden-layer",
+    "output-layer",
+    "fully-connected-layer"
+  ],
   "distinct_from": [],
   "added": "2026-12-10",
   "verified": "2026-12-10"

@@ -9,7 +9,9 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
+  "related": [
+    "ai-accelerator"
+  ],
   "distinct_from": [],
   "added": "2026-12-04",
   "verified": null

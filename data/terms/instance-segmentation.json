@@ -30,8 +30,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "image-segmentation"
+  ],
+  "distinct_from": [
+    "object-detection",
+    "semantic-segmentation"
+  ],
   "added": "2026-12-17",
   "verified": "2026-12-17"
 }

@@ -28,8 +28,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "transparency",
+    "feature-importance"
+  ],
+  "distinct_from": [
+    "interpretability"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

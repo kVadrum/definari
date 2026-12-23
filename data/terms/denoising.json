@@ -28,7 +28,11 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "denoising-autoencoder",
+    "diffusion-model",
+    "pretext-task"
+  ],
   "distinct_from": [],
   "added": "2026-12-07",
   "verified": "2026-12-07"

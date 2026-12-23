@@ -11,8 +11,17 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "reasoning-model",
+    "prompt-engineering",
+    "tree-of-thoughts",
+    "self-consistency",
+    "react"
+  ],
+  "distinct_from": [
+    "prompt-chaining",
+    "least-to-most-prompting"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

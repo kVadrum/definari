@@ -37,8 +37,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "linear-model",
+    "ordinary-least-squares",
+    "ridge-regression",
+    "regression"
+  ],
+  "distinct_from": [
+    "logistic-regression"
+  ],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }

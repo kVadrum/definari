@@ -9,8 +9,16 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "prompt",
+    "few-shot-prompting",
+    "chain-of-thought"
+  ],
+  "distinct_from": [
+    "prompt-tuning",
+    "context-engineering",
+    "harness-engineering"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

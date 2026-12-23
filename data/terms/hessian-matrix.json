@@ -30,7 +30,11 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "matrix-calculus",
+    "newtons-method",
+    "second-order-optimization-method"
+  ],
   "distinct_from": [],
   "added": "2026-12-08",
   "verified": "2026-12-08"

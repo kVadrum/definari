@@ -38,9 +38,13 @@
     }
   ],
   "related": [
-    "standard-deviation"
+    "standard-deviation",
+    "expectation",
+    "bias-variance-tradeoff"
   ],
-  "distinct_from": [],
+  "distinct_from": [
+    "covariance"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

@@ -30,7 +30,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "automatic-speech-recognition",
+    "sequence-to-sequence-learning"
+  ],
   "distinct_from": [],
   "added": "2026-12-17",
   "verified": "2026-12-17"

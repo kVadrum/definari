@@ -28,8 +28,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "pretraining",
+    "instruction-tuning"
+  ],
+  "distinct_from": [
+    "foundation-model"
+  ],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

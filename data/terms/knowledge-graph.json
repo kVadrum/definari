@@ -28,8 +28,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "ontology",
+    "graphrag"
+  ],
+  "distinct_from": [
+    "graph-neural-network"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

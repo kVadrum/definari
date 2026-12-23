@@ -37,8 +37,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "context-engineering",
+    "agentic-engineering"
+  ],
+  "distinct_from": [
+    "agent-harness",
+    "prompt-engineering"
+  ],
   "added": "2026-12-18",
   "verified": "2026-12-18"
 }

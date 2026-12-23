@@ -39,7 +39,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "stochastic-gradient-descent",
+    "gradient-descent"
+  ],
   "distinct_from": [],
   "added": "2026-12-07",
   "verified": "2026-12-07"

@@ -37,8 +37,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "feature"
+  ],
+  "distinct_from": [
+    "embedding"
+  ],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }

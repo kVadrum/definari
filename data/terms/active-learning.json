@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "label"
+  ],
+  "distinct_from": [
+    "online-learning"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

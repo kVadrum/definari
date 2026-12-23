@@ -31,7 +31,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "optimal-control",
+    "model-based-reinforcement-learning"
+  ],
   "distinct_from": [],
   "added": "2026-12-10",
   "verified": "2026-12-10"

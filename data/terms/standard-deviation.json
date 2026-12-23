@@ -38,7 +38,8 @@
     }
   ],
   "related": [
-    "variance"
+    "variance",
+    "standardization"
   ],
   "distinct_from": [],
   "added": "2026-12-10",

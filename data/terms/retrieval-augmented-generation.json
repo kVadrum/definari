@@ -11,8 +11,17 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "context-engineering",
+    "vector-database",
+    "chunking",
+    "grounding",
+    "graphrag",
+    "deep-research-agent"
+  ],
+  "distinct_from": [
+    "fine-tuning"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

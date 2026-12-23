@@ -32,8 +32,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "graphical-model",
+    "conditional-random-field",
+    "boltzmann-machine"
+  ],
+  "distinct_from": [
+    "directed-graphical-model"
+  ],
   "added": "2026-12-09",
   "verified": "2026-12-09"
 }

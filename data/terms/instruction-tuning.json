@@ -9,8 +9,14 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "fine-tuning",
+    "supervised-fine-tuning",
+    "base-model"
+  ],
+  "distinct_from": [
+    "prompt-tuning"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

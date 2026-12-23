@@ -28,8 +28,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "decoding",
+    "temperature"
+  ],
+  "distinct_from": [
+    "beam-search"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

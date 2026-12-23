@@ -48,8 +48,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "brain-computer-interface"
+  ],
+  "distinct_from": [
+    "electrocorticography",
+    "functional-magnetic-resonance-imaging"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

@@ -37,7 +37,12 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "interpretability",
+    "circuit",
+    "sparse-autoencoder",
+    "activation-patching"
+  ],
   "distinct_from": [],
   "added": "2026-12-08",
   "verified": "2026-12-08"

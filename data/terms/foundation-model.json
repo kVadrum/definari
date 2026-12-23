@@ -9,8 +9,14 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "generative-ai",
+    "large-language-model"
+  ],
+  "distinct_from": [
+    "frontier-model",
+    "base-model"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

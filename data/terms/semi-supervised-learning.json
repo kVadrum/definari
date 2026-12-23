@@ -28,8 +28,16 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "self-training",
+    "co-training",
+    "label-propagation",
+    "supervised-learning",
+    "unsupervised-learning"
+  ],
+  "distinct_from": [
+    "self-supervised-learning"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

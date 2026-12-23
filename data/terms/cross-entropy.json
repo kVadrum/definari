@@ -37,8 +37,16 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "maximum-likelihood-estimation",
+    "perplexity",
+    "softmax",
+    "loss-function"
+  ],
+  "distinct_from": [
+    "entropy",
+    "kullback-leibler-divergence"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

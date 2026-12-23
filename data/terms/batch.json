@@ -28,8 +28,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "stochastic-gradient-descent",
+    "batch-normalization",
+    "training"
+  ],
+  "distinct_from": [
+    "epoch",
+    "continuous-batching"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

@@ -9,8 +9,16 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "sparse-attention",
+    "token",
+    "context-engineering",
+    "kv-cache"
+  ],
+  "distinct_from": [
+    "context",
+    "agent-memory"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

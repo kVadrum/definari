@@ -37,8 +37,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "distribution-shift"
+  ],
+  "distinct_from": [
+    "bias"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "large-language-model"
+  ],
+  "distinct_from": [
+    "agent"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

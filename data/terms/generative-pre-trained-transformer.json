@@ -39,8 +39,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "large-language-model"
+  ],
+  "distinct_from": [
+    "bert"
+  ],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

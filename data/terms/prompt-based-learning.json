@@ -39,8 +39,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "in-context-learning"
+  ],
+  "distinct_from": [
+    "prompt-tuning"
+  ],
   "added": "2026-12-17",
   "verified": "2026-12-17"
 }

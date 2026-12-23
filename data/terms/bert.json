@@ -39,8 +39,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "masked-language-model"
+  ],
+  "distinct_from": [
+    "generative-pre-trained-transformer"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

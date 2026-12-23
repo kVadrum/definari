@@ -28,8 +28,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "computer-vision",
+    "bounding-box"
+  ],
+  "distinct_from": [
+    "image-classification",
+    "instance-segmentation"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

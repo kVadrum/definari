@@ -28,8 +28,17 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "bayes-theorem",
+    "bayesian-statistics",
+    "maximum-a-posteriori-estimation",
+    "variational-inference",
+    "probabilistic-programming",
+    "bayesian-neural-network"
+  ],
+  "distinct_from": [
+    "inference"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

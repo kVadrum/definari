@@ -31,7 +31,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "constrained-optimization",
+    "lagrange-multipliers"
+  ],
   "distinct_from": [],
   "added": "2026-12-08",
   "verified": "2026-12-08"

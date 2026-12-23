@@ -30,8 +30,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "false-positive"
+  ],
+  "distinct_from": [
+    "precision-recall-curve"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

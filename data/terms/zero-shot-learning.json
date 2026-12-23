@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "few-shot-learning"
+  ],
+  "distinct_from": [
+    "zero-shot-prompting"
+  ],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

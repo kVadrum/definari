@@ -9,8 +9,14 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "agent",
+    "sandbox"
+  ],
+  "distinct_from": [
+    "harness-engineering",
+    "orchestration"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

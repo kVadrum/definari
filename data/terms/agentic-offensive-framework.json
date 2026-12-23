@@ -39,8 +39,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "agent"
+  ],
+  "distinct_from": [
+    "red-teaming"
+  ],
   "added": "2026-12-18",
   "verified": "2026-12-18"
 }

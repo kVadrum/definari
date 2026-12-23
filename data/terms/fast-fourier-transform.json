@@ -31,7 +31,9 @@
     }
   ],
   "related": [],
-  "distinct_from": [],
+  "distinct_from": [
+    "discrete-fourier-transform"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

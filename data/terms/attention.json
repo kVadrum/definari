@@ -39,7 +39,13 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "neural-turing-machine",
+    "self-attention",
+    "cross-attention",
+    "key",
+    "transformer"
+  ],
   "distinct_from": [],
   "added": "2026-06-22",
   "verified": "2026-12-07"

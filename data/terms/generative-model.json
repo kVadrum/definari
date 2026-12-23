@@ -28,8 +28,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "generative-ai",
+    "generative-adversarial-network",
+    "diffusion-model",
+    "variational-autoencoder"
+  ],
+  "distinct_from": [
+    "classifier"
+  ],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }

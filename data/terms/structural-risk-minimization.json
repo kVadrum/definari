@@ -30,8 +30,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "regularization",
+    "occams-razor"
+  ],
+  "distinct_from": [
+    "empirical-risk-minimization"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

@@ -30,7 +30,12 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "hyperplane",
+    "linear-classifier",
+    "kernel-method",
+    "kernel-trick"
+  ],
   "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"

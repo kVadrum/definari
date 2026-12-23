@@ -9,8 +9,12 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "tool-calling"
+  ],
+  "distinct_from": [
+    "structured-data"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

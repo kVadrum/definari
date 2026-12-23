@@ -28,8 +28,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "combinatorial-optimization",
+    "hill-climbing",
+    "evolutionary-algorithm"
+  ],
+  "distinct_from": [
+    "annealed-importance-sampling",
+    "quantum-annealing"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

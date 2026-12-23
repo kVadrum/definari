@@ -10,7 +10,9 @@
   "origin": null,
   "sources": [],
   "related": [],
-  "distinct_from": [],
+  "distinct_from": [
+    "foundation-model"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

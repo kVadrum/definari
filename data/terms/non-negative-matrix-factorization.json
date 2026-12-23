@@ -31,7 +31,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "matrix-factorization",
+    "dimensionality-reduction"
+  ],
   "distinct_from": [],
   "added": "2026-12-09",
   "verified": "2026-12-09"

@@ -37,7 +37,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "quantum-communication",
+    "entanglement"
+  ],
   "distinct_from": [],
   "added": "2026-12-08",
   "verified": "2026-12-08"

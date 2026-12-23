@@ -9,8 +9,13 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "continual-learning"
+  ],
+  "distinct_from": [
+    "model-collapse",
+    "machine-unlearning"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

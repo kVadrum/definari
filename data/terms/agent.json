@@ -9,8 +9,15 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "environment",
+    "agentic",
+    "tool-use",
+    "agent-harness"
+  ],
+  "distinct_from": [
+    "chatbot"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

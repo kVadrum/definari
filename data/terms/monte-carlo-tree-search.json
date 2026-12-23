@@ -30,8 +30,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "planning",
+    "self-play"
+  ],
+  "distinct_from": [
+    "monte-carlo-method"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

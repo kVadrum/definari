@@ -37,7 +37,12 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "probability",
+    "random-variable",
+    "joint-distribution",
+    "density-estimation"
+  ],
   "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"

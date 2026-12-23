@@ -39,8 +39,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "value-function"
+  ],
+  "distinct_from": [
+    "policy-gradient"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

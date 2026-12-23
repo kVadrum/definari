@@ -28,7 +28,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "curse-of-dimensionality",
+    "manifold-learning"
+  ],
   "distinct_from": [],
   "added": "2026-12-09",
   "verified": "2026-12-09"

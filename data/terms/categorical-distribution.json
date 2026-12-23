@@ -28,8 +28,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "softmax",
+    "bernoulli-distribution"
+  ],
+  "distinct_from": [
+    "multinomial-distribution"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

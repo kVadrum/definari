@@ -37,8 +37,18 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "bernoulli-distribution",
+    "classification",
+    "linear-classifier",
+    "sigmoid-function",
+    "softmax-regression",
+    "generalized-linear-model"
+  ],
+  "distinct_from": [
+    "linear-regression",
+    "regression"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

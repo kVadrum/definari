@@ -37,8 +37,16 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "optimization",
+    "loss-function",
+    "gradient",
+    "learning-rate",
+    "stochastic-gradient-descent"
+  ],
+  "distinct_from": [
+    "hill-climbing"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

@@ -30,8 +30,16 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "monte-carlo-method",
+    "markov-chain",
+    "gibbs-sampling",
+    "stationary-distribution",
+    "approximate-inference"
+  ],
+  "distinct_from": [
+    "variational-inference"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

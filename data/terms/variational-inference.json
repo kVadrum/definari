@@ -30,8 +30,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "bayesian-inference",
+    "kullback-leibler-divergence",
+    "evidence-lower-bound",
+    "approximate-inference"
+  ],
+  "distinct_from": [
+    "markov-chain-monte-carlo"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

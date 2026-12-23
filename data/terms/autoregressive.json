@@ -39,8 +39,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "next-token-prediction",
+    "language-model",
+    "neural-autoregressive-distribution-estimator"
+  ],
+  "distinct_from": [
+    "diffusion-model"
+  ],
   "added": "2026-06-22",
   "verified": "2026-12-07"
 }

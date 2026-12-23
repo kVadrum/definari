@@ -40,8 +40,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "mechanistic-interpretability"
+  ],
+  "distinct_from": [
+    "ablation"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

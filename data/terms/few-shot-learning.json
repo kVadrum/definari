@@ -28,8 +28,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "one-shot-learning",
+    "zero-shot-learning",
+    "meta-learning",
+    "in-context-learning"
+  ],
+  "distinct_from": [
+    "few-shot-prompting"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

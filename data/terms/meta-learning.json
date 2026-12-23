@@ -39,7 +39,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "few-shot-learning",
+    "transfer-learning"
+  ],
   "distinct_from": [],
   "added": "2026-12-07",
   "verified": "2026-12-07"

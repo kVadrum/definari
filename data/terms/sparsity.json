@@ -28,7 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "l1-regularization",
+    "sparse-coding",
+    "pruning",
+    "l0-regularization"
+  ],
   "distinct_from": [],
   "added": "2026-12-08",
   "verified": "2026-12-08"

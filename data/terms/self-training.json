@@ -37,8 +37,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "semi-supervised-learning",
+    "self-improvement"
+  ],
+  "distinct_from": [
+    "self-supervised-learning",
+    "co-training"
+  ],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

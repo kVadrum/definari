@@ -28,7 +28,14 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "representation-learning",
+    "encoder",
+    "decoder",
+    "denoising-autoencoder",
+    "sparse-autoencoder",
+    "variational-autoencoder"
+  ],
   "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"

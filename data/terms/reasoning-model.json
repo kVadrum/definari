@@ -40,7 +40,12 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "reasoning",
+    "reinforcement-learning-with-verifiable-rewards",
+    "chain-of-thought",
+    "test-time-compute"
+  ],
   "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"

@@ -11,8 +11,13 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "embodied-ai"
+  ],
+  "distinct_from": [
+    "vision-language-model",
+    "world-action-model"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

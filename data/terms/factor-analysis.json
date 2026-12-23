@@ -28,8 +28,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "latent-variable",
+    "probabilistic-principal-component-analysis"
+  ],
+  "distinct_from": [
+    "principal-component-analysis",
+    "factor-graph"
+  ],
   "added": "2026-12-09",
   "verified": "2026-12-09"
 }

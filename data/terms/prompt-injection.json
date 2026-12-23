@@ -9,8 +9,14 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "indirect-prompt-injection",
+    "guardrails"
+  ],
+  "distinct_from": [
+    "data-poisoning",
+    "jailbreak"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

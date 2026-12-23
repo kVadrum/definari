@@ -30,8 +30,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "l1-regularization"
+  ],
+  "distinct_from": [
+    "gaussian-distribution"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

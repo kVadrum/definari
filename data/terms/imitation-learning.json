@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "inverse-reinforcement-learning"
+  ],
+  "distinct_from": [
+    "reinforcement-learning"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

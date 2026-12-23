@@ -29,7 +29,9 @@
     }
   ],
   "related": [],
-  "distinct_from": [],
+  "distinct_from": [
+    "categorical-distribution"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

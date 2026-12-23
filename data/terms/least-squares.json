@@ -30,7 +30,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "ordinary-least-squares",
+    "mean-squared-error"
+  ],
   "distinct_from": [],
   "added": "2026-12-09",
   "verified": "2026-12-09"

@@ -39,8 +39,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "quantum-computing",
+    "qubit",
+    "coherence",
+    "measurement"
+  ],
+  "distinct_from": [
+    "entanglement"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

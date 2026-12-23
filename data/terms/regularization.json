@@ -28,7 +28,15 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "overfitting",
+    "structural-risk-minimization",
+    "dropout",
+    "early-stopping",
+    "l2-regularization",
+    "weight-decay",
+    "data-augmentation"
+  ],
   "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"

@@ -28,8 +28,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "hidden-markov-model",
+    "smoothing"
+  ],
+  "distinct_from": [
+    "forward-algorithm"
+  ],
   "added": "2026-12-09",
   "verified": "2026-12-09"
 }

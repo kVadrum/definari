@@ -28,8 +28,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "supervised-learning",
+    "linear-regression"
+  ],
+  "distinct_from": [
+    "classification",
+    "logistic-regression"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

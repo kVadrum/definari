@@ -30,7 +30,9 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "frequentist-statistics"
+  ],
   "distinct_from": [],
   "added": "2026-12-07",
   "verified": "2026-12-07"

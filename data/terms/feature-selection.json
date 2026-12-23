@@ -28,8 +28,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "feature",
+    "feature-importance",
+    "l1-regularization"
+  ],
+  "distinct_from": [
+    "dimensionality-reduction",
+    "feature-extraction"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

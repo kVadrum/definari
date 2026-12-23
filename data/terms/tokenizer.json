@@ -9,8 +9,13 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "token",
+    "byte-pair-encoding"
+  ],
+  "distinct_from": [
+    "tokenization"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

@@ -28,8 +28,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "federated-learning",
+    "membership-inference-attack"
+  ],
+  "distinct_from": [
+    "confidential-computing"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

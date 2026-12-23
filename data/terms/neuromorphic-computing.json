@@ -9,8 +9,12 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "ai-accelerator"
+  ],
+  "distinct_from": [
+    "neural-network"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

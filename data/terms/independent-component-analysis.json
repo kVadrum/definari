@@ -39,8 +39,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "dimensionality-reduction"
+  ],
+  "distinct_from": [
+    "principal-component-analysis"
+  ],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }

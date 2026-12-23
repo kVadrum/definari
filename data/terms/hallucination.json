@@ -9,8 +9,13 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "grounding",
+    "knowledge-boundary"
+  ],
+  "distinct_from": [
+    "sycophancy"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

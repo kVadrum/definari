@@ -9,7 +9,11 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
+  "related": [
+    "embedding",
+    "cosine-similarity",
+    "hybrid-search"
+  ],
   "distinct_from": [],
   "added": "2026-06-22",
   "verified": null

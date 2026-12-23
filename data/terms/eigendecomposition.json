@@ -30,8 +30,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "principal-component-analysis"
+  ],
+  "distinct_from": [
+    "singular-value-decomposition"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

@@ -39,8 +39,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "world-model"
+  ],
+  "distinct_from": [
+    "vision-language-action-model"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

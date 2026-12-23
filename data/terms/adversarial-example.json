@@ -37,8 +37,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "robustness"
+  ],
+  "distinct_from": [
+    "generative-adversarial-network"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

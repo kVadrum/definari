@@ -31,8 +31,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "logits",
+    "logit-lens"
+  ],
+  "distinct_from": [
+    "embedding"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

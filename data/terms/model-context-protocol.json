@@ -11,8 +11,12 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "tool-use"
+  ],
+  "distinct_from": [
+    "agent2agent-protocol"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

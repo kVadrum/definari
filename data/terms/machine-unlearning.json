@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "model-editing"
+  ],
+  "distinct_from": [
+    "catastrophic-forgetting"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

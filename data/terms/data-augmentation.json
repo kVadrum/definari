@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "regularization"
+  ],
+  "distinct_from": [
+    "synthetic-data"
+  ],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }

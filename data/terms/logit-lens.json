@@ -28,7 +28,11 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "residual-stream",
+    "unembedding",
+    "mechanistic-interpretability"
+  ],
   "distinct_from": [],
   "added": "2026-12-08",
   "verified": "2026-12-08"

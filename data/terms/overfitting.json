@@ -9,8 +9,15 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "bias-variance-tradeoff",
+    "generalization",
+    "regularization",
+    "early-stopping"
+  ],
+  "distinct_from": [
+    "underfitting"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

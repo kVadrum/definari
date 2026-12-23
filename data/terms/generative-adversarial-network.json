@@ -30,8 +30,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "generative-model",
+    "discriminator",
+    "adversarial-loss"
+  ],
+  "distinct_from": [
+    "adversarial-example"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

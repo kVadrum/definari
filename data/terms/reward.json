@@ -28,8 +28,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "reinforcement-learning",
+    "reward-hacking",
+    "inverse-reinforcement-learning"
+  ],
+  "distinct_from": [
+    "return",
+    "reward-model"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

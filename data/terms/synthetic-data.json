@@ -9,8 +9,12 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "model-collapse"
+  ],
+  "distinct_from": [
+    "data-augmentation"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

@@ -11,8 +11,17 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "transformer",
+    "foundation-model",
+    "generative-pre-trained-transformer",
+    "language-model",
+    "next-token-prediction",
+    "scaling-laws"
+  ],
+  "distinct_from": [
+    "small-language-model"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

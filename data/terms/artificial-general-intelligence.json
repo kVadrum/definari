@@ -11,8 +11,12 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "artificial-intelligence"
+  ],
+  "distinct_from": [
+    "generative-ai"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

@@ -30,8 +30,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "natural-language-processing"
+  ],
+  "distinct_from": [
+    "natural-language-understanding"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

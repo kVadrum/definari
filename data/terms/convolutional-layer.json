@@ -37,8 +37,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "convolution",
+    "filter",
+    "convolutional-neural-network"
+  ],
+  "distinct_from": [
+    "fully-connected-layer"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

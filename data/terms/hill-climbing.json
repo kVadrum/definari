@@ -39,8 +39,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "heuristic",
+    "simulated-annealing"
+  ],
+  "distinct_from": [
+    "gradient-descent"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

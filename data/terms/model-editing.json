@@ -37,8 +37,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "machine-unlearning"
+  ],
+  "distinct_from": [
+    "fine-tuning"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

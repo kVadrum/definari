@@ -11,8 +11,12 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "reasoning-model"
+  ],
+  "distinct_from": [
+    "rlhf"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

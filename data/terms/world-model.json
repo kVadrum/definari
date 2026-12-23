@@ -9,7 +9,11 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
+  "related": [
+    "model-based-reinforcement-learning",
+    "world-action-model",
+    "digital-twin"
+  ],
   "distinct_from": [],
   "added": "2026-06-22",
   "verified": null

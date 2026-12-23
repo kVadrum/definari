@@ -30,8 +30,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "encoder-decoder-architecture",
+    "machine-translation"
+  ],
+  "distinct_from": [
+    "sequence-classification"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

@@ -10,7 +10,11 @@
   "origin": null,
   "sources": [],
   "related": [],
-  "distinct_from": [],
+  "distinct_from": [
+    "bias-variance-tradeoff",
+    "bias-term",
+    "selection-bias"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

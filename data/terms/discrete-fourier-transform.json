@@ -30,8 +30,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "convolution-theorem"
+  ],
+  "distinct_from": [
+    "fast-fourier-transform"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

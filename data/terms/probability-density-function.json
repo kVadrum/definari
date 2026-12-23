@@ -39,8 +39,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "dirac-delta-function",
+    "density-estimation"
+  ],
+  "distinct_from": [
+    "cumulative-distribution-function"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

@@ -30,8 +30,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "ensemble-learning",
+    "random-forest"
+  ],
+  "distinct_from": [
+    "boosting"
+  ],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }

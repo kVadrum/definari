@@ -11,8 +11,14 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "artificial-intelligence",
+    "generative-model",
+    "foundation-model"
+  ],
+  "distinct_from": [
+    "artificial-general-intelligence"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

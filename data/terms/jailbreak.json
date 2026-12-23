@@ -9,8 +9,13 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "red-teaming",
+    "guardrails"
+  ],
+  "distinct_from": [
+    "prompt-injection"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

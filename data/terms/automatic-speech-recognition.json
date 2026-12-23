@@ -31,7 +31,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "connectionist-temporal-classification",
+    "sequence-to-sequence-learning"
+  ],
   "distinct_from": [],
   "added": "2026-12-17",
   "verified": "2026-12-17"

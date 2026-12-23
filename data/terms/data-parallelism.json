@@ -29,7 +29,10 @@
     }
   ],
   "related": [],
-  "distinct_from": [],
+  "distinct_from": [
+    "federated-learning",
+    "model-parallelism"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

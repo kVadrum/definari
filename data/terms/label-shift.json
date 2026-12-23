@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "distribution-shift"
+  ],
+  "distinct_from": [
+    "concept-drift"
+  ],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

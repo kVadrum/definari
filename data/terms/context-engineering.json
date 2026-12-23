@@ -9,8 +9,15 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "context-window",
+    "retrieval-augmented-generation",
+    "agent-memory",
+    "harness-engineering"
+  ],
+  "distinct_from": [
+    "prompt-engineering"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

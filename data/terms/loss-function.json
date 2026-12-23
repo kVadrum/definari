@@ -9,7 +9,14 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
+  "related": [
+    "empirical-risk",
+    "gradient-descent",
+    "loss-landscape",
+    "mean-squared-error",
+    "cross-entropy",
+    "objective-function"
+  ],
   "distinct_from": [],
   "added": "2026-12-04",
   "verified": null

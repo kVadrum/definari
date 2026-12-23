@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "alignment"
+  ],
+  "distinct_from": [
+    "outer-alignment"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

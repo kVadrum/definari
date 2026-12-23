@@ -28,8 +28,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "rmsnorm",
+    "normalization-layer",
+    "transformer-block"
+  ],
+  "distinct_from": [
+    "batch-normalization"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

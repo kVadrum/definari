@@ -37,8 +37,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "clustering",
+    "dimensionality-reduction"
+  ],
+  "distinct_from": [
+    "supervised-learning",
+    "self-supervised-learning"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

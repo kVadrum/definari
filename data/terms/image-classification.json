@@ -39,8 +39,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "computer-vision",
+    "convolutional-neural-network"
+  ],
+  "distinct_from": [
+    "object-detection"
+  ],
   "added": "2026-12-17",
   "verified": "2026-12-17"
 }

@@ -28,7 +28,11 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "variational-inference",
+    "markov-chain-monte-carlo",
+    "loopy-belief-propagation"
+  ],
   "distinct_from": [],
   "added": "2026-12-08",
   "verified": "2026-12-08"

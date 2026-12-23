@@ -28,7 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "encoder",
+    "decoder",
+    "sequence-to-sequence-learning",
+    "cross-attention"
+  ],
   "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-07"

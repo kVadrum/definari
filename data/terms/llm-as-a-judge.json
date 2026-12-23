@@ -9,8 +9,12 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "eval"
+  ],
+  "distinct_from": [
+    "human-evaluation"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

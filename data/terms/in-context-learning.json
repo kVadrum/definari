@@ -9,8 +9,14 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "few-shot-prompting",
+    "induction-head",
+    "few-shot-learning"
+  ],
+  "distinct_from": [
+    "fine-tuning"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

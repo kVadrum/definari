@@ -37,8 +37,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "decision-tree",
+    "boosting"
+  ],
+  "distinct_from": [
+    "random-forest"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

@@ -28,7 +28,11 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "dot-product",
+    "semantic-search",
+    "embedding"
+  ],
   "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"

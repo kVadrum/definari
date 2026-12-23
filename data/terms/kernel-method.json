@@ -28,7 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "kernel-trick",
+    "support-vector-machine",
+    "gaussian-process",
+    "radial-basis-function"
+  ],
   "distinct_from": [],
   "added": "2026-12-09",
   "verified": "2026-12-09"

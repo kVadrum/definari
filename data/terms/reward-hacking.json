@@ -9,7 +9,10 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
+  "related": [
+    "reward",
+    "outer-alignment"
+  ],
   "distinct_from": [],
   "added": "2026-12-04",
   "verified": null

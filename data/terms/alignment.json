@@ -9,8 +9,16 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "rlhf",
+    "inner-alignment",
+    "outer-alignment",
+    "scalable-oversight"
+  ],
+  "distinct_from": [
+    "ai-control",
+    "ai-safety"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

@@ -9,8 +9,15 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "connectionism",
+    "neuron",
+    "layer",
+    "deep-learning"
+  ],
+  "distinct_from": [
+    "neuromorphic-computing"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

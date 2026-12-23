@@ -28,8 +28,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "linear-classifier",
+    "neuron",
+    "xor-problem"
+  ],
+  "distinct_from": [
+    "multilayer-perceptron"
+  ],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }

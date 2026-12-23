@@ -28,8 +28,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "synthetic-data",
+    "self-training"
+  ],
+  "distinct_from": [
+    "self-consistency"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

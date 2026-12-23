@@ -28,7 +28,11 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "manifold-hypothesis",
+    "dimensionality-reduction",
+    "t-sne"
+  ],
   "distinct_from": [],
   "added": "2026-12-09",
   "verified": "2026-12-09"

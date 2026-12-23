@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "token"
+  ],
+  "distinct_from": [
+    "tokenizer"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

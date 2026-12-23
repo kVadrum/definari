@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "bayesian-inference"
+  ],
+  "distinct_from": [
+    "frequentist-statistics"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

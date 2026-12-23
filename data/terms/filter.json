@@ -28,8 +28,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "convolution",
+    "convolutional-layer"
+  ],
+  "distinct_from": [
+    "kalman-filter"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

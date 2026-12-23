@@ -28,7 +28,15 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "invariant-risk-minimization",
+    "domain-adaptation",
+    "distributionally-robust-optimization",
+    "label-shift",
+    "out-of-distribution",
+    "robustness",
+    "concept-drift"
+  ],
   "distinct_from": [],
   "added": "2026-12-06",
   "verified": "2026-12-06"

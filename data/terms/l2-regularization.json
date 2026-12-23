@@ -28,8 +28,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "ridge-regression",
+    "regularization"
+  ],
+  "distinct_from": [
+    "l1-regularization",
+    "weight-decay"
+  ],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

@@ -9,8 +9,12 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "time-to-first-token"
+  ],
+  "distinct_from": [
+    "kv-cache"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

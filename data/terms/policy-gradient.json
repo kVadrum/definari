@@ -30,8 +30,17 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "policy",
+    "actor-critic",
+    "model-free-reinforcement-learning",
+    "reinforce",
+    "proximal-policy-optimization",
+    "policy-search"
+  ],
+  "distinct_from": [
+    "value-based-reinforcement-learning"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

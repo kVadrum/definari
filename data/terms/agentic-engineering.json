@@ -9,8 +9,14 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "coding-agent",
+    "spec-driven-development",
+    "harness-engineering"
+  ],
+  "distinct_from": [
+    "vibe-coding"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

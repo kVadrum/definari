@@ -32,7 +32,9 @@
     }
   ],
   "related": [],
-  "distinct_from": [],
+  "distinct_from": [
+    "natural-language-understanding"
+  ],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

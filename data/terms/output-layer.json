@@ -28,8 +28,14 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "layer",
+    "logits",
+    "softmax"
+  ],
+  "distinct_from": [
+    "hidden-layer"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

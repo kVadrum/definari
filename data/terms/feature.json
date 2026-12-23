@@ -28,8 +28,16 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "feature-vector",
+    "feature-selection",
+    "feature-extraction",
+    "example"
+  ],
+  "distinct_from": [
+    "label",
+    "parameters"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

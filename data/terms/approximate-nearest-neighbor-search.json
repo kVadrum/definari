@@ -49,7 +49,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "vector-database",
+    "nearest-neighbor-search"
+  ],
   "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"

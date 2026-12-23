@@ -30,7 +30,13 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "word2vec",
+    "glove",
+    "word-similarity",
+    "word-analogy",
+    "embedding"
+  ],
   "distinct_from": [],
   "added": "2026-12-07",
   "verified": "2026-12-07"

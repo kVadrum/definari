@@ -30,8 +30,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "linear-classifier"
+  ],
+  "distinct_from": [
+    "principal-component-analysis"
+  ],
   "added": "2026-12-09",
   "verified": "2026-12-09"
 }

@@ -9,8 +9,13 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "mechanistic-interpretability",
+    "intrinsic-interpretability"
+  ],
+  "distinct_from": [
+    "explainability"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

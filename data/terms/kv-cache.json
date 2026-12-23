@@ -9,8 +9,14 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "grouped-query-attention",
+    "key",
+    "context-window"
+  ],
+  "distinct_from": [
+    "prompt-caching"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

@@ -39,7 +39,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "quasi-newton-method",
+    "hessian-matrix"
+  ],
   "distinct_from": [],
   "added": "2026-12-11",
   "verified": "2026-12-11"

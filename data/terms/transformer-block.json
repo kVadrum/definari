@@ -28,7 +28,13 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "layer-normalization",
+    "multi-head-attention",
+    "transformer",
+    "residual-stream",
+    "residual-connection"
+  ],
   "distinct_from": [],
   "added": "2026-12-10",
   "verified": "2026-12-10"

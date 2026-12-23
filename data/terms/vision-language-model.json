@@ -11,8 +11,12 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "multimodal"
+  ],
+  "distinct_from": [
+    "vision-language-action-model"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

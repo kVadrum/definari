@@ -9,8 +9,17 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "representation-learning",
+    "vector-database",
+    "semantic-search",
+    "word-embedding",
+    "cosine-similarity"
+  ],
+  "distinct_from": [
+    "feature-vector",
+    "unembedding"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

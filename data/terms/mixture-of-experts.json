@@ -11,8 +11,14 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "transformer"
+  ],
+  "distinct_from": [
+    "ensemble-learning",
+    "mixture-model",
+    "model-routing"
+  ],
   "added": "2026-06-22",
   "verified": null
 }

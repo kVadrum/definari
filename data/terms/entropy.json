@@ -37,8 +37,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "information-theory",
+    "nat",
+    "principle-of-maximum-entropy"
+  ],
+  "distinct_from": [
+    "differential-entropy",
+    "cross-entropy"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

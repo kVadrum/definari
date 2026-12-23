@@ -11,8 +11,13 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "distillation",
+    "on-device-ai"
+  ],
+  "distinct_from": [
+    "large-language-model"
+  ],
   "added": "2026-12-04",
   "verified": null
 }

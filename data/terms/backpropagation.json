@@ -39,7 +39,14 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "chain-rule",
+    "gradient",
+    "computation-graph",
+    "vanishing-gradient-problem",
+    "backpropagation-through-time",
+    "automatic-differentiation"
+  ],
   "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"

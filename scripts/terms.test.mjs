@@ -381,3 +381,13 @@ test('terms.json order does not depend on the machine: folded name, then code un
   const order = toPublic(s).filter((r) => r.section === 'letters').map((r) => `${r.term}|${r.scope ?? ''}`);
   assert.deepEqual(order, ['alpha|', 'beta|', 'eta|x', 'Éta|', 'zeta|']);
 });
+
+test('two entries not to be confused with each other each say so', () => {
+  // Held here and not in checkStore: a one-sided link misleads nobody, so it
+  // should not stop a deploy, but the reader of the other page misses it.
+  const { entries } = loadStore(root);
+  const by = new Map(entries.map(({ slug, entry }) => [slug, entry]));
+  const oneSided = entries.flatMap(({ slug, entry }) => entry.distinct_from
+    .filter((o) => !by.get(o).distinct_from.includes(slug)).map((o) => `${slug} -> ${o}`));
+  assert.deepEqual(oneSided, []);
+});

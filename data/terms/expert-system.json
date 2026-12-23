@@ -37,7 +37,12 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "backward-chaining",
+    "forward-chaining",
+    "decision-support-system",
+    "case-based-reasoning"
+  ],
   "distinct_from": [],
   "added": "2026-12-08",
   "verified": "2026-12-08"

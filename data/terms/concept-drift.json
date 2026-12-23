@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "distribution-shift"
+  ],
+  "distinct_from": [
+    "label-shift"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

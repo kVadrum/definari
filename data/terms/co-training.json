@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "semi-supervised-learning"
+  ],
+  "distinct_from": [
+    "self-training"
+  ],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

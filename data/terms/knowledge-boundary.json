@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "hallucination"
+  ],
+  "distinct_from": [
+    "knowledge-cutoff"
+  ],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

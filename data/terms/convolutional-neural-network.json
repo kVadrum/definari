@@ -30,8 +30,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "convolutional-layer",
+    "pooling",
+    "computer-vision",
+    "image-classification"
+  ],
+  "distinct_from": [
+    "vision-transformer"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

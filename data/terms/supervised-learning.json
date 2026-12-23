@@ -37,8 +37,16 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "classification",
+    "regression",
+    "label"
+  ],
+  "distinct_from": [
+    "unsupervised-learning",
+    "self-supervised-learning",
+    "reinforcement-learning"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

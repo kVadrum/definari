@@ -28,8 +28,12 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "expert-system"
+  ],
+  "distinct_from": [
+    "forward-chaining"
+  ],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

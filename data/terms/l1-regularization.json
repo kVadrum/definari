@@ -37,8 +37,15 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "sparsity",
+    "laplace-distribution",
+    "feature-selection",
+    "l0-regularization"
+  ],
+  "distinct_from": [
+    "l2-regularization"
+  ],
   "added": "2026-12-07",
   "verified": "2026-12-07"
 }

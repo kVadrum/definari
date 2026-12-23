@@ -37,8 +37,16 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "clustering",
+    "centroid",
+    "vector-quantization"
+  ],
+  "distinct_from": [
+    "k-nearest-neighbors",
+    "gaussian-mixture-model",
+    "agglomerative-clustering"
+  ],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

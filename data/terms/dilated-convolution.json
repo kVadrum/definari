@@ -30,8 +30,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "receptive-field",
+    "convolution"
+  ],
+  "distinct_from": [
+    "stride"
+  ],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

@@ -31,8 +31,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "language-model",
+    "bert"
+  ],
+  "distinct_from": [
+    "next-token-prediction"
+  ],
   "added": "2026-12-11",
   "verified": "2026-12-11"
 }

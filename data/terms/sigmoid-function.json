@@ -49,8 +49,13 @@
       "archived": null
     }
   ],
-  "related": [],
-  "distinct_from": [],
+  "related": [
+    "logistic-regression",
+    "activation-function"
+  ],
+  "distinct_from": [
+    "softmax"
+  ],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }
