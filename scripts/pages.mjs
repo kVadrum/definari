@@ -9,6 +9,8 @@ import { headword, nameKey, sectionsInUse, senseName } from './terms.mjs';
 
 export const SITE = 'https://definari.com';
 const REPO = 'https://github.com/kVadrum/definari';
+// The whole glossary as schema.org names it; site/index.html uses the same @id.
+const GLOSSARY = { '@type': 'DefinedTermSet', '@id': `${SITE}/#glossary`, name: 'Definari', url: `${SITE}/` };
 
 // The folders build.mjs writes the pages into, and the URL each is served at,
 // defined together so the two cannot drift apart. A section's address is its
@@ -120,7 +122,7 @@ export function renderTermPage(t, ctx) {
     name: t.term,
     ...(t.aliases.length ? { alternateName: t.aliases } : {}),
     description: t.definition,
-    inDefinedTermSet: { '@type': 'DefinedTermSet', '@id': `${SITE}/#glossary`, name: 'Definari', url: `${SITE}/` },
+    inDefinedTermSet: GLOSSARY,
   };
 
   const rows = [];
@@ -138,7 +140,7 @@ export function renderTermPage(t, ctx) {
   }
   if (t.status) {
     const gloss = STATUS[t.status];
-    row('Status', `${esc(t.status[0].toUpperCase() + t.status.slice(1))}${gloss ? `: ${esc(gloss)}` : ''}.`);
+    row('Status', `${esc(sentenceCase(t.status))}${gloss ? `: ${esc(gloss)}` : ''}.`);
   }
   const time = (iso) => `<time datetime="${esc(iso)}">${esc(longDate(iso))}</time>`;
   row('Entry', `Added ${time(t.added)}. ${t.verified ? `Checked against its sources ${time(t.verified)}.` : 'Not yet checked against sources.'}`);
@@ -198,7 +200,7 @@ export function renderSectionPage(s, ctx) {
     '@id': url,
     url,
     name: `${s.name} — Definari`,
-    isPartOf: { '@type': 'DefinedTermSet', '@id': `${SITE}/#glossary`, name: 'Definari', url: `${SITE}/` },
+    isPartOf: GLOSSARY,
     hasDefinedTerm: s.rows.map((t) => ({ '@type': 'DefinedTerm', '@id': termUrl(t.slug), url: termUrl(t.slug), name: senseName(t) })),
   };
   // Rows carry no id: an entry's slug may equal a subsection's ("planning").
@@ -219,12 +221,12 @@ export function renderSectionPage(s, ctx) {
             </ul>
           </nav>` : '';
   // The sections are in reading order, so each page leads to its neighbours.
-  const at = ctx.used.findIndex((o) => o.slug === s.slug);
+  const at = ctx.used.indexOf(s);
   const turn = [['Previous section', ctx.used[at - 1], 'prev'], ['Next section', ctx.used[at + 1], 'next']]
     .filter(([, o]) => o)
     .map(([label, o, rel]) => `<a class="turn__${rel}" rel="${rel}" href="${esc(sectionPath(o.slug))}"><span class="turn__label">${label}</span> ${esc(o.name)}</a>`);
   return shell({
-    path: sectionPath(s.slug), kind: 'section', title: s.name, description: sectionSummary(s), social: sectionSummary(s), ld, section: s.slug, skip: 'Skip to the terms',
+    path: sectionPath(s.slug), kind: 'section', title: s.name, description: sectionSummary(s), ld, section: s.slug, skip: 'Skip to the terms',
     body: `<header class="topics-head">
           <h1 class="lemma__term">${esc(s.name)}</h1>
           <p class="topics-head__count">${count(s.rows.length)}</p>${contents}
@@ -246,7 +248,7 @@ ${turn.length ? `
 
 // `path` is where the page is served, its Markdown twin at the same path plus
 // ".md"; `body` is HTML already escaped; every other value is escaped here.
-function shell({ path, kind, title, description, social, ld, section, skip, body }) {
+function shell({ path, kind, title, description, social = description, ld, section, skip, body }) {
   return `<!doctype html>
 <html lang="en">
   <head>
