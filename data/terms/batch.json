@@ -31,10 +31,10 @@
   "related": [
     "stochastic-gradient-descent",
     "batch-normalization",
-    "training"
+    "training",
+    "epoch"
   ],
   "distinct_from": [
-    "epoch",
     "continuous-batching"
   ],
   "added": "2026-12-07",

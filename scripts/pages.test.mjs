@@ -6,6 +6,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 
 import { citation, esc, firstSentence, jsonForScript, longDate, pageContext, renderSectionMarkdown, renderSectionPage, renderSitemap, renderTermMarkdown, renderTermPage } from './pages.mjs';
+import { renderLlms } from './terms.mjs';
 
 const SECTIONS = [{ slug: 'letters', name: 'Letters', subsections: [{ slug: 'greek', name: 'greek & roman' }] }];
 const row = (slug, extra = {}) => ({
@@ -50,6 +51,28 @@ test('a hostile row renders as text everywhere on its page', () => {
     'a page carries the theme script and the JSON-LD block, and no other script');
   assert.equal((html.match(/<\/script>/g) ?? []).length, 2, 'only the theme script and the JSON-LD block may close a script');
   assert.ok(!md(t, [t, linked]).includes('](<javascript:'), 'a non-https source became a Markdown link');
+});
+
+test('a value that Markdown would act on is printed as text everywhere in the Markdown twins', () => {
+  // Every field carries emphasis of its own, so one printed raw shows up by name.
+  const t = row('evil', {
+    term: '_term_', aliases: ['_alias_'], scope: '_scope_', definition: '_definition_ `c` ~~s~~ &amp; <b>.', note: '# _note_', origin: '_origin_',
+    status: '_status_', subsection: 'sub', related: ['evil-two'],
+    sources: [{ url: 'https://e.org/a', title: '_title_', publisher: '_publisher_', year: 2020, kind: '_kind_' }],
+  });
+  const rows = [t, row('evil-two', { term: '_linked_', definition: '1. _second_' })];
+  const sections = [{ slug: 'letters', name: 'a _section_', subsections: [{ slug: 'sub', name: 'a _sub_' }] }];
+  const ctx = pageContext(rows, sections);
+  const twins = { term: renderTermMarkdown(t, ctx), 'linked term': renderTermMarkdown(rows[1], ctx), section: renderSectionMarkdown(ctx.used[0]), 'llms.txt': renderLlms(rows, sections) };
+  for (const [name, text] of Object.entries(twins)) {
+    assert.deepEqual(text.match(/(?<![\\\w])_\w+/g) ?? [], [], `${name}: a field was printed raw`);
+    assert.ok(!/(?<!\\)(?:`|~|&amp;|<b)/.test(text), `${name}: code, strikethrough, a reference or a tag was printed raw`);
+  }
+  assert.match(twins.section, /^# a \\_section\\_$/m);
+  assert.match(twins.section, /^## A \\_sub\\_$/m);
+  assert.match(twins['llms.txt'], /^## a \\_section\\_$/m);
+  assert.match(twins.term, /^\\# \\_note\\_$/m, 'a note opened a heading');
+  assert.match(twins['linked term'], /^1\\\. \\_second\\_$/m, 'a definition opened a list');
 });
 
 test('a source URL cannot close its Markdown link early', () => {

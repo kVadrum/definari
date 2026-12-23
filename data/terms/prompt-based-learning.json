@@ -40,10 +40,11 @@
     }
   ],
   "related": [
-    "in-context-learning",
+    "in-context-learning"
+  ],
+  "distinct_from": [
     "prompt-tuning"
   ],
-  "distinct_from": [],
   "added": "2026-12-17",
   "verified": "2026-12-17"
 }

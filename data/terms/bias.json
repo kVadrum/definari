@@ -9,12 +9,11 @@
   "note": null,
   "origin": null,
   "sources": [],
-  "related": [
-    "selection-bias"
-  ],
+  "related": [],
   "distinct_from": [
     "bias-term",
-    "bias-variance-tradeoff"
+    "bias-variance-tradeoff",
+    "selection-bias"
   ],
   "added": "2026-06-22",
   "verified": null

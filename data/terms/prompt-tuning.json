@@ -29,12 +29,12 @@
     }
   ],
   "related": [
-    "parameter-efficient-fine-tuning",
-    "prompt-based-learning"
+    "parameter-efficient-fine-tuning"
   ],
   "distinct_from": [
     "instruction-tuning",
-    "prompt-engineering"
+    "prompt-engineering",
+    "prompt-based-learning"
   ],
   "added": "2026-12-11",
   "verified": "2026-12-11"

@@ -38,10 +38,11 @@
     }
   ],
   "related": [
-    "distribution-shift",
+    "distribution-shift"
+  ],
+  "distinct_from": [
     "bias"
   ],
-  "distinct_from": [],
   "added": "2026-12-10",
   "verified": "2026-12-10"
 }

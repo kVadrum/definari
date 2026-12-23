@@ -5,7 +5,7 @@
 // page is the one output a browser parses, and the rule could be loosened
 // without anyone remembering this file depends on it.
 
-import { headword, nameKey, sectionsInUse, senseName } from './terms.mjs';
+import { headword, mdText, nameKey, sectionsInUse, senseName } from './terms.mjs';
 
 export const SITE = 'https://definari.com';
 const REPO = 'https://github.com/kVadrum/definari';
@@ -317,24 +317,26 @@ function shell({ path, kind, title, description, social = description, ld, secti
 
 // ── the Markdown twin ────────────────────────────────────────────────────────
 
-// Link text may hold brackets (a source title quoted as its page gives it), and
-// a URL may hold parentheses, so both are written in the forms Markdown keeps
-// literal. Inside <...> a URL ends at its first ">" (or a "\" escaping one), and
-// the store's URL check lets both through, so they are percent-encoded: a source
-// URL cannot close its link early and append a link of its own.
-const mdText = (s) => String(s).replace(/[\\[\]]/g, '\\$&');
+// Every value from the store is printed through mdText (terms.mjs), as every
+// value on the HTML page goes through esc. A definition or a note also opens a
+// line of its own, where a leading "#", "-", "+" or "1." would start a heading or
+// a list. A URL may hold parentheses, so it is written inside <...>, where it
+// ends at its first ">" (or a "\" escaping one). The store's URL check lets both
+// through, so they are percent-encoded: a source URL cannot close its link early
+// and append a link of its own.
+const mdPara = (s) => mdText(s).replace(/^(\d+(?=[.)])|(?=[#+-]))/, '$1\\');
 const mdLink = (text, url) => `[${mdText(text)}](<${url.replace(/[<>\\]/g, (c) => encodeURIComponent(c))}>)`;
 
 export function renderTermMarkdown(t, ctx) {
   const where = place(t, ctx).map(([label, to]) => mdLink(label, `${SITE}${to}`)).join(' / ');
-  const lines = [`# ${senseName(t)}`, '', t.definition, ''];
+  const lines = [`# ${mdText(senseName(t))}`, '', mdPara(t.definition), ''];
   const facts = [];
-  if (t.aliases.length) facts.push(`- Also called: ${t.aliases.join(', ')}`);
+  if (t.aliases.length) facts.push(`- Also called: ${t.aliases.map(mdText).join(', ')}`);
   if (where) facts.push(`- Section: ${where}`);
-  if (t.status) facts.push(`- Status: ${t.status}`);
-  if (t.origin) facts.push(`- Origin: ${t.origin}`);
+  if (t.status) facts.push(`- Status: ${mdText(t.status)}`);
+  if (t.origin) facts.push(`- Origin: ${mdText(t.origin)}`);
   if (facts.length) lines.push(...facts, '');
-  if (t.note) lines.push(t.note, '');
+  if (t.note) lines.push(mdPara(t.note), '');
   lines.push('## Sources', '');
   if (t.sources.length) {
     for (const s of t.sources) {
@@ -343,7 +345,7 @@ export function renderTermMarkdown(t, ctx) {
       // empty byline between two stops.
       const stop = /[.?!]$/.test(s.title) ? '' : '.';
       const by = byline(s);
-      lines.push(`- ${isHttps(s.url) ? mdLink(s.title, s.url) : mdText(s.title)}${stop}${by ? ` ${by}.` : ''} (${s.kind})`);
+      lines.push(`- ${isHttps(s.url) ? mdLink(s.title, s.url) : mdText(s.title)}${stop}${by ? ` ${mdText(by)}.` : ''} (${mdText(s.kind)})`);
     }
   } else {
     lines.push('None yet: this entry predates the two-source rule and is waiting to be checked.');
@@ -355,7 +357,7 @@ export function renderTermMarkdown(t, ctx) {
   lines.push(
     `Added ${t.added}.${t.verified ? ` Checked against its sources ${t.verified}.` : ' Not yet checked against sources.'}`,
     '',
-    `Cite as: ${citation(t)}`,
+    `Cite as: ${mdText(citation(t))}`,
     '',
     `From Definari (${termUrl(t.slug)}), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).`,
     '',
@@ -364,10 +366,10 @@ export function renderTermMarkdown(t, ctx) {
 }
 
 export function renderSectionMarkdown(s) {
-  const lines = [`# ${s.name}`, '', sectionSummary(s), ''];
+  const lines = [`# ${mdText(s.name)}`, '', mdText(sectionSummary(s)), ''];
   for (const g of sectionGroups(s)) {
-    if (g.name) lines.push(`## ${sentenceCase(g.name)}`, '');
-    lines.push(...g.rows.map((t) => `- ${mdLink(headword(t), termUrl(t.slug))}${t.scope ? ` (${t.scope})` : ''}: ${t.definition}`), '');
+    if (g.name) lines.push(`## ${mdText(sentenceCase(g.name))}`, '');
+    lines.push(...g.rows.map((t) => `- ${mdLink(headword(t), termUrl(t.slug))}${t.scope ? ` (${mdText(t.scope)})` : ''}: ${mdText(t.definition)}`), '');
   }
   lines.push(`From Definari (${sectionUrl(s.slug)}), licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).`, '');
   return lines.join('\n');

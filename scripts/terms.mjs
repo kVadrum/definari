@@ -476,11 +476,18 @@ export function renderLegacyAnchors(legacyAnchors, sections) {
   return `${JSON.stringify({ ...legacyAnchors, ...Object.fromEntries(former) }, null, 2)}\n`;
 }
 
+// A value as Markdown text: every character Markdown would act on is written as
+// its escape, so a name or a definition reads the same here as on its page. The
+// store refuses most of them, but not all ("A* search", "a _b_"), so every value
+// goes through this, whatever the store allows today. An "&" is escaped only
+// where it starts a character reference.
+export const mdText = (s) => String(s).replace(/[\\`*_~[\]<>]|&(?=#?\w+;)/g, '\\$&');
+
 // llms.txt: the whole glossary as flat text, so an agent needs one fetch.
 export function renderLlms(rows, sections) {
   const bySlug = new Map(rows.map((t) => [t.slug, t]));
   const used = sectionsInUse(rows, sections);
-  const links = (label, slugs) => (slugs.length ? ` ${label}: ${slugs.map((s) => senseName(bySlug.get(s))).join(', ')}.` : '');
+  const links = (label, slugs) => (slugs.length ? ` ${label}: ${slugs.map((s) => mdText(senseName(bySlug.get(s)))).join(', ')}.` : '');
   return [
     '# Definari',
     '',
@@ -498,13 +505,10 @@ export function renderLlms(rows, sections) {
     'Attribution: "Definari by KeMeK Network — https://definari.com".',
     '',
     ...used.flatMap((s) => [
-      `## ${s.name}`,
+      `## ${mdText(s.name)}`,
       '',
-      // The store lets a headword carry "*" ("A* search"); inside ** it would
-      // close the emphasis early, so it is escaped there, and so is a backslash,
-      // which would otherwise escape the escape.
-      ...s.rows.map((t) => `- **${headword(t).replace(/[\\*]/g, '\\$&')}**${t.scope ? ` (${t.scope})` : ''}: ${t.definition}`
-        + `${t.note ? ` ${t.note}` : ''}${links('See also', t.related)}${links('Not to be confused with', t.distinct_from)}`),
+      ...s.rows.map((t) => `- **${mdText(headword(t))}**${t.scope ? ` (${mdText(t.scope)})` : ''}: ${mdText(t.definition)}`
+        + `${t.note ? ` ${mdText(t.note)}` : ''}${links('See also', t.related)}${links('Not to be confused with', t.distinct_from)}`),
       '',
     ]),
   ].join('\n');
