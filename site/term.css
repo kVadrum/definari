@@ -290,6 +290,10 @@
   border-top: 1px solid var(--rule);
   font-size: 1.15rem;
 }
+.turn a {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
 .turn__next {
   margin-inline-start: auto;
   text-align: right;

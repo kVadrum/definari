@@ -622,6 +622,14 @@ main:empty {
   letter-spacing: 0.16em;
   color: var(--ink);
 }
+/* A phone with very large text (em in a media query follows the reader's font
+   size): the name takes a line of its own rather than breaking mid-word beside
+   its number and count. */
+@media (max-width: 16em) {
+  .group__head {
+    flex-wrap: wrap;
+  }
+}
 .group__n {
   color: var(--indigo);
 }
