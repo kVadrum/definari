@@ -198,7 +198,7 @@ test('section pages lead to their neighbours in reading order, skipping empty se
 test('a subsection slug that spells one of the page\'s own ids makes no second one', () => {
   const subs = ['entry', 'more', 'greek', 'greek-name'].map((slug) => ({ slug, name: slug }));
   const rows = [...subs.map((s) => row(`t-${s.slug}`, { subsection: s.slug })), row('loose')];
-  const html = sectionPage(rows, [{ slug: 'letters', name: 'Letters', subsections: subs.filter((s) => s.slug !== 'more') }]);
+  const html = sectionPage(rows, [{ slug: 'letters', name: 'Letters', subsections: subs }]);
   const ids = [...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
   assert.equal(new Set(ids).size, ids.length, ids.join(' '));
   assert.match(html, /href="#topic-entry"/);

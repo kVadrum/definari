@@ -94,7 +94,6 @@
   text-wrap: balance;
   /* A long compound ("retrieval-augmented generation") has to break somewhere
      at display size on a phone, and a hyphenated break reads as printed. */
-  overflow-wrap: break-word;
   hyphens: auto;
 }
 
@@ -265,7 +264,6 @@
 
 .topic {
   padding-top: clamp(2.75rem, 7vw, 4rem);
-  scroll-margin-top: 0;
 }
 .topic__name {
   margin: 0;

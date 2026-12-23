@@ -19,7 +19,7 @@ export const TERM_DIR = 'term';
 export const termPath = (slug) => `/${TERM_DIR}/${slug}`;
 const termUrl = (slug) => `${SITE}${termPath(slug)}`;
 export const SECTION_DIR = 'section';
-export const sectionPath = (slug) => `/${SECTION_DIR}/${slug}`;
+const sectionPath = (slug) => `/${SECTION_DIR}/${slug}`;
 const sectionUrl = (slug) => `${SITE}${sectionPath(slug)}`;
 // A topic's id on its section's page, prefixed so that no subsection's slug can
 // equal an id the page already uses.
@@ -177,12 +177,12 @@ export function renderTermPage(t, ctx) {
 // A section's rows under its subsections, in the sections file's order, with
 // the rows that have none last. A heading is printed only over entries, and the
 // unplaced ones get one only when there are others to tell them from.
-export function sectionGroups(s) {
-  const groups = (s.subsections ?? []).map((sub) => ({ slug: sub.slug, name: sub.name, rows: s.rows.filter((t) => t.subsection === sub.slug) }));
+function sectionGroups(s) {
+  const groups = (s.subsections ?? []).map((sub) => ({ id: topicId(sub.slug), name: sub.name, rows: s.rows.filter((t) => t.subsection === sub.slug) }));
   const placed = new Set(groups.flatMap((g) => g.rows));
   const rest = s.rows.filter((t) => !placed.has(t));
   const shown = groups.filter((g) => g.rows.length);
-  if (rest.length) shown.push(shown.length ? { slug: 'more', name: 'more in this section', rows: rest } : { slug: null, name: null, rows: rest });
+  if (rest.length) shown.push(shown.length ? { id: 'more', name: 'more in this section', rows: rest } : { id: null, name: null, rows: rest });
   return shown;
 }
 
@@ -208,8 +208,8 @@ export function renderSectionPage(s, ctx) {
               <dt><a class="headword" href="${esc(termPath(t.slug))}">${esc(headword(t))}</a>${t.scope ? `<span class="scope">${esc(t.scope)}</span>` : ''}</dt>
               <dd>${esc(t.definition)}</dd>
             </div>`;
-  const group = (g) => `<section class="topic"${g.slug ? ` id="${esc(topicId(g.slug))}" aria-labelledby="heading-${esc(g.slug)}"` : ''}>
-          ${g.name ? `<h2 class="topic__name" id="heading-${esc(g.slug)}">${esc(sentenceCase(g.name))}</h2>
+  const group = (g) => `<section class="topic"${g.id ? ` id="${esc(g.id)}" aria-labelledby="heading-${esc(g.id)}"` : ''}>
+          ${g.name ? `<h2 class="topic__name" id="heading-${esc(g.id)}">${esc(sentenceCase(g.name))}</h2>
           ` : ''}<dl>
             ${g.rows.map(entry).join('\n            ')}
           </dl>
@@ -217,7 +217,7 @@ export function renderSectionPage(s, ctx) {
   const contents = groups.length > 1 ? `
           <nav class="contents" aria-label="In this section">
             <ul>
-              ${groups.map((g) => `<li><a href="#${esc(topicId(g.slug))}">${esc(sentenceCase(g.name))}</a> <span class="contents__n">${g.rows.length}</span></li>`).join('\n              ')}
+              ${groups.map((g) => `<li><a href="#${esc(g.id)}">${esc(sentenceCase(g.name))}</a> <span class="contents__n">${g.rows.length}</span></li>`).join('\n              ')}
             </ul>
           </nav>` : '';
   // The sections are in reading order, so each page leads to its neighbours.

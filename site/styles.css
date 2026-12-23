@@ -412,11 +412,10 @@ a:hover {
    the page: page padding covers the bar too, so the browser counted the search
    field as hidden under its own bar and scrolled to reveal it on every click
    and keystroke, carrying the list away from what was being typed. */
+#entries,
 .group,
-.entry,
-.entry a,
-.group__name,
-#entries {
+.group .entry,
+.group a {
   scroll-margin-top: var(--bar-clear);
 }
 #search::-webkit-search-cancel-button {
