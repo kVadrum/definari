@@ -30,11 +30,10 @@
   ],
   "related": [
     "validation-set",
-    "hyperparameter-optimization"
-  ],
-  "distinct_from": [
+    "hyperparameter-optimization",
     "validation"
   ],
+  "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

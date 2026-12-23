@@ -35,11 +35,10 @@
     "stride",
     "padding",
     "dilated-convolution",
-    "transposed-convolution"
-  ],
-  "distinct_from": [
+    "transposed-convolution",
     "cross-correlation"
   ],
+  "distinct_from": [],
   "added": "2026-12-06",
   "verified": "2026-12-06"
 }

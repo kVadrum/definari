@@ -12,11 +12,11 @@
   "related": [
     "prompt",
     "few-shot-prompting",
-    "chain-of-thought"
+    "chain-of-thought",
+    "context-engineering"
   ],
   "distinct_from": [
     "prompt-tuning",
-    "context-engineering",
     "harness-engineering"
   ],
   "added": "2026-06-22",

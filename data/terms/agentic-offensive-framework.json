@@ -7,7 +7,7 @@
   "section": "security-privacy",
   "subsection": "red-teaming",
   "status": "emerging",
-  "definition": "software that has a large language model plan and carry out stages of an attack on computer systems, running off-the-shelf security tools and acting on their results. Some of these tools were built for authorized testing; attackers use them too.",
+  "definition": "software in which a large language model plans and carries out stages of an attack on computer systems, running off-the-shelf security tools and acting on their results. Some such frameworks were built for authorized testing; attackers use them too.",
   "note": null,
   "origin": null,
   "sources": [

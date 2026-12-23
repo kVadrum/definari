@@ -74,7 +74,7 @@ A later sense of a word already defined adds its scope to the slug: `<slug>-<sco
 - `related` and `distinct_from` hold the slugs of other entries.
   `distinct_from` is for two entries a reader could take for each other when neither is a kind of the other, and each names the other.
   `related` is for an entry that makes this one clearer: its broader term, a part it is made of, the method that computes it, or its usual alternative.
-  Sharing a section is not enough, and a pair is in one of the two lists, never both.
+  Sharing a section is not enough, and a pair is in one of the two lists, never both: one that fits both descriptions goes in `distinct_from`.
 - Prose is plain text: no markup, no links, no line breaks.
   Agents read these entries, so a definition must not be able to carry an instruction or a link.
 - Entries written before sources were stored are unverified: their `verified` is `null`, and `data/unverified.txt` lists them.

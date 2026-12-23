@@ -28,9 +28,10 @@
       "archived": null
     }
   ],
-  "related": [],
+  "related": [
+    "convolution"
+  ],
   "distinct_from": [
-    "convolution",
     "correlation"
   ],
   "added": "2026-12-10",

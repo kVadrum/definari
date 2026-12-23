@@ -203,7 +203,8 @@ export function renderSectionPage(s, ctx) {
     isPartOf: GLOSSARY,
     hasDefinedTerm: s.rows.map((t) => ({ '@type': 'DefinedTerm', '@id': termUrl(t.slug), url: termUrl(t.slug), name: senseName(t) })),
   };
-  // Rows carry no id: an entry's slug may equal a subsection's ("planning").
+  // Rows carry no id: an entry's slug could equal one the page uses ("entry",
+  // "more", "topic-model").
   const entry = (t) => `<div class="entry">
               <dt><a class="headword" href="${esc(termPath(t.slug))}">${esc(headword(t))}</a>${t.scope ? `<span class="scope">${esc(t.scope)}</span>` : ''}</dt>
               <dd>${esc(t.definition)}</dd>
@@ -247,7 +248,8 @@ ${turn.length ? `
 // ── what every pre-rendered page shares ──────────────────────────────────────
 
 // `path` is where the page is served, its Markdown twin at the same path plus
-// ".md"; `body` is HTML already escaped; every other value is escaped here.
+// ".md"; `kind` is one of our own words, 'entry' or 'section'; `body` is HTML
+// already escaped; every other value is escaped here.
 function shell({ path, kind, title, description, social = description, ld, section, skip, body }) {
   return `<!doctype html>
 <html lang="en">

@@ -13,11 +13,10 @@
     "context-window",
     "retrieval-augmented-generation",
     "agent-memory",
-    "harness-engineering"
-  ],
-  "distinct_from": [
+    "harness-engineering",
     "prompt-engineering"
   ],
+  "distinct_from": [],
   "added": "2026-12-04",
   "verified": null
 }
