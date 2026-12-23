@@ -34,11 +34,10 @@
     "softmax-regression",
     "output-layer",
     "logits",
-    "temperature"
-  ],
-  "distinct_from": [
+    "temperature",
     "sigmoid-function"
   ],
+  "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

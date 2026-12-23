@@ -12,11 +12,10 @@
   "origin": null,
   "sources": [],
   "related": [
-    "multimodal"
-  ],
-  "distinct_from": [
+    "multimodal",
     "vision-language-action-model"
   ],
+  "distinct_from": [],
   "added": "2026-12-04",
   "verified": null
 }

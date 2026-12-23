@@ -40,11 +40,11 @@
   "related": [
     "pretext-task",
     "pretraining",
-    "contrastive-learning"
+    "contrastive-learning",
+    "unsupervised-learning"
   ],
   "distinct_from": [
     "supervised-learning",
-    "unsupervised-learning",
     "semi-supervised-learning",
     "self-training"
   ],

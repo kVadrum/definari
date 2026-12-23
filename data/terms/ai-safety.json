@@ -11,11 +11,10 @@
   "sources": [],
   "related": [
     "ai-control",
-    "red-teaming"
-  ],
-  "distinct_from": [
+    "red-teaming",
     "alignment"
   ],
+  "distinct_from": [],
   "added": "2026-06-22",
   "verified": null
 }

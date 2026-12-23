@@ -39,11 +39,11 @@
   ],
   "related": [
     "clustering",
-    "dimensionality-reduction"
+    "dimensionality-reduction",
+    "self-supervised-learning"
   ],
   "distinct_from": [
-    "supervised-learning",
-    "self-supervised-learning"
+    "supervised-learning"
   ],
   "added": "2026-12-05",
   "verified": "2026-12-05"

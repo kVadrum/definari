@@ -181,7 +181,7 @@ export function checkEntry(slug, e, sectionsBySlug) {
 
   const section = sectionsBySlug.get(e.section);
   if (!section || !Array.isArray(section.subsections)) p.push(`unknown section ${JSON.stringify(e.section)}`);
-  else if (e.subsection !== null && !section.subsections.some((s) => s.slug === e.subsection)) {
+  else if (e.subsection !== null && !section.subsections.some((s) => s?.slug === e.subsection)) {
     p.push(`unknown subsection ${JSON.stringify(e.subsection)} in ${e.section}`);
   }
 
@@ -245,6 +245,9 @@ function checkSections(sections) {
       p.push(`data/sections.json: malformed section ${JSON.stringify(s?.slug ?? s)}`);
       continue;
     }
+    // Names are printed in HTML, in Markdown and in llms.txt, so they are plain
+    // text by the same rule as an entry's prose.
+    for (const name of [s, ...s.subsections].map((x) => x?.name)) if (isText(name) && proseProblem(name)) p.push(`data/sections.json: the name ${JSON.stringify(name)} in ${s.slug} has ${proseProblem(name)}`);
     if (seen.has(s.slug)) p.push(`data/sections.json: section ${s.slug} is listed twice`);
     if (seen.has(fold(s.name))) p.push(`data/sections.json: two sections are named ${s.name}`);
     seen.add(s.slug);

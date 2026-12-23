@@ -33,11 +33,10 @@
   "related": [
     "importance-sampling",
     "markov-chain-monte-carlo",
-    "variance-reduction"
-  ],
-  "distinct_from": [
+    "variance-reduction",
     "monte-carlo-tree-search"
   ],
+  "distinct_from": [],
   "added": "2026-12-08",
   "verified": "2026-12-08"
 }

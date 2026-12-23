@@ -34,10 +34,10 @@
   "related": [
     "gaussian-distribution",
     "expectation-maximization",
-    "mixture-model"
+    "mixture-model",
+    "k-means-clustering"
   ],
   "distinct_from": [
-    "k-means-clustering",
     "gaussian-process"
   ],
   "added": "2026-12-06",

@@ -29,11 +29,11 @@
     }
   ],
   "related": [
-    "hidden-markov-model"
+    "hidden-markov-model",
+    "forward-backward-algorithm"
   ],
   "distinct_from": [
-    "viterbi-algorithm",
-    "forward-backward-algorithm"
+    "viterbi-algorithm"
   ],
   "added": "2026-12-09",
   "verified": "2026-12-09"

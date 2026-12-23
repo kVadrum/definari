@@ -43,10 +43,10 @@
     "viterbi-algorithm",
     "forward-algorithm",
     "forward-backward-algorithm",
-    "partially-observable-markov-decision-process"
+    "partially-observable-markov-decision-process",
+    "markov-chain"
   ],
   "distinct_from": [
-    "markov-chain",
     "conditional-random-field"
   ],
   "added": "2026-12-06",

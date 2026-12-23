@@ -42,11 +42,10 @@
   "related": [
     "frequentist-statistics",
     "expectation-maximization",
-    "cross-entropy"
-  ],
-  "distinct_from": [
+    "cross-entropy",
     "maximum-a-posteriori-estimation"
   ],
+  "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-07"
 }

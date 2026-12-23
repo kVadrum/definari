@@ -14,10 +14,10 @@
     "vector-database",
     "semantic-search",
     "word-embedding",
-    "cosine-similarity"
+    "cosine-similarity",
+    "feature-vector"
   ],
   "distinct_from": [
-    "feature-vector",
     "unembedding"
   ],
   "added": "2026-06-22",

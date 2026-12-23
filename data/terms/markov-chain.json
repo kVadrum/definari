@@ -30,12 +30,11 @@
   ],
   "related": [
     "markov-chain-monte-carlo",
-    "stationary-distribution"
+    "stationary-distribution",
+    "hidden-markov-model",
+    "markov-decision-process"
   ],
-  "distinct_from": [
-    "markov-decision-process",
-    "hidden-markov-model"
-  ],
+  "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

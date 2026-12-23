@@ -13,11 +13,11 @@
     "rlhf",
     "inner-alignment",
     "outer-alignment",
-    "scalable-oversight"
+    "scalable-oversight",
+    "ai-safety"
   ],
   "distinct_from": [
-    "ai-control",
-    "ai-safety"
+    "ai-control"
   ],
   "added": "2026-06-22",
   "verified": null

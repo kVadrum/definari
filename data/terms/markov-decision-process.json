@@ -42,11 +42,10 @@
   "related": [
     "decision-theory",
     "reinforcement-learning",
-    "partially-observable-markov-decision-process"
-  ],
-  "distinct_from": [
+    "partially-observable-markov-decision-process",
     "markov-chain"
   ],
+  "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

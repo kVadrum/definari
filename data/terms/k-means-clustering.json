@@ -40,11 +40,11 @@
   "related": [
     "clustering",
     "centroid",
-    "vector-quantization"
+    "vector-quantization",
+    "gaussian-mixture-model"
   ],
   "distinct_from": [
     "k-nearest-neighbors",
-    "gaussian-mixture-model",
     "agglomerative-clustering"
   ],
   "added": "2026-12-05",

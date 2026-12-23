@@ -31,10 +31,10 @@
   "related": [
     "reinforcement-learning",
     "reward-hacking",
-    "inverse-reinforcement-learning"
+    "inverse-reinforcement-learning",
+    "return"
   ],
   "distinct_from": [
-    "return",
     "reward-model"
   ],
   "added": "2026-12-10",
