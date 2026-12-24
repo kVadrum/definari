@@ -5,7 +5,7 @@
   ],
   "scope": null,
   "section": "interpretability",
-  "subsection": null,
+  "subsection": "mechanistic",
   "status": "emerging",
   "definition": "a pair of language models that puts another model's activations, its internal values, into words: one describes an activation in text, the other rebuilds it from that text, and training rewards accurate rebuilding. The descriptions can be wrong.",
   "note": null,

@@ -5,7 +5,7 @@
   "section": "language-models",
   "subsection": "model-classes",
   "status": "established",
-  "definition": "a model whose trained weights are published for anyone to download and run. Not the same as open source, which also asks for the training code and a detailed account of the data.",
+  "definition": "a model whose trained weights are published for download, though its license may limit its use. Not the same as open source, which also asks for the training code and a detailed account of the data.",
   "note": null,
   "origin": null,
   "sources": [
