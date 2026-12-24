@@ -1,14 +1,44 @@
 {
   "term": "agent harness",
-  "aliases": [],
+  "aliases": [
+    "scaffold"
+  ],
   "scope": null,
   "section": "agentic-engineering",
   "subsection": "harnesses-orchestration",
-  "status": null,
-  "definition": "the software around a model that turns it into an agent: the loop, tool access, permissions, memory, context management, and checks. The same model in a different harness can behave very differently. Also called a scaffold.",
+  "status": "emerging",
+  "definition": "the software around a model that turns it into an agent, typically handling the loop, tool access, permissions, memory, context management and checks. The same model in a different harness can behave very differently.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs224v/lectures_2026/I-context.pdf",
+      "title": "Agent Context Management (CS224V: Agentic AI, lecture slides)",
+      "publisher": "Stanford University (Jiang, Lam)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.00006",
+      "title": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems",
+      "publisher": "arXiv (Barbaste, Darrigol, Vu, Wiltberger; Wavestone AI Lab, Inclusive Brains)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.20683",
+      "title": "From Question Answering to Task Completion: A Survey on Agent System and Harness Design",
+      "publisher": "arXiv (Guo, Hao, Wang, et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "agent",
     "sandbox"
@@ -18,5 +48,5 @@
     "orchestration"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

@@ -1,19 +1,40 @@
 {
   "term": "perplexity",
-  "aliases": [],
+  "aliases": [
+    "PPL"
+  ],
   "scope": null,
   "section": "evaluation",
   "subsection": "metrics",
-  "status": null,
+  "status": "established",
   "definition": "a measure of how well a model predicts text; lower is better.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/3.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft), Chapter 3: N-gram Language Models",
+      "publisher": "Daniel Jurafsky and James H. Martin",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/language-model.html",
+      "title": "Dive into Deep Learning: Language Models",
+      "publisher": "Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "cross-entropy",
     "language-model"
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

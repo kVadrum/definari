@@ -4,11 +4,48 @@
   "scope": null,
   "section": "agents",
   "subsection": "tool-use",
-  "status": null,
-  "definition": "an agent calling external functions — search, code execution, APIs — to act beyond generating text.",
+  "status": "established",
+  "definition": "a language model or agent calling external functions, such as search, code execution or other APIs, to gather information, compute or act beyond generating text.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture04.pdf",
+      "title": "Tool Use (CS 329Z: Engineering AI Agents, lecture 4)",
+      "publisher": "Stanford University (Diyi Yang)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2302.04761",
+      "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "publisher": "arXiv (Schick et al.)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://proceedings.mlr.press/v267/patil25a.html",
+      "title": "The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models",
+      "publisher": "ICML 2025, PMLR 267 (Patil et al.)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2403.15452",
+      "title": "What Are Tools Anyway? A Survey from the Language Model Perspective",
+      "publisher": "arXiv (Wang, Cheng, Zhu, Fried, Neubig)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "agent",
     "react",
@@ -17,5 +54,5 @@
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

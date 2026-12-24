@@ -1,19 +1,40 @@
 {
   "term": "autonomy level",
-  "aliases": [],
+  "aliases": [
+    "level of autonomy"
+  ],
   "scope": null,
   "section": "agents",
   "subsection": "autonomy",
-  "status": null,
-  "definition": "how much an agent does unattended, from suggestion-only to fully self-directed.",
+  "status": "established",
+  "definition": "how far an AI agent or other autonomous system is designed to act without human involvement, often placed on a scale from a person in charge throughout to full autonomy.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication1011-I-2.0.pdf",
+      "title": "Autonomy Levels for Unmanned Systems (ALFUS) Framework, Volume I: Terminology, Version 2.0 (NIST SP 1011-I-2.0)",
+      "publisher": "National Institute of Standards and Technology",
+      "year": 2008,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.12469",
+      "title": "Levels of Autonomy for AI Agents",
+      "publisher": "arXiv (Feng, McDonald, Zhang)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "human-in-the-loop",
     "agentic"
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

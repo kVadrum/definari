@@ -6,11 +6,39 @@
   "scope": null,
   "section": "agentic-engineering",
   "subsection": "protocols",
-  "status": null,
+  "status": "established",
   "definition": "an open standard for connecting AI applications to external tools and data through a common interface.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "Anthropic, 2024",
+  "sources": [
+    {
+      "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+      "title": "What is the Model Context Protocol (MCP)?",
+      "publisher": "Model Context Protocol project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.16736",
+      "title": "A Survey of AI Agent Protocols",
+      "publisher": "arXiv (Yang, Chai, Song, et al.; Shanghai Jiao Tong University)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.02279",
+      "title": "A survey of agent interoperability protocols: Model Context Protocol (MCP), Agent Communication Protocol (ACP), Agent-to-Agent Protocol (A2A), and Agent Network Protocol (ANP)",
+      "publisher": "arXiv (Ehtesham, Singh, Gupta, Kumar)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "tool-use"
   ],
@@ -18,5 +46,5 @@
     "agent2agent-protocol"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

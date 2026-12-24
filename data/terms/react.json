@@ -4,11 +4,30 @@
   "scope": null,
   "section": "agents",
   "subsection": "agent-loop",
-  "status": null,
+  "status": "established",
   "definition": "an agent pattern that interleaves reasoning (\"thought\") with actions and observations.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "Yao et al., 2022",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2210.03629",
+      "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+      "publisher": "arXiv (Yao et al.)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2308.11432",
+      "title": "A Survey on Large Language Model based Autonomous Agents",
+      "publisher": "arXiv (Wang et al., Renmin University of China)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "chain-of-thought",
     "tool-use",
@@ -16,5 +35,5 @@
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

@@ -4,11 +4,30 @@
   "scope": null,
   "section": "data",
   "subsection": "augmentation-synthetic-data",
-  "status": null,
-  "definition": "the degradation that sets in when models are trained mostly on earlier models' output: rare details disappear and results grow narrower and less accurate.",
+  "status": "contested",
+  "definition": "a degradation in generative models trained on data produced by earlier models. In one account, rare details at the tails of the original data disappear; researchers use several, sometimes conflicting, definitions.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "Shumailov et al.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41586-024-07566-y",
+      "title": "AI models collapse when trained on recursively generated data",
+      "publisher": "Nature (Shumailov, Shumaylov, Zhao, Papernot, Anderson, Gal)",
+      "year": 2024,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.03150",
+      "title": "Position: Model Collapse Does Not Mean What You Think",
+      "publisher": "arXiv (Schaeffer, Kazdan, Arulandu, Koyejo)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "synthetic-data",
     "feedback-loop"
@@ -17,5 +36,5 @@
     "catastrophic-forgetting"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

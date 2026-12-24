@@ -4,11 +4,30 @@
   "scope": null,
   "section": "evaluation",
   "subsection": "methods",
-  "status": null,
-  "definition": "using a language model to grade outputs against a rubric. It scales where human review can't, but brings biases of its own, such as favoring longer answers or the first option shown.",
+  "status": "established",
+  "definition": "using a language model to evaluate outputs, for example by scoring one answer or picking the better of two. It scales more easily than human review but has biases, such as favoring longer answers or ones in a certain position.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2306.05685",
+      "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "publisher": "arXiv (Zheng et al.)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2411.15594",
+      "title": "A Survey on LLM-as-a-Judge",
+      "publisher": "arXiv (Gu et al.)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "eval"
   ],
@@ -16,5 +35,5 @@
     "human-evaluation"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

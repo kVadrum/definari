@@ -1,14 +1,35 @@
 {
   "term": "reflection",
-  "aliases": [],
+  "aliases": [
+    "self-reflection"
+  ],
   "scope": null,
   "section": "agents",
   "subsection": "agent-loop",
-  "status": null,
-  "definition": "an agent reviewing its own output or a failed attempt, writing a critique in plain language, and using it to guide the next try, with no change to the model's weights. Also called self-reflection.",
+  "status": "established",
+  "definition": "an agent reviewing its own output or a failed attempt, writing a critique in plain language, and using it to guide the next try, with no change to the model's weights.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2303.11366",
+      "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "publisher": "arXiv (Shinn et al.)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.06682",
+      "title": "Self-Reflection in LLM Agents: Effects on Problem-Solving Performance",
+      "publisher": "arXiv (Renze, Guven)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "agent"
   ],
@@ -16,5 +37,5 @@
     "self-consistency"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

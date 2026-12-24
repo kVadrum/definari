@@ -4,16 +4,44 @@
   "scope": null,
   "section": "agents",
   "subsection": "autonomy",
-  "status": null,
-  "definition": "describing software where the model drives a loop of decisions and actions, rather than a single prompt-to-answer exchange.",
+  "status": "contested",
+  "definition": "describing AI systems that pursue a goal by planning and acting over repeated steps with limited human involvement, rather than only answering a single prompt. Usage varies, and the quality is a matter of degree.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2302.10329",
+      "title": "Harms from Increasingly Agentic Algorithmic Systems",
+      "publisher": "arXiv (Chan, Salganik, Markelius, et al.; Mila, University of Cambridge)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.01635",
+      "title": "The AI Agent Index",
+      "publisher": "arXiv (Casper, Bailey, Hunter, et al.)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.10479",
+      "title": "From Prompt-Response to Goal-Directed Systems: The Evolution of Agentic AI Software Architecture",
+      "publisher": "arXiv (Alenezi)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "agent",
     "autonomy-level"
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

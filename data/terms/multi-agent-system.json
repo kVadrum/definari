@@ -1,14 +1,35 @@
 {
   "term": "multi-agent system",
-  "aliases": [],
+  "aliases": [
+    "multiagent system"
+  ],
   "scope": null,
   "section": "agents",
   "subsection": "multi-agent-systems",
-  "status": null,
-  "definition": "several specialized agents collaborating, e.g. a planner, workers, and a critic.",
+  "status": "established",
+  "definition": "a system of several autonomous agents that interact, often with different information or goals. In systems built on language models, agents typically take distinct roles, such as product manager and engineer, and collaborate on a task.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.cambridge.org/core/books/abs/multiagent-systems/introduction/A1F9E7FF882A45D8BCA2E771696F82AB",
+      "title": "Multiagent Systems: Algorithmic, Game-Theoretic, and Logical Foundations — Introduction",
+      "publisher": "Cambridge University Press (Shoham, Leyton-Brown)",
+      "year": 2008,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2402.01680",
+      "title": "Large Language Model based Multi-Agents: A Survey of Progress and Challenges",
+      "publisher": "arXiv (Guo et al.)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "subagent",
     "orchestration",
@@ -16,5 +37,5 @@
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

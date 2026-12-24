@@ -1,19 +1,49 @@
 {
   "term": "subagent",
-  "aliases": [],
+  "aliases": [
+    "sub-agent"
+  ],
   "scope": null,
   "section": "agents",
   "subsection": "multi-agent-systems",
-  "status": null,
-  "definition": "an agent launched by another agent to handle one delegated task in its own fresh context, returning only its result so the parent's context stays clean.",
+  "status": "emerging",
+  "definition": "an agent launched by another agent to handle one delegated task, usually in its own fresh context, returning its result to the parent so the intermediate work does not fill the parent's context.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs224v/lectures_2026/I-context.pdf",
+      "title": "Agent Context Management (CS224V Agentic AI, Fall 2026)",
+      "publisher": "Stanford University (Yucheng Jiang, Monica Lam)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langchain/multi-agent/subagents",
+      "title": "Subagents",
+      "publisher": "LangChain documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2607.00151",
+      "title": "SmoothAgent: Efficient Long-Horizon LLM-Based Agent Serving with Lookahead Context Engineering",
+      "publisher": "arXiv (Pan et al., UC San Diego)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "task-decomposition",
     "multi-agent-system"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

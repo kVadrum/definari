@@ -1,19 +1,49 @@
 {
   "term": "coding agent",
-  "aliases": [],
+  "aliases": [
+    "AI coding agent"
+  ],
   "scope": null,
   "section": "agentic-engineering",
   "subsection": "practice",
-  "status": null,
+  "status": "established",
   "definition": "an agent that works inside a software project — reading code, editing files, running commands and tests — to carry a programming task through to completion.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://missing.csail.mit.edu/2026/agentic-coding/",
+      "title": "Agentic Coding (The Missing Semester of Your CS Education)",
+      "publisher": "MIT CSAIL",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.11126",
+      "title": "AI Agentic Programming: A Survey of Techniques, Challenges, and Opportunities",
+      "publisher": "arXiv (Wang, Gong, Zhang, Xu, Wang; University of Leeds)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.28052",
+      "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+      "publisher": "arXiv (Lee, Nair, Zhang, Lee, Khattab, Finn; Stanford, KRAFTON, MIT)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "agents-md",
     "agentic-engineering"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

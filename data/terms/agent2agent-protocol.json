@@ -1,16 +1,45 @@
 {
   "term": "Agent2Agent protocol",
   "aliases": [
-    "A2A"
+    "A2A",
+    "Agent-to-Agent protocol"
   ],
   "scope": null,
   "section": "agentic-engineering",
   "subsection": "protocols",
-  "status": null,
+  "status": "established",
   "definition": "an open standard that lets agents built on different platforms discover each other's capabilities and hand off tasks. Where MCP connects an agent to tools and data, A2A connects agents to each other.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "Google, 2025",
+  "sources": [
+    {
+      "url": "https://a2a-protocol.org/latest/specification/",
+      "title": "Agent2Agent (A2A) Protocol Specification",
+      "publisher": "A2A Project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.16736",
+      "title": "A Survey of AI Agent Protocols",
+      "publisher": "arXiv (Yang, Chai, Song, et al.; Shanghai Jiao Tong University)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.02279",
+      "title": "A survey of agent interoperability protocols: Model Context Protocol (MCP), Agent Communication Protocol (ACP), Agent-to-Agent Protocol (A2A), and Agent Network Protocol (ANP)",
+      "publisher": "arXiv (Ehtesham, Singh, Gupta, Kumar)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "multi-agent-system"
   ],
@@ -18,5 +47,5 @@
     "model-context-protocol"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

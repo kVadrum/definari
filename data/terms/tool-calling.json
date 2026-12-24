@@ -6,16 +6,44 @@
   "scope": null,
   "section": "agents",
   "subsection": "tool-use",
-  "status": null,
+  "status": "established",
   "definition": "a model emitting a structured request to invoke an external tool, then using the returned result.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture04.pdf",
+      "title": "Tool Use (CS 329Z: Engineering AI Agents, lecture 4)",
+      "publisher": "Stanford University (Diyi Yang)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers/main/en/chat_extras",
+      "title": "Tool use",
+      "publisher": "Hugging Face Transformers documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://proceedings.mlr.press/v267/patil25a.html",
+      "title": "The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models",
+      "publisher": "ICML 2025, PMLR 267 (Patil et al.)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "structured-output",
     "tool-use"
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

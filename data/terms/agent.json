@@ -1,14 +1,44 @@
 {
   "term": "agent",
-  "aliases": [],
+  "aliases": [
+    "AI agent"
+  ],
   "scope": null,
   "section": "agents",
   "subsection": "agent-loop",
-  "status": null,
+  "status": "established",
   "definition": "an AI system that pursues a goal over multiple steps, choosing actions (often tool calls) and reacting to results.",
-  "note": null,
+  "note": "Definitions vary. In reinforcement learning, an agent is whatever acts in an environment, following a policy, to maximize its expected long-run reward.",
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://rdi.berkeley.edu/llm-agents/assets/agentworkflows.pdf",
+      "title": "Agents for Enterprise Workflows (CS294/194-196: Large Language Model Agents, Lecture 7)",
+      "publisher": "University of California, Berkeley (Chapados, Drouin; ServiceNow Research)",
+      "year": 2024,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.20683",
+      "title": "From Question Answering to Task Completion: A Survey on Agent System and Harness Design",
+      "publisher": "arXiv (Guo, Hao, Wang, et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "environment",
     "agentic",
@@ -19,5 +49,5 @@
     "chatbot"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

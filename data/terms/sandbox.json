@@ -4,16 +4,35 @@
   "scope": null,
   "section": "agentic-engineering",
   "subsection": "guardrails",
-  "status": null,
-  "definition": "an isolated environment that limits what an agent can read, change, or reach, so a mistake or a hijacked agent can do only limited damage.",
+  "status": "established",
+  "definition": "an isolated environment that restricts what a program, such as an AI agent or a tool it runs, can read, change or reach, to limit the damage a faulty or malicious one can do.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/glossary/term/sandbox",
+      "title": "sandbox (CSRC Glossary)",
+      "publisher": "National Institute of Standards and Technology",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.14932",
+      "title": "Toward Securing AI Agents Like Operating Systems",
+      "publisher": "arXiv (Pirch, Horlboge, Großmann, et al.; BIFOLD & TU Berlin, Max Planck Institute for Security and Privacy)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "agent-harness",
     "guardrails"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

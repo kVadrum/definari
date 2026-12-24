@@ -4,15 +4,52 @@
   "scope": null,
   "section": "agentic-engineering",
   "subsection": "practice",
-  "status": null,
-  "definition": "building software by prompting an AI and accepting what it writes with little or no review of the code. Quick for prototypes, risky for anything that must be maintained or secured.",
-  "note": null,
-  "origin": null,
-  "sources": [],
+  "status": "established",
+  "definition": "building software by prompting an AI and accepting what it writes with little or no review of the code. This can speed up prototyping but is risky for software that must be maintained or secured.",
+  "note": "Many people use the term more loosely, for any coding done with AI.",
+  "origin": "Andrej Karpathy, 2025",
+  "sources": [
+    {
+      "url": "https://karpathy.bearblog.dev/year-in-review-2025/",
+      "title": "2025 LLM Year in Review",
+      "publisher": "Andrej Karpathy (personal blog)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2510.00328",
+      "title": "Vibe Coding in Practice: Motivations, Challenges, and a Future Outlook -- a Grey Literature Review",
+      "publisher": "arXiv (Fawzy, Tahir, Blincoe; Massey University, University of Auckland)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://martinfowler.com/bliki/VibeCoding.html",
+      "title": "Vibe Coding",
+      "publisher": "martinfowler.com (Martin Fowler)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://simonwillison.net/guides/agentic-engineering-patterns/what-is-agentic-engineering/",
+      "title": "What is agentic engineering?",
+      "publisher": "Simon Willison (Agentic Engineering Patterns guide)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [],
   "distinct_from": [
     "agentic-engineering"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

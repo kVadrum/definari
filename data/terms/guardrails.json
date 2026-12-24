@@ -4,11 +4,48 @@
   "scope": null,
   "section": "agentic-engineering",
   "subsection": "guardrails",
-  "status": null,
-  "definition": "filters and rules that constrain what a model can accept as input or produce as output.",
+  "status": "established",
+  "definition": "filters and rules that constrain what a model can accept as input or produce as output, such as blocking a harmful request or answer. The word is also used more broadly, for any software or process that prevents harm.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.etsi.org/deliver/etsi_ts/104200_104299/104223/01.01.01_60/ts_104223v010101p.pdf",
+      "title": "Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems (ETSI TS 104 223 V1.1.1)",
+      "publisher": "European Telecommunications Standards Institute",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2406.02622",
+      "title": "Safeguarding Large Language Models: A Survey",
+      "publisher": "arXiv (Dong et al.)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.10501",
+      "title": "NeMo Guardrails: A Toolkit for Controllable and Safe LLM Applications with Programmable Rails",
+      "publisher": "arXiv (Rebedea, Dinu, Sreedhar, Parisien, Cohen)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "system-prompt",
     "sandbox",
@@ -17,5 +54,5 @@
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }
