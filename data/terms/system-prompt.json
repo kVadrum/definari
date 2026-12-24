@@ -5,7 +5,7 @@
   "section": "prompting",
   "subsection": "techniques",
   "status": "established",
-  "definition": "text that gives a language model its task or role and sets the overall tone, context and rules for a conversation, usually placed ahead of the user's messages.",
+  "definition": "instructions given to a language model separately from the user's messages, typically written by an application's developer, that define its task or role and set the overall tone, context and rules for a conversation.",
   "note": null,
   "origin": null,
   "sources": [
