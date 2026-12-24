@@ -262,24 +262,29 @@ a:hover {
     background-image: image-set(url("./survey-light.webp") 1x, url("./survey-light-2x.webp") 2x);
   }
 }
-@media screen and (forced-colors: none) and (min-width: 68rem) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
-  .survey::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    opacity: calc(var(--lit, 0) * 0.66);
-    background: #6a60ff;
-    /* Three masks at once: the lines, the pool of light, and a dimmer band the
-       width of the words, which keeps their contrast above 4.5:1 with the light
-       right on them. The band is in rem from the middle, as the words are. */
-    --pool: radial-gradient(circle 20rem at var(--x, 0) var(--y, 0), #000, rgb(0 0 0 / 0.6) 45%, transparent);
-    --words: linear-gradient(90deg, #000 calc(50% - 40rem), rgb(0 0 0 / 0.53) calc(50% - 33rem) calc(50% + 12.5rem), #000 calc(50% + 20rem));
-    mask-image: url("./survey-lines.webp"), var(--pool), var(--words);
-    mask-image: image-set(url("./survey-lines.webp") 1x, url("./survey-lines-2x.webp") 2x), var(--pool), var(--words);
-    mask-position: 50% 0, 0 0, 0 0;
-    mask-size: var(--picture), auto, auto;
-    mask-repeat: no-repeat;
-    mask-composite: intersect;
+/* Unmasked, the light would be a slab of indigo over the whole masthead, so it
+   exists only where all of its mask does. A fallback declaration cannot do this:
+   one that holds var() is not dropped by a browser that fails to read it.
+   Safari 16 and Chrome before 120 keep the still picture. */
+@supports (mask-composite: intersect) and (mask-image: image-set(url("./survey-lines.webp") 1x)) {
+  @media screen and (forced-colors: none) and (min-width: 68rem) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+    .survey::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      opacity: calc(var(--lit, 0) * 0.66);
+      background: #6a60ff;
+      /* Three masks at once: the lines, the pool of light, and a dimmer band the
+         width of the words, which keeps their contrast above 4.5:1 with the light
+         right on them. The band is in rem from the middle, as the words are. */
+      --pool: radial-gradient(circle 20rem at var(--x, 0) var(--y, 0), #000, rgb(0 0 0 / 0.6) 45%, transparent);
+      --words: linear-gradient(90deg, #000 calc(50% - 40rem), rgb(0 0 0 / 0.53) calc(50% - 33rem) calc(50% + 12.5rem), #000 calc(50% + 20rem));
+      mask-image: image-set(url("./survey-lines.webp") 1x, url("./survey-lines-2x.webp") 2x), var(--pool), var(--words);
+      mask-position: 50% 0, 0 0, 0 0;
+      mask-size: var(--picture), auto, auto;
+      mask-repeat: no-repeat;
+      mask-composite: intersect;
+    }
   }
 }
 
