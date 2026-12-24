@@ -1,0 +1,103 @@
+// The masthead's picture answers the pointer: contour lines light up in the
+// uncharted ground around it, and fade as it leaves. styles.css (.survey) holds
+// the picture; this only says where the light is (--x, --y) and how strong it
+// is (--lit), so without this file the picture is simply still.
+//
+// Nothing moves for a reader who asks for reduced motion, on a touch screen, or
+// where the picture is too small to have a layer to light. The one movement
+// nobody asked for, the light that crosses once on arrival, ends inside the
+// five seconds WCAG 2.2.2 allows, and the pointer takes over from it at once.
+const survey = document.querySelector('.survey');
+const allowed = matchMedia('(min-width: 68rem) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)');
+
+const CROSSING = 4200; // ms
+const FOLLOW = 260; // ms for the light to close most of the gap to the pointer
+const FADE = 520;
+
+const light = { x: 0, y: 0, lit: 0 };
+let aim = null; // where the pointer is, or null when it is off the picture
+let crossing = null; // when the arrival light set out, or null
+let last = 0;
+let frame = 0;
+
+function draw() {
+  survey.style.setProperty('--x', `${light.x.toFixed(1)}px`);
+  survey.style.setProperty('--y', `${light.y.toFixed(1)}px`);
+  survey.style.setProperty('--lit', light.lit.toFixed(3));
+}
+
+function step(now) {
+  frame = 0;
+  const dt = Math.min(now - last, 50);
+  last = now;
+  if (crossing !== null) {
+    const t = Math.min((now - crossing) / CROSSING, 1);
+    const eased = t * t * (3 - 2 * t);
+    light.x = survey.clientWidth * (0.02 + 0.6 * eased);
+    light.y = survey.clientHeight * (0.7 - 0.25 * eased);
+    light.lit = Math.sin(Math.PI * t);
+    if (t === 1) crossing = null;
+  } else {
+    // The same ease whatever the frame rate.
+    const near = 1 - Math.exp(-dt / FOLLOW);
+    if (aim) {
+      light.x += (aim.x - light.x) * near;
+      light.y += (aim.y - light.y) * near;
+    }
+    light.lit += ((aim ? 1 : 0) - light.lit) * (1 - Math.exp(-dt / FADE));
+    const still = aim ? Math.hypot(aim.x - light.x, aim.y - light.y) < 0.3 && light.lit > 0.995 : light.lit < 0.004;
+    if (still) {
+      if (!aim) light.lit = 0;
+      draw();
+      return;
+    }
+  }
+  draw();
+  wake();
+}
+
+function wake() {
+  if (!frame) frame = requestAnimationFrame(step);
+}
+function start() {
+  if (!frame) last = performance.now();
+  wake();
+}
+
+function follow(e) {
+  if (!allowed.matches || e.pointerType === 'touch') return;
+  const box = survey.getBoundingClientRect();
+  const on = e.clientY < box.bottom && e.clientY >= box.top;
+  if (!on && !aim) return;
+  if (on) {
+    crossing = null;
+    const at = { x: e.clientX - box.left, y: e.clientY - box.top };
+    // Coming back after the light has gone out: it comes up where the pointer
+    // is, rather than crossing the picture to reach it.
+    if (!aim && light.lit < 0.05) Object.assign(light, at);
+    aim = at;
+  } else {
+    aim = null;
+  }
+  start();
+}
+function leave() {
+  aim = null;
+  if (light.lit > 0) start();
+}
+
+if (survey) {
+  addEventListener('pointermove', follow, { passive: true });
+  document.documentElement.addEventListener('pointerleave', leave);
+  allowed.addEventListener('change', () => {
+    if (allowed.matches) return;
+    aim = crossing = null;
+    light.lit = 0;
+    draw();
+  });
+  // Only for a reader arriving at the top; a link to an entry goes past it.
+  if (allowed.matches && !location.hash && scrollY < 40 && document.visibilityState === 'visible') {
+    crossing = performance.now();
+    start();
+  }
+}

@@ -221,28 +221,60 @@ a:hover {
   padding: clamp(3rem, 9vw, 5rem) 0 clamp(2rem, 5vw, 2.75rem);
   border-bottom: 1px solid var(--rule);
 }
-/* The masthead's definition, pictured: a book fanned full circle, whole where
-   the hoop has bounded it, dust where it has not, and complete only in its
-   reflection. It is painted on the ground, not placed as an element, so it can
-   run past the edge of a small screen without widening the page, and it is
-   decoration, so it carries no text alternative. The files are transparent
-   wherever the render was only backdrop, so --paper shows through unchanged.
-   Below 68rem, the sheet's full measure, the dust would drift behind the
-   definition and dim it, so the picture is left out and never downloaded.
-   Safari 16 has no unprefixed image-set(), so the 1x file is named first.
-   Its size and its offset (its centre from the page's) are in rem, so with
-   larger text it grows with the words instead of ending up under them. */
-@media screen and (min-width: 68rem) {
-  .home {
-    background-image: url("./header-dark.webp");
-    background-image: image-set(url("./header-dark.webp") 1x, url("./header-dark-2x.webp") 2x);
-    background-repeat: no-repeat;
-    background-position: calc(50% + 16.875rem) 0;
-    background-size: 47.6875rem auto;
+/* The masthead's definition, pictured: dark hills being surveyed. A frontier
+   crosses them; beyond it the ground is charted in contour lines, and behind the
+   words it is barely sketched. It is decoration, so it carries no text
+   alternative, and it hangs behind the page rather than in it.
+   The files are transparent wherever the ground shows. The picture is measured in
+   rem with the words, so larger text grows both, and it covers a wider window by
+   growing with it. ::before holds every contour line, coloured here and shown
+   only where masthead.js says the light is; without the script it stays unlit.
+   Safari 16 has no unprefixed image-set(), so the 1x file is named first. */
+.survey {
+  display: none;
+}
+@media screen and (forced-colors: none) {
+  .survey {
+    --picture: max(100%, 116.375rem) auto;
+    display: block;
+    position: absolute;
+    z-index: -1;
+    inset: 0 0 auto;
+    height: max(27.375rem, 23.523vw);
+    overflow: hidden;
+    pointer-events: none;
+    /* Below 68rem the words cover the whole width: a quieter, smaller file. */
+    background: url("./survey-small-dark.webp") 75% 0 / auto 27.375rem no-repeat;
   }
-  [data-theme="light"] .home {
-    background-image: url("./header-light.webp");
-    background-image: image-set(url("./header-light.webp") 1x, url("./header-light-2x.webp") 2x);
+  [data-theme="light"] .survey {
+    background-image: url("./survey-small-light.webp");
+  }
+}
+@media screen and (forced-colors: none) and (min-width: 68rem) {
+  .survey {
+    background-image: url("./survey-dark.webp");
+    background-image: image-set(url("./survey-dark.webp") 1x, url("./survey-dark-2x.webp") 2x);
+    background-position: 50% 0;
+    background-size: var(--picture);
+  }
+  [data-theme="light"] .survey {
+    background-image: url("./survey-light.webp");
+    background-image: image-set(url("./survey-light.webp") 1x, url("./survey-light-2x.webp") 2x);
+  }
+}
+@media screen and (forced-colors: none) and (min-width: 68rem) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .survey::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: calc(var(--lit, 0) * 0.34);
+    background: #6a60ff;
+    mask-image: url("./survey-lines.webp"), radial-gradient(circle 17rem at var(--x, 0) var(--y, 0), #000, rgb(0 0 0 / 0.45) 45%, transparent);
+    mask-image: image-set(url("./survey-lines.webp") 1x, url("./survey-lines-2x.webp") 2x), radial-gradient(circle 17rem at var(--x, 0) var(--y, 0), #000, rgb(0 0 0 / 0.45) 45%, transparent);
+    mask-position: 50% 0, 0 0;
+    mask-size: var(--picture), auto;
+    mask-repeat: no-repeat;
+    mask-composite: intersect;
   }
 }
 
@@ -294,7 +326,7 @@ a:hover {
 .pos {
   font-style: italic;
   font-weight: 500;
-  color: var(--ink-faint);
+  color: var(--ink-soft); /* --ink-faint is too faint over the picture */
 }
 .gloss {
   font-style: italic;
