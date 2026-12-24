@@ -98,7 +98,7 @@ export function handler(root, rules, redirects = new Map()) {
       try { url = new URL(req.url, 'http://localhost'); } catch { /* answered as 400 below */ }
       // Before any file, as Cloudflare does it.
       const moved = url && redirects.get(url.pathname);
-      const r = url ? await route(root, url.pathname) : { status: 400 };
+      const r = moved ? null : url ? await route(root, url.pathname) : { status: 400 };
       if (moved) {
         res.writeHead(moved.status, { Location: `${moved.to}${url.search}` }).end();
       } else if (r.redirect) {

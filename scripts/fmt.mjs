@@ -42,6 +42,6 @@ if (sorted !== list) { writeFileSync(listPath, sorted); changed++; }
 // and the build then asks for its redirect.
 const servedPath = join(data, 'addresses-served.txt');
 const { entries, served } = loadStore(root);
-const addresses = [...new Set([...served, ...liveAddresses(entries)])].sort().map((a) => `${a}\n`).join('');
-if (addresses !== served.map((a) => `${a}\n`).join('')) { writeFileSync(servedPath, addresses); changed++; }
+const addresses = [...new Set([...served, ...liveAddresses(entries)])].sort();
+if (addresses.join('\n') !== served.join('\n')) { writeFileSync(servedPath, addresses.map((a) => `${a}\n`).join('')); changed++; }
 console.log(`fmt: ${changed} file(s) rewritten`);

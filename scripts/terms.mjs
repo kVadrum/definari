@@ -422,8 +422,9 @@ function checkAddresses({ entries, legacyAnchors, redirects, served }) {
     // address points straight at the current one.
     if (!live.has(to)) p.push(`data/redirects.json: ${from} -> ${JSON.stringify(to)}, which is not a page`);
     // The glossary page's own link to the entry, /#old, moves with it.
-    else if (from.startsWith('/term/') && to.startsWith('/term/') && legacyAnchors?.[from.slice(6)] !== to.slice(6)) {
-      p.push(`data/legacy-anchors.json: ${from} redirects to ${to}, so "${from.slice(6)}" should map to "${to.slice(6)}" here too`);
+    else if (from.startsWith('/term/') && to.startsWith('/term/')) {
+      const [was, now] = [from, to].map((a) => a.slice('/term/'.length));
+      if (legacyAnchors?.[was] !== now) p.push(`data/legacy-anchors.json: ${from} redirects to ${to}, so "${was}" should map to "${now}" here too`);
     }
   }
   return p;
