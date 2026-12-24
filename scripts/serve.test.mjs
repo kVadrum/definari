@@ -141,7 +141,8 @@ test('the dev server reads site/_headers as Cloudflare does for this site\'s two
 });
 
 test('the dev server knows the type of every kind of file in site/', () => {
-  const kinds = new Set(readdirSync(new URL('../site', import.meta.url), { recursive: true }).map((f) => extname(f)).filter(Boolean));
+  const kinds = new Set(readdirSync(new URL('../site', import.meta.url), { recursive: true, withFileTypes: true })
+    .filter((f) => f.isFile()).map((f) => extname(f.name)).filter(Boolean));
   assert.ok(kinds.has('.webp') && kinds.has('.woff2'), 'the walk missed the pictures or the fonts');
   assert.deepEqual([...kinds].filter((k) => !TYPES[k]), []);
 });
