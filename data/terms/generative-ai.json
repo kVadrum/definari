@@ -6,11 +6,30 @@
   "scope": null,
   "section": "foundations",
   "subsection": "core-concepts",
-  "status": null,
+  "status": "established",
   "definition": "AI that creates new content — text, images, audio, video, code — rather than only classifying or scoring existing data.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025)",
+      "publisher": "National Institute of Standards and Technology",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.07930",
+      "title": "Generative AI",
+      "publisher": "arXiv (Feuerriegel, Hartmann, Janiesch, Zschech)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "artificial-intelligence",
     "generative-model",
@@ -20,5 +39,5 @@
     "artificial-general-intelligence"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

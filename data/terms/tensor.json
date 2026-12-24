@@ -4,16 +4,35 @@
   "scope": null,
   "section": "foundations",
   "subsection": "mathematics",
-  "status": null,
-  "definition": "a multi-dimensional array of numbers; the core data structure neural networks compute over.",
+  "status": "established",
+  "definition": "a multi-dimensional array of numbers, used as the basic data structure in deep learning software.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.deeplearningbook.org/contents/linear_algebra.html",
+      "title": "Linear Algebra (Deep Learning, chapter 2)",
+      "publisher": "MIT Press (Goodfellow, Bengio, Courville)",
+      "year": 2016,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_preliminaries/ndarray.html",
+      "title": "Data Manipulation",
+      "publisher": "Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "matrix",
     "broadcasting"
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

@@ -1,14 +1,35 @@
 {
   "term": "RLHF",
-  "aliases": [],
+  "aliases": [
+    "Reinforcement Learning from Human Feedback"
+  ],
   "scope": null,
   "section": "training",
   "subsection": "learning-from-feedback",
-  "status": null,
-  "definition": "Reinforcement Learning from Human Feedback: aligning a model to human preferences through a learned reward signal.",
+  "status": "established",
+  "definition": "a way of aligning a model with human preferences: people's judgments of its outputs are used to train a reward model, whose scores then guide further training by reinforcement learning.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/8.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft of August 19, 2026), Chapter 8: Post-training",
+      "publisher": "Stanford University (Jurafsky, Martin), textbook draft",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2312.14925",
+      "title": "A Survey of Reinforcement Learning from Human Feedback",
+      "publisher": "arXiv (Kaufmann, Weng, Bengs, Hüllermeier)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "proximal-policy-optimization",
     "post-training",
@@ -22,5 +43,5 @@
     "reinforcement-learning-with-verifiable-rewards"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

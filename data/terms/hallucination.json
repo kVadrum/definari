@@ -4,11 +4,30 @@
   "scope": null,
   "section": "language-models",
   "subsection": "failure-modes",
-  "status": null,
-  "definition": "a fluent but false or unsupported output; a central reliability problem in generative AI.",
+  "status": "established",
+  "definition": "output from a generative AI model that sounds plausible but is false, or is not supported by the source material it was given.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/11.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft of August 19, 2026), Chapter 11: Information Retrieval and Retrieval-Augmented Generation",
+      "publisher": "Stanford University (Jurafsky, Martin), textbook draft",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.03629",
+      "title": "Survey of Hallucination in Natural Language Generation",
+      "publisher": "arXiv / ACM Computing Surveys (Ji, Lee, Frieske, et al.)",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "grounding",
     "knowledge-boundary"
@@ -17,5 +36,5 @@
     "sycophancy"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

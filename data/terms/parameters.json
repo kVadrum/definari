@@ -6,11 +6,30 @@
   "scope": null,
   "section": "foundations",
   "subsection": "core-concepts",
-  "status": null,
-  "definition": "the numbers a model learns during training; a model's size is usually counted in them. The weights are what the model knows.",
+  "status": "established",
+  "definition": "the numbers a model learns during training, often called its weights. A model's size is often measured by how many it has.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes",
+      "publisher": "Stanford University (Ma, Ng)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Introduction",
+      "publisher": "Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "model"
   ],
@@ -19,5 +38,5 @@
     "feature"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

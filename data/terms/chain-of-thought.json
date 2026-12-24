@@ -6,11 +6,39 @@
   "scope": null,
   "section": "prompting",
   "subsection": "techniques",
-  "status": null,
-  "definition": "prompting or training a model to reason step by step before answering, which lifts performance on hard problems.",
+  "status": "established",
+  "definition": "the intermediate reasoning steps a language model writes out before its answer, or the technique of prompting or training it to do so, which can improve results on complex reasoning tasks.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "Wei et al., 2022",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2201.11903",
+      "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "publisher": "arXiv (Wei, Wang, Schuurmans, et al.)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/1.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft of August 19, 2026), Chapter 1: Introduction",
+      "publisher": "Stanford University (Jurafsky, Martin), textbook draft",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2406.06608v6",
+      "title": "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques",
+      "publisher": "arXiv (Schulhoff et al.; read in HTML v6, section 1.2.2)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "reasoning-model",
     "prompt-engineering",
@@ -23,5 +51,5 @@
     "least-to-most-prompting"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

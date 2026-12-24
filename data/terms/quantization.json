@@ -4,11 +4,30 @@
   "scope": null,
   "section": "infrastructure",
   "subsection": "compression",
-  "status": null,
-  "definition": "shrinking a model by storing weights at lower numeric precision, trading a little accuracy for speed and memory.",
+  "status": "established",
+  "definition": "shrinking a model by representing its weights, and often its activations, at lower numeric precision, usually trading a little accuracy for speed and memory.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025)",
+      "publisher": "National Institute of Standards and Technology",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1712.05877",
+      "title": "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference",
+      "publisher": "arXiv (Jacob et al.)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "on-device-ai"
   ],
@@ -18,5 +37,5 @@
     "pruning"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

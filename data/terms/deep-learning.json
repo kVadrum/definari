@@ -4,11 +4,30 @@
   "scope": null,
   "section": "neural-networks",
   "subsection": "building-blocks",
-  "status": null,
-  "definition": "ML using many-layered neural networks; the approach behind modern vision, speech, and language systems.",
+  "status": "established",
+  "definition": "machine learning that uses neural networks with many layers, applied to tasks such as recognizing speech and identifying objects in images.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/nature14539",
+      "title": "Deep learning",
+      "publisher": "Nature (LeCun, Bengio, Hinton)",
+      "year": 2015,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Introduction",
+      "publisher": "Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "machine-learning",
     "neural-network",
@@ -16,5 +35,5 @@
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

@@ -4,11 +4,30 @@
   "scope": null,
   "section": "foundations",
   "subsection": "learning-theory",
-  "status": null,
+  "status": "established",
   "definition": "learning the training data too closely, noise included, so a model looks strong on examples it has seen and weak on new ones.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes",
+      "publisher": "Stanford University (Ma, Ng)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Introduction",
+      "publisher": "Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "bias-variance-tradeoff",
     "generalization",
@@ -19,5 +38,5 @@
     "underfitting"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

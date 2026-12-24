@@ -1,14 +1,35 @@
 {
   "term": "neural network",
-  "aliases": [],
+  "aliases": [
+    "artificial neural network"
+  ],
   "scope": null,
   "section": "neural-networks",
   "subsection": "building-blocks",
-  "status": null,
+  "status": "established",
   "definition": "a model of interconnected \"neurons\" (weighted sums plus nonlinearities) that learns to map inputs to outputs.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes",
+      "publisher": "Stanford University (Ma, Ng)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Introduction",
+      "publisher": "Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "connectionism",
     "neuron",
@@ -19,5 +40,5 @@
     "neuromorphic-computing"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

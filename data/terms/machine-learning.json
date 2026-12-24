@@ -6,11 +6,30 @@
   "scope": null,
   "section": "foundations",
   "subsection": "core-concepts",
-  "status": null,
+  "status": "established",
   "definition": "building systems that improve at a task by learning patterns from data instead of following hand-written rules.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.cs.cmu.edu/~tom/pubs/MachineLearning.pdf",
+      "title": "The Discipline of Machine Learning",
+      "publisher": "Carnegie Mellon University (Mitchell)",
+      "year": 2006,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Introduction",
+      "publisher": "Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "artificial-intelligence",
     "deep-learning",
@@ -19,5 +38,5 @@
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

@@ -6,11 +6,30 @@
   "scope": null,
   "section": "reinforcement-learning",
   "subsection": "fundamentals",
-  "status": null,
-  "definition": "learning by trial and error: a system takes actions, receives rewards or penalties, and shifts its behavior toward whatever earns more reward.",
+  "status": "established",
+  "definition": "learning by acting and getting feedback: a system takes actions, receives rewards or penalties, and shifts its behavior toward whatever earns more reward.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes",
+      "publisher": "Stanford University (Ma, Ng)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025)",
+      "publisher": "National Institute of Standards and Technology",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "policy",
     "reward",
@@ -23,5 +42,5 @@
     "imitation-learning"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

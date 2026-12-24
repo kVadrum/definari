@@ -1,14 +1,35 @@
 {
   "term": "distillation",
-  "aliases": [],
+  "aliases": [
+    "knowledge distillation"
+  ],
   "scope": null,
   "section": "training",
   "subsection": "distillation",
-  "status": null,
-  "definition": "training a smaller \"student\" model to imitate a larger \"teacher,\" keeping much of its ability at lower cost.",
+  "status": "established",
+  "definition": "training a smaller \"student\" model to imitate a larger \"teacher,\" aiming to keep much of its ability at lower cost.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "Hinton, Vinyals and Dean, 2015, building on work by Caruana and collaborators",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1503.02531",
+      "title": "Distilling the Knowledge in a Neural Network",
+      "publisher": "arXiv (Hinton, Vinyals, Dean)",
+      "year": 2015,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2006.05525",
+      "title": "Knowledge Distillation: A Survey",
+      "publisher": "arXiv (Gou, Yu, Maybank, Tao)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "small-language-model",
     "quantization",
@@ -18,5 +39,5 @@
     "fine-tuning"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

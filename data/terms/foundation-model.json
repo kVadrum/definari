@@ -4,11 +4,30 @@
   "scope": null,
   "section": "language-models",
   "subsection": "model-classes",
-  "status": null,
-  "definition": "a large model pretrained on broad data, then adapted to many downstream tasks.",
+  "status": "established",
+  "definition": "a large model pretrained on broad data that can be adapted to many downstream tasks.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "Bommasani et al., 2021",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2108.07258",
+      "title": "On the Opportunities and Risks of Foundation Models",
+      "publisher": "arXiv (Stanford Center for Research on Foundation Models; Bommasani et al.)",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "generative-ai",
     "large-language-model"
@@ -18,5 +37,5 @@
     "base-model"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

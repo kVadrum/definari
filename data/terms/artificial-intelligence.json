@@ -6,11 +6,30 @@
   "scope": null,
   "section": "foundations",
   "subsection": "core-concepts",
-  "status": null,
-  "definition": "systems that perform tasks normally associated with human intelligence: perception, reasoning, language, decision-making.",
+  "status": "established",
+  "definition": "systems that perform tasks normally associated with human intelligence, such as perception, reasoning, communication, and decision-making.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/glossary/term/artificial_intelligence",
+      "title": "artificial intelligence (CSRC Glossary)",
+      "publisher": "National Institute of Standards and Technology",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://www.ssc.education.ed.ac.uk/BSL/artintell/artificialintelligenced.html",
+      "title": "BSL AI Glossary: Artificial Intelligence (AI) definition",
+      "publisher": "Scottish Sensory Centre, University of Edinburgh",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "machine-learning",
     "ai-system",
@@ -19,5 +38,5 @@
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

@@ -4,16 +4,35 @@
   "scope": null,
   "section": "foundations",
   "subsection": "learning-paradigms",
-  "status": null,
-  "definition": "reusing what a model learned on one task or dataset as the starting point for a different but related one, so the second task needs less data of its own. Fine-tuning a pretrained model is a common form.",
+  "status": "established",
+  "definition": "reusing what a model learned on one task or dataset to help with a different but related one, so the second can need less data of its own. Fine-tuning a pretrained model is a common form.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://d2l.ai/chapter_computer-vision/fine-tuning.html",
+      "title": "Fine-Tuning",
+      "publisher": "Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1911.02685",
+      "title": "A Comprehensive Survey on Transfer Learning",
+      "publisher": "arXiv (Zhuang et al.)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "fine-tuning",
     "domain-adaptation"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

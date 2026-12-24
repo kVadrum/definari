@@ -1,14 +1,35 @@
 {
   "term": "loss function",
-  "aliases": [],
+  "aliases": [
+    "cost function"
+  ],
   "scope": null,
   "section": "foundations",
   "subsection": "optimization",
-  "status": null,
+  "status": "established",
   "definition": "the score of how wrong a model's outputs are during training; training is the work of driving it down.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://cs229.stanford.edu/main_notes.pdf",
+      "title": "CS229 Lecture Notes",
+      "publisher": "Stanford University (Ma, Ng)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://d2l.ai/chapter_introduction/index.html",
+      "title": "Introduction",
+      "publisher": "Dive into Deep Learning (Zhang, Lipton, Li, Smola)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "empirical-risk",
     "gradient-descent",
@@ -19,5 +40,5 @@
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }
