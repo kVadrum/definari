@@ -113,6 +113,7 @@
 /term/clustering
 /term/co-training
 /term/coding-agent
+/term/cognitive-surrender
 /term/coherence
 /term/collaborative-filtering
 /term/combinatorial-optimization
@@ -299,6 +300,7 @@
 /term/guardrails
 /term/hallucination
 /term/harness-engineering
+/term/harness-optimization
 /term/harvest-now-decrypt-later
 /term/hessian-matrix
 /term/heuristic
@@ -380,6 +382,7 @@
 /term/logit-lens
 /term/logits
 /term/long-short-term-memory
+/term/loop-engineering
 /term/loopy-belief-propagation
 /term/loss-function
 /term/loss-landscape
@@ -407,6 +410,7 @@
 /term/membership-inference-attack
 /term/message-passing
 /term/meta-learning
+/term/metagaming
 /term/mixed-precision-training
 /term/mixture-model
 /term/mixture-of-experts
@@ -440,6 +444,7 @@
 /term/naive-bayes
 /term/named-entity-recognition
 /term/nat
+/term/natural-language-autoencoder
 /term/natural-language-generation
 /term/natural-language-inference
 /term/natural-language-processing

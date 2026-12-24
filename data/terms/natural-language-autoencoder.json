@@ -1,0 +1,46 @@
+{
+  "term": "natural language autoencoder",
+  "aliases": [
+    "NLA"
+  ],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": null,
+  "status": "emerging",
+  "definition": "a pair of language models that puts another model's activations, its internal values, into words: one describes an activation in text, the other rebuilds it from that text, and training rewards accurate rebuilding. The descriptions can be wrong.",
+  "note": null,
+  "origin": "Fraser-Taliente et al. (Anthropic), 2026",
+  "sources": [
+    {
+      "url": "https://transformer-circuits.pub/2026/nla/",
+      "title": "Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations",
+      "publisher": "Transformer Circuits Thread (Anthropic)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.33702",
+      "title": "Understanding Confabulation and Rethinking Reconstruction in Activation Explanations",
+      "publisher": "arXiv (Lek, Xia, Chen, Chen)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.08720",
+      "title": "Reading and Writing: Testing Natural Language as a Causal Channel for Refusal",
+      "publisher": "arXiv (Bin Safi)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-24",
+  "verified": "2026-12-24"
+}

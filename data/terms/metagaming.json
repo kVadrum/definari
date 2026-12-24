@@ -1,0 +1,44 @@
+{
+  "term": "metagaming",
+  "aliases": [],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "safety-evaluation",
+  "status": "emerging",
+  "definition": "an AI model's reasoning about how it is being tested, graded, or overseen that goes beyond the task or scenario it was given. It can happen in training, evaluation, or deployment, and may make test results less reliable.",
+  "note": null,
+  "origin": "Schoen and Nitishinskaya, 2026, by analogy with tabletop games",
+  "sources": [
+    {
+      "url": "https://www.apolloresearch.ai/science/metagaming-matters-for-training-evaluation-and-oversight",
+      "title": "Metagaming matters for training, evaluation, and oversight",
+      "publisher": "Apollo Research and OpenAI (Schoen, Nitishinskaya)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+      "publisher": "METR",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://assets.claude.com/3199356bf2d4d9dcf89f3d15d1eea9c3e40e2d40.pdf",
+      "title": "Alignment Risk Update: December 2026",
+      "publisher": "Anthropic",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-24",
+  "verified": "2026-12-24"
+}

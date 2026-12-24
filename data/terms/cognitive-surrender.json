@@ -1,0 +1,35 @@
+{
+  "term": "cognitive surrender",
+  "aliases": [],
+  "scope": null,
+  "section": "governance",
+  "subsection": null,
+  "status": "emerging",
+  "definition": "a person's adoption of an AI system's output with minimal scrutiny, so that it overrides their own intuition and deliberation.",
+  "note": null,
+  "origin": "Shaw and Nave, 2026",
+  "sources": [
+    {
+      "url": "https://doi.org/10.31234/osf.io/yk25n_v1",
+      "title": "Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender",
+      "publisher": "PsyArXiv (Shaw, Nave)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.17326",
+      "title": "Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans",
+      "publisher": "arXiv (Kosmyna, Hauptmann, Balallo, Maes; MIT Media Lab)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-24",
+  "verified": "2026-12-24"
+}

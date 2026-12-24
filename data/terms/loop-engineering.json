@@ -1,0 +1,44 @@
+{
+  "term": "loop engineering",
+  "aliases": [],
+  "scope": null,
+  "section": "agentic-engineering",
+  "subsection": "practice",
+  "status": "emerging",
+  "definition": "the practice of designing systems that repeatedly prompt AI agents, typically coding agents, on a schedule or after an event, with automatic checks and stopping conditions, instead of a person prompting them step by step.",
+  "note": null,
+  "origin": "Addy Osmani, blog post \"Loop Engineering\", June 2026; Lulla et al. date the term to early June 2026, when Osmani's post and similar remarks by Peter Steinberger and Boris Cherny appeared within days of each other",
+  "sources": [
+    {
+      "url": "https://addyosmani.com/blog/loop-engineering/",
+      "title": "Loop Engineering",
+      "publisher": "Addy Osmani (personal blog)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.21884",
+      "title": "Loop Engineering: Building Blocks, Adoption, and Impact",
+      "publisher": "arXiv (Lulla, Nersesyan, Mohsenimofidi, Treude, Baltes; Singapore Management University, Heidelberg University)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "title": "Principles of Loop Engineering",
+      "publisher": "jonathannen.com (personal blog)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-24",
+  "verified": "2026-12-24"
+}

@@ -1,0 +1,44 @@
+{
+  "term": "harness optimization",
+  "aliases": [],
+  "scope": null,
+  "section": "agentic-engineering",
+  "subsection": "harnesses-orchestration",
+  "status": "emerging",
+  "definition": "the iterative improvement of an agent harness, the software around a model such as its prompts, tools and control flow, by testing changes against a measured outcome, often automatically and typically without changing the model's weights.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2603.28052",
+      "title": "Meta-Harness: End-to-End Optimization of Model Harnesses",
+      "publisher": "arXiv (Lee, Nair, Zhang, Lee, Khattab, Finn; Stanford, KRAFTON, MIT)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.06301",
+      "title": "HarnessOpt-Bench: Evaluating LLMs at Harness Optimization",
+      "publisher": "arXiv (Ursekar, Shanker, Maurya, Yasser, Kalmath, Chatrath, Xue; Scale AI)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.25663",
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "publisher": "arXiv (Liu, Liu, Guo, Liu, Lai, Zhang, Yu, Yang, Wang; UC Santa Barbara and others)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-24",
+  "verified": "2026-12-24"
+}
