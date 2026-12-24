@@ -18,6 +18,7 @@ if [ "$failed" = 1 ] || [ ! -s new-shade.png ] || [ ! -s new-lines.png ]; then
   echo "render failed, nothing composed: see shade.log and lines.log in $PWD" >&2
   exit 1
 fi
-mv new-shade.png shade.png
-mv new-lines.png lines.png
+# -f: never a question whose "no" would leave half of the old pair. A failure stops here.
+mv -f new-shade.png shade.png
+mv -f new-lines.png lines.png
 python3 compose.py "$site"
