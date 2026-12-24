@@ -69,9 +69,11 @@ const ADDRESS = /^\/(term|section)\/[a-z0-9]+(-[a-z0-9]+)*$/;
 export const liveAddresses = (entries) => [...new Set(entries.flatMap(({ slug, entry }) => [
   `/term/${slug}`, ...(typeof entry?.section === 'string' ? [`/section/${entry.section}`] : []),
 ]))].sort();
+// What data/legacy-anchors.json calls the page at an address.
+const anchorTo = (address) => address.replace(/^\/term\//, '').replace(/^\/section\//, 'section-');
 // Cloudflare applies at most 2,000 static redirects from one _redirects file.
-// Each entry in data/redirects.json takes four (renderRedirects).
-export const MAX_REDIRECTS = 500;
+// Each entry in data/redirects.json takes six (renderRedirects).
+export const MAX_REDIRECTS = 333;
 
 // Comparison folds case, width and spacing, so "RAG" and " rag " are one name.
 // Messages quote names as written, because they exist to be searched for in the
@@ -383,8 +385,11 @@ export function checkStore({ entries, sections, unverified, unverifiedSnapshot =
   if (!legacyAnchors || typeof legacyAnchors !== 'object' || Array.isArray(legacyAnchors)) {
     problems.push('data/legacy-anchors.json: not an object');
   } else {
+    // An old link opens an entry, or, as "section-<slug>", the section that
+    // replaced one. No slug starts "section-", so the two cannot be confused.
+    const opens = new Set(liveAddresses(entries).map(anchorTo));
     for (const [anchor, slug] of Object.entries(legacyAnchors)) {
-      if (!slugs.has(slug)) problems.push(`data/legacy-anchors.json: #${anchor} -> "${slug}", which is not an entry`);
+      if (!opens.has(slug)) problems.push(`data/legacy-anchors.json: #${anchor} -> "${slug}", which is not an entry, nor "section-" and the slug of a section that holds one`);
       // The page tries the id first, so a mapping from a live slug or from one
       // of the page's own ids never runs; and it reads any old id starting
       // "section-" as a section's (renderLegacyAnchors), so an entry mapping
@@ -407,6 +412,8 @@ function checkAddresses({ entries, legacyAnchors, redirects, served }) {
   const p = [];
   const live = new Set(liveAddresses(entries));
   const known = new Set(served);
+  // Refused while the page is new: unlisted, its later removal would go unnoticed.
+  for (const a of live) if (!known.has(a)) p.push(`data/addresses-served.txt: ${a} is a page and is not listed: fix any other problem first, then run npm run fmt`);
   for (const a of served) {
     if (!ADDRESS.test(a)) p.push(`data/addresses-served.txt: ${JSON.stringify(a)} is not a /term/… or /section/… address`);
     else if (!live.has(a) && !Object.hasOwn(redirects, a)) p.push(`${a} has been served and now has no page: map it to the page that replaces it in data/redirects.json, or delete its line in data/addresses-served.txt if it was never published`);
@@ -422,8 +429,8 @@ function checkAddresses({ entries, legacyAnchors, redirects, served }) {
     // address points straight at the current one.
     if (!live.has(to)) p.push(`data/redirects.json: ${from} -> ${JSON.stringify(to)}, which is not a page`);
     // The glossary page's own link to the entry, /#old, moves with it.
-    else if (from.startsWith('/term/') && to.startsWith('/term/')) {
-      const [was, now] = [from, to].map((a) => a.slice('/term/'.length));
+    else if (from.startsWith('/term/')) {
+      const [was, now] = [from, to].map(anchorTo);
       if (legacyAnchors?.[was] !== now) p.push(`data/legacy-anchors.json: ${from} redirects to ${to}, so "${was}" should map to "${now}" here too`);
     }
   }
@@ -436,7 +443,10 @@ const readJson = (path, problems, label) => {
 
 // Reads the whole store. Every file in data/terms/ is an entry or a reported
 // problem, never skipped: that is what makes "files in = entries out" hold.
-export function loadStore(root) {
+// `listNew` checks the store as `npm run fmt` will leave it, with each new page's
+// address listed. A missing list stays missing: rebuilt from today's pages, it
+// would have lost every retired address.
+export function loadStore(root, { listNew = false } = {}) {
   const data = join(root, 'data');
   const problems = [];
   const entries = [];
@@ -454,7 +464,8 @@ export function loadStore(root) {
   const unverifiedSnapshot = lines(join(data, 'unverified-snapshot.txt'));
   const legacyAnchors = readJson(join(data, 'legacy-anchors.json'), problems, 'data/legacy-anchors.json') ?? {};
   const redirects = readJson(join(data, 'redirects.json'), problems, 'data/redirects.json') ?? {};
-  const served = lines(join(data, 'addresses-served.txt'));
+  let served = lines(join(data, 'addresses-served.txt'));
+  if (listNew && served.length) served = [...new Set([...served, ...liveAddresses(entries)])].sort();
   // A missing page is a problem, never an empty id list: the slug check would
   // pass on nothing, and the deploy would have no page at `/`.
   const index = join(root, 'site', 'index.html');
@@ -514,8 +525,9 @@ export function renderCards(rows, sections) {
 }
 
 // legacy-anchors.json, as served: data/legacy-anchors.json's old entry anchors,
-// each to its entry's slug, then each section's former ids to the section's
-// slug. site/app.js reads it when a hash matches no id, and tells the two kinds
+// each to its entry's slug or, for a term retired into a section, "section-" and
+// the section's slug; then each section's former ids to the section's slug.
+// site/app.js reads it when a hash matches no id, and tells the two kinds of id
 // apart by the "section-" prefix, which checkStore keeps off entry anchors.
 export function renderLegacyAnchors(legacyAnchors, sections) {
   const former = sections.flatMap((s) => (s.formerly ?? []).map((id) => [id, s.slug]));
@@ -523,13 +535,14 @@ export function renderLegacyAnchors(legacyAnchors, sections) {
 }
 
 // _redirects, which Cloudflare reads and does not serve: each old address to the
-// current one, in every spelling that reached the page. Cloudflare sends /x/ and
-// /x.html to /x only while x.html exists, so once it is gone they need lines of
-// their own. The fourth is the Markdown twin. 301 is written out because the default
-// is 302, which tells a search engine to keep the old address.
+// current one, in each plain spelling that reached the page. Cloudflare sends /x/,
+// /x.html, /x/index and /x/index.html to /x only while x.html exists, so once it
+// is gone they need lines of their own (measured in wrangler dev, 2026-12-24). The
+// last is the Markdown twin. 301 is written out because the default is 302, which
+// tells a search engine to keep the old address.
 export function renderRedirects(redirects) {
   return ['# Generated from data/redirects.json.',
-    ...Object.entries(redirects).flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`, `${from}.html ${to} 301`, `${from}.md ${to}.md 301`]),
+    ...Object.entries(redirects).flatMap(([from, to]) => [...['', '/', '.html', '/index', '/index.html'].map((end) => `${from}${end} ${to} 301`), `${from}.md ${to}.md 301`]),
   ].map((l) => `${l}\n`).join('');
 }
 

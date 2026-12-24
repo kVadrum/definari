@@ -61,11 +61,8 @@ test('the unverified ceiling is the list\'s length, so the list can only shrink'
     `data/unverified.txt has ${unverified.length} entries: set UNVERIFIED_CEILING in scripts/terms.mjs to ${unverified.length}`);
 });
 
-test('every page\'s address is in the list of addresses served', () => {
-  // Kept here and out of the build: an address missing from the list breaks no
-  // page today, but its later removal would go unnoticed.
-  const { entries, served } = loadStore(root);
-  assert.deepEqual(liveAddresses(entries).filter((a) => !served.includes(a)), [], 'run npm run fmt');
+test('the list of addresses served is sorted, with no repeats', () => {
+  const { served } = loadStore(root);
   assert.deepEqual(served, [...new Set(served)].sort(), 'run npm run fmt');
 });
 
@@ -288,13 +285,15 @@ test('each rule rejects the case that breaks it', () => {
     ['a served section with no page', (s) => { s.served.push('/section/old'); }, /^\/section\/old has been served/],
     ['no list of served addresses', (s) => { delete s.served; }, /addresses-served\.txt: missing or empty/],
     ['no redirects given', (s) => { delete s.redirects; }, /redirects\.json: not an object/],
+    ['a page whose address is not listed', (s) => { s.served = s.served.filter((a) => a !== '/section/digits'); }, /\/section\/digits is a page and is not listed: .*run npm run fmt/],
+    ['an old #link to a section with no page', (s) => { s.legacyAnchors['alpha-old'] = 'section-nowhere'; }, /#alpha-old -> "section-nowhere", which is not an entry/],
     ['a line that is no address', (s) => { s.served.push('/term/Old page'); }, /"\/term\/Old page" is not a \/term/],
     ['a redirect that hides a page', (s) => { s.redirects['/term/omega'] = '/term/alpha'; }, /\/term\/omega is a page, which the redirect would hide/],
     ['a redirect from an address never served', (s) => { s.redirects['/term/typo'] = '/term/alpha'; }, /"\/term\/typo" is not in data\/addresses-served/],
     ['a redirect to no page', (s) => { renamed(s, '/term/gone'); }, /\/term\/old -> "\/term\/gone", which is not a page/],
     ['a redirect to another redirect', (s) => { renamed(s); s.served.push('/term/older'); s.redirects['/term/older'] = '/term/old'; }, /\/term\/older -> "\/term\/old", which is not a page/],
     ['a redirect whose old #link is not mapped', (s) => { renamed(s); delete s.legacyAnchors.old; }, /legacy-anchors\.json: \/term\/old redirects to \/term\/alpha/],
-    ['more redirects than Cloudflare applies', (s) => { for (let i = 0; i <= MAX_REDIRECTS; i++) s.redirects[`/term/x${i}`] = '/term/alpha'; }, /501 entries; the most Cloudflare can apply is 500/],
+    ['more redirects than Cloudflare applies', (s) => { for (let i = 0; i <= MAX_REDIRECTS; i++) s.redirects[`/term/x${i}`] = '/term/alpha'; }, /334 entries; the most Cloudflare can apply is 333/],
     ['a section with no subsection list', (s) => { delete s.sections[0].subsections; }, /malformed section "letters"/],
   ];
   for (const [why, mutate, want] of cases) {
@@ -305,10 +304,11 @@ test('each rule rejects the case that breaks it', () => {
 
 test('a renamed page redirects for good, in every spelling that reached it', () => {
   assert.deepEqual(problemsAfter((s) => renamed(s)), []);
-  // A retired term may lead to a section, which has no old #link to map.
-  assert.deepEqual(problemsAfter((s) => { s.served.push('/term/old'); s.redirects['/term/old'] = '/section/letters'; }), []);
+  // A term retired into a section takes its old #link there.
+  assert.deepEqual(problemsAfter((s) => { renamed(s, '/section/letters'); s.legacyAnchors.old = 'section-letters'; }), []);
+  assert.match(problemsAfter((s) => renamed(s, '/section/letters')).join('\n'), /"old" should map to "section-letters" here too/);
   assert.equal(renderRedirects({ '/term/old': '/term/alpha' }),
-    '# Generated from data/redirects.json.\n/term/old /term/alpha 301\n/term/old/ /term/alpha 301\n/term/old.html /term/alpha 301\n/term/old.md /term/alpha.md 301\n');
+    '# Generated from data/redirects.json.\n/term/old /term/alpha 301\n/term/old/ /term/alpha 301\n/term/old.html /term/alpha 301\n/term/old/index /term/alpha 301\n/term/old/index.html /term/alpha 301\n/term/old.md /term/alpha.md 301\n');
 });
 
 test('house style binds from verification on, so a legacy entry keeps its length until then', () => {
@@ -350,6 +350,7 @@ test('the served old-link map holds entry anchors, then each section\'s former i
 test('a later sense of the same word lives at <slug>-<scope>', () => {
   assert.deepEqual(problemsAfter((s) => {
     s.entries.push({ slug: 'alpha-finance', entry: { ...verifiedEntry('alpha'), scope: 'finance', definition: 'excess return.' } });
+    s.served.push('/term/alpha-finance');
   }), []);
 });
 
@@ -358,6 +359,7 @@ test('a respelling of a headword collides with none of that headword\'s senses',
   assert.deepEqual(problemsAfter((s) => {
     s.entries.push({ slug: 'fine-tuning', entry: sense('machine learning', ['fine tuning']) });
     s.entries.push({ slug: 'fine-tuning-music', entry: sense('music', ['fine tuning']) });
+    s.served.push('/term/fine-tuning', '/term/fine-tuning-music');
   }), []);
 });
 

@@ -79,15 +79,15 @@ A later sense of a word already defined adds its scope to the slug: `<slug>-<sco
   Agents read these entries, so a definition must not be able to carry an instruction or a link.
 - Entries written before sources were stored are unverified: their `verified` is `null`, and `data/unverified.txt` lists them.
   Its membership is frozen: `data/unverified-snapshot.txt` is the list as it stood on 2026-12-06, and an entry may be listed only if that snapshot holds it or a snapshot entry was renamed to it.
-- Links from before entries had slugs keep working: `data/legacy-anchors.json` maps each old `#anchor` to its entry.
+- Links from before entries had slugs keep working: `data/legacy-anchors.json` maps each old `#anchor` to its entry, or to `section-` and a section's slug when the term was retired into that section.
   Old section links do too: a section's `formerly`, in `data/sections.json`, lists the `#section-…` ids it went by.
   The page builds a section's id from its name, so renaming a section changes it: `data/section-ids-served.txt` lists every section id the page has served, and the tests fail until the old one is in `formerly`.
   That list only grows: deleting a line would let a rename pass with no `formerly`, so a removed line is a review stop.
   The page shows only sections that hold entries, so the tests refuse an empty section's id in the list and a section with entries whose id is missing from it: a new section's id joins the list in the commit that gives it its first entry, and a section that empties is removed, its id going into the `formerly` of the section its entries joined.
 - An address that has been published keeps working.
   `data/addresses-served.txt` lists every term and section address there has been, and `npm run fmt` adds new ones once the store has no problems.
-  To rename or remove a page, map its old address to the page that replaces it in `data/redirects.json` (`"/term/old-name": "/term/new-name"`), and map the old slug in `data/legacy-anchors.json` too when both are terms.
-  The build refuses a listed address that has neither a page nor a redirect, and a redirect that leads to anything but a page, so after a second rename every old address points at the current one.
+  To rename or remove a page, map its old address to the page that replaces it in `data/redirects.json` (`"/term/old-name": "/term/new-name"`), and map a term's old slug in `data/legacy-anchors.json` too.
+  The build refuses a page that is not listed, a listed address that has neither a page nor a redirect, and a redirect that leads to anything but a page, so after a second rename every old address points at the current one.
   The list only grows: a removed line is a review stop, unless the address never reached `main`.
 
 Run `npm run fmt`, then `npm test`.
@@ -97,7 +97,7 @@ The build refuses a store with any problem: a duplicate term or alias, a broken 
 ## How it is built
 
 - `data/` is the source of truth: the term files, the sections, the unverified list, the legacy anchors and the redirects.
-  Cloudflare reads `_redirects` and answers each old address with a 301, a permanent redirect; it applies at most 2,000, and each entry in `data/redirects.json` takes four.
+  Cloudflare reads `_redirects` and answers each old address with a 301, a permanent redirect; it applies at most 2,000, and each entry in `data/redirects.json` takes six.
 - `scripts/terms.mjs` reads and checks them.
   Every file in `data/terms/` is either an entry or a reported problem, so the count of files equals the count of entries served.
 - `scripts/build.mjs` writes `dist/`, the entire served site: `site/` copied as is, plus `terms.json`, `llms.txt`, `cards.json`, `sitemap.xml`, `legacy-anchors.json` and `_redirects` rendered from `data/`, plus the version from `package.json`.

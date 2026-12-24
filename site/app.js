@@ -248,8 +248,9 @@ function observeSections() {
 // Links shared before entries had slugs used ids built from the headword as it
 // was then ("#artificial-intelligence-ai"), and sections had other names before
 // Release B ("#section-large-language-models"). legacy-anchors.json maps an old
-// entry id to the entry's slug, and an old section id ("section-…") to the
-// section's slug; it is fetched only when a hash misses.
+// entry id to the entry's slug, or to "section-" and a section's slug when the
+// entry was retired into that section, and an old section id ("section-…") to
+// the section's slug; it is fetched only when a hash misses.
 let legacyAnchors = null;
 const legacySlug = async (id) => {
   legacyAnchors ??= fetch('./legacy-anchors.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
@@ -286,7 +287,8 @@ async function flashTarget({ instant = false } = {}) {
     // The lookup can take a round trip; if the visitor went elsewhere meanwhile,
     // their newer address wins and this late answer is dropped.
     if (location.hash.slice(1) !== raw) return;
-    target = slug && (id.startsWith('section-') ? results.querySelector(`.group[data-section="${slug}"]`) : document.getElementById(slug));
+    const section = id.startsWith('section-') ? slug : slug?.match(/^section-(.+)$/)?.[1];
+    target = section ? results.querySelector(`.group[data-section="${section}"]`) : slug && document.getElementById(slug);
     // Rewrite the address, so a copied link from here on is the current one.
     if (target) history.replaceState(null, '', `#${target.id}`);
     standIn = true;

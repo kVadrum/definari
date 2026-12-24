@@ -96,7 +96,8 @@ export function handler(root, rules, redirects = new Map()) {
     try {
       let url = null;
       try { url = new URL(req.url, 'http://localhost'); } catch { /* answered as 400 below */ }
-      // Before any file, as Cloudflare does it.
+      // Before any file, and on the path as sent, as Cloudflare does it: an
+      // escaped spelling (/term/%6Fld) of a retired address is a 404 there too.
       const moved = url && redirects.get(url.pathname);
       const r = moved ? null : url ? await route(root, url.pathname) : { status: 400 };
       if (moved) {

@@ -40,18 +40,16 @@ const sorted = [...new Set(list.split('\n').filter((l) => l.trim()).map((l) => l
 if (sorted !== list) { writeFileSync(listPath, sorted); changed++; }
 // Only ever added to: an address that goes missing from the store stays listed,
 // and the build then asks for its redirect. So only a store with no problems adds
-// to it: a mistyped name would stay in the list after it is corrected, and a lost
-// list would come back without its retired addresses.
-const { entries, served, problems } = loadStore(root);
-const addresses = [...new Set([...served, ...liveAddresses(entries)])].sort();
-if (addresses.join('\n') !== served.join('\n')) {
-  if (problems.length) {
-    console.error(`data/addresses-served.txt: left as it is until the store has no problems (${problems.length} now); fix them, then run this again`);
-    for (const p of problems.slice(0, 5)) console.error(`  ${p}`);
-    process.exitCode = 1;
-  } else {
-    writeFileSync(join(data, 'addresses-served.txt'), addresses.map((a) => `${a}\n`).join(''));
-    changed++;
-  }
+// to it: a mistyped name would stay in the list after it is corrected.
+const servedPath = join(data, 'addresses-served.txt');
+const { served, problems } = loadStore(root, { listNew: true });
+const addresses = served.map((a) => `${a}\n`).join('');
+if (problems.length) {
+  console.error(`data/addresses-served.txt: left as it is while the store has problems (${problems.length}); fix them, then run this again`);
+  for (const p of problems.slice(0, 5)) console.error(`  ${p}`);
+  process.exitCode = 1;
+} else if (addresses !== readFileSync(servedPath, 'utf8')) {
+  writeFileSync(servedPath, addresses);
+  changed++;
 }
 console.log(`fmt: ${changed} file(s) rewritten`);
