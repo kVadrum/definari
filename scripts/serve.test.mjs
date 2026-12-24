@@ -8,7 +8,7 @@ import { chmodSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, realpathS
 import { tmpdir } from 'node:os';
 import { extname, join } from 'node:path';
 
-import { TYPES, handler, headersFor, parseHeaders, route } from './serve.mjs';
+import { TYPES, handler, headersFor, parseHeaders, parseRedirects, route } from './serve.mjs';
 
 function fixture() {
   const top = realpathSync(mkdtempSync(join(tmpdir(), 'definari-serve-')));
@@ -96,7 +96,7 @@ function response() {
   return {
     statusCode: 200, headersSent: false, destroyed: false,
     setHeader() {},
-    writeHead(status) { this.statusCode = status; this.headersSent = true; return this; },
+    writeHead(status, headers) { this.statusCode = status; this.headers = headers; this.headersSent = true; return this; },
     end() { return this; },
     destroy() { this.destroyed = true; },
   };
@@ -127,6 +127,22 @@ test('no request stops the server: a URL that does not parse is a 400, a failed 
     }
   } finally {
     [console.log, console.error] = quiet;
+    rmSync(top, { recursive: true, force: true });
+  }
+});
+
+test('the dev server follows _redirects before it looks for a file', async () => {
+  const { top, root } = fixture();
+  const log = console.log;
+  console.log = () => {};
+  try {
+    const serve = handler(root, [], parseRedirects('# a comment\n/term/old /term/alpha 301\n/cards /term/alpha\n'));
+    const get = async (url) => { const res = response(); await serve({ method: 'GET', url }, res); return [res.statusCode, res.headers.Location]; };
+    assert.deepEqual(await get('/term/old?a=1'), [301, '/term/alpha?a=1']);
+    assert.deepEqual(await get('/cards'), [302, '/term/alpha'], 'a page that exists is still redirected, 302 when no status is given');
+    assert.deepEqual(await get('/term/alpha'), [200, undefined]);
+  } finally {
+    console.log = log;
     rmSync(top, { recursive: true, force: true });
   }
 });

@@ -1,7 +1,8 @@
 // The site build: dist/ = site/ copied verbatim, plus terms.json, llms.txt,
 // cards.json and sitemap.xml rendered from the term files in data/, plus a page
 // and a Markdown twin per term under term/ and per section under section/, plus legacy-anchors.json (old
-// #links: data/'s entry anchors and each section's `formerly`), plus
+// #links: data/'s entry anchors and each section's `formerly`) and _redirects
+// (old addresses, which Cloudflare reads and does not serve), plus
 // package.json's version in app.js. Cloudflare runs it at deploy (Workers
 // Builds → build command `npm run build`), so dist/ is never committed: a
 // content commit is term files and nothing else.
@@ -11,11 +12,11 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join } from 'node:path';
 
 import { pageContext, renderSectionMarkdown, renderSectionPage, renderSitemap, renderTermMarkdown, renderTermPage, SECTION_DIR, TERM_DIR } from './pages.mjs';
-import { loadStore, renderCards, renderLegacyAnchors, renderLlms, sectionsInUse, serializePublic, toPublic } from './terms.mjs';
+import { loadStore, renderCards, renderLegacyAnchors, renderLlms, renderRedirects, sectionsInUse, serializePublic, toPublic } from './terms.mjs';
 
 // Files the build writes. A copy of one in site/ would be silently overwritten,
 // and a hand-edited terms.json is exactly what this pipeline exists to prevent.
-export const GENERATED = ['terms.json', 'llms.txt', 'cards.json', 'sitemap.xml', 'legacy-anchors.json'];
+export const GENERATED = ['terms.json', 'llms.txt', 'cards.json', 'sitemap.xml', 'legacy-anchors.json', '_redirects'];
 // The pages' folders are defined beside the URLs that point into them.
 export { SECTION_DIR, TERM_DIR };
 export const VERSION_LINE = /^const VERSION = '__VERSION__';$/m;
@@ -68,6 +69,7 @@ export function buildSite(root, out) {
     writeFileSync(join(tmp, SECTION_DIR, `${s.slug}.md`), renderSectionMarkdown(s));
   }
   writeFileSync(join(tmp, 'legacy-anchors.json'), renderLegacyAnchors(store.legacyAnchors, store.sections));
+  writeFileSync(join(tmp, '_redirects'), renderRedirects(store.redirects));
   // The old build is set aside, not deleted, until the new one is in place, so
   // a failed rename puts it back instead of leaving no dist/ at all.
   rmSync(old, { recursive: true, force: true });

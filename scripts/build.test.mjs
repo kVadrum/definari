@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 
 import { buildSite, GENERATED, SECTION_DIR, TERM_DIR, VERSION_LINE } from './build.mjs';
 import { pageContext, renderSectionMarkdown, renderSectionPage, renderSitemap, renderTermMarkdown, renderTermPage } from './pages.mjs';
-import { canonical, loadStore, renderCards, renderLegacyAnchors, renderLlms, serializePublic, toPublic } from './terms.mjs';
+import { canonical, liveAddresses, loadStore, renderCards, renderLegacyAnchors, renderLlms, renderRedirects, serializePublic, toPublic } from './terms.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const files = (dir) => readdirSync(dir, { recursive: true, withFileTypes: true })
@@ -51,6 +51,9 @@ test('dist/ is site/ verbatim, plus the generated files, the term pages and the 
     const listed = new Set(deck.sections.map((s) => s.slug));
     assert.deepEqual(deck.cards.filter((c) => !listed.has(c.section)), [], 'a card is in a section the menu does not list');
     assert.ok(deck.sections.every((s) => s.count > 0), 'the menu lists an empty section');
+    assert.equal(readFileSync(join(out, '_redirects'), 'utf8'), renderRedirects(store.redirects));
+    // The addresses the redirect check calls live are the pages the build wrote.
+    assert.deepEqual(liveAddresses(store.entries), files(out).filter((f) => /^(term|section)\/.*\.html$/.test(f)).map((f) => `/${f.slice(0, -5)}`).sort());
     const anchors = JSON.parse(readFileSync(join(out, 'legacy-anchors.json'), 'utf8'));
     assert.equal(readFileSync(join(out, 'legacy-anchors.json'), 'utf8'), renderLegacyAnchors(store.legacyAnchors, store.sections));
     // Every old link the data keeps: each entry anchor, and each section's former ids.
@@ -128,6 +131,8 @@ function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION
     const unverified = slugs.filter((s) => terms[s].verified === null).sort();
     writeFileSync(join(dir, 'data', 'unverified.txt'), unverified.map((s) => `${s}\n`).join(''));
     writeFileSync(join(dir, 'data', 'unverified-snapshot.txt'), unverified.map((s) => `${s}\n`).join(''));
+    writeFileSync(join(dir, 'data', 'redirects.json'), '{}\n');
+    writeFileSync(join(dir, 'data', 'addresses-served.txt'), liveAddresses(slugs.map((slug) => ({ slug, entry: terms[slug] }))).map((a) => `${a}\n`).join(''));
     for (const [f, text] of Object.entries(extra)) {
       mkdirSync(dirname(join(dir, f)), { recursive: true });
       writeFileSync(join(dir, f), text);
@@ -266,6 +271,19 @@ test('the build refuses a slug that is an id on the glossary page', () => {
     /data\/terms\/search\.json: "search" is an id the glossary page already uses/);
   refused(runBuild({ terms: { ...CLEAN, 'section-letters': entry('section letters') } }),
     /data\/terms\/section-letters\.json: "section-letters" starts with "section-"/);
+});
+
+test('the build refuses a served address that has no page and no redirect', () => {
+  const served = '/section/letters\n/term/alpha\n/term/beta\n/term/old\n';
+  refused(runBuild({ extra: { 'data/addresses-served.txt': served } }), /\/term\/old has been served and now has no page/);
+  // Positive control: the same store builds once the address redirects.
+  const run = runBuild({ extra: { 'data/addresses-served.txt': served, 'data/redirects.json': '{"/term/old": "/term/alpha"}\n', 'data/legacy-anchors.json': '{"old": "alpha"}\n' } });
+  assert.equal(run.status, 0, run.stderr);
+  assert.match(run.dist._redirects, /^\/term\/old \/term\/alpha 301\n/m);
+});
+
+test('the build refuses a store with no list of served addresses', () => {
+  refused(runBuild({ extra: { 'data/addresses-served.txt': '' } }), /addresses-served\.txt: missing or empty/);
 });
 
 test('the build refuses a site with no glossary page', () => {

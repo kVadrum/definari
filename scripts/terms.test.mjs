@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { canonical, checkStore, FIELDS, LEGACY_CUTOFF, loadStore, renderCards, renderLegacyAnchors, renderLlms, slugify, toPublic, UNVERIFIED_CEILING } from './terms.mjs';
+import { canonical, checkStore, FIELDS, LEGACY_CUTOFF, liveAddresses, loadStore, MAX_REDIRECTS, renderCards, renderLegacyAnchors, renderLlms, renderRedirects, slugify, toPublic, UNVERIFIED_CEILING } from './terms.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -59,6 +59,14 @@ test('the unverified ceiling is the list\'s length, so the list can only shrink'
   const { unverified } = loadStore(root);
   assert.equal(UNVERIFIED_CEILING, unverified.length,
     `data/unverified.txt has ${unverified.length} entries: set UNVERIFIED_CEILING in scripts/terms.mjs to ${unverified.length}`);
+});
+
+test('every page\'s address is in the list of addresses served', () => {
+  // Kept here and out of the build: an address missing from the list breaks no
+  // page today, but its later removal would go unnoticed.
+  const { entries, served } = loadStore(root);
+  assert.deepEqual(liveAddresses(entries).filter((a) => !served.includes(a)), [], 'run npm run fmt');
+  assert.deepEqual(served, [...new Set(served)].sort(), 'run npm run fmt');
 });
 
 test('every committed term file is in canonical form', () => {
@@ -138,7 +146,15 @@ const fixture = () => ({
   unverifiedSnapshot: ['beta'],
   legacyAnchors: { 'alpha-old': 'alpha' },
   pageIds: ['search', 'entries'],
+  redirects: {},
+  served: ['/section/digits', '/section/letters', '/term/alpha', '/term/beta', '/term/omega'],
 });
+// A page renamed as it should be: listed, redirected, and its old #link mapped.
+const renamed = (s, to = '/term/alpha') => {
+  s.served.push('/term/old');
+  s.redirects['/term/old'] = to;
+  s.legacyAnchors.old = 'alpha';
+};
 const problemsAfter = (mutate) => {
   const s = fixture();
   mutate(s, s.entries[0].entry, s.entries[2].entry);
@@ -268,12 +284,31 @@ test('each rule rejects the case that breaks it', () => {
       /#section-old is listed as a former id of letters and of digits/],
     ['a section listed twice', (s) => { s.sections.push(structuredClone(SECTIONS[0])); }, /section letters is listed twice/],
     ['two sections with one name', (s) => { s.sections[1].name = 'letters'; }, /two sections are named letters/],
+    ['a served address with no page', (s) => { s.served.push('/term/old'); }, /^\/term\/old has been served and now has no page/],
+    ['a served section with no page', (s) => { s.served.push('/section/old'); }, /^\/section\/old has been served/],
+    ['no list of served addresses', (s) => { delete s.served; }, /addresses-served\.txt: missing or empty/],
+    ['no redirects given', (s) => { delete s.redirects; }, /redirects\.json: not an object/],
+    ['a line that is no address', (s) => { s.served.push('/term/Old page'); }, /"\/term\/Old page" is not a \/term/],
+    ['a redirect that hides a page', (s) => { s.redirects['/term/omega'] = '/term/alpha'; }, /\/term\/omega is a page, which the redirect would hide/],
+    ['a redirect from an address never served', (s) => { s.redirects['/term/typo'] = '/term/alpha'; }, /"\/term\/typo" is not in data\/addresses-served/],
+    ['a redirect to no page', (s) => { renamed(s, '/term/gone'); }, /\/term\/old -> "\/term\/gone", which is not a page/],
+    ['a redirect to another redirect', (s) => { renamed(s); s.served.push('/term/older'); s.redirects['/term/older'] = '/term/old'; }, /\/term\/older -> "\/term\/old", which is not a page/],
+    ['a redirect whose old #link is not mapped', (s) => { renamed(s); delete s.legacyAnchors.old; }, /legacy-anchors\.json: \/term\/old redirects to \/term\/alpha/],
+    ['more redirects than Cloudflare applies', (s) => { for (let i = 0; i <= MAX_REDIRECTS; i++) s.redirects[`/term/x${i}`] = '/term/alpha'; }, /501 entries; the most Cloudflare can apply is 500/],
     ['a section with no subsection list', (s) => { delete s.sections[0].subsections; }, /malformed section "letters"/],
   ];
   for (const [why, mutate, want] of cases) {
     const got = problemsAfter(mutate);
     assert.ok(got.some((p) => want.test(p)), `${why}: expected ${want}, got ${JSON.stringify(got)}`);
   }
+});
+
+test('a renamed page redirects for good, in every spelling that reached it', () => {
+  assert.deepEqual(problemsAfter((s) => renamed(s)), []);
+  // A retired term may lead to a section, which has no old #link to map.
+  assert.deepEqual(problemsAfter((s) => { s.served.push('/term/old'); s.redirects['/term/old'] = '/section/letters'; }), []);
+  assert.equal(renderRedirects({ '/term/old': '/term/alpha' }),
+    '# Generated from data/redirects.json.\n/term/old /term/alpha 301\n/term/old/ /term/alpha 301\n/term/old.html /term/alpha 301\n/term/old.md /term/alpha.md 301\n');
 });
 
 test('house style binds from verification on, so a legacy entry keeps its length until then', () => {

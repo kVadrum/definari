@@ -32,7 +32,7 @@ npm test           # the store and build checks, via node:test
 
 Set `DEFINARI_HOST` to bind the dev server to an address other than localhost.
 The dev server (`scripts/serve.mjs`) serves pages at the URLs Cloudflare does, so `/cards`, `/term/<slug>` and `/section/<slug>` work locally, and `/cards.html` redirects to `/cards`.
-It also sends the headers in `_headers`, so a change the Content-Security-Policy refuses fails locally first.
+It follows `_redirects`, and it sends the headers in `_headers`, so a change the Content-Security-Policy refuses fails locally first.
 
 ## Add or change a term
 
@@ -84,17 +84,23 @@ A later sense of a word already defined adds its scope to the slug: `<slug>-<sco
   The page builds a section's id from its name, so renaming a section changes it: `data/section-ids-served.txt` lists every section id the page has served, and the tests fail until the old one is in `formerly`.
   That list only grows: deleting a line would let a rename pass with no `formerly`, so a removed line is a review stop.
   The page shows only sections that hold entries, so the tests refuse an empty section's id in the list and a section with entries whose id is missing from it: a new section's id joins the list in the commit that gives it its first entry, and a section that empties is removed, its id going into the `formerly` of the section its entries joined.
+- An address that has been published keeps working.
+  `data/addresses-served.txt` lists every term and section address there has been, and `npm run fmt` adds new ones.
+  To rename or remove a page, map its old address to the page that replaces it in `data/redirects.json` (`"/term/old-name": "/term/new-name"`), and map the old slug in `data/legacy-anchors.json` too when both are terms.
+  The build refuses a listed address that has neither a page nor a redirect, and a redirect that leads to anything but a page, so after a second rename every old address points at the current one.
+  The list only grows: a removed line is a review stop, unless the address never reached `main`.
 
 Run `npm run fmt`, then `npm test`.
-The build refuses a store with any problem: a duplicate term or alias, a broken link, a malformed or misnamed file, a slug the glossary page already uses as an id, or an entry that breaks the rules above.
+The build refuses a store with any problem: a duplicate term or alias, a broken link, a published address that leads nowhere, a malformed or misnamed file, a slug the glossary page already uses as an id, or an entry that breaks the rules above.
 `terms.json` and `llms.txt` are generated at deploy and never committed, so the term files are the whole change, and CI runs the checks on every push.
 
 ## How it is built
 
-- `data/` is the source of truth: the term files, the sections, the unverified list and the legacy anchors.
+- `data/` is the source of truth: the term files, the sections, the unverified list, the legacy anchors and the redirects.
+  Cloudflare reads `_redirects` and answers each old address with a 301, a permanent redirect; it applies at most 2,000, and each entry in `data/redirects.json` takes four.
 - `scripts/terms.mjs` reads and checks them.
   Every file in `data/terms/` is either an entry or a reported problem, so the count of files equals the count of entries served.
-- `scripts/build.mjs` writes `dist/`, the entire served site: `site/` copied as is, plus `terms.json`, `llms.txt`, `cards.json`, `sitemap.xml` and `legacy-anchors.json` rendered from `data/`, plus the version from `package.json`.
+- `scripts/build.mjs` writes `dist/`, the entire served site: `site/` copied as is, plus `terms.json`, `llms.txt`, `cards.json`, `sitemap.xml`, `legacy-anchors.json` and `_redirects` rendered from `data/`, plus the version from `package.json`.
   It also writes a page per term, `term/<slug>.html`, which Cloudflare serves at `/term/<slug>`, and its Markdown twin, `term/<slug>.md`; and the same pair per section that holds entries, `section/<slug>.html` and `.md`.
   `scripts/pages.mjs` renders all four, and the sitemap.
   It writes nothing when the store has a problem.

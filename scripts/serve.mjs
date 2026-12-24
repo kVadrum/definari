@@ -2,7 +2,8 @@
 // to /cards or /term/<slug> works locally too. /x serves x.html, and /x.html
 // or /x/ redirects to /x, as Cloudflare's default HTML handling does. It sends
 // the headers in dist/_headers too, so a change the Content-Security-Policy
-// would refuse in production is refused here first.
+// would refuse in production is refused here first, and follows
+// dist/_redirects, so an old address can be tried here.
 //   npm run dev          (builds, then serves on 127.0.0.1:5196)
 //   DEFINARI_HOST=<ip> DEFINARI_PORT=<port> npm run dev
 import { createServer } from 'node:http';
@@ -35,6 +36,12 @@ export function parseHeaders(text) {
 export const headersFor = (rules, path) => rules
   .filter(({ pattern }) => (pattern.endsWith('*') ? path.startsWith(pattern.slice(0, -1)) : path === pattern))
   .flatMap((r) => r.headers);
+
+// _redirects, as far as the build writes it: exact paths, each with its status.
+export const parseRedirects = (text) => new Map(text.split('\n')
+  .filter((l) => l.trim() && !l.startsWith('#'))
+  .map((l) => l.trim().split(/\s+/))
+  .map(([from, to, status]) => [from, { to, status: Number(status) || 302 }]));
 
 // The lexical check in route() cannot see a symlink, and stat and readFile
 // follow one, so a link under root to a file outside it would be served. A
@@ -84,13 +91,17 @@ export async function route(root, rawPath) {
 // for everyone. So nothing escapes it: a URL that does not parse is a 400, and
 // anything else that fails is a 500. The file is read before any header is
 // written, so a failed read can still answer.
-export function handler(root, rules) {
+export function handler(root, rules, redirects = new Map()) {
   return async (req, res) => {
     try {
       let url = null;
       try { url = new URL(req.url, 'http://localhost'); } catch { /* answered as 400 below */ }
+      // Before any file, as Cloudflare does it.
+      const moved = url && redirects.get(url.pathname);
       const r = url ? await route(root, url.pathname) : { status: 400 };
-      if (r.redirect) {
+      if (moved) {
+        res.writeHead(moved.status, { Location: `${moved.to}${url.search}` }).end();
+      } else if (r.redirect) {
         res.writeHead(307, { Location: `${encodeURI(r.redirect)}${url.search}` }).end();
       } else if (r.file) {
         const body = await readFile(r.file);
@@ -110,9 +121,8 @@ export function handler(root, rules) {
 }
 
 function serve(root, host, port) {
-  const headersFile = join(root, '_headers');
-  const rules = existsSync(headersFile) ? parseHeaders(readFileSync(headersFile, 'utf8')) : [];
-  createServer(handler(root, rules)).listen(port, host, () => console.log(`serving ${root} at http://${host}:${port}/`));
+  const read = (f) => (existsSync(join(root, f)) ? readFileSync(join(root, f), 'utf8') : '');
+  createServer(handler(root, parseHeaders(read('_headers')), parseRedirects(read('_redirects')))).listen(port, host, () => console.log(`serving ${root} at http://${host}:${port}/`));
 }
 
 const entry = process.argv[1] && existsSync(process.argv[1]) ? realpathSync(process.argv[1]) : null;

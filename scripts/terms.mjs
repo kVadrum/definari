@@ -1,8 +1,9 @@
 // The term store and its gates. One JSON file per sense, data/terms/<slug>.json,
 // beside data/sections.json (the taxonomy), data/unverified.txt (the entries
 // that predate stored sources), data/unverified-snapshot.txt (that list, frozen)
-// and data/legacy-anchors.json (old /#… links), plus the ids in
-// site/index.html, which no slug may reuse.
+// and data/legacy-anchors.json (old /#… links), data/redirects.json (old
+// addresses) and data/addresses-served.txt (every address there has been), plus
+// the ids in site/index.html, which no slug may reuse.
 // This module reads, checks and renders them and writes nothing:
 // scripts/build.mjs writes dist/ from it, and scripts/fmt.mjs rewrites files
 // into canonical form.
@@ -61,6 +62,16 @@ export const slugify = (text) => text
   .replace(/^-+|-+$/g, '');
 
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+
+// The addresses the store gives pages to: one per entry, and one per section
+// that holds an entry. Each has a Markdown twin at the same address plus .md.
+const ADDRESS = /^\/(term|section)\/[a-z0-9]+(-[a-z0-9]+)*$/;
+export const liveAddresses = (entries) => [...new Set(entries.flatMap(({ slug, entry }) => [
+  `/term/${slug}`, ...(typeof entry?.section === 'string' ? [`/section/${entry.section}`] : []),
+]))].sort();
+// Cloudflare applies at most 2,000 static redirects from one _redirects file.
+// Each entry in data/redirects.json takes four (renderRedirects).
+export const MAX_REDIRECTS = 500;
 
 // Comparison folds case, width and spacing, so "RAG" and " rag " are one name.
 // Messages quote names as written, because they exist to be searched for in the
@@ -273,7 +284,7 @@ function checkSections(sections) {
 
 // Everything only the whole store can get wrong: two entries claiming one
 // name, links to entries that do not exist, and the unverified list.
-export function checkStore({ entries, sections, unverified, unverifiedSnapshot = [], legacyAnchors, pageIds }) {
+export function checkStore({ entries, sections, unverified, unverifiedSnapshot = [], legacyAnchors, pageIds, redirects, served }) {
   const problems = checkSections(sections);
   const sectionsBySlug = new Map((Array.isArray(sections) ? sections : []).map((s) => [s?.slug, s]));
   const at = (slug) => `data/terms/${slug}.json`;
@@ -383,7 +394,39 @@ export function checkStore({ entries, sections, unverified, unverifiedSnapshot =
       else if (anchor.startsWith('section-')) problems.push(`data/legacy-anchors.json: #${anchor} starts with "section-", which the glossary page keeps for its section ids`);
     }
   }
+  problems.push(...checkAddresses({ entries, legacyAnchors, redirects, served }));
   return problems;
+}
+
+// An address that has been served keeps working: it is a page, or it redirects
+// to one. Neither list has a default, so a caller that forgets one is told
+// rather than passing with nothing checked.
+function checkAddresses({ entries, legacyAnchors, redirects, served }) {
+  if (!Array.isArray(served) || !served.length) return ['data/addresses-served.txt: missing or empty, so a page that disappears would go unnoticed'];
+  if (!redirects || typeof redirects !== 'object' || Array.isArray(redirects)) return ['data/redirects.json: not an object'];
+  const p = [];
+  const live = new Set(liveAddresses(entries));
+  const known = new Set(served);
+  for (const a of served) {
+    if (!ADDRESS.test(a)) p.push(`data/addresses-served.txt: ${JSON.stringify(a)} is not a /term/… or /section/… address`);
+    else if (!live.has(a) && !Object.hasOwn(redirects, a)) p.push(`${a} has been served and now has no page: map it to the page that replaces it in data/redirects.json`);
+  }
+  const all = Object.entries(redirects);
+  if (all.length > MAX_REDIRECTS) p.push(`data/redirects.json: ${all.length} entries; the most Cloudflare can apply is ${MAX_REDIRECTS}`);
+  for (const [from, to] of all) {
+    // Cloudflare redirects before it looks for a page, so a redirect from a live
+    // address would hide that page.
+    if (live.has(from)) p.push(`data/redirects.json: ${from} is a page, which the redirect would hide`);
+    else if (!known.has(from)) p.push(`data/redirects.json: ${JSON.stringify(from)} is not in data/addresses-served.txt`);
+    // A page, so never a second redirect: after another rename, every old
+    // address points straight at the current one.
+    if (!live.has(to)) p.push(`data/redirects.json: ${from} -> ${JSON.stringify(to)}, which is not a page`);
+    // The glossary page's own link to the entry, /#old, moves with it.
+    else if (from.startsWith('/term/') && to.startsWith('/term/') && legacyAnchors?.[from.slice(6)] !== to.slice(6)) {
+      p.push(`data/legacy-anchors.json: ${from} redirects to ${to}, so "${from.slice(6)}" should map to "${to.slice(6)}" here too`);
+    }
+  }
+  return p;
 }
 
 const readJson = (path, problems, label) => {
@@ -409,14 +452,16 @@ export function loadStore(root) {
   const unverified = lines(join(data, 'unverified.txt'));
   const unverifiedSnapshot = lines(join(data, 'unverified-snapshot.txt'));
   const legacyAnchors = readJson(join(data, 'legacy-anchors.json'), problems, 'data/legacy-anchors.json') ?? {};
+  const redirects = readJson(join(data, 'redirects.json'), problems, 'data/redirects.json') ?? {};
+  const served = lines(join(data, 'addresses-served.txt'));
   // A missing page is a problem, never an empty id list: the slug check would
   // pass on nothing, and the deploy would have no page at `/`.
   const index = join(root, 'site', 'index.html');
   let pageIds = [];
   if (existsSync(index)) pageIds = [...readFileSync(index, 'utf8').matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]);
   else problems.push('site/index.html is missing: the glossary page, whose ids no slug may reuse');
-  problems.push(...checkStore({ entries, sections, unverified, unverifiedSnapshot, legacyAnchors, pageIds }));
-  return { entries, sections, unverified, unverifiedSnapshot, legacyAnchors, pageIds, problems };
+  problems.push(...checkStore({ entries, sections, unverified, unverifiedSnapshot, legacyAnchors, pageIds, redirects, served }));
+  return { entries, sections, unverified, unverifiedSnapshot, legacyAnchors, pageIds, redirects, served, problems };
 }
 
 // terms.json: an array, as it always was, in section order and then by name.
@@ -474,6 +519,17 @@ export function renderCards(rows, sections) {
 export function renderLegacyAnchors(legacyAnchors, sections) {
   const former = sections.flatMap((s) => (s.formerly ?? []).map((id) => [id, s.slug]));
   return `${JSON.stringify({ ...legacyAnchors, ...Object.fromEntries(former) }, null, 2)}\n`;
+}
+
+// _redirects, which Cloudflare reads and does not serve: each old address to the
+// current one, in every spelling that reached the page. Cloudflare sends /x/ and
+// /x.html to /x only while x.html exists, so once it is gone they need lines of
+// their own. The fourth is the Markdown twin. 301 is written out because the default
+// is 302, which tells a search engine to keep the old address.
+export function renderRedirects(redirects) {
+  return ['# Generated from data/redirects.json.',
+    ...Object.entries(redirects).flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`, `${from}.html ${to} 301`, `${from}.md ${to}.md 301`]),
+  ].map((l) => `${l}\n`).join('');
 }
 
 // A value as Markdown text: every character Markdown would act on is written as
