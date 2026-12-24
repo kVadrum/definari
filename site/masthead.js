@@ -28,10 +28,12 @@ function draw() {
 
 function step(now) {
   frame = 0;
-  const dt = Math.min(now - last, 50);
+  // A frame can carry a time just before the event that asked for it.
+  const dt = Math.min(Math.max(now - last, 0), 50);
   last = now;
+  let still = false;
   if (crossing !== null) {
-    const t = Math.min((now - crossing) / CROSSING, 1);
+    const t = Math.min(Math.max((now - crossing) / CROSSING, 0), 1);
     const eased = t * t * (3 - 2 * t);
     light.x = survey.clientWidth * (0.02 + 0.6 * eased);
     light.y = survey.clientHeight * (0.7 - 0.25 * eased);
@@ -45,40 +47,33 @@ function step(now) {
       light.y += (aim.y - light.y) * near;
     }
     light.lit += ((aim ? 1 : 0) - light.lit) * (1 - Math.exp(-dt / FADE));
-    const still = aim ? Math.hypot(aim.x - light.x, aim.y - light.y) < 0.3 && light.lit > 0.995 : light.lit < 0.004;
-    if (still) {
-      if (!aim) light.lit = 0;
-      draw();
-      return;
-    }
+    still = aim ? Math.hypot(aim.x - light.x, aim.y - light.y) < 0.3 && light.lit > 0.995 : light.lit < 0.004;
+    if (still && !aim) light.lit = 0;
   }
   draw();
-  wake();
+  if (!still) frame = requestAnimationFrame(step);
 }
 
-function wake() {
-  if (!frame) frame = requestAnimationFrame(step);
-}
 function start() {
-  if (!frame) last = performance.now();
-  wake();
+  if (frame) return;
+  last = performance.now();
+  frame = requestAnimationFrame(step);
 }
 
 function follow(e) {
   if (!allowed.matches || e.pointerType === 'touch') return;
   const box = survey.getBoundingClientRect();
   const on = e.clientY < box.bottom && e.clientY >= box.top;
-  if (!on && !aim) return;
-  if (on) {
-    crossing = null;
-    const at = { x: e.clientX - box.left, y: e.clientY - box.top };
-    // Coming back after the light has gone out: it comes up where the pointer
-    // is, rather than crossing the picture to reach it.
-    if (!aim && light.lit < 0.05) Object.assign(light, at);
-    aim = at;
-  } else {
-    aim = null;
+  if (!on) {
+    if (aim) leave();
+    return;
   }
+  crossing = null;
+  const at = { x: e.clientX - box.left, y: e.clientY - box.top };
+  // Coming back after the light has gone out: it comes up where the pointer
+  // is, rather than crossing the picture to reach it.
+  if (!aim && light.lit < 0.05) Object.assign(light, at);
+  aim = at;
   start();
 }
 function leave() {

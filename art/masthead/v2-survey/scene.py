@@ -56,8 +56,9 @@ if LINES:
     off = f('ABSOLUTE', f('SUBTRACT', f('FRACT', f('MULTIPLY', z, G('lines', 6.5))), .5))
     # a line is as wide on a slope as on the flat, so its width in height follows the slope
     wide = f('MULTIPLY', f('SQRT', f('SUBTRACT', 1.0001, f('MULTIPLY', S.outputs[2], S.outputs[2]))), G('thin', .10))
-    line = f('MULTIPLY', ramp(off, f('ADD', wide, .012), f('MULTIPLY', wide, .35)), ramp(y, 46., 8., .12, 1.))
-    front = f('MULTIPLY', ramp(f('ABSOLUTE', f('SUBTRACT', edge, at)), .05, .012), ramp(y, 46., 8., .12, 1.))
+    far = ramp(y, 46., 8., .12, 1.)
+    line = f('MULTIPLY', ramp(off, f('ADD', wide, .012), f('MULTIPLY', wide, .35)), far)
+    front = f('MULTIPLY', ramp(f('ABSOLUTE', f('SUBTRACT', edge, at)), .05, .012), far)
     rgb = n.new('ShaderNodeCombineColor'); put(rgb.inputs[0], line); put(rgb.inputs[1], ramp(edge, at, at + G('spread', 9.))); put(rgb.inputs[2], front)
     e = n.new('ShaderNodeEmission'); l.new(rgb.outputs[0], e.inputs[0]); l.new(e.outputs[0], out.inputs[0])
 else:
