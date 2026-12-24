@@ -117,7 +117,12 @@ function entryNode(t, i, q) {
   return row;
 }
 
+// Every change to the search or the category redraws the list, so an unchanged
+// count means the reader has left the filter alone (flashTarget).
+let draws = 0;
+
 function render() {
+  draws++;
   const q = norm(searchEl.value);
   const visible = terms.filter((t) => matches(t, q));
 
@@ -269,8 +274,8 @@ const legacySlug = async (id) => {
 // same namespace and the rail links at them — those want the browser's own
 // fragment scroll, which honours their scroll-margin-top and parks the heading just
 // below the sticky bar. Centring them instead fought that landing. The browser
-// cannot do it on first load, when no section exists yet, nor for an old id it
-// cannot find, so in those two cases a section is scrolled to that same place.
+// cannot do it on first load, when no section exists yet, nor for an old id or a
+// filtered-out section it cannot find, so in those cases a section is scrolled to that same place.
 // There this function stands in for the browser's fragment navigation, which also
 // moves the keyboard's starting point to the target, so it does that half too.
 async function flashTarget({ instant = false } = {}) {
@@ -288,11 +293,12 @@ async function flashTarget({ instant = false } = {}) {
   // If the reader moves focus while the page loads or an old id is looked up
   // (typing in the search box, say), the landing leaves focus where they put it.
   let focusWas = instant ? document.body : document.activeElement;
-  const filterWas = `${activeCat} ${searchEl.value}`;
+  const drawsWas = draws;
   let target = document.getElementById(id);
   let standIn = instant;
   if (!target) {
-    const slug = await legacySlug(id);
+    const inGlossary = (key) => terms.some((t) => t.slug === key || sectionId(t.category) === key);
+    const slug = inGlossary(id) ? null : await legacySlug(id);
     // The lookup can take a round trip; if the visitor went elsewhere meanwhile,
     // their newer address wins and this late answer is dropped.
     if (location.hash.slice(1) !== raw) return;
@@ -301,9 +307,10 @@ async function flashTarget({ instant = false } = {}) {
     const find = () => (section ? results.querySelector(`.group[data-section="${section}"]`) : document.getElementById(to));
     target = find();
     // In the glossary but not on the page: the search or the category hides it.
-    // The reader asked for this address, so it wins over the filter, unless they
-    // have searched again since.
-    if (!target && filterWas === `${activeCat} ${searchEl.value}` && terms.some((t) => (section ? t.section === section : t.slug === to || sectionId(t.category) === to))) {
+    // The reader followed this link with the filter already on, so the link wins.
+    // A filter set since then wins instead, as does any filter on first load, since
+    // the link came before it.
+    if (!target && !instant && draws === drawsWas && (section ? terms.some((t) => t.section === section) : inGlossary(to))) {
       clearFilter();
       target = find();
       // A row that held focus was just redrawn, which leaves focus on the page.
