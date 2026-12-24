@@ -4,11 +4,11 @@
 // included, to that network.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { chmodSync, mkdirSync, mkdtempSync, readFileSync, realpathSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
+import { chmodSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, realpathSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { extname, join } from 'node:path';
 
-import { handler, headersFor, parseHeaders, route } from './serve.mjs';
+import { TYPES, handler, headersFor, parseHeaders, route } from './serve.mjs';
 
 function fixture() {
   const top = realpathSync(mkdtempSync(join(tmpdir(), 'definari-serve-')));
@@ -138,4 +138,10 @@ test('the dev server reads site/_headers as Cloudflare does for this site\'s two
   assert.match(Object.fromEntries(headersFor(rules, '/'))['Content-Security-Policy'] ?? '', /default-src 'self'/);
   assert.ok(names('/fonts/a.woff2').includes('Cache-Control'));
   assert.ok(!names('/term/alpha').includes('Cache-Control'), 'the fonts rule matched a page');
+});
+
+test('the dev server knows the type of every kind of file in site/', () => {
+  const kinds = new Set(readdirSync(new URL('../site', import.meta.url), { recursive: true }).map((f) => extname(f)).filter(Boolean));
+  assert.ok(kinds.has('.webp') && kinds.has('.woff2'), 'the walk missed the pictures or the fonts');
+  assert.deepEqual([...kinds].filter((k) => !TYPES[k]), []);
 });

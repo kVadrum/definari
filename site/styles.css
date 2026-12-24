@@ -229,16 +229,19 @@ a:hover {
    wherever the render was only backdrop, so --paper shows through unchanged.
    Below 68rem, the sheet's full measure, the dust would drift behind the
    definition and dim it, so the picture is left out and never downloaded.
+   Safari 16 has no unprefixed image-set(), so the 1x file is named first.
    Its size and its offset (its centre from the page's) are in rem, so with
    larger text it grows with the words instead of ending up under them. */
 @media screen and (min-width: 68rem) {
   .home {
+    background-image: url("./header-dark.webp");
     background-image: image-set(url("./header-dark.webp") 1x, url("./header-dark-2x.webp") 2x);
     background-repeat: no-repeat;
     background-position: calc(50% + 16.875rem) 0;
     background-size: 47.6875rem auto;
   }
   [data-theme="light"] .home {
+    background-image: url("./header-light.webp");
     background-image: image-set(url("./header-light.webp") 1x, url("./header-light-2x.webp") 2x);
   }
 }
