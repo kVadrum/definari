@@ -402,14 +402,14 @@ export function checkStore({ entries, sections, unverified, unverifiedSnapshot =
 // to one. Neither list has a default, so a caller that forgets one is told
 // rather than passing with nothing checked.
 function checkAddresses({ entries, legacyAnchors, redirects, served }) {
-  if (!Array.isArray(served) || !served.length) return ['data/addresses-served.txt: missing or empty, so a page that disappears would go unnoticed'];
+  if (!Array.isArray(served) || !served.length) return ['data/addresses-served.txt: missing or empty, so a page that disappears would go unnoticed: restore it from git'];
   if (!redirects || typeof redirects !== 'object' || Array.isArray(redirects)) return ['data/redirects.json: not an object'];
   const p = [];
   const live = new Set(liveAddresses(entries));
   const known = new Set(served);
   for (const a of served) {
     if (!ADDRESS.test(a)) p.push(`data/addresses-served.txt: ${JSON.stringify(a)} is not a /term/… or /section/… address`);
-    else if (!live.has(a) && !Object.hasOwn(redirects, a)) p.push(`${a} has been served and now has no page: map it to the page that replaces it in data/redirects.json`);
+    else if (!live.has(a) && !Object.hasOwn(redirects, a)) p.push(`${a} has been served and now has no page: map it to the page that replaces it in data/redirects.json, or delete its line in data/addresses-served.txt if it was never published`);
   }
   const all = Object.entries(redirects);
   if (all.length > MAX_REDIRECTS) p.push(`data/redirects.json: ${all.length} entries; the most Cloudflare can apply is ${MAX_REDIRECTS}`);

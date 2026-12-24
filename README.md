@@ -85,13 +85,13 @@ A later sense of a word already defined adds its scope to the slug: `<slug>-<sco
   That list only grows: deleting a line would let a rename pass with no `formerly`, so a removed line is a review stop.
   The page shows only sections that hold entries, so the tests refuse an empty section's id in the list and a section with entries whose id is missing from it: a new section's id joins the list in the commit that gives it its first entry, and a section that empties is removed, its id going into the `formerly` of the section its entries joined.
 - An address that has been published keeps working.
-  `data/addresses-served.txt` lists every term and section address there has been, and `npm run fmt` adds new ones.
+  `data/addresses-served.txt` lists every term and section address there has been, and `npm run fmt` adds new ones once the store has no problems.
   To rename or remove a page, map its old address to the page that replaces it in `data/redirects.json` (`"/term/old-name": "/term/new-name"`), and map the old slug in `data/legacy-anchors.json` too when both are terms.
   The build refuses a listed address that has neither a page nor a redirect, and a redirect that leads to anything but a page, so after a second rename every old address points at the current one.
   The list only grows: a removed line is a review stop, unless the address never reached `main`.
 
 Run `npm run fmt`, then `npm test`.
-The build refuses a store with any problem: a duplicate term or alias, a broken link, a published address that leads nowhere, a malformed or misnamed file, a slug the glossary page already uses as an id, or an entry that breaks the rules above.
+The build refuses a store with any problem: a duplicate term or alias, a broken link, a listed address that leads nowhere, a malformed or misnamed file, a slug the glossary page already uses as an id, or an entry that breaks the rules above.
 `terms.json` and `llms.txt` are generated at deploy and never committed, so the term files are the whole change, and CI runs the checks on every push.
 
 ## How it is built
