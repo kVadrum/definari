@@ -226,21 +226,24 @@ a:hover {
    words it is barely sketched. It is decoration, so it carries no text
    alternative, and it hangs behind the page rather than in it.
    The files are transparent wherever the ground shows. The picture is measured in
-   rem with the words, so larger text grows both, and it covers a wider window by
-   growing with it. ::before holds every contour line, coloured here and shown
+   rem with the words, so larger text grows both. It covers a wider window by
+   growing with it, but its box stays the masthead's height and its foot fades, so
+   it never runs behind the entries. ::before holds every contour line, coloured here and shown
    only where masthead.js says the light is; without the script it stays unlit.
    Safari 16 has no unprefixed image-set(), so the 1x file is named first. */
 .survey {
   display: none;
 }
-@media screen and (forced-colors: none) {
+@media screen {
   .survey {
     --picture: max(100%, 116.375rem) auto;
     display: block;
     position: absolute;
     z-index: -1;
     inset: 0 0 auto;
-    height: max(27.375rem, 23.523vw);
+    height: 27.375rem;
+    -webkit-mask-image: linear-gradient(#000 84%, transparent);
+    mask-image: linear-gradient(#000 84%, transparent);
     overflow: hidden;
     pointer-events: none;
     /* Below 68rem the words cover the whole width: a quieter, smaller file. */
@@ -250,7 +253,7 @@ a:hover {
     background-image: url("./survey-small-light.webp");
   }
 }
-@media screen and (forced-colors: none) and (min-width: 68rem) {
+@media screen and (min-width: 68rem) {
   .survey {
     background-image: url("./survey-dark.webp");
     background-image: image-set(url("./survey-dark.webp") 1x, url("./survey-dark-2x.webp") 2x);
@@ -262,12 +265,19 @@ a:hover {
     background-image: image-set(url("./survey-light.webp") 1x, url("./survey-light-2x.webp") 2x);
   }
 }
+/* Asked this way round, a browser that does not know the question (Safari 15)
+   shows the picture. */
+@media (forced-colors: active) {
+  .survey {
+    display: none;
+  }
+}
 /* Unmasked, the light would be a slab of indigo over the whole masthead, so it
    exists only where all of its mask does. A fallback declaration cannot do this:
    one that holds var() is not dropped by a browser that fails to read it.
    Safari 16 and Chrome before 120 keep the still picture. */
 @supports (mask-composite: intersect) and (mask-image: image-set(url("./survey-lines.webp") 1x)) {
-  @media screen and (forced-colors: none) and (min-width: 68rem) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  @media screen and (min-width: 68rem) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
     .survey::before {
       content: "";
       position: absolute;
@@ -358,6 +368,10 @@ a:hover {
   margin: 1.1rem 0 0;
   font-style: italic;
   font-size: 1.02rem;
+}
+/* --indigo-bright, the usual hover, is too faint over the picture in light. */
+.masthead__study a:hover {
+  color: var(--ink);
 }
 
 /* ───────────────────────────────  theme  ────────────────────────────── */

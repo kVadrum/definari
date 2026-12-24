@@ -15,7 +15,8 @@ const FOLLOW = 260; // ms for the light to close most of the gap to the pointer
 const FADE = 520;
 
 const light = { x: 0, y: 0, lit: 0 };
-let aim = null; // where the pointer is, or null when it is off the picture
+let pointer = null; // where the pointer last was in the window, or null when it has left
+let aim = null; // the same on the picture, or null when it is off it
 let crossing = null; // when the arrival light set out, or null
 let last = 0;
 let frame = 0;
@@ -61,29 +62,38 @@ function start() {
 }
 
 function follow(e) {
-  if (!allowed.matches || e.pointerType === 'touch') return;
+  if (e.pointerType === 'touch') return;
+  pointer = { x: e.clientX, y: e.clientY };
+  track();
+}
+// Also on scroll, which moves the picture under a pointer that is still.
+function track() {
+  if (!pointer || !allowed.matches) return;
   const box = survey.getBoundingClientRect();
-  const on = e.clientY < box.bottom && e.clientY >= box.top;
-  if (!on) {
-    if (aim) leave();
+  if (pointer.y < box.top || pointer.y >= box.bottom) {
+    if (aim) fade();
     return;
   }
   crossing = null;
-  const at = { x: e.clientX - box.left, y: e.clientY - box.top };
+  const at = { x: pointer.x - box.left, y: pointer.y - box.top };
   // Coming back after the light has gone out: it comes up where the pointer
   // is, rather than crossing the picture to reach it.
   if (!aim && light.lit < 0.05) Object.assign(light, at);
   aim = at;
   start();
 }
-function leave() {
+function fade() {
   aim = null;
   if (light.lit > 0) start();
 }
 
 if (survey) {
   addEventListener('pointermove', follow, { passive: true });
-  document.documentElement.addEventListener('pointerleave', leave);
+  addEventListener('scroll', track, { passive: true });
+  document.documentElement.addEventListener('pointerleave', () => {
+    pointer = null;
+    fade();
+  });
   allowed.addEventListener('change', () => {
     if (allowed.matches) return;
     aim = crossing = null;
