@@ -4,15 +4,34 @@
   "scope": null,
   "section": "language-models",
   "subsection": "model-classes",
-  "status": null,
-  "definition": "a model whose trained weights are published for anyone to download and run, usually under license terms. Not the same as open source, which also asks for the training code and a detailed account of the data.",
+  "status": "established",
+  "definition": "a model whose trained weights are published for anyone to download and run. Not the same as open source, which also asks for the training code and a detailed account of the data.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://opensource.org/ai/open-weights",
+      "title": "Open Weights: not quite what you've been told",
+      "publisher": "Open Source Initiative",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.21012",
+      "title": "International AI Safety Report 2026 (section 3.4, Open-weight models, and glossary)",
+      "publisher": "International AI Safety Report (Bengio, Clare, Prunkl, and others)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "parameters"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

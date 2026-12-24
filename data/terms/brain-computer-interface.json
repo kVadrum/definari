@@ -6,16 +6,35 @@
   "scope": null,
   "section": "neurotechnology",
   "subsection": "brain-computer-interfaces",
-  "status": null,
-  "definition": "a system that reads, and sometimes stimulates, brain activity so a person can control a device directly, such as moving a cursor or producing speech by thought.",
+  "status": "established",
+  "definition": "a system that measures a person's brain activity and translates it into output, such as commands that control an external device. A person with paralysis could use one to spell words on a computer screen, for example.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1016/B978-0-444-63934-9.00002-0",
+      "title": "Brain-computer interfaces: Definitions and principles",
+      "publisher": "Handbook of Clinical Neurology (Wolpaw, Millán, Ramsey)",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://www.gao.gov/products/gao-22-106118",
+      "title": "Science & Tech Spotlight: Brain-Computer Interfaces",
+      "publisher": "U.S. Government Accountability Office",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "electroencephalography",
     "electrocorticography"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

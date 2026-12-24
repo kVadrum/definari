@@ -4,11 +4,39 @@
   "scope": null,
   "section": "prompting",
   "subsection": "structured-output",
-  "status": null,
-  "definition": "constraining a model to emit valid JSON or a schema so results are machine-usable.",
+  "status": "established",
+  "definition": "model output in a set format that software can use directly, such as JSON matching a given schema, rather than free text. One way to enforce it is constrained decoding, which blocks invalid tokens during generation.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://ufal.mff.cuni.cz/~helcl/courses/npfl140/slides/2025/08-Zdenek.pdf",
+      "title": "How to get the model to do what we want: Structured outputs and their applications (NPFL140, lecture slides)",
+      "publisher": "Charles University (Zdeněk Kasner)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2501.10868v3",
+      "title": "JSONSchemaBench: A Rigorous Benchmark of Structured Outputs for Language Models",
+      "publisher": "arXiv (Geng et al.)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/langchain/structured-output",
+      "title": "Structured output",
+      "publisher": "LangChain documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "tool-calling"
   ],
@@ -16,5 +44,5 @@
     "structured-data"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

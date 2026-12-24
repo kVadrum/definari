@@ -6,11 +6,39 @@
   "scope": null,
   "section": "neural-networks",
   "subsection": "graph-other",
-  "status": null,
-  "definition": "an architecture that routes each token to a few specialized sub-networks, growing capacity without growing per-token compute.",
+  "status": "established",
+  "definition": "an architecture in which a gating network usually sends each input to only a few of many specialized sub-networks, called experts, so the model can grow in capacity without a proportional increase in computation.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.cs.cmu.edu/~mgormley/courses/10423-f25/slides/lecture16-moe.pdf",
+      "title": "Mixture of Experts (10-423/10-623 Generative AI, lecture 16)",
+      "publisher": "Carnegie Mellon University (Aran Nayebi, Matt Gormley)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1701.06538",
+      "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+      "publisher": "arXiv (Shazeer et al.)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2407.06204v2",
+      "title": "A Survey on Mixture of Experts",
+      "publisher": "arXiv (Cai et al.)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "transformer"
   ],
@@ -20,5 +48,5 @@
     "model-routing"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

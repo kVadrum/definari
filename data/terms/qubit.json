@@ -1,14 +1,44 @@
 {
   "term": "qubit",
-  "aliases": [],
+  "aliases": [
+    "quantum bit"
+  ],
   "scope": null,
   "section": "quantum-computing",
   "subsection": "quantum-foundations",
-  "status": null,
+  "status": "established",
   "definition": "the basic unit of quantum information. Unlike a bit, which is 0 or 1, a qubit can hold a weighted combination of both until it is measured.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.nist.gov/pml/quantum-measurement/quantum-networks-nist/quantum-networks-nist-glossary",
+      "title": "Quantum Networks at NIST: Glossary",
+      "publisher": "NIST",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://homepages.cwi.nl/~rdewolf/qcnotes.pdf",
+      "title": "Quantum Computing: Lecture Notes",
+      "publisher": "QuSoft, CWI and University of Amsterdam (Ronald de Wolf)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://uwaterloo.ca/institute-for-quantum-computing/quantum-101/quantum-101-glossary",
+      "title": "Quantum 101 Glossary",
+      "publisher": "University of Waterloo, Institute for Quantum Computing",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "quantum-computing",
     "superposition",
@@ -16,5 +46,5 @@
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

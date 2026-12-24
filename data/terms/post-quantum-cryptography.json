@@ -1,16 +1,45 @@
 {
   "term": "post-quantum cryptography",
   "aliases": [
-    "PQC"
+    "PQC",
+    "quantum-resistant cryptography"
   ],
   "scope": null,
   "section": "quantum-computing",
   "subsection": "communication-cryptography",
-  "status": null,
-  "definition": "encryption and signature methods built to withstand quantum computers, which could break RSA and elliptic-curve cryptography. The first standards were published in 2024.",
+  "status": "established",
+  "definition": "cryptographic methods, such as encryption and digital signatures, designed to be secure against both quantum and ordinary computers. A large enough quantum computer could break widely used public-key methods such as RSA and elliptic-curve cryptography.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2016/NIST.IR.8105.pdf",
+      "title": "Report on Post-Quantum Cryptography (NISTIR 8105)",
+      "publisher": "NIST",
+      "year": 2016,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://doi.org/10.1038/nature23461",
+      "title": "Post-quantum cryptography",
+      "publisher": "Nature (Bernstein, Lange)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://www.nist.gov/cybersecurity-and-privacy/what-post-quantum-cryptography",
+      "title": "What Is Post-Quantum Cryptography?",
+      "publisher": "NIST",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "harvest-now-decrypt-later"
   ],
@@ -18,5 +47,5 @@
     "quantum-key-distribution"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

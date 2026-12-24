@@ -4,11 +4,39 @@
   "scope": null,
   "section": "multimodal",
   "subsection": "world-models",
-  "status": null,
-  "definition": "a system that learns an internal simulation of an environment to predict outcomes and plan.",
+  "status": "contested",
+  "definition": "a system that learns an internal simulation of an environment, which can be used to predict outcomes and plan. Usage varies: some stress understanding how the world works, others predicting its future states.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.cs.cmu.edu/~mgormley/courses/10423-f25/slides/lecture26-world-models.pdf",
+      "title": "Interactive World Models (10-423/10-623/10-723 Generative AI, lecture 26)",
+      "publisher": "Carnegie Mellon University (Matt Gormley, Aran Nayebi)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1803.10122",
+      "title": "World Models",
+      "publisher": "arXiv (Ha, Schmidhuber)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2411.14499v4",
+      "title": "Understanding World or Predicting Future? A Comprehensive Survey of World Models",
+      "publisher": "arXiv (Ding, Zhang, Shang, Feng, Zhang, and others); ACM Computing Surveys",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "model-based-reinforcement-learning",
     "world-action-model",
@@ -16,5 +44,5 @@
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

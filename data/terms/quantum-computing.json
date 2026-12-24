@@ -4,11 +4,30 @@
   "scope": null,
   "section": "quantum-computing",
   "subsection": "quantum-foundations",
-  "status": null,
-  "definition": "computing with qubits, which use superposition and entanglement. For certain problems, such as simulating molecules or factoring large numbers, a large enough error-corrected quantum computer could reach results that classical computers cannot in practice.",
+  "status": "established",
+  "definition": "computing with qubits, which can be put into superpositions and entangled with each other. For certain problems, such as simulating molecules or factoring large numbers, a large, reliable quantum computer could be far faster than known methods on ordinary computers.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://homepages.cwi.nl/~rdewolf/qcnotes.pdf",
+      "title": "Quantum Computing: Lecture Notes",
+      "publisher": "QuSoft, CWI and University of Amsterdam (Ronald de Wolf)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://www.nist.gov/quantum-information-science/quantum-computing-explained",
+      "title": "Quantum Computing Explained",
+      "publisher": "NIST",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "qubit",
     "superposition",
@@ -17,5 +36,5 @@
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

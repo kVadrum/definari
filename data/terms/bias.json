@@ -4,11 +4,30 @@
   "scope": null,
   "section": "governance",
   "subsection": "responsible-ai-fairness",
-  "status": null,
-  "definition": "systematic skew in outputs that reflects skew in training data or design choices.",
+  "status": "established",
+  "definition": "systematic skew in an AI system's outputs, which can unfairly favor or disadvantage certain groups of people. It often arises from skewed training data or from choices made in the system's design.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1270.pdf",
+      "title": "Towards a Standard for Identifying and Managing Bias in Artificial Intelligence, NIST Special Publication 1270",
+      "publisher": "National Institute of Standards and Technology (Schwartz, Vassilev, Greene, Perine, Burt, Hall)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1908.09635",
+      "title": "A Survey on Bias and Fairness in Machine Learning",
+      "publisher": "arXiv (Mehrabi, Morstatter, Saxena, Lerman, Galstyan)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [],
   "distinct_from": [
     "bias-term",
@@ -16,5 +35,5 @@
     "selection-bias"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

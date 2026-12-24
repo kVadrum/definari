@@ -4,15 +4,34 @@
   "scope": null,
   "section": "language-models",
   "subsection": "model-classes",
-  "status": null,
-  "definition": "the largest, most capable models at the current edge of the field.",
+  "status": "contested",
+  "definition": "one of the most capable general-purpose AI models of its time, at the edge of what the field can do. Usage varies: some definitions cover only models whose capabilities could be dangerous enough to pose severe risks to public safety.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2307.03718",
+      "title": "Frontier AI Regulation: Managing Emerging Risks to Public Safety",
+      "publisher": "arXiv (Anderljung, Barnhart, Korinek, Leung, O'Keefe, Whittlestone, and others)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/frontier-ai-capabilities-and-risks-discussion-paper/frontier-ai-capabilities-and-risks-discussion-paper",
+      "title": "Frontier AI: capabilities and risks – discussion paper",
+      "publisher": "UK Department for Science, Innovation and Technology",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [],
   "distinct_from": [
     "foundation-model"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

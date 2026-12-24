@@ -4,15 +4,34 @@
   "scope": null,
   "section": "retrieval-memory",
   "subsection": "retrieval-augmented-generation",
-  "status": null,
+  "status": "established",
   "definition": "splitting documents into passages sized for embedding and retrieval.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture03.pdf",
+      "title": "RAG + Agents (CS 329Z: Engineering AI Agents, lecture 3)",
+      "publisher": "Stanford University (Diyi Yang)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2312.10997",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "publisher": "arXiv (Gao et al.)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "retrieval-augmented-generation"
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

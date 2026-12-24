@@ -4,11 +4,39 @@
   "scope": null,
   "section": "interpretability",
   "subsection": "explainability",
-  "status": null,
-  "definition": "research into understanding what a model has learned and why it behaves as it does.",
+  "status": "contested",
+  "definition": "the degree to which people can understand how a model works, including why it produces a given output or decision; also the research aimed at that understanding. Definitions vary, and the line between it and explainability is not settled.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://christophm.github.io/interpretable-ml-book/interpretability.html",
+      "title": "Interpretable Machine Learning, chapter 'Interpretability'",
+      "publisher": "Interpretable Machine Learning (open textbook, Molnar)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/1702.08608",
+      "title": "Towards A Rigorous Science of Interpretable Machine Learning",
+      "publisher": "arXiv (Doshi-Velez, Kim)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.21012",
+      "title": "International AI Safety Report 2026 (glossary, Interpretability)",
+      "publisher": "International AI Safety Report (Bengio, Clare, Prunkl, and others)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "mechanistic-interpretability",
     "intrinsic-interpretability"
@@ -17,5 +45,5 @@
     "explainability"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

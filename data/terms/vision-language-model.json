@@ -6,16 +6,44 @@
   "scope": null,
   "section": "multimodal",
   "subsection": "vision-language",
-  "status": null,
-  "definition": "a model trained on paired images and text so it can connect the two: describing an image, answering questions about it, or finding the pictures that match a written description.",
+  "status": "established",
+  "definition": "a model that works with images and text together, often trained on pairs of the two, so it can describe an image, answer questions about it, or find the pictures that match a written description.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.cs.cmu.edu/~07380/lectures/07380_F26_Lec18_Multimodal_Learning.pdf",
+      "title": "MultiModal Learning (07-380 AI and ML II, lecture 18)",
+      "publisher": "Carnegie Mellon University",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://www.mathworks.com/help/vision/vision-language-models.html",
+      "title": "Vision-Language Models",
+      "publisher": "MathWorks Computer Vision Toolbox documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.00685",
+      "title": "Vision-Language Models for Vision Tasks: A Survey",
+      "publisher": "arXiv (Zhang, Huang, Jin, Lu)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "multimodal",
     "vision-language-action-model"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

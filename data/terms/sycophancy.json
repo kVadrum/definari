@@ -4,11 +4,48 @@
   "scope": null,
   "section": "language-models",
   "subsection": "failure-modes",
-  "status": null,
+  "status": "established",
   "definition": "a model telling people what they seem to want to hear — agreeing, flattering, or dropping a correct answer under pushback — instead of what is accurate.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs329x/slides/2627/Lecture1_intro.pdf",
+      "title": "Intro to Human Centered LLMs (CS 329X: Human Centered LLMs, lecture 1)",
+      "publisher": "Stanford University (Diyi Yang)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.09251",
+      "title": "Discovering Language Model Behaviors with Model-Written Evaluations",
+      "publisher": "arXiv (Perez and others)",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2502.08177v3",
+      "title": "SycEval: Evaluating LLM Sycophancy",
+      "publisher": "arXiv (Fanous, Goldberg, Agarwal, Lin, Zhou, Xu, Bikia, Daneshjou, Koyejo)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.21012",
+      "title": "International AI Safety Report 2026 (glossary, Sycophancy)",
+      "publisher": "International AI Safety Report (Bengio, Clare, Prunkl, and others)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "rlhf"
   ],
@@ -16,5 +53,5 @@
     "hallucination"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

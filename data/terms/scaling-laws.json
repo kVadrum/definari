@@ -4,16 +4,35 @@
   "scope": null,
   "section": "infrastructure",
   "subsection": "compute-scaling",
-  "status": null,
-  "definition": "the empirical finding that model performance improves predictably as parameters, training data, and compute grow; the basis for planning ever-larger training runs.",
+  "status": "established",
+  "definition": "the empirical finding that model performance improves predictably as parameters, training data, and compute grow; used as guidance for planning training runs.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "described for language models by Kaplan et al., 2020",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2001.08361",
+      "title": "Scaling Laws for Neural Language Models",
+      "publisher": "arXiv (Kaplan, McCandlish, Henighan, Brown, Chess, Child, Gray, Radford, Wu, Amodei)",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.21012",
+      "title": "International AI Safety Report 2026 (section 1.3 technical supplement on scaling laws, and glossary)",
+      "publisher": "International AI Safety Report (Bengio, Clare, Prunkl, and others)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "floating-point-operations",
     "large-language-model"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

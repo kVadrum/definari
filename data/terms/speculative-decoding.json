@@ -4,15 +4,34 @@
   "scope": null,
   "section": "infrastructure",
   "subsection": "serving",
-  "status": null,
-  "definition": "a small, fast draft model guesses several tokens ahead and the large model checks them in one pass, keeping the ones it accepts. Generation gets faster and quality is unchanged, because the large model has the final say.",
+  "status": "established",
+  "definition": "a way to speed up text generation: a fast drafter, often a smaller model, guesses several tokens ahead and the main model checks them together, keeping those it accepts. The standard method leaves the main model's output probabilities unchanged.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "Leviathan et al., 2022",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2211.17192",
+      "title": "Fast Inference from Transformers via Speculative Decoding",
+      "publisher": "arXiv (Leviathan, Kalman, Matias)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2411.13157v2",
+      "title": "Closer Look at Efficient Inference Methods: A Survey of Speculative Decoding",
+      "publisher": "arXiv (Ryu, Kim)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "decoding"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

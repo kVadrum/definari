@@ -4,11 +4,39 @@
   "scope": null,
   "section": "retrieval-memory",
   "subsection": "agent-memory",
-  "status": null,
-  "definition": "mechanisms that let an agent persist and recall information across steps or sessions.",
+  "status": "established",
+  "definition": "mechanisms that let an AI agent store information and recall it later, within one session or across several.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://pages.cs.wisc.edu/~fredsala/cs639/slides/lecture25-agents-i.pdf",
+      "title": "Agents I (CS 639: Foundation Models, lecture slides)",
+      "publisher": "University of Wisconsin-Madison (Fred Sala)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2603.07670",
+      "title": "Memory for Autonomous LLM Agents: Mechanisms, Evaluation, and Emerging Frontiers",
+      "publisher": "arXiv (Du)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/concepts/memory",
+      "title": "Memory overview",
+      "publisher": "LangChain documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "context-engineering",
     "episodic-memory",
@@ -18,5 +46,5 @@
     "context-window"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-24"
 }

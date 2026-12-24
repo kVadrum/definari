@@ -4,11 +4,30 @@
   "scope": null,
   "section": "prompting",
   "subsection": "context-engineering",
-  "status": null,
-  "definition": "deciding everything a model sees at each step — instructions, retrieved documents, tool results, memory, history — and keeping it relevant within the context window. Prompt engineering, widened for agents.",
+  "status": "established",
+  "definition": "choosing what information a language model sees at each step, such as instructions, retrieved documents, tool definitions and stored memories, and fitting it within the context window. It is broader than prompt engineering, which designs the prompt alone.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Teaching/Large_Language_Models_and_Agents/FSS2026/IE685_LA_06_ContextEngineering.pdf",
+      "title": "Context Engineering (IE685 Large Language Models and Agents, lecture slides)",
+      "publisher": "University of Mannheim",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2507.13334",
+      "title": "A Survey of Context Engineering for Large Language Models",
+      "publisher": "arXiv (Mei et al.)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "context-window",
     "retrieval-augmented-generation",
@@ -18,5 +37,5 @@
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

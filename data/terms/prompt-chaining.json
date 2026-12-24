@@ -4,11 +4,30 @@
   "scope": null,
   "section": "prompting",
   "subsection": "techniques",
-  "status": null,
-  "definition": "splitting a complex task into a sequence of smaller prompts, each fed the output of the step before. Each step can be easier for the model to get right, and for a person to inspect, test, and fix.",
+  "status": "established",
+  "definition": "splitting a complex task into a sequence of prompts, with the output of each becoming input for the next. People can then test and debug the steps separately.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "Wu, Terry and Cai, 2021",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2110.01691",
+      "title": "AI Chains: Transparent and Controllable Human-AI Interaction by Chaining Large Language Model Prompts",
+      "publisher": "arXiv (Wu, Terry, Cai)",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2406.06608v6",
+      "title": "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques",
+      "publisher": "arXiv (Schulhoff et al.)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "task-decomposition",
     "least-to-most-prompting",
@@ -18,5 +37,5 @@
     "chain-of-thought"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }

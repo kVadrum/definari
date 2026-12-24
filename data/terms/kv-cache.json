@@ -1,14 +1,44 @@
 {
   "term": "KV cache",
-  "aliases": [],
+  "aliases": [
+    "key-value cache"
+  ],
   "scope": null,
   "section": "infrastructure",
   "subsection": "serving",
-  "status": null,
-  "definition": "stored attention keys and values for the tokens already processed, so each new token doesn't recompute the whole sequence. It grows with context length and takes a large share of inference memory.",
+  "status": "established",
+  "definition": "stored attention keys and values for the tokens already processed, so each new token doesn't recompute the whole sequence. It grows with context length and can take up a lot of inference memory.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://cmu-l3.github.io/anlp-spring2025/static_files/anlp-s2025-22-efficient-inference.pdf",
+      "title": "Efficient Inference (Advanced NLP, lecture 22)",
+      "publisher": "Carnegie Mellon University (Sean Welleck)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://huggingface.co/docs/transformers/cache_explanation",
+      "title": "Transformers documentation: How caching works",
+      "publisher": "Hugging Face Transformers documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.06180",
+      "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+      "publisher": "arXiv (Kwon, Li, Zhuang, Sheng, Zheng, Yu, Gonzalez, Zhang, Stoica)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-24",
+      "archived": null
+    }
+  ],
   "related": [
     "grouped-query-attention",
     "key",
@@ -18,5 +48,5 @@
     "prompt-caching"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-24"
 }
