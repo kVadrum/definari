@@ -68,7 +68,7 @@ A later sense of a word already defined adds its scope to the slug: `<slug>-<sco
   A subsection is a heading on that page: one past 60 entries is split into parts of at least five, and five or more entries that share a subject and fit nowhere get one of their own.
   An entry that fits none keeps `null` and is listed last.
 - `status` is `established`, `emerging`, `contested` or `historical`.
-- A verified entry has at least two sources, one of them primary: the paper that introduced the term, a standard or specification, a university course or textbook that defines it, or official documentation that defines it neutrally.
+- A verified entry has at least two sources, one of them primary: the paper that introduced the term, a standard or specification, a university course or textbook that defines it, official documentation that defines it neutrally, or the coiner's own account of the term, when an independent source credits them with it.
   The other is independent of it.
 - A paywalled journal article is cited by its DOI (`https://doi.org/…`), with the journal and the authors' surnames in `publisher` and its year in `year`.
 - `related` and `distinct_from` hold the slugs of other entries.
