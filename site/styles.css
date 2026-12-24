@@ -221,6 +221,28 @@ a:hover {
   padding: clamp(3rem, 9vw, 5rem) 0 clamp(2rem, 5vw, 2.75rem);
   border-bottom: 1px solid var(--rule);
 }
+/* The masthead's definition, pictured: a book fanned full circle, whole where
+   the hoop has bounded it, dust where it has not, and complete only in its
+   reflection. It is painted on the ground, not placed as an element, so it can
+   run past the edge of a small screen without widening the page, and it is
+   decoration, so it carries no text alternative. The files are transparent
+   wherever the render was only backdrop, so --paper shows through unchanged.
+   Below 68rem, the sheet's full measure, the dust would drift behind the
+   definition and dim it, so the picture is left out and never downloaded.
+   Its size and its offset (its centre from the page's) are in rem, so with
+   larger text it grows with the words instead of ending up under them. */
+@media screen and (min-width: 68rem) {
+  .home {
+    background-image: image-set(url("./header-dark.webp") 1x, url("./header-dark-2x.webp") 2x);
+    background-repeat: no-repeat;
+    background-position: calc(50% + 16.875rem) 0;
+    background-size: 47.6875rem auto;
+  }
+  [data-theme="light"] .home {
+    background-image: image-set(url("./header-light.webp") 1x, url("./header-light-2x.webp") 2x);
+  }
+}
+
 /* Up in the head margin, where a printed page carries its running head. The
    switch is about 8em wide and the page keeps 1.5em at each side, so below
    13em of screen (a phone with very large text: em in a media query follows
