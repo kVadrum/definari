@@ -89,6 +89,9 @@ function fade() {
 
 if (survey) {
   addEventListener('pointermove', follow, { passive: true });
+  // A wheel says where the pointer is too, so the light finds one that has not
+  // moved since the page loaded.
+  addEventListener('wheel', follow, { passive: true });
   addEventListener('scroll', track, { passive: true });
   document.documentElement.addEventListener('pointerleave', () => {
     pointer = null;

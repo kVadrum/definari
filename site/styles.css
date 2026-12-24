@@ -227,10 +227,13 @@ a:hover {
    alternative, and it hangs behind the page rather than in it.
    The files are transparent wherever the ground shows. The picture is measured in
    rem with the words, so larger text grows both. It covers a wider window by
-   growing with it, but its box stays the masthead's height and its foot fades, so
-   it never runs behind the entries. ::before holds every contour line, coloured here and shown
+   growing with it. Its box is the band around the masthead, whatever height the
+   words give that, and its foot fades out inside it. ::before holds every contour line, coloured here and shown
    only where masthead.js says the light is; without the script it stays unlit.
    Safari 16 has no unprefixed image-set(), so the 1x file is named first. */
+.band {
+  position: relative;
+}
 .survey {
   display: none;
 }
@@ -240,8 +243,7 @@ a:hover {
     display: block;
     position: absolute;
     z-index: -1;
-    inset: 0 0 auto;
-    height: 27.375rem;
+    inset: 0;
     -webkit-mask-image: linear-gradient(#000 84%, transparent);
     mask-image: linear-gradient(#000 84%, transparent);
     overflow: hidden;

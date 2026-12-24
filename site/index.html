@@ -78,37 +78,41 @@
   </head>
   <body>
     <a class="skip" href="#entries">Skip to the entries</a>
-    <div class="survey" aria-hidden="true"></div>
+
+    <div class="band">
+      <div class="survey" aria-hidden="true"></div>
+      <div class="sheet">
+        <header class="masthead">
+          <div class="theme" role="group" aria-label="Theme" hidden>
+            <button class="theme__choice" type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>
+            <button class="theme__choice" type="button" data-theme-choice="light" aria-pressed="false">Light</button>
+          </div>
+          <h1 class="wordmark">Definari</h1>
+
+          <!-- The masthead is set as an entry in its own glossary. -->
+          <p class="etym">
+            <span class="ipa">/deː.fiˈnaː.ri/</span>
+            <span class="pos">v.</span>
+            <span class="gloss">
+              from Latin <i>dēfīnīre</i> — to set bounds to a thing; to say where
+              it ends, and so what it is.
+            </span>
+          </p>
+
+          <p class="deck">
+            A plain-language, vendor-neutral glossary of artificial intelligence,
+            agentic engineering, and frontier technology. Written for people
+            learning the field — and for the agents reading along.
+          </p>
+
+          <p class="masthead__study">
+            <a href="./cards">Study the glossary as flash cards</a>
+          </p>
+        </header>
+      </div>
+    </div>
 
     <div class="sheet">
-      <header class="masthead">
-        <div class="theme" role="group" aria-label="Theme" hidden>
-          <button class="theme__choice" type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>
-          <button class="theme__choice" type="button" data-theme-choice="light" aria-pressed="false">Light</button>
-        </div>
-        <h1 class="wordmark">Definari</h1>
-
-        <!-- The masthead is set as an entry in its own glossary. -->
-        <p class="etym">
-          <span class="ipa">/deː.fiˈnaː.ri/</span>
-          <span class="pos">v.</span>
-          <span class="gloss">
-            from Latin <i>dēfīnīre</i> — to set bounds to a thing; to say where
-            it ends, and so what it is.
-          </span>
-        </p>
-
-        <p class="deck">
-          A plain-language, vendor-neutral glossary of artificial intelligence,
-          agentic engineering, and frontier technology. Written for people
-          learning the field — and for the agents reading along.
-        </p>
-
-        <p class="masthead__study">
-          <a href="./cards">Study the glossary as flash cards</a>
-        </p>
-      </header>
-
       <div class="controls">
         <div class="controls__inner">
           <form class="find" id="find" role="search">
