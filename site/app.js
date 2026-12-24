@@ -117,12 +117,7 @@ function entryNode(t, i, q) {
   return row;
 }
 
-// Every change to the search or the category redraws the list, so an unchanged
-// count means the reader has left the filter alone (flashTarget).
-let draws = 0;
-
 function render() {
-  draws++;
   const q = norm(searchEl.value);
   const visible = terms.filter((t) => matches(t, q));
 
@@ -189,6 +184,7 @@ function renderCats() {
 
     btn.addEventListener('click', () => {
       activeCat = c;
+      filterIsNewer = true;
       // The spot Escape would restore belongs to a list this click just replaced.
       readingAt = null;
       for (const b of catsEl.children) b.setAttribute('aria-pressed', String(b === btn));
@@ -250,6 +246,11 @@ function observeSections() {
   for (const sec of results.querySelectorAll('.group')) observer.observe(sec);
 }
 
+// Which came last, the search and category or the address: when the two disagree
+// about what to show, the later one wins. A search already in the box when this
+// runs was typed while the page loaded, so it counts as later than the address.
+let filterIsNewer = searchEl.value !== '';
+
 function clearFilter() {
   activeCat = 'All';
   searchEl.value = '';
@@ -293,7 +294,6 @@ async function flashTarget({ instant = false } = {}) {
   // If the reader moves focus while the page loads or an old id is looked up
   // (typing in the search box, say), the landing leaves focus where they put it.
   let focusWas = instant ? document.body : document.activeElement;
-  const drawsWas = draws;
   let target = document.getElementById(id);
   let standIn = instant;
   if (!target) {
@@ -307,10 +307,7 @@ async function flashTarget({ instant = false } = {}) {
     const find = () => (section ? results.querySelector(`.group[data-section="${section}"]`) : document.getElementById(to));
     target = find();
     // In the glossary but not on the page: the search or the category hides it.
-    // The reader followed this link with the filter already on, so the link wins.
-    // A filter set since then wins instead, as does any filter on first load, since
-    // the link came before it.
-    if (!target && !instant && draws === drawsWas && (section ? terms.some((t) => t.section === section) : inGlossary(to))) {
+    if (!target && !filterIsNewer && (section ? terms.some((t) => t.section === section) : inGlossary(to))) {
       clearFilter();
       target = find();
       // A row that held focus was just redrawn, which leaves focus on the page.
@@ -362,6 +359,7 @@ function startMatchesUnderBar() {
 let readingAt = null;
 
 searchEl.addEventListener('input', () => {
+  filterIsNewer = true;
   // An emptied field ends the search however it was emptied, as Escape does, so
   // a spot remembered for an abandoned search is never restored by a later one.
   if (searchEl.value === '') {
@@ -393,6 +391,7 @@ addEventListener('keydown', (e) => {
     searchEl.focus();
     searchEl.select();
   } else if (e.key === 'Escape' && typing) {
+    filterIsNewer = true;
     searchEl.value = '';
     render();
     searchEl.blur();
@@ -442,7 +441,10 @@ addEventListener('keydown', (e) => {
   scrollTo({ top: pagingTo, behavior: e.repeat ? 'instant' : 'auto' });
 });
 
-addEventListener('hashchange', () => flashTarget());
+addEventListener('hashchange', () => {
+  filterIsNewer = false;
+  flashTarget();
+});
 
 // Filled before the fetch, so the colophon names the release even when the
 // glossary fails to load. The span stays hidden without JS rather than show a
