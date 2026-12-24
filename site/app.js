@@ -245,6 +245,14 @@ function observeSections() {
   for (const sec of results.querySelectorAll('.group')) observer.observe(sec);
 }
 
+function clearFilter() {
+  activeCat = 'All';
+  searchEl.value = '';
+  readingAt = null;
+  for (const b of catsEl.children) b.setAttribute('aria-pressed', String(b.title === activeCat));
+  render();
+}
+
 // Links shared before entries had slugs used ids built from the headword as it
 // was then ("#artificial-intelligence-ai"), and sections had other names before
 // Release B ("#section-large-language-models"). legacy-anchors.json maps an old
@@ -279,7 +287,8 @@ async function flashTarget({ instant = false } = {}) {
   // What held focus as this navigation began; on first load, the page itself.
   // If the reader moves focus while the page loads or an old id is looked up
   // (typing in the search box, say), the landing leaves focus where they put it.
-  const focusWas = instant ? document.body : document.activeElement;
+  let focusWas = instant ? document.body : document.activeElement;
+  const filterWas = `${activeCat} ${searchEl.value}`;
   let target = document.getElementById(id);
   let standIn = instant;
   if (!target) {
@@ -288,7 +297,18 @@ async function flashTarget({ instant = false } = {}) {
     // their newer address wins and this late answer is dropped.
     if (location.hash.slice(1) !== raw) return;
     const section = id.startsWith('section-') ? slug : slug?.match(/^section-(.+)$/)?.[1];
-    target = section ? results.querySelector(`.group[data-section="${section}"]`) : slug && document.getElementById(slug);
+    const to = slug ?? id;
+    const find = () => (section ? results.querySelector(`.group[data-section="${section}"]`) : document.getElementById(to));
+    target = find();
+    // In the glossary but not on the page: the search or the category hides it.
+    // The reader asked for this address, so it wins over the filter, unless they
+    // have searched again since.
+    if (!target && filterWas === `${activeCat} ${searchEl.value}` && terms.some((t) => (section ? t.section === section : t.slug === to || sectionId(t.category) === to))) {
+      clearFilter();
+      target = find();
+      // A row that held focus was just redrawn, which leaves focus on the page.
+      if (!focusWas.isConnected) focusWas = document.body;
+    }
     // Rewrite the address, so a copied link from here on is the current one.
     if (target) history.replaceState(null, '', `#${target.id}`);
     standIn = true;

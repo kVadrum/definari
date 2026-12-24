@@ -62,6 +62,8 @@ export const slugify = (text) => text
   .replace(/^-+|-+$/g, '');
 
 const SLUG = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+// A pattern reads 123 as "123", so a number in the JSON would pass it alone.
+const isSlug = (s) => typeof s === 'string' && SLUG.test(s);
 
 // The addresses the store gives pages to: one per entry, and one per section
 // that holds an entry. Each has a Markdown twin at the same address plus .md.
@@ -254,7 +256,7 @@ function checkSections(sections) {
   const seen = new Set();
   const formerly = new Map();
   for (const s of sections) {
-    if (!s || !SLUG.test(s.slug ?? '') || !isText(s.name) || !Array.isArray(s.subsections)) {
+    if (!s || !isSlug(s.slug) || !isText(s.name) || !Array.isArray(s.subsections)) {
       p.push(`data/sections.json: malformed section ${JSON.stringify(s?.slug ?? s)}`);
       continue;
     }
@@ -267,7 +269,7 @@ function checkSections(sections) {
     seen.add(fold(s.name));
     const subs = new Set();
     for (const sub of s.subsections) {
-      if (!sub || !SLUG.test(sub.slug ?? '') || !isText(sub.name)) p.push(`data/sections.json: malformed subsection in ${s.slug}`);
+      if (!sub || !isSlug(sub.slug) || !isText(sub.name)) p.push(`data/sections.json: malformed subsection in ${s.slug}`);
       else if (subs.has(sub.slug)) p.push(`data/sections.json: subsection ${s.slug}/${sub.slug} is listed twice`);
       else subs.add(sub.slug);
     }
@@ -276,7 +278,7 @@ function checkSections(sections) {
     if (s.formerly === undefined) continue;
     if (!Array.isArray(s.formerly)) { p.push(`data/sections.json: ${s.slug}.formerly is not a list`); continue; }
     for (const id of s.formerly) {
-      if (typeof id !== 'string' || !id.startsWith('section-') || !SLUG.test(id)) p.push(`data/sections.json: ${s.slug}.formerly holds ${JSON.stringify(id)}, which is not a "section-…" id`);
+      if (!isSlug(id) || !id.startsWith('section-')) p.push(`data/sections.json: ${s.slug}.formerly holds ${JSON.stringify(id)}, which is not a "section-…" id`);
       else if (formerly.has(id)) p.push(`data/sections.json: #${id} is listed as a former id of ${formerly.get(id)} and of ${s.slug}`);
       else formerly.set(id, s.slug);
     }

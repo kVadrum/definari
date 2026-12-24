@@ -294,6 +294,8 @@ test('each rule rejects the case that breaks it', () => {
     ['a redirect to another redirect', (s) => { renamed(s); s.served.push('/term/older'); s.redirects['/term/older'] = '/term/old'; }, /\/term\/older -> "\/term\/old", which is not a page/],
     ['a redirect whose old #link is not mapped', (s) => { renamed(s); delete s.legacyAnchors.old; }, /legacy-anchors\.json: \/term\/old redirects to \/term\/alpha/],
     ['more redirects than Cloudflare applies', (s) => { for (let i = 0; i <= MAX_REDIRECTS; i++) s.redirects[`/term/x${i}`] = '/term/alpha'; }, /334 entries; the most Cloudflare can apply is 333/],
+    ['a section slug that is a number', (s) => { s.sections[0].slug = 123; }, /malformed section 123/],
+    ['a subsection slug that is a number', (s) => { s.sections[0].subsections = [{ slug: 123, name: 'Numbers' }]; }, /malformed subsection in letters/],
     ['a section with no subsection list', (s) => { delete s.sections[0].subsections; }, /malformed section "letters"/],
   ];
   for (const [why, mutate, want] of cases) {
