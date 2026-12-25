@@ -1,0 +1,44 @@
+{
+  "term": "adapter",
+  "aliases": [],
+  "scope": null,
+  "section": "training",
+  "subsection": "fine-tuning",
+  "status": "established",
+  "definition": "a small trainable module added to a pretrained neural network to adapt it to a task while the original weights stay frozen. The word is also used for other small sets of added weights, such as those of low-rank adaptation.",
+  "note": null,
+  "origin": "Houlsby et al., 2019, for language models, building on the adapter modules of Rebuffi et al., 2017",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/1902.00751",
+      "title": "Parameter-Efficient Transfer Learning for NLP",
+      "publisher": "ICML 2019, via arXiv (Houlsby, Giurgiu, Jastrzebski, et al.)",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.15647",
+      "title": "Scaling Down to Scale Up: A Guide to Parameter-Efficient Fine-Tuning",
+      "publisher": "arXiv (Lialin, Deshpande, Yao, Rumshisky)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://huggingface.co/docs/peft/main/en/conceptual_guides/adapter",
+      "title": "Adapters (PEFT documentation)",
+      "publisher": "Hugging Face",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-25",
+  "verified": "2026-12-25"
+}

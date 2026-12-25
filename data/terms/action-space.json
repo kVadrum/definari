@@ -1,0 +1,44 @@
+{
+  "term": "action space",
+  "aliases": [],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "fundamentals",
+  "status": "established",
+  "definition": "the set of all actions an agent can take in its environment, which may differ from one state to another. It can be discrete, as in a board game, or continuous, as in controlling a robot.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning/main/3%20-%20Chapter%201%20Basic%20Concepts.pdf",
+      "title": "Mathematical Foundations of Reinforcement Learning, Chapter 1: Basic Concepts",
+      "publisher": "Shiyu Zhao (Westlake University), author-hosted textbook",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+      "title": "Part 1: Key Concepts in RL",
+      "publisher": "Spinning Up in Deep RL (educational documentation)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2308.11432",
+      "title": "A Survey on Large Language Model based Autonomous Agents",
+      "publisher": "arXiv (Wang et al., Renmin University of China)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-25",
+  "verified": "2026-12-25"
+}

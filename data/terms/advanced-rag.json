@@ -1,0 +1,44 @@
+{
+  "term": "advanced RAG",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "retrieval-augmented-generation",
+  "status": "established",
+  "definition": "retrieval-augmented generation that adds steps before and after retrieval to improve results, such as better indexing or query rewriting beforehand and reranking or condensing the retrieved passages afterward, while still following a fixed sequence.",
+  "note": null,
+  "origin": "Gao et al., 2023, as the second of three RAG paradigms",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2312.10997",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "publisher": "arXiv (Gao, Xiong, Gao, Jia, Pan, Bi, Dai, Sun, Wang, Wang)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://harvard-iacs.github.io/2025-E115/assets/lectures/lecture8/L08-LLM2.pdf",
+      "title": "Lecture 8: LLM-2 (AC215 lecture slides)",
+      "publisher": "Harvard University (Protopapas)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.09136",
+      "title": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
+      "publisher": "arXiv (Singh, Ehtesham, Kumar, Talaei Khoei, Vasilakos)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-25",
+  "verified": "2026-12-25"
+}

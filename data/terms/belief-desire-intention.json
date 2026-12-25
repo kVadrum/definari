@@ -1,0 +1,37 @@
+{
+  "term": "belief-desire-intention",
+  "aliases": [
+    "BDI"
+  ],
+  "scope": null,
+  "section": "agents",
+  "subsection": "agent-loop",
+  "status": "established",
+  "definition": "a design for software agents built on three kinds of internal state: beliefs, what the agent takes to be true about its environment; desires, the objectives it would like to achieve; and intentions, the course of action it has chosen.",
+  "note": null,
+  "origin": "described for software agents by Rao and Georgeff, 1995; the three states follow Michael Bratman's theory, 1987",
+  "sources": [
+    {
+      "url": "https://cdn.aaai.org/ICMAS/1995/ICMAS95-042.pdf",
+      "title": "BDI Agents: From Theory to Practice",
+      "publisher": "Proceedings of the First International Conference on Multiagent Systems, AAAI (Rao, Georgeff)",
+      "year": 1995,
+      "kind": "primary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2511.17162",
+      "title": "The Belief-Desire-Intention Ontology for modelling mental reality and agency",
+      "publisher": "arXiv (Zuppiroli et al.)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-25",
+  "verified": "2026-12-25"
+}

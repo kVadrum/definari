@@ -1,0 +1,44 @@
+{
+  "term": "procedural memory",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "agent-memory",
+  "status": "established",
+  "definition": "in AI agents, stored knowledge of how to do things, such as skills, rules or routines, rather than facts or past events. It can sit in the model's weights, the agent's code or its instructions.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2309.02427",
+      "title": "Cognitive Architectures for Language Agents",
+      "publisher": "Transactions on Machine Learning Research, via arXiv (Sumers, Yao, Narasimhan, Griffiths)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/agent",
+      "title": "Machine Learning Glossary: Agents",
+      "publisher": "Google for Developers, reference glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/concepts/memory",
+      "title": "Memory overview",
+      "publisher": "LangChain documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-25",
+  "verified": "2026-12-25"
+}

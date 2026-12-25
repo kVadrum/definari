@@ -23,6 +23,8 @@
 /term/abduction
 /term/ablation
 /term/accuracy
+/term/action
+/term/action-space
 /term/activation-function
 /term/activation-patching
 /term/active-learning
@@ -30,16 +32,20 @@
 /term/adagrad
 /term/adam-optimizer
 /term/adamw
+/term/adapter
 /term/adaptive-learning-rate
+/term/advanced-rag
 /term/adversarial-example
 /term/adversarial-loss
 /term/agent
+/term/agent-architecture
 /term/agent-harness
 /term/agent-memory
 /term/agent2agent-protocol
 /term/agentic
 /term/agentic-engineering
 /term/agentic-offensive-framework
+/term/agentic-rag
 /term/agents-md
 /term/agglomerative-clustering
 /term/ai-accelerator
@@ -79,6 +85,7 @@
 /term/bayesian-optimization
 /term/bayesian-statistics
 /term/beam-search
+/term/belief-desire-intention
 /term/benchmark
 /term/bernoulli-distribution
 /term/bert
@@ -117,6 +124,7 @@
 /term/coherence
 /term/collaborative-filtering
 /term/combinatorial-optimization
+/term/communication-topology
 /term/computation-graph
 /term/computational-linguistics
 /term/computer-use-agent
@@ -133,6 +141,7 @@
 /term/constitutional-ai
 /term/constrained-optimization
 /term/context
+/term/context-compression
 /term/context-engineering
 /term/context-window
 /term/contextual-bandit
@@ -142,6 +151,7 @@
 /term/contrastive-divergence
 /term/contrastive-learning
 /term/controllability
+/term/conversational-agent
 /term/convex-optimization
 /term/convexity
 /term/convolution
@@ -253,6 +263,7 @@
 /term/feature-vector
 /term/feature-visualization
 /term/federated-learning
+/term/feedback
 /term/feedback-loop
 /term/feedforward-neural-network
 /term/few-shot-learning
@@ -324,6 +335,7 @@
 /term/indirect-prompt-injection
 /term/induction-head
 /term/inference
+/term/information-retrieval
 /term/information-theory
 /term/inner-alignment
 /term/instance-segmentation
@@ -382,6 +394,7 @@
 /term/logit-lens
 /term/logits
 /term/long-short-term-memory
+/term/long-term-memory
 /term/loop-engineering
 /term/loopy-belief-propagation
 /term/loss-function
@@ -442,6 +455,7 @@
 /term/mutual-information
 /term/n-gram
 /term/naive-bayes
+/term/naive-rag
 /term/named-entity-recognition
 /term/nat
 /term/natural-language-autoencoder
@@ -523,6 +537,8 @@
 /term/probability-density-function
 /term/probability-distribution
 /term/probing
+/term/procedural-memory
+/term/program-aided-language-model
 /term/program-synthesis
 /term/prompt
 /term/prompt-based-learning
@@ -632,6 +648,7 @@
 /term/speculative-decoding
 /term/standard-deviation
 /term/standardization
+/term/state
 /term/state-space-model
 /term/stationary-distribution
 /term/statistical-learning-theory

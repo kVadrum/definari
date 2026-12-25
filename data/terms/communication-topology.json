@@ -1,0 +1,46 @@
+{
+  "term": "communication topology",
+  "aliases": [
+    "communication structure"
+  ],
+  "scope": null,
+  "section": "agents",
+  "subsection": "multi-agent-systems",
+  "status": "established",
+  "definition": "in a multi-agent system, the pattern of which agents can exchange messages with which others. Messages may pass through a central agent, directly between peers, or along the levels of a hierarchy, for example.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://fbullo.github.io/dcrn/pdfs/DCRN-BulloCortesMartinez-chapter3.pdf",
+      "title": "Distributed Control of Robotic Networks, Chapter 3: Robotic network models and complexity notions",
+      "publisher": "Francesco Bullo, Jorge Cortés and Sonia Martínez, author-hosted textbook draft",
+      "year": 2009,
+      "kind": "primary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2402.01680",
+      "title": "Large Language Model based Multi-Agents: A Survey of Progress and Challenges",
+      "publisher": "arXiv (Guo et al.)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2505.23352",
+      "title": "Understanding the Information Propagation Effects of Communication Topologies in LLM-based Multi-Agent Systems",
+      "publisher": "arXiv (Shen, Liu, et al.)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-25",
+  "verified": "2026-12-25"
+}

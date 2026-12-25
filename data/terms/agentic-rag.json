@@ -1,0 +1,46 @@
+{
+  "term": "agentic RAG",
+  "aliases": [
+    "agentic retrieval-augmented generation"
+  ],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "retrieval-augmented-generation",
+  "status": "established",
+  "definition": "retrieval-augmented generation in which an AI agent controls the retrieval, deciding whether to search, what query to issue and whether the results are good enough, and repeating as needed, instead of following one fixed retrieve-then-answer pass.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture03.pdf",
+      "title": "RAG + Agents (CS 329Z: Engineering AI Agents, lecture 3 slides)",
+      "publisher": "Stanford University (Yang)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.09136",
+      "title": "Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG",
+      "publisher": "arXiv (Singh, Ehtesham, Kumar, Talaei Khoei, Vasilakos)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://harvard-iacs.github.io/2025-E115/assets/lectures/lecture8/L08_Agents.pdf",
+      "title": "Agents (E115 lecture 8 slides)",
+      "publisher": "Harvard University (Protopapas)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-25",
+  "verified": "2026-12-25"
+}

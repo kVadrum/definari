@@ -1,0 +1,44 @@
+{
+  "term": "action",
+  "aliases": [],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "fundamentals",
+  "status": "established",
+  "definition": "something an agent chooses to do at a step, such as moving a game piece or opening a web page, which can change its environment. In language-model agents it can also be internal, such as retrieving a memory.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/archive/cs/cs234/cs234.1224/CS234Win2019/slides/lnotes_intro.pdf",
+      "title": "CS234 lecture notes: Introduction to Reinforcement Learning",
+      "publisher": "Stanford University, course notes",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+      "title": "Part 1: Key Concepts in RL",
+      "publisher": "OpenAI Spinning Up documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.02427",
+      "title": "Cognitive Architectures for Language Agents",
+      "publisher": "Transactions on Machine Learning Research, via arXiv (Sumers, Yao, Narasimhan, Griffiths)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-25",
+  "verified": "2026-12-25"
+}

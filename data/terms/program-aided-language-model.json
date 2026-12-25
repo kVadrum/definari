@@ -1,0 +1,37 @@
+{
+  "term": "program-aided language model",
+  "aliases": [
+    "PAL"
+  ],
+  "scope": null,
+  "section": "prompting",
+  "subsection": "techniques",
+  "status": "established",
+  "definition": "a technique in which a language model turns a problem stated in natural language into a program, which serves as its reasoning steps, and an interpreter runs the program to produce the answer.",
+  "note": null,
+  "origin": "Gao et al., 2022",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2211.10435",
+      "title": "PAL: Program-aided Language Models",
+      "publisher": "arXiv (Gao, Madaan, Zhou, et al., Carnegie Mellon University)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2406.06608",
+      "title": "The Prompt Report: A Systematic Survey of Prompting Techniques",
+      "publisher": "arXiv (Schulhoff et al.)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-25",
+  "verified": "2026-12-25"
+}

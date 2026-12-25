@@ -1,0 +1,53 @@
+{
+  "term": "long-term memory",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "agent-memory",
+  "status": "established",
+  "definition": "in AI agents, information kept outside the model's context window, such as past events and accumulated knowledge, that the agent can retrieve when needed. It can persist across separate conversations or sessions.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2311.13148",
+      "title": "Towards Responsible Generative AI: A Reference Architecture for Designing Foundation Model based Agents",
+      "publisher": "arXiv (Lu, Zhu, Xu, Xing, Harrer, Whittle; Data61, CSIRO)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.11432",
+      "title": "A Survey on Large Language Model based Autonomous Agents",
+      "publisher": "Frontiers of Computer Science, via arXiv (Wang, Ma, Feng, et al.)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.02427",
+      "title": "Cognitive Architectures for Language Agents",
+      "publisher": "Transactions on Machine Learning Research, via arXiv (Sumers, Yao, Narasimhan, Griffiths)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/concepts/memory",
+      "title": "Memory overview",
+      "publisher": "LangChain documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-25",
+  "verified": "2026-12-25"
+}

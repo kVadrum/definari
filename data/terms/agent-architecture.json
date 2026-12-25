@@ -1,0 +1,35 @@
+{
+  "term": "agent architecture",
+  "aliases": [],
+  "scope": null,
+  "section": "agents",
+  "subsection": "agent-loop",
+  "status": "established",
+  "definition": "the design of an agent: the modules it is built from, such as memory, planning and action modules, and how data and control pass between them to turn what it perceives into what it does.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.ox.ac.uk/people/michael.wooldridge/pubs/imas/distrib/2up/lect03-2up.pdf",
+      "title": "Chapter 3: Deductive Reasoning Agents (author's slides for An Introduction to MultiAgent Systems, 2nd edition)",
+      "publisher": "Michael Wooldridge, author-hosted at the University of Oxford",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2308.11432",
+      "title": "A Survey on Large Language Model based Autonomous Agents",
+      "publisher": "arXiv (Wang et al., Renmin University of China)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-25",
+  "verified": "2026-12-25"
+}

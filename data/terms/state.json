@@ -1,0 +1,44 @@
+{
+  "term": "state",
+  "aliases": [],
+  "scope": null,
+  "section": "reinforcement-learning",
+  "subsection": "fundamentals",
+  "status": "established",
+  "definition": "in AI planning and reinforcement learning, a description of the situation an agent is in at one moment, with the information needed to predict what its actions do. An agent may see only part of it, called an observation.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://artint.info/3e/html/ArtInt3e.Ch3.S2.html",
+      "title": "Artificial Intelligence: Foundations of Computational Agents, 3rd edition, 3.2 State Spaces",
+      "publisher": "Cambridge University Press / artint.info (Poole, Mackworth)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://spinningup.openai.com/en/latest/spinningup/rl_intro.html",
+      "title": "Part 1: Key Concepts in RL",
+      "publisher": "Spinning Up in Deep RL (educational documentation)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning/main/3%20-%20Chapter%201%20Basic%20Concepts.pdf",
+      "title": "Mathematical Foundations of Reinforcement Learning, Chapter 1: Basic Concepts",
+      "publisher": "Shiyu Zhao (Westlake University), author-hosted textbook",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-25",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-25",
+  "verified": "2026-12-25"
+}
