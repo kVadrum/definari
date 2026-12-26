@@ -4,11 +4,30 @@
   "scope": null,
   "section": "retrieval-memory",
   "subsection": "search-indexing",
-  "status": null,
-  "definition": "combining keyword search (exact names, codes, rare terms) with semantic search (meaning) and merging the results; for retrieval it usually beats either alone.",
+  "status": "established",
+  "definition": "combining keyword search (exact names, codes, rare terms) with semantic search (meaning) and merging the results; it can retrieve better results than either alone.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs329z/slides/lecture03.pdf",
+      "title": "CS 329Z: Engineering AI Agents, Lecture 3: RAG + Agents",
+      "publisher": "Stanford University (Diyi Yang)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.11934",
+      "title": "An Analysis of Fusion Functions for Hybrid Retrieval",
+      "publisher": "arXiv / ACM Transactions on Information Systems (Bruch, Gai, Ingber)",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "semantic-search",
     "bm25",
@@ -16,5 +35,5 @@
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

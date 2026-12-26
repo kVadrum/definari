@@ -6,11 +6,39 @@
   "scope": null,
   "section": "safety-alignment",
   "subsection": "advanced-ai-concepts",
-  "status": null,
-  "definition": "a hypothetical AI that matches or exceeds human ability across most cognitive tasks. There is no agreed definition or test, and the term is used inconsistently.",
+  "status": "contested",
+  "definition": "a hypothetical AI that matches or exceeds human ability across all or nearly all cognitive tasks. There is no agreed definition, and the term is used inconsistently.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "used by Gubrud, 1997",
+  "sources": [
+    {
+      "url": "https://legacy.foresight.org/Conferences/MNT05/Papers/Gubrud/index.html",
+      "title": "Nanotechnology and International Security (Fifth Foresight Conference on Molecular Nanotechnology)",
+      "publisher": "Foresight Institute (Mark Gubrud)",
+      "year": 1997,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.21012",
+      "title": "International AI Safety Report 2026 (glossary, Artificial general intelligence)",
+      "publisher": "International AI Safety Report (Bengio, Clare, Prunkl, and others)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://perryworldhouse.upenn.edu/app/uploads/2025/09/The-Artificial-General-Intelligence-Race-and-International-Security.pdf",
+      "title": "The Artificial General Intelligence Race and International Security",
+      "publisher": "RAND and Perry World House, University of Pennsylvania (editors Mitre, Horowitz, Henry, Borden, Predd)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "artificial-intelligence"
   ],
@@ -18,5 +46,5 @@
     "generative-ai"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

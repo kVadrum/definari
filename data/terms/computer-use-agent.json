@@ -1,19 +1,40 @@
 {
   "term": "computer-use agent",
-  "aliases": [],
+  "aliases": [
+    "CUA"
+  ],
   "scope": null,
   "section": "agents",
   "subsection": "tool-use",
-  "status": null,
-  "definition": "an agent that operates software through the screen as a person would: it reads screenshots and sends clicks and keystrokes, reaching applications that offer no API.",
+  "status": "established",
+  "definition": "an agent that completes tasks on a computer much as a person would: it typically reads screenshots and acts through clicks and keystrokes, so it can use applications that offer no programming interface (API).",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://training-large-models-course.github.io/2026/slides/Lecture-7-MVA-training-large-models.pdf",
+      "title": "Agents: AI models interacting with the world (Training and Deploying Large-Scale Models, Lecture 7)",
+      "publisher": "MVA master's program, France (Eickenberg)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2510.04607",
+      "title": "From Imperative to Declarative: Towards LLM-friendly OS Interfaces for Boosted Computer-Use Agents",
+      "publisher": "arXiv (Wang, Li, Chen; Chinese Academy of Sciences)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "agent",
     "tool-use"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

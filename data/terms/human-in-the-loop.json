@@ -1,18 +1,57 @@
 {
   "term": "human-in-the-loop",
-  "aliases": [],
+  "aliases": [
+    "HITL"
+  ],
   "scope": null,
   "section": "agents",
   "subsection": "autonomy",
-  "status": null,
-  "definition": "keeping a person in the decision path to approve, correct, or steer an autonomous system.",
-  "note": null,
+  "status": "established",
+  "definition": "keeping a person in the decision path of an automated system, able to step in, for example by reviewing, editing or approving an action before it is carried out.",
+  "note": "In machine learning, the term also covers people helping to build a model, for example by providing training data or intervening in its training.",
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://ec.europa.eu/newsroom/dae/document.cfm?doc_id=60419",
+      "title": "Ethics Guidelines for Trustworthy AI",
+      "publisher": "High-Level Expert Group on Artificial Intelligence, set up by the European Commission",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/class/cs224g/lectures/CS%20224G%202026%20Lecture%207%20-%20Agent%20Orchestration%20%26%20Workflow%20Design.pdf",
+      "title": "Agent Orchestration & Workflow Design (CS 224G, Lecture 7)",
+      "publisher": "Stanford University (Agrawal)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.21012",
+      "title": "International AI Safety Report 2026 (glossary)",
+      "publisher": "International AI Safety Report (Bengio, Clare, Prunkl, and others)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2108.00941",
+      "title": "A Survey of Human-in-the-loop for Machine Learning",
+      "publisher": "arXiv (Wu, Xiao, Sun, Zhang, Ma, He); Future Generation Computer Systems",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "autonomy-level"
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

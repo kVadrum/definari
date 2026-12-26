@@ -6,11 +6,30 @@
   "scope": null,
   "section": "training",
   "subsection": "fine-tuning",
-  "status": null,
-  "definition": "training on curated example prompts paired with ideal responses; usually the first stage of post-training.",
+  "status": "established",
+  "definition": "further training of a pretrained model on example prompts paired with the responses wanted from it, often the first stage of post-training. The term is sometimes used interchangeably with instruction tuning.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/8.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft of August 19, 2026), Chapter 8: Post-training",
+      "publisher": "Stanford University (Jurafsky, Martin), textbook draft",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.02155",
+      "title": "Training language models to follow instructions with human feedback",
+      "publisher": "arXiv / NeurIPS 2022 (Ouyang et al.)",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "fine-tuning",
     "instruction-tuning",
@@ -18,5 +37,5 @@
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

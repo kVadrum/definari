@@ -6,16 +6,44 @@
   "scope": null,
   "section": "infrastructure",
   "subsection": "on-device",
-  "status": null,
-  "definition": "running models locally on phones, laptops, or sensors instead of the cloud, for privacy and latency.",
-  "note": null,
+  "status": "established",
+  "definition": "running AI models directly on a device such as a phone or a wearable, rather than on servers or in the cloud, which can improve privacy and response time.",
+  "note": "Edge AI is also used more broadly, to include models run near a device as well as on it.",
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.edps.europa.eu/data-protection/technology-monitoring/techsonar/device-artificial-intelligence",
+      "title": "On-device artificial intelligence (TechSonar)",
+      "publisher": "European Data Protection Supervisor",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2503.06027v2",
+      "title": "Empowering Edge Intelligence: A Comprehensive Survey on On-Device AI Models",
+      "publisher": "arXiv (Wang, Tang, Guo, Meng, Wang, Wang, Jia); ACM Computing Surveys",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://technav.ieee.org/topic/edge-ai/",
+      "title": "Edge AI",
+      "publisher": "IEEE Technology Navigator",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "small-language-model",
     "quantization"
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

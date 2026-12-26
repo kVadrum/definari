@@ -4,15 +4,43 @@
   "scope": null,
   "section": "robotics",
   "subsection": "robot-learning",
-  "status": null,
-  "definition": "AI that perceives and acts in the physical world through a body — a robot, vehicle, or drone — rather than only processing data.",
+  "status": "established",
+  "definition": "AI that perceives and acts through a body, such as a robot or self-driving vehicle, in a physical or simulated environment, rather than only processing data.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.mccormick.northwestern.edu/mechanical/documents/courses/me-495-physical-intelligence-embodied-ai.pdf",
+      "title": "ME 4XX: Physical Intelligence and Embodied AI (course description)",
+      "publisher": "Northwestern University (Malcolm MacIver)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2103.04918",
+      "title": "A Survey of Embodied AI: From Simulators to Research Tasks",
+      "publisher": "arXiv / IEEE Transactions on Emerging Topics in Computational Intelligence (Duan, Yu, Tan, Zhu, Tan)",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://hai.stanford.edu/ai-definitions/what-is-embodied-ai",
+      "title": "What is Embodied AI?",
+      "publisher": "Stanford Institute for Human-Centered AI",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "vision-language-action-model"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

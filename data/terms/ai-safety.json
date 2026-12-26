@@ -4,11 +4,48 @@
   "scope": null,
   "section": "safety-alignment",
   "subsection": "alignment-concepts",
-  "status": null,
-  "definition": "the field concerned with making advanced AI systems reliable, controllable, and beneficial.",
+  "status": "contested",
+  "definition": "the field concerned with preventing or reducing the harm AI systems can cause, for example by making them more reliable and better aligned with human intent. Its scope is debated.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs120/",
+      "title": "CS120: Introduction to AI Safety (Fall 2025)",
+      "publisher": "Stanford University (Max Lamparth)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.02313",
+      "title": "What Is AI Safety? What Do We Want It to Be?",
+      "publisher": "arXiv (Harding, Kirk-Giannini)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://cset.georgetown.edu/publication/key-concepts-in-ai-safety-an-overview/",
+      "title": "Key Concepts in AI Safety: An Overview",
+      "publisher": "Center for Security and Emerging Technology, Georgetown University (Rudner, Toner)",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://windowsontheory.org/2026/09/22/cs-2881-fall-26-lecture-1-introduction/",
+      "title": "CS 2881 Fall 26: Lecture 1: Introduction",
+      "publisher": "Harvard University course notes (Boaz Barak)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "ai-control",
     "red-teaming",
@@ -16,5 +53,5 @@
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

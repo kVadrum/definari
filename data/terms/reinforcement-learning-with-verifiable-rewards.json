@@ -6,11 +6,30 @@
   "scope": null,
   "section": "training",
   "subsection": "learning-from-feedback",
-  "status": null,
-  "definition": "reinforcement learning where the reward comes from an automatic check, such as unit tests passing or a math answer matching, instead of a learned reward model. A main driver behind reasoning models.",
+  "status": "established",
+  "definition": "reinforcement learning whose reward comes from automatically checking that an output is correct, such as a math answer matching the solution or code passing unit tests, not from a learned reward model. It is used to train reasoning models.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "Lambert et al., 2024 (Tülu 3)",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2411.15124",
+      "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+      "publisher": "arXiv (Lambert et al.; Allen Institute for AI, University of Washington)",
+      "year": 2024,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2504.13837",
+      "title": "Does Reinforcement Learning Really Incentivize Reasoning Capacity in LLMs Beyond the Base Model?",
+      "publisher": "arXiv (Yue, Chen, Lu, Zhao, Wang, Yue, Song, Huang; Tsinghua University, Shanghai Jiao Tong University)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "reasoning-model"
   ],
@@ -18,5 +37,5 @@
     "rlhf"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

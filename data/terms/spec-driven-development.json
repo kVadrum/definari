@@ -1,18 +1,39 @@
 {
   "term": "spec-driven development",
-  "aliases": [],
+  "aliases": [
+    "SDD"
+  ],
   "scope": null,
   "section": "agentic-engineering",
   "subsection": "practice",
-  "status": null,
-  "definition": "writing a clear specification before any code and having agents build against it, so the spec, not a chat history, carries the intent.",
+  "status": "emerging",
+  "definition": "writing a clear specification first and having the code built from it, typically by AI coding agents, so that the spec, not a chat history, carries the intent.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://people.cs.gmu.edu/~tlatoza/teaching/cs691f25/lecture8.pdf",
+      "title": "Spec-Driven Development (CS 691 / SWE 699, Lecture 8)",
+      "publisher": "George Mason University (LaToza)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.00180",
+      "title": "Spec-Driven Development: From Code to Contract in the Age of AI Coding Assistants",
+      "publisher": "arXiv (Piskala)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "agentic-engineering"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

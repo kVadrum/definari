@@ -24,6 +24,9 @@ function runFmt(terms, served = '/section/letters\n/term/alpha\n/term/old\n') {
   try {
     for (const d of ['data/terms', 'scripts', 'site']) mkdirSync(join(dir, d), { recursive: true });
     for (const f of ['fmt.mjs', 'terms.mjs']) copyFileSync(join(scripts, f), join(dir, 'scripts', f));
+    // The fixture has two unverified entries, whatever the real list's length is.
+    const copied = join(dir, 'scripts', 'terms.mjs');
+    writeFileSync(copied, readFileSync(copied, 'utf8').replace(/UNVERIFIED_CEILING = \d+;/, 'UNVERIFIED_CEILING = 2;'));
     const slugs = Object.keys(terms).sort().map((s) => `${s}\n`).join('');
     for (const [slug, e] of Object.entries(terms)) writeFileSync(join(dir, 'data', 'terms', `${slug}.json`), canonical(e));
     for (const [f, text] of Object.entries({

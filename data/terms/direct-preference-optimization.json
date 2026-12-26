@@ -6,11 +6,30 @@
   "scope": null,
   "section": "training",
   "subsection": "learning-from-feedback",
-  "status": null,
-  "definition": "aligning a model straight from preference pairs, without a separate reward model.",
+  "status": "established",
+  "definition": "a way of aligning a language model with human preferences by training it directly on pairs of responses, one preferred over the other, without a separate reward model or reinforcement learning.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "Rafailov et al., 2023",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2305.18290",
+      "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+      "publisher": "arXiv (Rafailov, Sharma, Mitchell, Ermon, Manning, Finn; Stanford University, CZ Biohub)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.12036",
+      "title": "A General Theoretical Paradigm to Understand Learning from Human Preferences",
+      "publisher": "arXiv (Azar, Rowland, Piot, Guo, Calandriello, Valko, Munos)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "post-training"
   ],
@@ -18,5 +37,5 @@
     "rlhf"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

@@ -4,16 +4,35 @@
   "scope": null,
   "section": "security-privacy",
   "subsection": "adversarial-ml",
-  "status": null,
-  "definition": "an attack that plants corrupted or malicious examples in the data a model is trained or fine-tuned on, to degrade it, skew it, or hide a backdoor: a hidden trigger that makes the model misbehave on cue while acting normally otherwise.",
+  "status": "established",
+  "definition": "an attack that inserts or alters examples in the data a model is trained or fine-tuned on, to degrade it, skew its outputs, or plant a backdoor that makes it misbehave on a chosen trigger but act normally otherwise.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025)",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2012.10544",
+      "title": "Dataset Security for Machine Learning: Data Poisoning, Backdoor Attacks, and Defenses",
+      "publisher": "arXiv (Goldblum, Tsipras, Xie, Chen, Schwarzschild, Song, Madry, Li, Goldstein)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [],
   "distinct_from": [
     "data-contamination",
     "prompt-injection"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

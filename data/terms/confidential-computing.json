@@ -4,15 +4,34 @@
   "scope": null,
   "section": "security-privacy",
   "subsection": "privacy-techniques",
-  "status": null,
-  "definition": "protecting data while it is being processed, not only when stored or sent, by computing inside a hardware-based trusted execution environment (TEE), an isolated area designed to keep out even the host's operating system and administrators. Attestation lets the hardware prove what code is running inside.",
+  "status": "established",
+  "definition": "protecting data while it is being processed, not only when stored or sent, by computing inside a hardware-based trusted execution environment (TEE), an isolated area designed to keep out even privileged system software. Attestation can prove what code runs inside.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2022/NIST.IR.8320.pdf",
+      "title": "Hardware-Enabled Security: Enabling a Layered Approach to Platform Security for Cloud and Edge Computing Use Cases (NIST IR 8320)",
+      "publisher": "National Institute of Standards and Technology",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://www.edps.europa.eu/data-protection/technology-monitoring/techsonar/confidential-computing",
+      "title": "TechSonar: Confidential computing",
+      "publisher": "European Data Protection Supervisor (Massimo Attoresi)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [],
   "distinct_from": [
     "differential-privacy"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

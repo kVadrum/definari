@@ -4,11 +4,48 @@
   "scope": null,
   "section": "agentic-engineering",
   "subsection": "practice",
-  "status": null,
-  "definition": "building production software with AI agents doing much of the writing, while people set direction, constrain the agents, and review and test the result. The disciplined counterpart to vibe coding.",
+  "status": "emerging",
+  "definition": "a professional way of building software in which AI agents write much of the code while people set the specification, oversee the agents and stay responsible for the quality of the result, unlike vibe coding. Usage of the term varies.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "credited to Andrej Karpathy, 2026",
+  "sources": [
+    {
+      "url": "https://karpathy.bearblog.dev/sequoia-ascent-2026/",
+      "title": "Sequoia Ascent 2026: Software 3.0, Agentic Engineering, and Jagged Intelligence",
+      "publisher": "Andrej Karpathy (personal blog)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://www.ibm.com/think/topics/agentic-engineering",
+      "title": "What is agentic engineering?",
+      "publisher": "IBM Think",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://martinfowler.com/bliki/AgenticEngineering.html",
+      "title": "Agentic Engineering",
+      "publisher": "martinfowler.com (Martin Fowler)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.28791",
+      "title": "From Determinism to Delegation: AI-Native Software Engineering and the Evolution of the Agentic Engineer",
+      "publisher": "arXiv (Alenezi)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "coding-agent",
     "spec-driven-development",
@@ -18,5 +55,5 @@
     "vibe-coding"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

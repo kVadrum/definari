@@ -4,16 +4,35 @@
   "scope": null,
   "section": "robotics",
   "subsection": "systems-applications",
-  "status": null,
-  "definition": "a continuously updated virtual model of a real system — a machine, factory, power grid, or city — used to monitor it, test changes safely, and predict failures.",
+  "status": "contested",
+  "definition": "a virtual model of a real system, such as an engine, building, or manufacturing process, usually kept up to date with data from it and used to monitor it, test changes, and predict its behavior. Definitions vary.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ir/2025/NIST.IR.8356.pdf",
+      "title": "Security and Trust Considerations for Digital Twin Technology (NIST IR 8356)",
+      "publisher": "National Institute of Standards and Technology (Voas, Mell, Laplante, Piroumian)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://www.imagwiki.nibib.nih.gov/sites/default/files/NASEM%20briefing-slides-digital-twins.pdf",
+      "title": "Foundational Research Gaps and Future Directions for Digital Twins: Report Briefing",
+      "publisher": "National Academies of Sciences, Engineering, and Medicine (Willcox, Chung, Kinter, Qualters, Segundo), hosted by the US National Institutes of Health",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "world-model",
     "sim-to-real-transfer"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

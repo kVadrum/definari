@@ -4,11 +4,39 @@
   "scope": null,
   "section": "safety-alignment",
   "subsection": "alignment-concepts",
-  "status": null,
+  "status": "established",
   "definition": "the work of making a model's behavior match human intent and values.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.cs.princeton.edu/courses/archive/fall22/cos597G/lectures/lec22.pdf",
+      "title": "COS597G Understanding Large Language Models, Lecture 22: AI Alignment and LLMs (Fall 2022)",
+      "publisher": "Princeton University (Devon Wood-Thomas)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.19852",
+      "title": "AI Alignment: A Comprehensive Survey",
+      "publisher": "arXiv (Ji, Qiu, Chen, Zhang, Lou, and others)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://windowsontheory.org/2026/09/22/cs-2881-fall-26-lecture-1-introduction/",
+      "title": "CS 2881 Fall 26: Lecture 1: Introduction",
+      "publisher": "Harvard University course notes (Boaz Barak)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "rlhf",
     "inner-alignment",
@@ -20,5 +48,5 @@
     "ai-control"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

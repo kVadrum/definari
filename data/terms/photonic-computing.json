@@ -1,18 +1,48 @@
 {
   "term": "photonic computing",
-  "aliases": [],
+  "aliases": [
+    "optical computing"
+  ],
   "scope": null,
   "section": "frontier",
   "subsection": "computing-paradigms",
-  "status": null,
-  "definition": "processing information with light instead of electric current, using tiny optical components to carry out operations such as the matrix multiplications at the heart of neural networks. It aims to run those workloads faster and on less energy than electronic chips.",
+  "status": "emerging",
+  "definition": "processing information with light instead of electric current, using optical components to carry out operations such as the matrix multiplications at the heart of neural networks. It aims to run those workloads faster and on less energy than electronic chips.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://light-computing.github.io/",
+      "title": "MIT 6.S918: Optical Computing in the Era of AI",
+      "publisher": "Massachusetts Institute of Technology (Bandyopadhyay, Zhong)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://doi.org/10.1515/nanoph-2025-0217",
+      "title": "What is next for LLMs? Pushing the boundaries of next-gen AI computing hardware with photonic chips",
+      "publisher": "Nanophotonics (Li, Xin, Wei, Mao, Ma, Chen, Gao, Zhang, Li, Zhang)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.00088",
+      "title": "The physics of optical computing",
+      "publisher": "arXiv (McMahon, Cornell University)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "ai-accelerator"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

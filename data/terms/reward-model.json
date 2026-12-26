@@ -4,11 +4,30 @@
   "scope": null,
   "section": "training",
   "subsection": "learning-from-feedback",
-  "status": null,
-  "definition": "a model that scores outputs by predicted human preference; the signal RLHF optimizes against.",
+  "status": "established",
+  "definition": "a model trained to score another model's outputs, usually by how much people would prefer them, as learned from comparisons between pairs of outputs. RLHF uses its scores as the reward that training tries to raise.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://rlhfbook.com/c/05-reward-models",
+      "title": "Reinforcement Learning from Human Feedback, Chapter 5: Reward Modeling",
+      "publisher": "Manning Publications (Nathan Lambert), textbook, author's web edition",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2203.02155",
+      "title": "Training language models to follow instructions with human feedback",
+      "publisher": "arXiv / NeurIPS 2022 (Ouyang et al.)",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "rlhf"
   ],
@@ -16,5 +35,5 @@
     "reward"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

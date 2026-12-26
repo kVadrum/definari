@@ -4,16 +4,35 @@
   "scope": null,
   "section": "multimodal",
   "subsection": "vision-language",
-  "status": null,
-  "definition": "models that handle several input and output types — text, image, audio, video — within one system.",
+  "status": "established",
+  "definition": "able to handle more than one kind of data, such as text, images, audio, or video; said of an AI model or system.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://mit-mi.github.io/mmai-course/spring2026/schedule/lec1.1%20-%20introduction.pdf",
+      "title": "Multimodal AI, Lecture 1: Introduction",
+      "publisher": "Massachusetts Institute of Technology (Liang)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2602.21012",
+      "title": "International AI Safety Report 2026 (glossary)",
+      "publisher": "International AI Safety Report (Bengio, Clare, Prunkl, and others)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "multimodal-learning",
     "vision-language-model"
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

@@ -1,14 +1,35 @@
 {
   "term": "catastrophic forgetting",
-  "aliases": [],
+  "aliases": [
+    "catastrophic interference"
+  ],
   "scope": null,
   "section": "training",
   "subsection": "continual-learning",
-  "status": null,
-  "definition": "a neural network losing much of what it learned earlier when it is later trained on a different task, because that training overwrites the same weights. A risk in fine-tuning, and a hurdle for any model meant to keep learning over time.",
+  "status": "established",
+  "definition": "a neural network losing much of what it learned earlier when it is later trained on something else, because that training moves its weights away from the values the earlier task needed. It is an obstacle to continual learning.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.cs.uic.edu/~liub/lifelong-learning/continual-learning.pdf",
+      "title": "Lifelong Machine Learning, chapter 4: Continual Learning and Catastrophic Forgetting",
+      "publisher": "Morgan & Claypool (Zhiyuan Chen, Bing Liu), copy hosted by the University of Illinois Chicago",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.05175",
+      "title": "Continual Learning and Catastrophic Forgetting",
+      "publisher": "arXiv (van de Ven, Soures, Kudithipudi; KU Leuven, University of Texas at San Antonio)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "continual-learning"
   ],
@@ -17,5 +38,5 @@
     "machine-unlearning"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

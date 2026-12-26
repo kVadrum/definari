@@ -4,16 +4,44 @@
   "scope": null,
   "section": "safety-alignment",
   "subsection": "alignment-concepts",
-  "status": null,
+  "status": "established",
   "definition": "a model scoring well on its reward by exploiting a flaw in how it is measured rather than doing the intended task, such as editing tests so they pass.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2209.13085",
+      "title": "Defining and Characterizing Reward Hacking",
+      "publisher": "arXiv / NeurIPS 2022 (Skalse, Howe, Krasheninnikov, Krueger)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2511.21654v2",
+      "title": "EvilGenie: A Reward Hacking Benchmark",
+      "publisher": "arXiv (Gabor, Lynch, Rosenfeld)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.21012",
+      "title": "International AI Safety Report 2026 (section on loss of control, reward hacking)",
+      "publisher": "International AI Safety Report (Bengio, Clare, Prunkl, and others)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "reward",
     "outer-alignment"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

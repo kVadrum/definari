@@ -4,15 +4,34 @@
   "scope": null,
   "section": "language-models",
   "subsection": "failure-modes",
-  "status": null,
-  "definition": "the date after which a model's training data thins out or stops; it knows nothing later unless that information is supplied in the prompt.",
+  "status": "established",
+  "definition": "the date up to which a language model's training data runs. The model knows little or nothing about later events unless that information is supplied to it, for example in the prompt.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Teaching/Large_Language_Models_and_Agents/FSS2026/IE685_LA_05_RetrievalAugmentedGeneration.pdf",
+      "title": "Retrieval Augmented Generation (IE685 Large Language Models and Agents, Lecture 5)",
+      "publisher": "University of Mannheim",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2403.12958v2",
+      "title": "Dated Data: Tracing Knowledge Cutoffs in Large Language Models",
+      "publisher": "arXiv (Cheng, Marone, Weller, Lawrie, Khashabi, Van Durme; Johns Hopkins University); COLM 2024",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [],
   "distinct_from": [
     "knowledge-boundary"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

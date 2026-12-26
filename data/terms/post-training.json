@@ -4,11 +4,30 @@
   "scope": null,
   "section": "training",
   "subsection": "fine-tuning",
-  "status": null,
-  "definition": "everything done to a pretrained model to make it useful and safe — supervised fine-tuning, preference tuning, reinforcement learning — turning a raw text predictor into an assistant.",
+  "status": "established",
+  "definition": "the further training given to a pretrained language model to make it more useful and less harmful, such as supervised fine-tuning, training on human preferences and reinforcement learning. It helps turn a text predictor into an assistant that follows instructions.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/8.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft of August 19, 2026), Chapter 8: Post-training",
+      "publisher": "Stanford University (Jurafsky, Martin), textbook draft",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2411.15124",
+      "title": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+      "publisher": "arXiv (Lambert et al.; Allen Institute for AI, University of Washington)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "rlhf",
     "supervised-fine-tuning"
@@ -17,5 +36,5 @@
     "pretraining"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

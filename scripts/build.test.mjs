@@ -120,6 +120,9 @@ function runBuild({ terms = CLEAN, raw = {}, appJs = "const VERSION = '__VERSION
   try {
     for (const d of ['data/terms', 'scripts', 'site']) mkdirSync(join(dir, d), { recursive: true });
     for (const f of ['build.mjs', 'terms.mjs', 'pages.mjs']) copyFileSync(join(root, 'scripts', f), join(dir, 'scripts', f));
+    // The fixture has two unverified entries, whatever the real list's length is.
+    const copied = join(dir, 'scripts', 'terms.mjs');
+    writeFileSync(copied, readFileSync(copied, 'utf8').replace(/UNVERIFIED_CEILING = \d+;/, 'UNVERIFIED_CEILING = 2;'));
     writeFileSync(join(dir, 'package.json'), '{"version": "9.8.7"}\n');
     writeFileSync(join(dir, 'site', 'app.js'), appJs);
     if (index !== null) writeFileSync(join(dir, 'site', 'index.html'), index);

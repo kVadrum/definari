@@ -1,14 +1,35 @@
 {
   "term": "instruction tuning",
-  "aliases": [],
+  "aliases": [
+    "instruction fine-tuning"
+  ],
   "scope": null,
   "section": "training",
   "subsection": "fine-tuning",
-  "status": null,
-  "definition": "fine-tuning on instruction-and-response pairs so a model follows directions well.",
+  "status": "established",
+  "definition": "fine-tuning a pretrained language model on a wide range of tasks written as instructions with their responses, so that it gets better at following instructions, including for tasks it was not trained on.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2109.01652",
+      "title": "Finetuned Language Models Are Zero-Shot Learners",
+      "publisher": "arXiv / ICLR 2022 (Wei, Bosma, Zhao, Guu, Yu, Lester, Du, Dai, Le)",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/8.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft of August 19, 2026), Chapter 8: Post-training",
+      "publisher": "Stanford University (Jurafsky, Martin), textbook draft",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "fine-tuning",
     "supervised-fine-tuning",
@@ -18,5 +39,5 @@
     "prompt-tuning"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

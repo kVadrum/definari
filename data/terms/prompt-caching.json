@@ -4,11 +4,30 @@
   "scope": null,
   "section": "infrastructure",
   "subsection": "serving",
-  "status": null,
-  "definition": "reusing a model's already-processed work on a repeated prompt prefix, such as a long system prompt or document, so later requests that share it are faster and cheaper.",
+  "status": "established",
+  "definition": "reusing a model's already-processed work on a repeated prompt prefix, such as a long system prompt or document, so later requests that share it can be faster and cheaper.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Teaching/Large_Language_Models_and_Agents/FSS2026/IE685_LA_06_ContextEngineering.pdf",
+      "title": "Context Engineering (IE685 Large Language Models and Agents, Lecture 6)",
+      "publisher": "University of Mannheim",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2502.07776v2",
+      "title": "Auditing Prompt Caching in Language Model APIs",
+      "publisher": "arXiv (Gu, Li, Kuditipudi, Liang, Hashimoto); ICML 2025",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "time-to-first-token"
   ],
@@ -16,5 +35,5 @@
     "kv-cache"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

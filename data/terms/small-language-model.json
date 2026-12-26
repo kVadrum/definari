@@ -6,11 +6,30 @@
   "scope": null,
   "section": "language-models",
   "subsection": "model-classes",
-  "status": null,
-  "definition": "a language model small enough to run cheaply or on a single device, trading breadth of knowledge for speed, cost, and privacy.",
+  "status": "established",
+  "definition": "a language model with few enough parameters to run cheaply or on limited hardware, giving up some of a large model's breadth for speed, lower cost, and privacy. Where the size limit falls varies.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://mlsysbook.ai/kits/contents/raspi/llm/llm.html",
+      "title": "Small Language Models (SLM)",
+      "publisher": "Machine Learning Systems textbook site (Harvard University), hardware kits",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2411.03350v2",
+      "title": "A Comprehensive Survey of Small Language Models in the Era of Large Language Models: Techniques, Enhancements, Applications, Collaboration with LLMs, and Trustworthiness",
+      "publisher": "arXiv (Wang, Zhang, Zhang, Wu, Mo, and others)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "distillation",
     "on-device-ai"
@@ -19,5 +38,5 @@
     "large-language-model"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

@@ -4,11 +4,39 @@
   "scope": null,
   "section": "retrieval-memory",
   "subsection": "search-indexing",
-  "status": null,
-  "definition": "finding results by meaning (via embeddings) rather than exact keyword match.",
+  "status": "established",
+  "definition": "search that goes by the meaning of a query rather than only by matching its exact words, often by comparing embeddings.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://mlcrypto.mit.edu/course/scribe-notes/lec24_scribe.pdf",
+      "title": "6.S976/18.S996 Cryptography and Machine Learning, Lecture 24: Private Web Search with Tiptoe (Spring 2026)",
+      "publisher": "MIT (lecturer Alexandra Henzinger; scribe Yanchen Liu)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2210.11934",
+      "title": "An Analysis of Fusion Functions for Hybrid Retrieval",
+      "publisher": "arXiv / ACM Transactions on Information Systems (Bruch, Gai, Ingber)",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://ad-publications.informatik.uni-freiburg.de/FNTIR_semanticsearch_BBH_2016.pdf",
+      "title": "Semantic Search on Text and Knowledge Bases",
+      "publisher": "Foundations and Trends in Information Retrieval (Bast, Buchhold, Haussmann), copy hosted by the University of Freiburg",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "embedding",
     "cosine-similarity",
@@ -16,5 +44,5 @@
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

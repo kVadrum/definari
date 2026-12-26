@@ -4,11 +4,30 @@
   "scope": null,
   "section": "retrieval-memory",
   "subsection": "search-indexing",
-  "status": null,
-  "definition": "a store optimized for similarity search over embeddings; the backbone of RAG.",
+  "status": "established",
+  "definition": "a database built for fast similarity search over embeddings, often used to find the background documents a language model is given in retrieval-augmented generation.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.cs.toronto.edu/~mgabel/csc2233/index.html",
+      "title": "CSC2233 Topics in Storage Systems: Vector Databases in Modern AI Applications (Winter 2025)",
+      "publisher": "University of Toronto (Moshe Gabel)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.cornell.edu/courses/cs4414/2025fa/Slides/24-Vector%20Databases.pdf",
+      "title": "CS4414/CS5416 Lecture 24: Vector Databases (Fall 2025)",
+      "publisher": "Cornell University (Ken Birman)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "embedding",
     "retrieval-augmented-generation",
@@ -16,5 +35,5 @@
   ],
   "distinct_from": [],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

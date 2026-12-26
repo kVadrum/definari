@@ -1,14 +1,35 @@
 {
   "term": "orchestration",
-  "aliases": [],
+  "aliases": [
+    "AI orchestration"
+  ],
   "scope": null,
   "section": "agentic-engineering",
   "subsection": "harnesses-orchestration",
-  "status": null,
-  "definition": "the control layer that coordinates steps, tools, and models toward a task.",
+  "status": "established",
+  "definition": "in AI systems, coordinating models, tools and agents so that together they carry out a task, including which runs when; also, the layer of software that does this.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://www.cs.umd.edu/class/fall2026/cmsc389A/ai-frameworks.html",
+      "title": "AI Frameworks: Agents, Orchestration, and Workflow Automation (lecture 25, CMSC 389A, Modern Software Development with Gen AI, Fall 2026)",
+      "publisher": "University of Maryland, Department of Computer Science",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2506.04565",
+      "title": "From Standalone LLMs to Integrated Intelligence: A Survey of Compound AI Systems",
+      "publisher": "arXiv (Chen, Ye, Wang; New Jersey Institute of Technology)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "multi-agent-system"
   ],
@@ -16,5 +37,5 @@
     "agent-harness"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

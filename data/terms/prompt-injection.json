@@ -4,11 +4,30 @@
   "scope": null,
   "section": "security-privacy",
   "subsection": "llm-security",
-  "status": null,
-  "definition": "an attack where malicious input text overrides a model's intended instructions.",
+  "status": "established",
+  "definition": "an attack in which untrusted input, read along with a model's trusted instructions, is crafted to make the model do what the attacker wants instead of what those instructions intend.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025)",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2310.12815",
+      "title": "Formalizing and Benchmarking Prompt Injection Attacks and Defenses",
+      "publisher": "arXiv / USENIX Security 2024 (Liu, Jia, Geng, Jia, Gong)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "indirect-prompt-injection",
     "guardrails"
@@ -18,5 +37,5 @@
     "jailbreak"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

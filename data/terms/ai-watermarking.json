@@ -4,15 +4,34 @@
   "scope": null,
   "section": "security-privacy",
   "subsection": "defenses",
-  "status": null,
-  "definition": "embedding a hidden, machine-detectable signal in AI-generated text, images, audio, or video as it is created, so the content can later be identified as machine-made. Heavy editing or rewriting can weaken or remove it.",
+  "status": "established",
+  "definition": "embedding a signal, often hidden from people but detectable by software, in AI-generated text, images, audio, or video, so the content can later be identified as machine-made. Editing or paraphrasing can weaken or remove it.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-4.pdf",
+      "title": "Reducing Risks Posed by Synthetic Content: An Overview of Technical Approaches to Digital Content Transparency (NIST AI 100-4)",
+      "publisher": "National Institute of Standards and Technology",
+      "year": 2024,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2602.21012",
+      "title": "International AI Safety Report 2026 (section on AI content detection, and glossary, Watermark)",
+      "publisher": "International AI Safety Report (Bengio, Clare, Prunkl, and others)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "generative-ai"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

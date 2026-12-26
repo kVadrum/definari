@@ -4,11 +4,30 @@
   "scope": null,
   "section": "frontier",
   "subsection": "computing-paradigms",
-  "status": null,
-  "definition": "chips modeled on the brain, with spiking neurons and memory placed beside the processing, aiming to run some AI workloads on a fraction of the power.",
+  "status": "established",
+  "definition": "computing on hardware modeled on the brain, typically as networks of artificial neurons that communicate through pulses called spikes, with memory and processing in the same place. It can often use far less power than conventional computers.",
   "note": null,
-  "origin": null,
-  "sources": [],
+  "origin": "'neuromorphic' coined by Carver Mead, late 1980s",
+  "sources": [
+    {
+      "url": "https://web-ext.u-aizu.ac.jp/misc/neuro-eng/book/NeuromorphicComputing/slides/Chapter1.pdf",
+      "title": "Neuromorphic Computing, 1. Introduction (lecture for the textbook Neuromorphic Computing Principles and Organization)",
+      "publisher": "University of Aizu (Ben Abdallah, Dang)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://www.osti.gov/servlets/purl/1881146",
+      "title": "Opportunities and Challenges for Neuromorphic Computing Algorithms and Applications",
+      "publisher": "Oak Ridge National Laboratory (Schuman and others), accepted manuscript of the Nature Computational Science article",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "ai-accelerator"
   ],
@@ -16,5 +35,5 @@
     "neural-network"
   ],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }

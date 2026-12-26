@@ -4,11 +4,30 @@
   "scope": null,
   "section": "retrieval-memory",
   "subsection": "retrieval-augmented-generation",
-  "status": null,
+  "status": "established",
   "definition": "tying a model's output to verifiable sources or data to reduce fabrication.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs329t/slides/Lecture%202%20-%20CS%20329T%20Fall%202025.pdf",
+      "title": "CS329T Trustworthy Machine Learning, Lecture 2: Models, Prompting and RAG (Fall 2025)",
+      "publisher": "Stanford University (Anupam Datta, John Mitchell)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.09069",
+      "title": "How Well Do Large Language Models Truly Ground?",
+      "publisher": "arXiv (Lee, Joo, Kim, Jang, Kim, On, Seo)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "hallucination",
     "retrieval-augmented-generation"
@@ -17,5 +36,5 @@
     "ground-truth"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

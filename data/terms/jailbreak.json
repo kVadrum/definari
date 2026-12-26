@@ -4,11 +4,30 @@
   "scope": null,
   "section": "security-privacy",
   "subsection": "llm-security",
-  "status": null,
-  "definition": "a prompt crafted to bypass a model's safety constraints.",
+  "status": "established",
+  "definition": "a prompt, or a series of prompts, crafted to bypass the safety constraints placed on a model, such as its training to refuse harmful requests.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025)",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2307.02483",
+      "title": "Jailbroken: How Does LLM Safety Training Fail?",
+      "publisher": "arXiv (Wei, Haghtalab, Steinhardt)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "red-teaming",
     "guardrails"
@@ -17,5 +36,5 @@
     "prompt-injection"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

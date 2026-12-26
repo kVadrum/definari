@@ -1,14 +1,35 @@
 {
   "term": "red-teaming",
-  "aliases": [],
+  "aliases": [
+    "AI red-teaming"
+  ],
   "scope": null,
   "section": "security-privacy",
   "subsection": "red-teaming",
-  "status": null,
-  "definition": "adversarially probing a model to surface harmful or failure behaviors before release.",
+  "status": "contested",
+  "definition": "deliberately probing an AI system, often as an attacker would, to find harmful behavior, flaws and vulnerabilities, commonly before it is released. How much the term covers varies.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2024,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2401.15897",
+      "title": "Red-Teaming for Generative AI: Silver Bullet or Security Theater?",
+      "publisher": "arXiv (Feffer, Sinha, Deng, Lipton, Heidari; Carnegie Mellon University)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "ai-safety",
     "jailbreak"
@@ -17,5 +38,5 @@
     "agentic-offensive-framework"
   ],
   "added": "2026-06-22",
-  "verified": null
+  "verified": "2026-12-26"
 }

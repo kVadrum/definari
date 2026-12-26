@@ -4,16 +4,35 @@
   "scope": null,
   "section": "security-privacy",
   "subsection": "llm-security",
-  "status": null,
-  "definition": "instructions hidden in content a model reads while working — a web page, email, file, or tool result — rather than typed by the user. Any agent that reads untrusted data is exposed to it.",
+  "status": "established",
+  "definition": "an attack that places instructions in content a model reads while working, such as a web page, document or tool result, instead of giving them to the model directly. Any agent that reads untrusted content can be exposed.",
   "note": null,
   "origin": null,
-  "sources": [],
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2302.12173",
+      "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+      "publisher": "arXiv (Greshake, Abdelnabi, Mishra, Endres, Holz, Fritz)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025)",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
   "related": [
     "prompt-injection",
     "sandbox"
   ],
   "distinct_from": [],
   "added": "2026-12-04",
-  "verified": null
+  "verified": "2026-12-26"
 }
