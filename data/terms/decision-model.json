@@ -8,16 +8,25 @@
   "section": "language-models",
   "subsection": "model-classes",
   "status": "emerging",
-  "definition": "in language modeling, a model that answers a question about its input by giving a probability to each of a set of options, instead of writing an answer. The options are supplied with each request, not fixed in training.",
+  "definition": "in language modeling, a model that answers questions about its input with values software can use directly, such as a probability for each possible answer, instead of written text. Each request sets its questions and the kinds of answer allowed.",
   "note": null,
   "origin": "TypeSafe AI introduced the category as System One models in 2026",
   "sources": [
+    {
+      "url": "https://docs.langchain.com/oss/javascript/langchain/decision-models",
+      "title": "Decision models",
+      "publisher": "LangChain documentation",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
     {
       "url": "https://arxiv.org/abs/2609.32160",
       "title": "Typed Decision Models: An Early Evidence Audit and Evaluation Checklist",
       "publisher": "arXiv (Tang, Zheng)",
       "year": 2026,
-      "kind": "primary",
+      "kind": "secondary",
       "opened": "2026-12-26",
       "archived": null
     },
@@ -26,15 +35,6 @@
       "title": "When Do System One Models Pay Off? Diagnosing and Adapting Typed Decision Models for Code-Mixed Classification",
       "publisher": "arXiv (Subrahmanyam, Choudhary, Mohan)",
       "year": 2026,
-      "kind": "secondary",
-      "opened": "2026-12-26",
-      "archived": null
-    },
-    {
-      "url": "https://docs.langchain.com/oss/javascript/langchain/decision-models",
-      "title": "Decision models",
-      "publisher": "LangChain documentation",
-      "year": null,
       "kind": "secondary",
       "opened": "2026-12-26",
       "archived": null

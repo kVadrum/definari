@@ -28,17 +28,17 @@
       "archived": null
     },
     {
-      "url": "https://huggingface.co/docs/peft/main/en/conceptual_guides/adapter",
-      "title": "Adapters (PEFT documentation)",
+      "url": "https://huggingface.co/docs/peft/main/en/methods/overview",
+      "title": "Parameter efficient fine-tuning methods (PEFT documentation)",
       "publisher": "Hugging Face",
       "year": null,
       "kind": "secondary",
-      "opened": "2026-12-25",
+      "opened": "2026-12-26",
       "archived": null
     }
   ],
   "related": [],
   "distinct_from": [],
   "added": "2026-12-25",
-  "verified": "2026-12-25"
+  "verified": "2026-12-26"
 }

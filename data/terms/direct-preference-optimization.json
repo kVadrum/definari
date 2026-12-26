@@ -7,7 +7,7 @@
   "section": "training",
   "subsection": "learning-from-feedback",
   "status": "established",
-  "definition": "a way of aligning a language model with human preferences by training it directly on pairs of responses, one preferred over the other, without a separate reward model or reinforcement learning.",
+  "definition": "a way of training a language model toward preferred behavior directly on pairs of responses, one marked as better than the other, without a separate reward model or reinforcement learning.",
   "note": null,
   "origin": "Rafailov et al., 2023",
   "sources": [
