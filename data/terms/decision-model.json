@@ -8,7 +8,7 @@
   "section": "language-models",
   "subsection": "model-classes",
   "status": "emerging",
-  "definition": "in language modeling, a model that answers questions about its input with values software can use directly, such as a probability for each possible answer, instead of written text. Each request sets its questions and the kinds of answer allowed.",
+  "definition": "in language modeling, a model that classifies or scores its input and returns probabilities or scores, without generating text. Each request states the questions and the kinds of answer allowed, so the categories need not be fixed in training.",
   "note": null,
   "origin": "TypeSafe AI introduced the category as System One models in 2026",
   "sources": [
