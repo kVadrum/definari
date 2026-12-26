@@ -8,7 +8,7 @@
   "section": "language-models",
   "subsection": "model-classes",
   "status": "emerging",
-  "definition": "in language modeling, a model that takes text, a question and a set of answer options, and returns a probability for each option instead of a written answer. The options are supplied with each request, not fixed in training.",
+  "definition": "in language modeling, a model that answers a question about its input by giving a probability to each of a set of options, instead of writing an answer. The options are supplied with each request, not fixed in training.",
   "note": null,
   "origin": "TypeSafe AI introduced the category as System One models in 2026",
   "sources": [
