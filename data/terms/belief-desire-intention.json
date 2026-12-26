@@ -9,7 +9,7 @@
   "status": "established",
   "definition": "a design for software agents built on three kinds of internal state: beliefs, what the agent takes to be true about its environment; desires, the objectives it would like to achieve; and intentions, the course of action it has chosen.",
   "note": null,
-  "origin": "described for software agents by Rao and Georgeff, 1995; the three states follow Michael Bratman's theory, 1987",
+  "origin": "described for software agents by Rao and Georgeff from 1991; the three states follow Michael Bratman's theory, 1987",
   "sources": [
     {
       "url": "https://cdn.aaai.org/ICMAS/1995/ICMAS95-042.pdf",

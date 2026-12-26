@@ -5,16 +5,25 @@
   "section": "retrieval-memory",
   "subsection": "agent-memory",
   "status": "established",
-  "definition": "in AI agents, information kept outside the model's context window, such as past events and accumulated knowledge, that the agent can retrieve when needed. It can persist across separate conversations or sessions.",
+  "definition": "in AI agents, information kept beyond a single task or session, such as a user's preferences and past interactions, usually in files or a database outside the model's context window, so that the agent can retrieve it later.",
   "note": null,
   "origin": null,
   "sources": [
+    {
+      "url": "https://www.uni-mannheim.de/media/Einrichtungen/dws/Files_Teaching/Large_Language_Models_and_Agents/FSS2026/IE685_LA_06_ContextEngineering.pdf",
+      "title": "Context Engineering (IE685 Large Language Models and Agents, Lecture 6)",
+      "publisher": "University of Mannheim",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
     {
       "url": "https://arxiv.org/abs/2311.13148",
       "title": "Towards Responsible Generative AI: A Reference Architecture for Designing Foundation Model based Agents",
       "publisher": "arXiv (Lu, Zhu, Xu, Xing, Harrer, Whittle; Data61, CSIRO)",
       "year": 2023,
-      "kind": "primary",
+      "kind": "secondary",
       "opened": "2026-12-25",
       "archived": null
     },
@@ -49,5 +58,5 @@
   "related": [],
   "distinct_from": [],
   "added": "2026-12-25",
-  "verified": "2026-12-25"
+  "verified": "2026-12-26"
 }

@@ -5,7 +5,7 @@
   "section": "language-models",
   "subsection": "failure-modes",
   "status": "established",
-  "definition": "the date up to which a language model's training data runs. The model knows little or nothing about later events unless that information is supplied to it, for example in the prompt.",
+  "definition": "the date given for when a language model's training data was gathered. The model knows little or nothing about later events unless they are supplied, for example in the prompt, and its knowledge of some subjects can stop earlier.",
   "note": null,
   "origin": null,
   "sources": [

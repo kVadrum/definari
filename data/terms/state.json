@@ -5,7 +5,7 @@
   "section": "reinforcement-learning",
   "subsection": "fundamentals",
   "status": "established",
-  "definition": "in AI planning and reinforcement learning, a description of the situation an agent is in at one moment, with the information needed to predict what its actions do. An agent may see only part of it, called an observation.",
+  "definition": "in AI planning and reinforcement learning, a description of the situation an agent is in at one moment, with the information needed to predict what its actions do. An agent may receive only an observation, which can be incomplete.",
   "note": null,
   "origin": null,
   "sources": [
