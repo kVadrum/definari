@@ -1,0 +1,46 @@
+{
+  "term": "robot-use agent",
+  "aliases": [
+    "RUA"
+  ],
+  "scope": null,
+  "section": "robotics",
+  "subsection": "planning-control",
+  "status": "emerging",
+  "definition": "an AI agent built on a large language or vision-language model that operates a robot as a tool, sensing and moving through tool calls or code it writes, much as a computer-use agent operates a computer.",
+  "note": null,
+  "origin": "Isola, 2026",
+  "sources": [
+    {
+      "url": "https://web.mit.edu/phillipi/www/writing/robot-use-agents.html",
+      "title": "Robot-Use Agents",
+      "publisher": "Phillip Isola (personal site)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.02459",
+      "title": "OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies",
+      "publisher": "arXiv (Chu et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.26902",
+      "title": "StreamRUA: Full-Duplex Streaming Robot-Use Agents",
+      "publisher": "arXiv (Yao)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-26",
+  "verified": "2026-12-26"
+}

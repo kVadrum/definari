@@ -1,0 +1,37 @@
+{
+  "term": "weight-space programming",
+  "aliases": [
+    "WSP"
+  ],
+  "scope": null,
+  "section": "training",
+  "subsection": "training-practice",
+  "status": "emerging",
+  "definition": "reading and writing a neural network's weights directly, as one would a program, rather than leaving them entirely to an optimizer; the reading and writing is often done by a language model.",
+  "note": null,
+  "origin": "Takehi, Teoh, Zhang and Khattab, 2026",
+  "sources": [
+    {
+      "url": "https://rikiyat.github.io/blog/weight-space-programming/",
+      "title": "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights",
+      "publisher": "Rikiya Takehi's blog (Takehi, Teoh, Zhang, Khattab; MIT CSAIL)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.23884",
+      "title": "Initializing Kolmogorov–Arnold Networks by Weight-Space Programming",
+      "publisher": "arXiv (Shimada et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-26",
+  "verified": "2026-12-26"
+}

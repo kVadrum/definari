@@ -1,0 +1,46 @@
+{
+  "term": "pacing the frontier",
+  "aliases": [
+    "frontier pacing"
+  ],
+  "scope": null,
+  "section": "governance",
+  "subsection": null,
+  "status": "emerging",
+  "definition": "deliberately moderating how fast the most capable AI is developed, so that safety work and oversight can keep up. Proposals vary: some call for evidence that models are safe, others for rules on computing power or a temporary pause.",
+  "note": null,
+  "origin": "a statement by employees of frontier AI companies, July 2026",
+  "sources": [
+    {
+      "url": "https://www.pacingthefrontier.com/",
+      "title": "Pacing the Frontier",
+      "publisher": "Employees of frontier AI companies",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://blog.aifutures.org/p/how-to-pace-the-us-frontier",
+      "title": "How to pace the US frontier",
+      "publisher": "AI Futures Project",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-frontier-roadmap-gating-ai-rd-risk-depende/",
+      "title": "Security-Gated Frontier Roadmaps and Single-Provider AI Dependency",
+      "publisher": "Cloud Security Alliance",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-26",
+  "verified": "2026-12-26"
+}

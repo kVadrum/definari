@@ -1,0 +1,46 @@
+{
+  "term": "harness distillation",
+  "aliases": [
+    "harness internalization"
+  ],
+  "scope": null,
+  "section": "training",
+  "subsection": "distillation",
+  "status": "emerging",
+  "definition": "training a model to reproduce by itself behavior that came from an agent harness, the software around a model that makes it an agent, aiming to keep the gains once the harness's specialized parts are removed.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2609.24974",
+      "title": "Harness-Zero: Harness Distillation via Agent-as-Harness",
+      "publisher": "arXiv (Ye et al.)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41368",
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "publisher": "arXiv (Li et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://www.oreilly.com/radar/are-agent-harnesses-dying-what-harness-distillation-changes",
+      "title": "Are agent harnesses dying? What harness distillation changes",
+      "publisher": "O'Reilly Radar (Voss)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-26",
+  "verified": "2026-12-26"
+}

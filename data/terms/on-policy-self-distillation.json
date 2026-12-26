@@ -1,0 +1,37 @@
+{
+  "term": "on-policy self-distillation",
+  "aliases": [
+    "OPSD"
+  ],
+  "scope": null,
+  "section": "training",
+  "subsection": "distillation",
+  "status": "emerging",
+  "definition": "a way of training a language model to match, token by token, the predictions of a copy of itself that also sees extra information, such as a reference solution, on text the model being trained wrote itself.",
+  "note": null,
+  "origin": "Zhao and collaborators, 2026",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2601.18734",
+      "title": "Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models",
+      "publisher": "arXiv (Zhao et al.)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.40749",
+      "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+      "publisher": "arXiv (Yang et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-26",
+  "verified": "2026-12-26"
+}

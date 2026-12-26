@@ -71,6 +71,7 @@
 /term/automatic-speech-recognition
 /term/autonomy-level
 /term/autoregressive
+/term/autoresearch
 /term/backpropagation
 /term/backpropagation-through-time
 /term/backward-chaining
@@ -179,6 +180,7 @@
 /term/data-science
 /term/dataset
 /term/decision-boundary
+/term/decision-model
 /term/decision-support-system
 /term/decision-theory
 /term/decision-tree
@@ -310,6 +312,7 @@
 /term/grouped-query-attention
 /term/guardrails
 /term/hallucination
+/term/harness-distillation
 /term/harness-engineering
 /term/harness-optimization
 /term/harvest-now-decrypt-later
@@ -485,6 +488,7 @@
 /term/objective-function
 /term/occams-razor
 /term/on-device-ai
+/term/on-policy-self-distillation
 /term/one-shot-learning
 /term/online-learning
 /term/ontology
@@ -502,6 +506,7 @@
 /term/outlier-detection
 /term/output-layer
 /term/overfitting
+/term/pacing-the-frontier
 /term/padding
 /term/parallel-scan
 /term/parameter-efficient-fine-tuning
@@ -601,6 +606,7 @@
 /term/risk
 /term/rlhf
 /term/rmsnorm
+/term/robot-use-agent
 /term/robustness
 /term/root
 /term/rotary-position-embedding
@@ -728,6 +734,7 @@
 /term/wake-sleep-algorithm
 /term/weight-decay
 /term/weight-initialization
+/term/weight-space-programming
 /term/whitening
 /term/word-analogy
 /term/word-embedding

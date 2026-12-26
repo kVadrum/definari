@@ -1,0 +1,55 @@
+{
+  "term": "autoresearch",
+  "aliases": [
+    "Karpathy loop"
+  ],
+  "scope": null,
+  "section": "agentic-engineering",
+  "subsection": "practice",
+  "status": "emerging",
+  "definition": "a loop in which an AI agent experiments unattended: it changes code, measures the result, keeps the change if the score improves and discards it otherwise. Some use the name more broadly, for AI-automated scientific research.",
+  "note": null,
+  "origin": "Karpathy's autoresearch code repository, March 2026",
+  "sources": [
+    {
+      "url": "https://github.com/karpathy/autoresearch",
+      "title": "autoresearch",
+      "publisher": "Andrej Karpathy (GitHub)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.18064",
+      "title": "Autoresearch with Coding Agents: Generalizers and Metric-Maximizers on Quran Recitation Data",
+      "publisher": "arXiv (Askarbekuly et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.36303",
+      "title": "When Does the Harness Matter for LLM-Driven Discovery?",
+      "publisher": "arXiv (Jia et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.23204",
+      "title": "AutoResearch AI: Towards AI-Powered Research Automation for Scientific Discovery",
+      "publisher": "arXiv (Tie et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-26",
+  "verified": "2026-12-26"
+}
