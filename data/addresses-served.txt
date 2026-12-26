@@ -437,6 +437,7 @@
 /term/model-collapse
 /term/model-context-protocol
 /term/model-editing
+/term/model-evaluation
 /term/model-free-reinforcement-learning
 /term/model-inversion-attack
 /term/model-merging

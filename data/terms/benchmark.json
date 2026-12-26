@@ -30,11 +30,10 @@
   ],
   "related": [
     "test-set",
-    "pass-at-k"
+    "pass-at-k",
+    "model-evaluation"
   ],
-  "distinct_from": [
-    "eval"
-  ],
+  "distinct_from": [],
   "added": "2026-12-05",
   "verified": "2026-12-05"
 }

@@ -29,7 +29,7 @@
     }
   ],
   "related": [
-    "eval"
+    "model-evaluation"
   ],
   "distinct_from": [
     "human-evaluation"

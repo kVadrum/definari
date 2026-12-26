@@ -10,6 +10,7 @@
   "dpo-direct-preference-optimization": "direct-preference-optimization",
   "electroencephalography-eeg": "electroencephalography",
   "empirical-risk-minimization-erm": "empirical-risk-minimization",
+  "eval": "model-evaluation",
   "floating-point-operations-flops": "floating-point-operations",
   "frame-knowledge-representation": "frame",
   "function-tool-calling": "tool-calling",

@@ -1,0 +1,52 @@
+{
+  "term": "model evaluation",
+  "aliases": [
+    "eval",
+    "evals"
+  ],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "assessing an AI model's performance, abilities or risks, for example with benchmarks or human ratings. A test, or set of test questions, used for this is also called an eval.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://github.com/stanford-cs336/spring2025-lectures/blob/main/lecture_12.py",
+      "title": "CS336 Language Modeling from Scratch, Lecture 12 (evaluation)",
+      "publisher": "Stanford University, CS336 Spring 2025 course materials",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026",
+      "title": "International AI Safety Report 2026 (glossary, Evaluations; risk management practices, Model evaluation)",
+      "publisher": "International AI Safety Report (Bengio, Clare, Prunkl, and others)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2411.00640",
+      "title": "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations",
+      "publisher": "arXiv (Miller)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-26",
+      "archived": null
+    }
+  ],
+  "related": [
+    "benchmark",
+    "llm-as-a-judge",
+    "human-evaluation",
+    "validation"
+  ],
+  "distinct_from": [],
+  "added": "2026-06-22",
+  "verified": "2026-12-26"
+}

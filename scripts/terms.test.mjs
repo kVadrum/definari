@@ -141,6 +141,7 @@ const fixture = () => ({
   sections: structuredClone(SECTIONS),
   unverified: ['beta'],
   unverifiedSnapshot: ['beta'],
+  ceiling: 1, // the fixture lists one entry; the real list is empty
   legacyAnchors: { 'alpha-old': 'alpha' },
   pageIds: ['search', 'entries'],
   redirects: {},
@@ -258,6 +259,7 @@ test('each rule rejects the case that breaks it', () => {
     }, /unverified\.txt: beta is not in data\/unverified-snapshot\.txt/],
     ['no snapshot at all', (s) => { delete s.unverifiedSnapshot; }, /unverified\.txt: beta is not in data\/unverified-snapshot\.txt/],
     ['a list longer than the ceiling', (s) => {
+      delete s.ceiling; // the real one, which the build uses
       s.entries = Array.from({ length: UNVERIFIED_CEILING + 1 }, (_, i) => ({ slug: `l${i}`, entry: legacyEntry(`l${i}`) }));
       s.unverified = s.entries.map((x) => x.slug).sort();
     }, /unverified\.txt: \d+ entries; the most is \d+, and the list never grows/],

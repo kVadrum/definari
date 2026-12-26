@@ -37,7 +37,7 @@ export const MAX_NOTE_WORDS = 80;
 // still a swap, so a new mapping onto a listed entry is a review stop, as any
 // change to the snapshot is.
 export const LEGACY_CUTOFF = '2026-12-04';
-export const UNVERIFIED_CEILING = 1;
+export const UNVERIFIED_CEILING = 0;
 
 // The one slug rule. A slug is the headword's full form, lowercase ASCII with
 // hyphens. The symbols that carry meaning are spelled out, so "A* search" and
@@ -288,7 +288,7 @@ function checkSections(sections) {
 
 // Everything only the whole store can get wrong: two entries claiming one
 // name, links to entries that do not exist, and the unverified list.
-export function checkStore({ entries, sections, unverified, unverifiedSnapshot = [], legacyAnchors, pageIds, redirects, served }) {
+export function checkStore({ entries, sections, unverified, unverifiedSnapshot = [], legacyAnchors, pageIds, redirects, served, ceiling = UNVERIFIED_CEILING }) {
   const problems = checkSections(sections);
   const sectionsBySlug = new Map((Array.isArray(sections) ? sections : []).map((s) => [s?.slug, s]));
   const at = (slug) => `data/terms/${slug}.json`;
@@ -356,8 +356,8 @@ export function checkStore({ entries, sections, unverified, unverifiedSnapshot =
   // The ratchet. An unverified entry must be listed, a listed one must exist and
   // be unverified, and only a legacy entry may be listed at all.
   const listed = new Set();
-  if (unverified.length > UNVERIFIED_CEILING) {
-    problems.push(`data/unverified.txt: ${unverified.length} entries; the most is ${UNVERIFIED_CEILING}, and the list never grows`);
+  if (unverified.length > ceiling) {
+    problems.push(`data/unverified.txt: ${unverified.length} entries; the most is ${ceiling}, and the list never grows`);
   }
   // An absent snapshot is an empty one, so every listed entry is refused: the
   // check fails closed rather than going quiet. An unreadable one throws, which

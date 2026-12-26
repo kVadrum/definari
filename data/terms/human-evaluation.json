@@ -38,7 +38,7 @@
     }
   ],
   "related": [
-    "eval"
+    "model-evaluation"
   ],
   "distinct_from": [
     "llm-as-a-judge"
