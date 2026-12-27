@@ -1,0 +1,44 @@
+{
+  "term": "noise robustness",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": null,
+  "status": "established",
+  "definition": "a model's ability to perform well despite noise in its data, such as wrong training labels. In retrieval-augmented generation, it means answering correctly even when some retrieved documents are related to the question but lack the answer.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2309.01431",
+      "title": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
+      "publisher": "arXiv (Chen, Lin, Han, Sun; Institute of Software, Chinese Academy of Sciences)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2312.10997",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "publisher": "arXiv (Gao and others; Tongji University and Fudan University)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2007.08199",
+      "title": "Learning from Noisy Labels with Deep Neural Networks: A Survey",
+      "publisher": "arXiv (Song, Kim, Park, Shin, Lee)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "information integration",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "retrieval-augmented-generation",
+  "status": "established",
+  "definition": "in retrieval-augmented generation, a language model's ability to combine information from several retrieved documents to answer a complex question, such as one whose parts are answered in different documents.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2309.01431",
+      "title": "Benchmarking Large Language Models in Retrieval-Augmented Generation",
+      "publisher": "arXiv (Chen, Lin, Han, Sun; Institute of Software, Chinese Academy of Sciences)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2312.10997",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "publisher": "arXiv (Gao and others; Tongji University and Fudan University)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

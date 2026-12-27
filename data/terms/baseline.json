@@ -1,0 +1,44 @@
+{
+  "term": "baseline",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "a model or simple rule whose performance serves as the reference point for judging another, usually more complex, model, which has to do better than it to be worth using.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.cs.dal.ca/~rudzicz/Teaching/CSCI1109/2026/mod/1109-M40.html",
+      "title": "M40: Baselines & leakage traps (CSCI 1109: Practical Data Science)",
+      "publisher": "Dalhousie University (Rudzicz)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary, 'baseline'",
+      "publisher": "Google for Developers, Machine Learning Glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://facultyweb.cs.wwu.edu/~wehrwes/courses/data311_26s/lectures/L20/L20.html",
+      "title": "Lecture 20: Evaluating ML models: Baselines and Metrics (DATA 311)",
+      "publisher": "Western Washington University",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

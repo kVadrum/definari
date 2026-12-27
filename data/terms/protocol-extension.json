@@ -1,0 +1,46 @@
+{
+  "term": "protocol extension",
+  "aliases": [
+    "extension"
+  ],
+  "scope": null,
+  "section": "agentic-engineering",
+  "subsection": "protocols",
+  "status": "established",
+  "definition": "an addition to a communication protocol, such as one that connects AI agents to tools or to each other, that defines capabilities beyond the protocol's core specification. Extensions are generally optional, and the two sides declare which ones they support.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://modelcontextprotocol.io/extensions/overview",
+      "title": "Extensions Overview",
+      "publisher": "Model Context Protocol documentation",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc6709.html",
+      "title": "RFC 6709: Design Considerations for Protocol Extensions",
+      "publisher": "IETF / RFC Editor (Carpenter, Aboba, Cheshire)",
+      "year": 2012,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://a2a-protocol.org/latest/topics/extensions/",
+      "title": "Extensions",
+      "publisher": "Agent2Agent (A2A) Protocol documentation, The Linux Foundation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

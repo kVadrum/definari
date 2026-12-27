@@ -1,0 +1,35 @@
+{
+  "term": "information gain",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "supervised-methods",
+  "status": "established",
+  "definition": "in decision trees, the drop in entropy, or uncertainty about the label, from splitting examples on a feature: entropy before the split minus the average entropy of the resulting groups, weighted by size. Larger gains mark more informative splits.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs.uwaterloo.ca/~a23gao/cs486686_f21/lecture_notes/Lecture_07_on_Decision_Trees.pdf",
+      "title": "Lecture 7: Decision Trees (CS 486/686)",
+      "publisher": "University of Waterloo (Alice Gao), course notes",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/metrics",
+      "title": "Machine Learning Glossary: Metrics",
+      "publisher": "Google for Developers, Machine Learning Glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

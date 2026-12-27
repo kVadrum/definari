@@ -1,0 +1,37 @@
+{
+  "term": "Turing test",
+  "aliases": [
+    "imitation game"
+  ],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "a test of whether a machine can pass as human: an interrogator exchanges written messages with a hidden person and machine, then tries to tell which is which. The name is also used for other behavioral tests of intelligence.",
+  "note": null,
+  "origin": "proposed by Alan Turing in 1950, who called it the imitation game",
+  "sources": [
+    {
+      "url": "https://academic.oup.com/mind/article/LIX/236/433/986238",
+      "title": "Computing Machinery and Intelligence",
+      "publisher": "Mind (Turing)",
+      "year": 1950,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/turing-test/",
+      "title": "The Turing Test",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

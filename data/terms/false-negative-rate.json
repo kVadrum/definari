@@ -1,0 +1,46 @@
+{
+  "term": "false negative rate",
+  "aliases": [
+    "FNR"
+  ],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "metrics",
+  "status": "established",
+  "definition": "the share of truly positive items that a classification model wrongly labels as negative: of everything it should have found, how much it missed. It equals 1 minus the true positive rate, also called recall.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://fairmlbook.org/classification.html",
+      "title": "Fairness and Machine Learning: Classification",
+      "publisher": "Barocas, Hardt, Narayanan, textbook",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/metrics",
+      "title": "Machine Learning Glossary, 'false negative rate'",
+      "publisher": "Google for Developers, Machine Learning Glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://www.cs.ubc.ca/~murphyk/Teaching/CS340-Fall07/reading/rocHandout.pdf",
+      "title": "Performance evaluation of binary classifiers (CS340 handout)",
+      "publisher": "University of British Columbia (Murphy)",
+      "year": 2007,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

@@ -1,0 +1,35 @@
+{
+  "term": "memory reflection",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "agent-memory",
+  "status": "established",
+  "definition": "a process in which an AI agent looks back over its stored memories and derives broader, more abstract insights from them, which can be stored with those memories and guide its later behavior.",
+  "note": null,
+  "origin": "Park et al., 2023, under the name reflection",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2304.03442",
+      "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+      "publisher": "arXiv (Park, O'Brien, Cai, Morris, Liang, Bernstein)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.11432",
+      "title": "A Survey on Large Language Model based Autonomous Agents",
+      "publisher": "Frontiers of Computer Science, via arXiv (Wang, Ma, Feng, et al.)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

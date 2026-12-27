@@ -1,0 +1,37 @@
+{
+  "term": "annotation",
+  "aliases": [
+    "data annotation"
+  ],
+  "scope": null,
+  "section": "data",
+  "subsection": "labeling",
+  "status": "established",
+  "definition": "descriptive information attached to raw data such as text, audio or video, or the work of attaching it, such as marking the names in a sentence or labeling an example. Annotated data can be used to train machine learning models.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/cs/0010033",
+      "title": "A Formal Framework for Linguistic Annotation (revised version)",
+      "publisher": "arXiv; to appear in Speech Communication (Bird, Liberman)",
+      "year": 2000,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.13446",
+      "title": "Large Language Models for Data Annotation and Synthesis: A Survey",
+      "publisher": "arXiv (Tan, Li, Wang, et al.; Arizona State University, University of Virginia, University of Illinois Chicago)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

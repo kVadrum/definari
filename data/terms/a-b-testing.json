@@ -1,0 +1,47 @@
+{
+  "term": "A/B testing",
+  "aliases": [
+    "split test",
+    "bucket test"
+  ],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "statistical-practice",
+  "status": "established",
+  "definition": "a controlled experiment that compares versions of something, usually two, by assigning each to randomly chosen users and measuring which does better and whether the difference is statistically significant.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://assets.cambridge.org/97811087/24265/excerpt/9781108724265_excerpt.pdf",
+      "title": "Trustworthy Online Controlled Experiments, Ch. 1 (excerpt)",
+      "publisher": "Cambridge University Press (Kohavi, Tang, Xu), textbook",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://opencourse.inf.ed.ac.uk/sites/default/files/https/opencourse.inf.ed.ac.uk/inf2-fds/2026/fds-s2-03-2-ab-testing-2026-01-28-post-lecture.pdf",
+      "title": "Inf2 Foundations of Data Science: A/B testing (lecture slides)",
+      "publisher": "University of Edinburgh",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary, 'A/B testing'",
+      "publisher": "Google for Developers, Machine Learning Glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

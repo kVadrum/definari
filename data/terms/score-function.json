@@ -1,0 +1,37 @@
+{
+  "term": "score function",
+  "aliases": [
+    "score"
+  ],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "for a probability density, the gradient of its logarithm with respect to the data: a vector pointing where the density rises fastest. In statistics, the gradient is conventionally taken with respect to a parameter instead.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://jmlr.org/papers/volume6/hyvarinen05a/hyvarinen05a.pdf",
+      "title": "Estimation of Non-Normalized Statistical Models by Score Matching",
+      "publisher": "Journal of Machine Learning Research 6 (Hyvärinen)",
+      "year": 2005,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://ideal.umd.edu/ML4ME_Textbook/part2/gen_models/score_matching.html",
+      "title": "Score Matching (Machine Learning for Mechanical Engineering)",
+      "publisher": "Mark Fuge (ETH Zürich), open textbook",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

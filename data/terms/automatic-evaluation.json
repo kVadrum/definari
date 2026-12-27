@@ -1,0 +1,35 @@
+{
+  "term": "automatic evaluation",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "judging the quality of a model's output with software instead of people, such as by comparing it with a reference answer or having another model score it. It can be faster and cheaper than human evaluation, but less accurate.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/13.pdf",
+      "title": "Speech and Language Processing (3rd ed. draft), Ch. 13: Machine Translation, sec. 13.6.2 Automatic Evaluation",
+      "publisher": "Jurafsky & Martin (Stanford University / University of Colorado), textbook",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/generative",
+      "title": "Machine Learning Glossary, 'automatic evaluation'",
+      "publisher": "Google for Developers, Machine Learning Glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

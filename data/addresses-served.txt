@@ -20,6 +20,7 @@
 /section/safety-alignment
 /section/security-privacy
 /section/training
+/term/a-b-testing
 /term/abduction
 /term/ablation
 /term/accuracy
@@ -57,8 +58,10 @@
 /term/alignment
 /term/analytics
 /term/annealed-importance-sampling
+/term/annotation
 /term/approximate-inference
 /term/approximate-nearest-neighbor-search
+/term/area-under-the-roc-curve
 /term/artificial-general-intelligence
 /term/artificial-intelligence
 /term/attention
@@ -68,6 +71,7 @@
 /term/autoencoder
 /term/automated-machine-learning
 /term/automatic-differentiation
+/term/automatic-evaluation
 /term/automatic-speech-recognition
 /term/autonomy-level
 /term/autoregressive
@@ -78,6 +82,7 @@
 /term/bag-of-words
 /term/bagging
 /term/base-model
+/term/baseline
 /term/batch
 /term/batch-normalization
 /term/bayes-theorem
@@ -125,6 +130,7 @@
 /term/coherence
 /term/collaborative-filtering
 /term/combinatorial-optimization
+/term/commonsense-reasoning
 /term/communication-topology
 /term/computation-graph
 /term/computational-linguistics
@@ -134,6 +140,7 @@
 /term/conditional-generation
 /term/conditional-independence
 /term/conditional-random-field
+/term/confidence-interval
 /term/confidential-computing
 /term/confusion-matrix
 /term/connectionism
@@ -221,6 +228,7 @@
 /term/dynamic-programming
 /term/early-stopping
 /term/echo-state-network
+/term/edit-distance
 /term/eigendecomposition
 /term/electrocorticography
 /term/electroencephalography
@@ -254,8 +262,11 @@
 /term/factor-analysis
 /term/factor-graph
 /term/factorization-machine
+/term/factuality
 /term/false-negative
+/term/false-negative-rate
 /term/false-positive
+/term/false-positive-rate
 /term/fast-fourier-transform
 /term/fault-tolerance
 /term/feature
@@ -316,6 +327,7 @@
 /term/harness-engineering
 /term/harness-optimization
 /term/harvest-now-decrypt-later
+/term/helpfulness
 /term/hessian-matrix
 /term/heuristic
 /term/hidden-layer
@@ -338,6 +350,8 @@
 /term/indirect-prompt-injection
 /term/induction-head
 /term/inference
+/term/information-gain
+/term/information-integration
 /term/information-retrieval
 /term/information-theory
 /term/inner-alignment
@@ -424,9 +438,12 @@
 /term/measurement
 /term/mechanistic-interpretability
 /term/membership-inference-attack
+/term/memory-reflection
+/term/memory-summarization
 /term/message-passing
 /term/meta-learning
 /term/metagaming
+/term/metric
 /term/mixed-precision-training
 /term/mixture-model
 /term/mixture-of-experts
@@ -444,6 +461,7 @@
 /term/model-parallelism
 /term/model-predictive-control
 /term/model-routing
+/term/model-selection
 /term/modular-rag
 /term/modus-ponens
 /term/momentum
@@ -479,6 +497,7 @@
 /term/next-token-prediction
 /term/no-free-lunch-theorem
 /term/noise-contrastive-estimation
+/term/noise-robustness
 /term/non-negative-matrix-factorization
 /term/nonparametric-model
 /term/norm
@@ -507,6 +526,7 @@
 /term/outlier-detection
 /term/output-layer
 /term/overfitting
+/term/p-value
 /term/pacing-the-frontier
 /term/padding
 /term/parallel-scan
@@ -554,6 +574,7 @@
 /term/prompt-injection
 /term/prompt-template
 /term/prompt-tuning
+/term/protocol-extension
 /term/proximal-policy-optimization
 /term/pruning
 /term/q-learning
@@ -591,8 +612,10 @@
 /term/reinforcement-learning-from-ai-feedback
 /term/reinforcement-learning-with-verifiable-rewards
 /term/rejection-sampling
+/term/reliability
 /term/reparameterization-trick
 /term/representation-learning
+/term/reproducibility
 /term/reranking
 /term/residual-connection
 /term/residual-network
@@ -618,6 +641,7 @@
 /term/satisfiability
 /term/scalable-oversight
 /term/scaling-laws
+/term/score-function
 /term/score-matching
 /term/second-order-optimization-method
 /term/selection-bias
@@ -631,10 +655,12 @@
 /term/semantic-search
 /term/semantic-segmentation
 /term/semi-supervised-learning
+/term/sensitivity-analysis
 /term/sentiment-analysis
 /term/sequence-classification
 /term/sequence-model
 /term/sequence-to-sequence-learning
+/term/short-term-memory
 /term/shrinkage
 /term/sigmoid-function
 /term/sim-to-real-transfer
@@ -661,6 +687,7 @@
 /term/statistical-learning-theory
 /term/stochastic-gradient-descent
 /term/stochastic-optimization
+/term/streaming
 /term/stride
 /term/structural-risk-minimization
 /term/structure-learning
@@ -705,8 +732,11 @@
 /term/trapped-ion-quantum-computing
 /term/tree-of-thoughts
 /term/trigram
+/term/true-negative
+/term/true-positive
 /term/trustworthiness
 /term/turing-machine
+/term/turing-test
 /term/underfitting
 /term/undirected-graphical-model
 /term/unembedding

@@ -1,0 +1,44 @@
+{
+  "term": "p-value",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "statistical-practice",
+  "status": "established",
+  "definition": "in hypothesis testing, the probability of a result at least as extreme as that observed, if the null hypothesis, the claim being tested, is true. A low p-value counts against it but is not the probability that it is true.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.itl.nist.gov/div898/handbook/prc/section1/prc131.htm",
+      "title": "Critical values and p values",
+      "publisher": "National Institute of Standards and Technology (NIST/SEMATECH e-Handbook of Statistical Methods)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
+      "title": "Speech and Language Processing, 3rd ed. draft, chapter 4: Logistic Regression",
+      "publisher": "Jurafsky & Martin (Stanford University / University of Colorado), textbook",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf",
+      "title": "American Statistical Association Releases Statement on Statistical Significance and P-Values",
+      "publisher": "American Statistical Association",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

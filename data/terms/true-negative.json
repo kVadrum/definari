@@ -1,0 +1,46 @@
+{
+  "term": "true negative",
+  "aliases": [
+    "TN"
+  ],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "metrics",
+  "status": "established",
+  "definition": "in binary classification, a correct prediction of the negative class: the model rightly says an item is not what it is testing for, as when a spam filter lets a legitimate email through.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://stat154.berkeley.edu/fall-2025/lectures/unit2/unit2_false_positives_negatives.html",
+      "title": "False positives and negatives (STAT 154 lecture notes)",
+      "publisher": "UC Berkeley STAT 154, Fall 2025 (Erez Buchweitz)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/metrics",
+      "title": "Machine Learning Glossary: Metrics",
+      "publisher": "Google for Developers, Machine Learning Glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://web.stanford.edu/~jurafsky/slp3/4.pdf",
+      "title": "Speech and Language Processing, 3rd ed. draft, chapter 4: Logistic Regression",
+      "publisher": "Jurafsky & Martin (Stanford University / University of Colorado), textbook",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

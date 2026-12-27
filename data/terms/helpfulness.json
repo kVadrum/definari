@@ -1,0 +1,35 @@
+{
+  "term": "helpfulness",
+  "aliases": [],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "alignment-concepts",
+  "status": "established",
+  "definition": "in evaluating AI assistants, how well a model carries out the task or answers the question a user poses. It can conflict with harmlessness: a model that declines more requests helps less.",
+  "note": null,
+  "origin": "one of three criteria, with honesty and harmlessness, by which Askell et al. (2021) define an AI system as aligned",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2112.00861",
+      "title": "A General Language Assistant as a Laboratory for Alignment",
+      "publisher": "arXiv (Askell and others, Anthropic)",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2411.08243",
+      "title": "Beyond the Safety Bundle: Auditing the Helpful and Harmless Dataset",
+      "publisher": "arXiv (Chehbouni, Colaço Carr, More, Cheung, Farnadi; McGill University and Mila)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

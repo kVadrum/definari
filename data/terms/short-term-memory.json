@@ -1,0 +1,53 @@
+{
+  "term": "short-term memory",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "agent-memory",
+  "status": "established",
+  "definition": "in AI agents built on language models, the information held in the model's context window, such as user messages and the status of its task, which the model can use directly. Some tie it to a single conversation.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/cs224g/lectures/CS%20224G%202026%20Lecture%207%20-%20Agent%20Orchestration%20%26%20Workflow%20Design.pdf",
+      "title": "Agent Orchestration & Workflow Design (CS 224G, Lecture 7)",
+      "publisher": "Stanford University (Agrawal)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2311.13148",
+      "title": "Towards Responsible Generative AI: A Reference Architecture for Designing Foundation Model based Agents",
+      "publisher": "arXiv (Lu, Zhu, Xu, Xing, Harrer, Whittle; Data61, CSIRO)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2308.11432",
+      "title": "A Survey on Large Language Model based Autonomous Agents",
+      "publisher": "Frontiers of Computer Science, via arXiv (Wang, Ma, Feng, et al.)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://docs.langchain.com/oss/python/concepts/memory",
+      "title": "Memory overview",
+      "publisher": "LangChain documentation",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

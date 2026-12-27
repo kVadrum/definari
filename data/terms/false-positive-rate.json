@@ -1,0 +1,46 @@
+{
+  "term": "false positive rate",
+  "aliases": [
+    "FPR"
+  ],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "metrics",
+  "status": "established",
+  "definition": "in binary classification, the share of the truly negative items that a model wrongly labels as positive: false positives divided by all actual negatives. It equals one minus specificity, the share of negatives labeled correctly.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://fairmlbook.org/classification.html",
+      "title": "Fairness and Machine Learning, chapter: Classification",
+      "publisher": "Fairness and Machine Learning (Barocas, Hardt, Narayanan), textbook",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/metrics",
+      "title": "Machine Learning Glossary: Metrics",
+      "publisher": "Google for Developers, Machine Learning Glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://stat154.berkeley.edu/fall-2025/lectures/unit2/unit2_false_positives_negatives.html",
+      "title": "False positives and negatives (STAT 154 lecture notes)",
+      "publisher": "UC Berkeley STAT 154, Fall 2025 (Erez Buchweitz)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

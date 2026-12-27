@@ -1,0 +1,35 @@
+{
+  "term": "model selection",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "methods",
+  "status": "established",
+  "definition": "choosing one model from a set of candidates, such as models of differing complexity or trained with different hyperparameter settings, often by comparing how well each predicts data held out from training.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.stat.cmu.edu/~larry/=stat705/Lecture25.pdf",
+      "title": "Lecture Notes 25 (36-705)",
+      "publisher": "Carnegie Mellon University, 36-705 course notes",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1811.12808",
+      "title": "Model Evaluation, Model Selection, and Algorithm Selection in Machine Learning",
+      "publisher": "arXiv (Raschka, University of Wisconsin-Madison)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

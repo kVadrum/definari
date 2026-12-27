@@ -1,0 +1,35 @@
+{
+  "term": "reproducibility",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "statistical-practice",
+  "status": "contested",
+  "definition": "the ability to obtain a study's results again; in machine learning, often by rerunning the same code on the same data. Usage varies: some definitions instead require a different team using its own setup.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://jmlr.org/papers/v22/20-303.html",
+      "title": "Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program)",
+      "publisher": "Journal of Machine Learning Research 22 (Pineau, Vincent-Lamarre, Sinha, Larivière, Beygelzimer, d'Alché-Buc, Fox, Larochelle)",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://www.frontiersin.org/articles/10.3389/fninf.2017.00076/full",
+      "title": "Reproducibility vs. Replicability: A Brief History of a Confused Terminology",
+      "publisher": "Frontiers in Neuroinformatics (Plesser)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

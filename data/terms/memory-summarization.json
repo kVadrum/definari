@@ -1,0 +1,35 @@
+{
+  "term": "memory summarization",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "agent-memory",
+  "status": "established",
+  "definition": "condensing the past interactions of an AI agent or chatbot into summaries that are stored as its memory, in place of the full record, so that important details can be retrieved and used later.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2107.07567",
+      "title": "Beyond Goldfish Memory: Long-Term Open-Domain Conversation",
+      "publisher": "arXiv (Xu, Szlam, Weston; Facebook AI Research)",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.07864",
+      "title": "The Rise and Potential of Large Language Model Based Agents: A Survey",
+      "publisher": "arXiv (Xi et al.)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

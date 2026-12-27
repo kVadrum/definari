@@ -1,0 +1,35 @@
+{
+  "term": "commonsense reasoning",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "logic-knowledge",
+  "status": "established",
+  "definition": "drawing the obvious conclusions about everyday situations that people draw from ordinary knowledge of the world, such as that rain makes a road slippery. Giving machines this ability is a long-standing problem in AI, and benchmarks exist to test it.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://cs.nyu.edu/davise/rck/intro.pdf",
+      "title": "Representations of Commonsense Knowledge, Ch. 1: Automating Common Sense",
+      "publisher": "Ernest Davis (New York University), textbook, author's page",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://aclanthology.org/2020.acl-tutorials.7/",
+      "title": "Commonsense Reasoning for Natural Language Processing (introductory tutorial)",
+      "publisher": "ACL 2020 (Sap, Shwartz, Bosselut, Choi, Roth)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}

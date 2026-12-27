@@ -1,0 +1,37 @@
+{
+  "term": "area under the ROC curve",
+  "aliases": [
+    "AUC"
+  ],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "metrics",
+  "status": "established",
+  "definition": "a number that sums up how well a classification model separates positive from negative examples across all thresholds: the probability that it ranks a randomly chosen positive example above a randomly chosen negative one. Random guessing scores 0.5.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://doi.org/10.1148/radiology.143.1.7063747",
+      "title": "The meaning and use of the area under a receiver operating characteristic (ROC) curve",
+      "publisher": "Radiology (Hanley, McNeil)",
+      "year": 1982,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary, 'AUC (Area under the ROC curve)'",
+      "publisher": "Google for Developers, Machine Learning Glossary",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-27",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-27",
+  "verified": "2026-12-27"
+}
