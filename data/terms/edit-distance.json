@@ -7,7 +7,7 @@
   "section": "evaluation",
   "subsection": "metrics",
   "status": "established",
-  "definition": "a measure of how different two text strings are: the smallest number of edits, such as inserting, deleting or substituting a character, needed to turn one into the other. Versions that give edits different costs use the lowest total cost.",
+  "definition": "a measure of how different two strings of text are: the smallest number, or the lowest total cost, of the edits, such as inserting, deleting or substituting a character, needed to turn one into the other.",
   "note": null,
   "origin": null,
   "sources": [
