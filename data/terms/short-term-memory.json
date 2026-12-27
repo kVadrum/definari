@@ -5,7 +5,7 @@
   "section": "retrieval-memory",
   "subsection": "agent-memory",
   "status": "established",
-  "definition": "in AI agents built on language models, the information held in the model's context window, such as user messages and the status of its task, which the model can use directly. Some tie it to a single conversation.",
+  "definition": "in AI agents, the information kept for the current task or conversation, such as recent messages and the status of the task. It is often held in the model's context window, where the model can use it directly.",
   "note": null,
   "origin": null,
   "sources": [

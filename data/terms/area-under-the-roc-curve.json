@@ -7,7 +7,7 @@
   "section": "evaluation",
   "subsection": "metrics",
   "status": "established",
-  "definition": "a number that sums up how well a classification model separates positive from negative examples across all thresholds: the probability that it ranks a randomly chosen positive example above a randomly chosen negative one. Random guessing scores 0.5.",
+  "definition": "a number that sums up how well a classification model separates positive from negative examples across all thresholds: the chance that it ranks a random positive example above a random negative one, counting ties as half. Random guessing averages 0.5.",
   "note": null,
   "origin": null,
   "sources": [

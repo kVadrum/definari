@@ -7,7 +7,7 @@
   "section": "evaluation",
   "subsection": "metrics",
   "status": "established",
-  "definition": "in machine learning, a measure that summarizes how well a system performs over a set of test items as a single number, such as accuracy.",
+  "definition": "in machine learning, a measure of how well a model or system performs, usually a single number, such as accuracy on a set of test examples.",
   "note": null,
   "origin": null,
   "sources": [

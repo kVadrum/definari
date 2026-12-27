@@ -5,7 +5,7 @@
   "section": "evaluation",
   "subsection": "methods",
   "status": "established",
-  "definition": "a model or simple rule whose performance serves as the reference point for judging another, usually more complex, model, which has to do better than it to be worth using.",
+  "definition": "a model or simple rule whose performance serves as the reference point for judging another, usually more complex, model. A model that does no better than its baseline is often not worth using.",
   "note": null,
   "origin": null,
   "sources": [

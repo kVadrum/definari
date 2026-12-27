@@ -8,7 +8,7 @@
   "section": "evaluation",
   "subsection": "statistical-practice",
   "status": "established",
-  "definition": "a controlled experiment that compares versions of something, usually two, by assigning each to randomly chosen users and measuring which does better and whether the difference is statistically significant.",
+  "definition": "a controlled experiment that compares versions of something, usually two, by randomly assigning users, or other units such as page views, to each and measuring which does better and whether the difference is statistically significant.",
   "note": null,
   "origin": null,
   "sources": [
