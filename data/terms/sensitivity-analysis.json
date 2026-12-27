@@ -10,10 +10,10 @@
   "origin": null,
   "sources": [
     {
-      "url": "https://arxiv.org/pdf/1711.11359",
-      "title": "Why So Many Published Sensitivity Analyses Are False. A Systematic Review of Sensitivity Analysis Practices",
-      "publisher": "arXiv (Saltelli, Aleksankina, Becker, Fennell, Ferretti, Holst, Li, Wu)",
-      "year": 2017,
+      "url": "https://www.epa.gov/sites/default/files/2015-04/documents/cred_guidance_0309.pdf",
+      "title": "Guidance on the Development, Evaluation, and Application of Environmental Models (Appendix A, glossary)",
+      "publisher": "United States Environmental Protection Agency, Council for Regulatory Environmental Modeling",
+      "year": 2009,
       "kind": "primary",
       "opened": "2026-12-27",
       "archived": null

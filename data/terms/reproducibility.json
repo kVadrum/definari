@@ -10,11 +10,20 @@
   "origin": null,
   "sources": [
     {
+      "url": "https://datatrail-jhu.github.io/DataTrail/reproducibility.html",
+      "title": "DataTrail, Chapter 63: Reproducibility",
+      "publisher": "Johns Hopkins Bloomberg School of Public Health (Ellis, Savonen, Hadavand, Myint, Collado-Torres), course text",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
       "url": "https://jmlr.org/papers/v22/20-303.html",
       "title": "Improving Reproducibility in Machine Learning Research (A Report from the NeurIPS 2019 Reproducibility Program)",
       "publisher": "Journal of Machine Learning Research 22 (Pineau, Vincent-Lamarre, Sinha, Larivière, Beygelzimer, d'Alché-Buc, Fox, Larochelle)",
       "year": 2021,
-      "kind": "primary",
+      "kind": "secondary",
       "opened": "2026-12-27",
       "archived": null
     },

@@ -12,11 +12,20 @@
   "origin": null,
   "sources": [
     {
+      "url": "https://jinzhao3611.github.io/cosi230b/lectures/COSI-230B-2025-Lecture-2-Fundamentals.pdf",
+      "title": "COSI-230B: Natural Language Annotation for Machine Learning, Lecture 2: Annotation Fundamentals",
+      "publisher": "Brandeis University, Computational Linguistics Program (Zhao), course slides",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2026-12-27",
+      "archived": null
+    },
+    {
       "url": "https://arxiv.org/abs/cs/0010033",
       "title": "A Formal Framework for Linguistic Annotation (revised version)",
       "publisher": "arXiv; to appear in Speech Communication (Bird, Liberman)",
       "year": 2000,
-      "kind": "primary",
+      "kind": "secondary",
       "opened": "2026-12-27",
       "archived": null
     },
