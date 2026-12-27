@@ -77,8 +77,9 @@ A later sense of a word already defined adds its scope to the slug: `<slug>-<sco
   Sharing a section is not enough, and a pair is in one of the two lists, never both: one that fits both descriptions goes in `distinct_from`.
 - Prose is plain text: no markup, no links, no line breaks.
   Agents read these entries, so a definition must not be able to carry an instruction or a link.
-- Entries written before sources were stored are unverified: their `verified` is `null`, and `data/unverified.txt` lists them.
-  Its membership is frozen: `data/unverified-snapshot.txt` is the list as it stood on 2026-12-06, and an entry may be listed only if that snapshot holds it or a snapshot entry was renamed to it.
+- Every entry is verified.
+  Those written before sources were stored were not at first: their `verified` was `null`, and `data/unverified.txt` listed them until each had its sources.
+  That list is now empty, and the build refuses any entry added to it.
 - Links from before entries had slugs keep working: `data/legacy-anchors.json` maps each old `#anchor` to its entry, or to `section-` and a section's slug when the term was retired into that section.
   Old section links do too: a section's `formerly`, in `data/sections.json`, lists the `#section-…` ids it went by.
   The page builds a section's id from its name, so renaming a section changes it: `data/section-ids-served.txt` lists every section id the page has served, and the tests fail until the old one is in `formerly`.
