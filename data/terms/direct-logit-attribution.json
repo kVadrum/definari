@@ -7,7 +7,7 @@
   "section": "interpretability",
   "subsection": "mechanistic",
   "status": "established",
-  "definition": "an interpretability technique that splits a token's logit, or raw score, into the direct contributions of a transformer's components, such as attention heads. It works because the logit is close to a linear function of the sum of their outputs.",
+  "definition": "an interpretability technique that splits a token's logit, or raw score, into the direct contributions of a transformer's components, such as attention heads. Each one's output goes through the model's unembedding matrix, with any final normalization's scale held fixed.",
   "note": null,
   "origin": null,
   "sources": [
@@ -42,5 +42,5 @@
   "related": [],
   "distinct_from": [],
   "added": "2026-12-30",
-  "verified": "2026-12-30"
+  "verified": "2026-12-31"
 }
