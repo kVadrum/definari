@@ -5,7 +5,7 @@
   "section": "interpretability",
   "subsection": "attribution",
   "status": "established",
-  "definition": "a method that scores how much each input feature, such as a pixel, contributed to a model's prediction by adding up the prediction's gradients along a straight path from a baseline input, such as a black image, to the input.",
+  "definition": "a method that scores each input feature's contribution to a model's prediction: the feature's change from a baseline input, such as a black image, multiplied by the prediction's average gradient for it along the straight path from baseline to input.",
   "note": null,
   "origin": "Sundararajan, Taly and Yan, 2017",
   "sources": [
