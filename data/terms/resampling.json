@@ -1,0 +1,35 @@
+{
+  "term": "resampling",
+  "aliases": [],
+  "scope": null,
+  "section": "evaluation",
+  "subsection": "statistical-practice",
+  "status": "established",
+  "definition": "in statistics, repeatedly drawing samples from a data set already collected, with or without replacement, and recomputing a result on each, for example to estimate its uncertainty or test a hypothesis. The bootstrap and permutation tests are examples.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cambridge.org/core/books/abs/computational-statistics-in-the-earth-sciences/resampling-methods/D7859B2D235B17D05043F6421D4CAD14",
+      "title": "Computational Statistics in the Earth Sciences, chapter 'Resampling Methods' (summary)",
+      "publisher": "Cambridge University Press (Chave), textbook",
+      "year": 2017,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://cs.helsinki.fi/u/ahonkela/teaching/compstats1/book/resampling-permutation-testing-and-bootstrap.html",
+      "title": "Computational Statistics I, chapter 4: Resampling: permutation testing and bootstrap",
+      "publisher": "University of Helsinki, course book",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

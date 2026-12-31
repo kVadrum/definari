@@ -1,0 +1,46 @@
+{
+  "term": "post-hoc interpretability",
+  "aliases": [
+    "post-hoc explanation"
+  ],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "explainability",
+  "status": "established",
+  "definition": "interpretability gained by applying methods to a model after it is trained, such as scoring how much each input feature matters, rather than by making the model itself understandable. The explanations often do not show exactly how the model works.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://christophm.github.io/interpretable-ml-book/overview.html",
+      "title": "Interpretable Machine Learning (3rd ed.), chapter 4: Methods Overview",
+      "publisher": "Christoph Molnar (textbook, open online edition)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1606.03490",
+      "title": "The Mythos of Model Interpretability",
+      "publisher": "arXiv (Lipton)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.14082v3",
+      "title": "Mechanistic Interpretability for AI Safety -- A Review (v3)",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam); accepted to TMLR",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

@@ -1,0 +1,44 @@
+{
+  "term": "equivariance",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "mathematics",
+  "status": "established",
+  "definition": "a property of a function, such as a neural network layer: transforming its input and then applying it gives the same result as applying it first and then transforming the output correspondingly. Convolution, for example, is equivariant to image shifts.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.doc.ic.ac.uk/~bkainz/teaching/DL/notes/equivariance.pdf",
+      "title": "Deep Learning: Equivariance and Invariance (lecture notes)",
+      "publisher": "Imperial College London (Kainz)",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1602.07576",
+      "title": "Group Equivariant Convolutional Networks",
+      "publisher": "arXiv (Cohen, Welling); ICML 2016",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://distill.pub/2020/circuits/equivariance/",
+      "title": "Naturally Occurring Equivariance in Neural Networks",
+      "publisher": "Distill (Olah, Cammarata, Voss, Schubert, Goh)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

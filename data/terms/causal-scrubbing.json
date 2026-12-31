@@ -1,0 +1,35 @@
+{
+  "term": "causal scrubbing",
+  "aliases": [],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "mechanistic",
+  "status": "established",
+  "definition": "a method for testing a hypothesis about how a neural network produces a behavior: internal values the hypothesis treats as interchangeable are swapped for ones from other inputs, and performance should hold up if the hypothesis is right.",
+  "note": null,
+  "origin": "Chan et al. (Redwood Research), 2022",
+  "sources": [
+    {
+      "url": "https://www.alignmentforum.org/posts/JvZhhzycHu2Yd57RN/causal-scrubbing-a-method-for-rigorously-testing",
+      "title": "Causal Scrubbing: a method for rigorously testing interpretability hypotheses",
+      "publisher": "AI Alignment Forum (Redwood Research)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2404.14082",
+      "title": "Mechanistic Interpretability for AI Safety: A Review",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

@@ -1,0 +1,37 @@
+{
+  "term": "representation engineering",
+  "aliases": [
+    "RepE"
+  ],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": null,
+  "status": "established",
+  "definition": "an approach to understanding and controlling AI models that works with patterns of activity across many neurons, rather than single neurons or circuits: it reads concepts such as honesty from these internal representations and alters them to change behavior.",
+  "note": null,
+  "origin": "Zou et al., 2023",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2310.01405",
+      "title": "Representation Engineering: A Top-Down Approach to AI Transparency",
+      "publisher": "arXiv (Zou, Phan, Chen, Campbell, and others)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.14082v3",
+      "title": "Mechanistic Interpretability for AI Safety -- A Review (v3)",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam); accepted to TMLR",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

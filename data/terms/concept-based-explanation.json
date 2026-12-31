@@ -1,0 +1,47 @@
+{
+  "term": "concept-based explanation",
+  "aliases": [
+    "concept-based interpretability",
+    "concept-based explainability"
+  ],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "explainability",
+  "status": "established",
+  "definition": "an approach to interpretability that accounts for a model's behavior in terms of concepts people understand, such as a texture or a part of an object, rather than individual input features such as pixels.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1902.03129",
+      "title": "Towards Automatic Concept-based Explanations",
+      "publisher": "arXiv (Ghorbani, Wexler, Zou, Kim); NeurIPS 2019",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.12936",
+      "title": "Concept-based Explainable Artificial Intelligence: A Survey",
+      "publisher": "arXiv (Poeta, Ciravegna, Pastor, Cerquitelli, Baralis; Politecnico di Torino)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2404.14082",
+      "title": "Mechanistic Interpretability for AI Safety: A Review",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

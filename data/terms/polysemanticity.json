@@ -1,0 +1,44 @@
+{
+  "term": "polysemanticity",
+  "aliases": [],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "mechanistic",
+  "status": "established",
+  "definition": "in neural networks, the tendency of a single unit, typically a neuron, to respond to several unrelated concepts, such as images of cats and of cars. It makes networks harder to interpret by studying single neurons.",
+  "note": null,
+  "origin": "term first used in Olah et al., 2020, according to Bereska and Gavves, 2024",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2209.10652",
+      "title": "Toy Models of Superposition",
+      "publisher": "arXiv (Elhage, Hume, Olsson, Schiefer, and others; Anthropic, Harvard)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.14082v3",
+      "title": "Mechanistic Interpretability for AI Safety -- A Review (v3)",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam); accepted to TMLR",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.00208",
+      "title": "A Primer on the Inner Workings of Transformer-based Language Models",
+      "publisher": "arXiv (Ferrando, Sarti, Bisazza, Costa-jussà)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

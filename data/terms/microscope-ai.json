@@ -1,0 +1,35 @@
+{
+  "term": "microscope AI",
+  "aliases": [],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "alignment-concepts",
+  "status": "established",
+  "definition": "a proposed approach to AI safety: train a predictive model, use interpretability tools to study what it learned about its data, and let that knowledge guide human decisions, rather than having an AI system make the decisions itself.",
+  "note": null,
+  "origin": "set out as a proposal in Hubinger, 2020, citing the 2019 post 'Chris Olah's views on AGI safety'",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2012.07532",
+      "title": "An overview of 11 proposals for building safe advanced AI",
+      "publisher": "arXiv (Hubinger; Machine Intelligence Research Institute)",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.14082v3",
+      "title": "Mechanistic Interpretability for AI Safety -- A Review (v3)",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam); accepted to TMLR",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

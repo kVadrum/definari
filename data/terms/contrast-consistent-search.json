@@ -1,0 +1,46 @@
+{
+  "term": "contrast-consistent search",
+  "aliases": [
+    "CCS"
+  ],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "probing",
+  "status": "established",
+  "definition": "a method that finds, without labels, a direction in a language model's internal activations along which a statement and its negation get opposite truth values. It aims to reveal what the model treats as true, but can find other features.",
+  "note": null,
+  "origin": "Burns, Ye, Klein and Steinhardt, 2022",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2212.03827",
+      "title": "Discovering Latent Knowledge in Language Models Without Supervision",
+      "publisher": "arXiv (Burns, Ye, Klein, Steinhardt); ICLR 2023",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.10029",
+      "title": "Challenges with unsupervised LLM knowledge discovery",
+      "publisher": "arXiv (Farquhar, Varma, Kenton, Gasteiger, Mikulik, Shah)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2404.14082",
+      "title": "Mechanistic Interpretability for AI Safety: A Review",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

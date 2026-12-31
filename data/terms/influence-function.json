@@ -1,0 +1,35 @@
+{
+  "term": "influence function",
+  "aliases": [],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "attribution",
+  "status": "established",
+  "definition": "a technique from robust statistics that estimates how a model's parameters, or its predictions, would change if one training example were given slightly more or less weight. It can help trace a prediction to the training examples behind it.",
+  "note": null,
+  "origin": "Hampel, 1974, in robust statistics; developed for machine learning models by Koh and Liang, 2017",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1703.04730",
+      "title": "Understanding Black-box Predictions via Influence Functions",
+      "publisher": "arXiv (Koh, Liang); ICML 2017",
+      "year": 2017,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2212.04612",
+      "title": "Training Data Influence Analysis and Estimation: A Survey",
+      "publisher": "arXiv (Hammoudeh, Lowd)",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

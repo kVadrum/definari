@@ -67,6 +67,8 @@
 /term/attention
 /term/attention-head
 /term/attention-mask
+/term/attention-sink
+/term/attribution-patching
 /term/augmented-reality
 /term/autoencoder
 /term/automated-machine-learning
@@ -114,6 +116,7 @@
 /term/case-based-reasoning
 /term/catastrophic-forgetting
 /term/categorical-distribution
+/term/causal-scrubbing
 /term/central-limit-theorem
 /term/centroid
 /term/chain-of-thought
@@ -136,6 +139,7 @@
 /term/computational-linguistics
 /term/computer-use-agent
 /term/computer-vision
+/term/concept-based-explanation
 /term/concept-drift
 /term/conditional-generation
 /term/conditional-independence
@@ -156,6 +160,7 @@
 /term/continual-learning
 /term/continuous-batching
 /term/contractive-autoencoder
+/term/contrast-consistent-search
 /term/contrastive-divergence
 /term/contrastive-learning
 /term/controllability
@@ -211,6 +216,7 @@
 /term/dimension
 /term/dimensionality-reduction
 /term/dirac-delta-function
+/term/direct-logit-attribution
 /term/direct-preference-optimization
 /term/directed-graphical-model
 /term/directional-derivative
@@ -219,6 +225,7 @@
 /term/discrete-fourier-transform
 /term/discriminator
 /term/distillation
+/term/distributed-alignment-search
 /term/distribution-shift
 /term/distributionally-robust-optimization
 /term/domain-adaptation
@@ -247,6 +254,7 @@
 /term/episode
 /term/episodic-memory
 /term/epoch
+/term/equivariance
 /term/eval
 /term/evidence-lower-bound
 /term/evolutionary-algorithm
@@ -350,6 +358,7 @@
 /term/indirect-prompt-injection
 /term/induction-head
 /term/inference
+/term/influence-function
 /term/information-gain
 /term/information-integration
 /term/information-retrieval
@@ -358,6 +367,7 @@
 /term/instance-segmentation
 /term/instruction-tuning
 /term/instrumental-variable
+/term/integrated-gradients
 /term/interpretability
 /term/intrinsic-interpretability
 /term/invariant-risk-minimization
@@ -406,6 +416,7 @@
 /term/linear-dynamical-system
 /term/linear-model
 /term/linear-regression
+/term/linear-representation-hypothesis
 /term/llm-as-a-judge
 /term/logistic-regression
 /term/logit-lens
@@ -444,6 +455,7 @@
 /term/meta-learning
 /term/metagaming
 /term/metric
+/term/microscope-ai
 /term/mixed-precision-training
 /term/mixture-model
 /term/mixture-of-experts
@@ -467,6 +479,7 @@
 /term/momentum
 /term/monte-carlo-method
 /term/monte-carlo-tree-search
+/term/motif
 /term/multi-agent-system
 /term/multi-armed-bandit
 /term/multi-head-attention
@@ -536,6 +549,8 @@
 /term/partial-derivative
 /term/partially-observable-markov-decision-process
 /term/pass-at-k
+/term/patchscopes
+/term/path-patching
 /term/perceptron
 /term/perplexity
 /term/photonic-computing
@@ -544,8 +559,10 @@
 /term/policy-gradient
 /term/policy-iteration
 /term/policy-search
+/term/polysemanticity
 /term/pooling
 /term/positional-encoding
+/term/post-hoc-interpretability
 /term/post-quantum-cryptography
 /term/post-training
 /term/precision
@@ -557,6 +574,7 @@
 /term/pretraining
 /term/principal-component-analysis
 /term/principle-of-maximum-entropy
+/term/privileged-basis
 /term/probabilistic-principal-component-analysis
 /term/probabilistic-programming
 /term/probability
@@ -614,9 +632,11 @@
 /term/rejection-sampling
 /term/reliability
 /term/reparameterization-trick
+/term/representation-engineering
 /term/representation-learning
 /term/reproducibility
 /term/reranking
+/term/resampling
 /term/residual-connection
 /term/residual-network
 /term/residual-stream
@@ -724,6 +744,7 @@
 /term/topic-model
 /term/training
 /term/training-set
+/term/transcoder
 /term/transfer-learning
 /term/transformer
 /term/transformer-block
@@ -735,6 +756,7 @@
 /term/true-negative
 /term/true-positive
 /term/trustworthiness
+/term/tuned-lens
 /term/turing-machine
 /term/turing-test
 /term/underfitting

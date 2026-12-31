@@ -1,0 +1,44 @@
+{
+  "term": "attention sink",
+  "aliases": [],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "attention-transformers",
+  "status": "established",
+  "definition": "a token, usually the first in a sequence, that receives a large share of a transformer language model's attention even when it carries little meaning. The name is also used for the pattern itself.",
+  "note": null,
+  "origin": "Xiao et al., 2023",
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/2309.17453v4",
+      "title": "Efficient Streaming Language Models with Attention Sinks",
+      "publisher": "arXiv (Xiao, Tian, Chen, Han, Lewis); ICLR 2024",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2410.10781",
+      "title": "When Attention Sink Emerges in Language Models: An Empirical View",
+      "publisher": "arXiv (Gu, Pang, Du, Liu, Zhang, Du, Wang, Lin); ICLR 2025",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.00208",
+      "title": "A Primer on the Inner Workings of Transformer-based Language Models",
+      "publisher": "arXiv (Ferrando, Sarti, Bisazza, Costa-jussà)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

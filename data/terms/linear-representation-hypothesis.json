@@ -1,0 +1,44 @@
+{
+  "term": "linear representation hypothesis",
+  "aliases": [],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "mechanistic",
+  "status": "established",
+  "definition": "the idea that neural networks, such as language models, represent high-level concepts as directions in the space of their internal activations. Some features appear not to fit it, such as days of the week, found arranged in a circle.",
+  "note": null,
+  "origin": "Formalized by Park, Choe and Veitch, 2023",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2311.03658",
+      "title": "The Linear Representation Hypothesis and the Geometry of Large Language Models",
+      "publisher": "arXiv (Park, Choe, Veitch); ICML 2024",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.00208",
+      "title": "A Primer on the Inner Workings of Transformer-based Language Models",
+      "publisher": "arXiv (Ferrando, Sarti, Bisazza, Costa-jussà)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2404.14082",
+      "title": "Mechanistic Interpretability for AI Safety: A Review",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

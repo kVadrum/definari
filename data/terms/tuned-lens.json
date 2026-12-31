@@ -1,0 +1,44 @@
+{
+  "term": "tuned lens",
+  "aliases": [],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "mechanistic",
+  "status": "established",
+  "definition": "an interpretability technique decoding the vector at each intermediate layer of a transformer language model into a probability distribution over its vocabulary, using a learned transformation per layer, trained to match the final layer's output. It refines the logit lens.",
+  "note": null,
+  "origin": "Belrose et al., 2023",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2303.08112",
+      "title": "Eliciting Latent Predictions from Transformers with the Tuned Lens",
+      "publisher": "arXiv (Belrose, Ostrovsky, McKinney, Furman, Smith, Halawi, Biderman, Steinhardt)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.14082v3",
+      "title": "Mechanistic Interpretability for AI Safety -- A Review (v3)",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam); accepted to TMLR",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.00208",
+      "title": "A Primer on the Inner Workings of Transformer-based Language Models",
+      "publisher": "arXiv (Ferrando, Sarti, Bisazza, Costa-jussà)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

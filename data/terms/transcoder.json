@@ -1,0 +1,44 @@
+{
+  "term": "transcoder",
+  "aliases": [],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "mechanistic",
+  "status": "established",
+  "definition": "in interpretability, a network trained to reproduce the output of one component of a larger network, typically a feedforward layer, from the same input, through a wider layer where few units activate at once, to make its computation more interpretable.",
+  "note": null,
+  "origin": "Dunefsky, Chlenski and Nanda, 2024, developing an idea they credit to Templeton et al. and Li et al.",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2406.11944",
+      "title": "Transcoders Find Interpretable LLM Feature Circuits",
+      "publisher": "arXiv (Dunefsky, Chlenski, Nanda); NeurIPS 2024",
+      "year": 2024,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.14082v3",
+      "title": "Mechanistic Interpretability for AI Safety -- A Review (v3)",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam); accepted to TMLR",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2501.18823",
+      "title": "Transcoders Beat Sparse Autoencoders for Interpretability",
+      "publisher": "arXiv (Paulo, Shabalin, Belrose)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

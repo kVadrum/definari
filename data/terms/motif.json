@@ -1,0 +1,37 @@
+{
+  "term": "motif",
+  "aliases": [
+    "circuit motif"
+  ],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "mechanistic",
+  "status": "established",
+  "definition": "in mechanistic interpretability, an abstract pattern that recurs across a neural network's circuits, and can recur across models and tasks. One is equivariance: many neurons detecting rotated, scaled or flipped copies of one feature. Named by analogy with systems biology.",
+  "note": null,
+  "origin": "Olah et al., 2020",
+  "sources": [
+    {
+      "url": "https://distill.pub/2020/circuits/equivariance/",
+      "title": "Naturally Occurring Equivariance in Neural Networks",
+      "publisher": "Distill (Olah, Cammarata, Voss, Schubert, Goh)",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.14082v3",
+      "title": "Mechanistic Interpretability for AI Safety -- A Review (v3)",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam); accepted to TMLR",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

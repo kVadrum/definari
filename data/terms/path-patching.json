@@ -1,0 +1,44 @@
+{
+  "term": "path patching",
+  "aliases": [],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "mechanistic",
+  "status": "established",
+  "definition": "an interpretability technique that extends activation patching from whole components to chosen paths between them: it swaps in values from a different input only along those paths, then measures how the output changes, to test which connections matter.",
+  "note": null,
+  "origin": "introduced in Wang et al., 2022, according to Goldowsky-Dill et al., 2023, who generalized it",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2304.05969",
+      "title": "Localizing Model Behavior with Path Patching",
+      "publisher": "arXiv (Goldowsky-Dill, MacLeod, Sato, Arora; Redwood Research)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/html/2404.14082v3",
+      "title": "Mechanistic Interpretability for AI Safety -- A Review (v3)",
+      "publisher": "arXiv (Bereska, Gavves; University of Amsterdam); accepted to TMLR",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.00208",
+      "title": "A Primer on the Inner Workings of Transformer-based Language Models",
+      "publisher": "arXiv (Ferrando, Sarti, Bisazza, Costa-jussà)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}

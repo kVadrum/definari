@@ -1,0 +1,55 @@
+{
+  "term": "attribution patching",
+  "aliases": [
+    "AtP"
+  ],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "mechanistic",
+  "status": "established",
+  "definition": "an interpretability technique that uses gradients to estimate, for many internal components of a model at once, what activation patching would measure: how the output would change if a component's values were replaced with those from another input.",
+  "note": null,
+  "origin": "Nanda, 2023",
+  "sources": [
+    {
+      "url": "https://www.neelnanda.io/mechanistic-interpretability/attribution-patching",
+      "title": "Attribution Patching: Activation Patching At Industrial Scale",
+      "publisher": "Neel Nanda (personal site)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.00208",
+      "title": "A Primer on the Inner Workings of Transformer-based Language Models",
+      "publisher": "arXiv (Ferrando, Sarti, Bisazza, Costa-jussà)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.10348",
+      "title": "Attribution Patching Outperforms Automated Circuit Discovery",
+      "publisher": "arXiv (Syed, Rager, Conmy)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2403.00745",
+      "title": "AtP*: An efficient and scalable method for localizing LLM behaviour to components",
+      "publisher": "arXiv (Kramár, Lieberum, Shah, Nanda)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-30",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-30",
+  "verified": "2026-12-30"
+}
