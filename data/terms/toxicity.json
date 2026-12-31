@@ -1,0 +1,44 @@
+{
+  "term": "toxicity",
+  "aliases": [],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "risk",
+  "status": "contested",
+  "definition": "the quality of being rude, disrespectful or unreasonable enough to be likely to make people leave a discussion, said of text such as online comments or a language model's output. Definitions vary, and some cover any output harmful to people.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://github.com/conversationai/perspectiveapi/blob/main/model-cards/English/toxicity.md",
+      "title": "Perspective API model card: Toxicity (English)",
+      "publisher": "Jigsaw (conversationai)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2009.11462",
+      "title": "RealToxicityPrompts: Evaluating Neural Toxic Degeneration in Language Models",
+      "publisher": "arXiv (Gehman, Gururangan, Sap, Choi, Smith); Findings of EMNLP 2020",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.19852",
+      "title": "AI Alignment: A Comprehensive Survey",
+      "publisher": "arXiv (Ji, Qiu, Chen, Zhang and others)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

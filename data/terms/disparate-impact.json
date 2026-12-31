@@ -1,0 +1,44 @@
+{
+  "term": "disparate impact",
+  "aliases": [],
+  "scope": null,
+  "section": "governance",
+  "subsection": "responsible-ai-fairness",
+  "status": "established",
+  "definition": "discrimination in which a process that appears neutral, such as an algorithm screening job applicants, has widely different outcomes for different groups of people. In U.S. law it need not be intended, unlike disparate treatment.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1412.3756",
+      "title": "Certifying and removing disparate impact",
+      "publisher": "arXiv (Feldman, Friedler, Moeller, Scheidegger, Venkatasubramanian)",
+      "year": 2014,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1610.08452",
+      "title": "Fairness Beyond Disparate Treatment & Disparate Impact: Learning Classification without Disparate Mistreatment",
+      "publisher": "arXiv (Zafar, Valera, Gomez Rodriguez, Gummadi); WWW 2017",
+      "year": 2016,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/responsible-ai",
+      "title": "Machine Learning Glossary: Responsible AI",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

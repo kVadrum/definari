@@ -1,0 +1,44 @@
+{
+  "term": "enumerative safety",
+  "aliases": [],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "alignment-concepts",
+  "status": "emerging",
+  "definition": "a proposed approach to AI safety: use interpretability methods to identify every feature, or concept, that a model represents, so that people can check for harmful ones and make better-supported claims about what the model does not do.",
+  "note": null,
+  "origin": "Elhage et al., 2022",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2209.10652",
+      "title": "Toy Models of Superposition",
+      "publisher": "arXiv (Elhage, Hume, Olsson, Schiefer and others)",
+      "year": 2022,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.12999",
+      "title": "Securing the Future of GenAI: Policy and Technology",
+      "publisher": "arXiv (Christodorescu, Craven, Feizi, Gong and others)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://centresecuriteia.github.io/textbook/chapters/09/01",
+      "title": "AI Safety Atlas, chapter 9",
+      "publisher": "CeSIA (French Center for AI Safety)",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

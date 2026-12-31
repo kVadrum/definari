@@ -1,0 +1,44 @@
+{
+  "term": "fairness",
+  "aliases": [],
+  "scope": null,
+  "section": "governance",
+  "subsection": "responsible-ai-fairness",
+  "status": "contested",
+  "definition": "in AI, the absence of prejudice or favoritism toward people or groups based on their characteristics, such as race or gender. What counts as fair differs among cultures and applications, and proposed mathematical definitions can be incompatible.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+      "publisher": "National Institute of Standards and Technology",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1908.09635",
+      "title": "A Survey on Bias and Fairness in Machine Learning",
+      "publisher": "arXiv (Mehrabi, Morstatter, Saxena, Lerman, Galstyan)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1703.06856",
+      "title": "Counterfactual Fairness",
+      "publisher": "arXiv (Kusner, Loftus, Russell, Silva)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

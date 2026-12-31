@@ -1,0 +1,53 @@
+{
+  "term": "post-processing",
+  "aliases": [],
+  "scope": null,
+  "section": "governance",
+  "subsection": "responsible-ai-fairness",
+  "status": "established",
+  "definition": "adjusting a trained model's outputs, such as its scores or predicted labels, without changing its training data or how it was trained. In fairness work, it is a way to reduce unwanted bias in a model's predictions.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://fairmlbook.org/classification.html",
+      "title": "Fairness and Machine Learning: Limitations and Opportunities, chapter on classification",
+      "publisher": "fairmlbook.org; MIT Press (Barocas, Hardt, Narayanan)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1908.09635",
+      "title": "A Survey on Bias and Fairness in Machine Learning",
+      "publisher": "arXiv (Mehrabi, Morstatter, Saxena, Lerman, Galstyan)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1810.01943",
+      "title": "AI Fairness 360: An Extensible Toolkit for Detecting, Understanding, and Mitigating Unwanted Algorithmic Bias",
+      "publisher": "arXiv (Bellamy, Dey, Hind and others)",
+      "year": 2018,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/responsible-ai",
+      "title": "Machine Learning Glossary: Responsible AI",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

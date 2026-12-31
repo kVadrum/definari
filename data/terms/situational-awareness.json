@@ -1,0 +1,35 @@
+{
+  "term": "situational awareness",
+  "aliases": [],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "advanced-ai-concepts",
+  "status": "established",
+  "definition": "in AI safety, a model's knowledge of its own circumstances, such as that it is an AI model and whether it is being tested or has been deployed, which it could use in deciding how to act.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/2309.00667",
+      "title": "Taken out of context: On measuring situational awareness in LLMs",
+      "publisher": "arXiv (Berglund, Stickland, Balesni, Kaufmann and others)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.19852",
+      "title": "AI Alignment: A Comprehensive Survey",
+      "publisher": "arXiv (Ji, Qiu, Chen, Zhang and others)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

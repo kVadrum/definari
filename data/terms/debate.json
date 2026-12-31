@@ -1,0 +1,37 @@
+{
+  "term": "debate",
+  "aliases": [
+    "AI safety via debate"
+  ],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "alignment-concepts",
+  "status": "established",
+  "definition": "a proposed way to supervise AI on questions too hard for people to judge directly: two AI agents take turns making short arguments, and a human judge decides which gave the most true, useful information.",
+  "note": null,
+  "origin": "Irving et al., 2018",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1805.00899",
+      "title": "AI safety via debate",
+      "publisher": "arXiv (Irving, Christiano, Amodei)",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.19852",
+      "title": "AI Alignment: A Comprehensive Survey",
+      "publisher": "arXiv (Ji, Qiu, Chen, Zhang and others)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

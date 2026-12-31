@@ -1,0 +1,46 @@
+{
+  "term": "individual fairness",
+  "aliases": [
+    "fairness through awareness"
+  ],
+  "scope": null,
+  "section": "governance",
+  "subsection": "responsible-ai-fairness",
+  "status": "established",
+  "definition": "the principle that similar people should be treated similarly, so a model should give similar predictions for people who are alike in the ways that matter to the task. It depends on how that similarity is measured.",
+  "note": null,
+  "origin": "Dwork et al., 2011",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1104.3913",
+      "title": "Fairness Through Awareness",
+      "publisher": "arXiv (Dwork, Hardt, Pitassi, Reingold, Zemel)",
+      "year": 2011,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1703.06856",
+      "title": "Counterfactual Fairness",
+      "publisher": "arXiv (Kusner, Loftus, Russell, Silva)",
+      "year": 2017,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1908.09635",
+      "title": "A Survey on Bias and Fairness in Machine Learning",
+      "publisher": "arXiv (Mehrabi, Morstatter, Saxena, Lerman, Galstyan)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

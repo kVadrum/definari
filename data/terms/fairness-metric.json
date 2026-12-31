@@ -1,0 +1,35 @@
+{
+  "term": "fairness metric",
+  "aliases": [],
+  "scope": null,
+  "section": "governance",
+  "subsection": "responsible-ai-fairness",
+  "status": "established",
+  "definition": "a measurable, mathematical definition of fairness, used to quantify unwanted bias in a model or its training data, such as the difference between two groups' rates of receiving a favorable prediction.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1810.01943",
+      "title": "AI Fairness 360: An Extensible Toolkit for Detecting, Understanding, and Mitigating Unwanted Algorithmic Bias",
+      "publisher": "arXiv (Bellamy, Dey, Hind and others)",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/responsible-ai",
+      "title": "Machine Learning Glossary: Responsible AI",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

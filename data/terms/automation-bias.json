@@ -1,0 +1,53 @@
+{
+  "term": "automation bias",
+  "aliases": [],
+  "scope": null,
+  "section": "governance",
+  "subsection": "responsible-ai-fairness",
+  "status": "established",
+  "definition": "a person's tendency to over-rely on an automated system, such as accepting its recommendation over other information even when the system is wrong.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf",
+      "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)",
+      "publisher": "National Institute of Standards and Technology",
+      "year": 2024,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-14",
+      "title": "AI Act, Article 14: Human oversight",
+      "publisher": "European Commission",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://doi.org/10.1136/amiajnl-2011-000089",
+      "title": "Automation bias: a systematic review of frequency, effect mediators, and mitigators",
+      "publisher": "Journal of the American Medical Informatics Association (Goddard, Roudsari, Wyatt)",
+      "year": 2012,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary/responsible-ai",
+      "title": "Machine Learning Glossary: Responsible AI",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

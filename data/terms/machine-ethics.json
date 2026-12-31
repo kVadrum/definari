@@ -1,0 +1,44 @@
+{
+  "term": "machine ethics",
+  "aliases": [],
+  "scope": null,
+  "section": "governance",
+  "subsection": "responsible-ai-fairness",
+  "status": "established",
+  "definition": "the study of giving machines ethical principles, or ways to work out ethical dilemmas they might encounter, so that their own behavior is ethical. It is distinct from the ethics of how people use machines.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cambridge.org/core/books/machine-ethics/general-introduction/7B3D4041F53EC7DB1BB0D6ACFB20527C",
+      "title": "Machine Ethics: General Introduction",
+      "publisher": "Cambridge University Press (Anderson, Anderson, editors)",
+      "year": 2011,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/ethics-ai/",
+      "title": "Ethics of Artificial Intelligence and Robotics",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2001.07573",
+      "title": "Implementations in Machine Ethics: A Survey",
+      "publisher": "arXiv (Tolmeijer, Kneer, Sarasua, Christen, Bernstein); ACM Computing Surveys",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

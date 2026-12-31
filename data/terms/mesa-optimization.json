@@ -1,0 +1,35 @@
+{
+  "term": "mesa-optimization",
+  "aliases": [],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "alignment-concepts",
+  "status": "established",
+  "definition": "a situation in which a model produced by training, such as a neural network, is itself an optimizer, searching possible outputs or plans for those that best meet an objective of its own, which may differ from its training objective.",
+  "note": null,
+  "origin": "Hubinger et al., 2019",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1906.01820",
+      "title": "Risks from Learned Optimization in Advanced Machine Learning Systems",
+      "publisher": "arXiv (Hubinger, van Merwijk, Mikulik, Skalse, Garrabrant)",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.19852",
+      "title": "AI Alignment: A Comprehensive Survey",
+      "publisher": "arXiv (Ji, Qiu, Chen, Zhang and others)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

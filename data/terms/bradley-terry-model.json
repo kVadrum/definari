@@ -1,0 +1,35 @@
+{
+  "term": "Bradley-Terry model",
+  "aliases": [],
+  "scope": null,
+  "section": "foundations",
+  "subsection": "probability-statistics",
+  "status": "established",
+  "definition": "a statistical model for pairwise comparisons, such as games or choices between two items, that gives each item a strength score and makes the odds that one beats another depend only on the difference between their scores.",
+  "note": null,
+  "origin": "Bradley and Terry, 1952, independently rediscovering a model documented by Zermelo in 1928",
+  "sources": [
+    {
+      "url": "https://web.stanford.edu/class/stats200/Lecture24.pdf",
+      "title": "STATS 200: Introduction to Statistical Inference, Lecture 24: The Bradley-Terry model",
+      "publisher": "Stanford University",
+      "year": 2016,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.13619",
+      "title": "The many routes to the ubiquitous Bradley-Terry model",
+      "publisher": "arXiv (Hamilton, Tawn, Firth); Statistical Science",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

@@ -1,0 +1,38 @@
+{
+  "term": "iterated amplification",
+  "aliases": [
+    "iterated distillation and amplification",
+    "IDA"
+  ],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "alignment-concepts",
+  "status": "established",
+  "definition": "a proposed way to train AI on tasks too hard for people to judge directly: a person, helped by copies of the model, answers each question by splitting it into easier ones, and the model repeatedly learns from those answers.",
+  "note": null,
+  "origin": "Christiano et al., 2018",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1810.08575",
+      "title": "Supervising strong learners by amplifying weak experts",
+      "publisher": "arXiv (Christiano, Shlegeris, Amodei)",
+      "year": 2018,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2310.19852",
+      "title": "AI Alignment: A Comprehensive Survey",
+      "publisher": "arXiv (Ji, Qiu, Chen, Zhang and others)",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2026-12-31",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2026-12-31",
+  "verified": "2026-12-31"
+}

@@ -75,6 +75,7 @@
 /term/automatic-differentiation
 /term/automatic-evaluation
 /term/automatic-speech-recognition
+/term/automation-bias
 /term/autonomy-level
 /term/autoregressive
 /term/autoresearch
@@ -109,6 +110,7 @@
 /term/boltzmann-machine
 /term/boosting
 /term/bounding-box
+/term/bradley-terry-model
 /term/brain-computer-interface
 /term/broadcasting
 /term/byte-pair-encoding
@@ -173,6 +175,7 @@
 /term/convolutional-neural-network
 /term/correlation
 /term/cosine-similarity
+/term/counterfactual-fairness
 /term/covariance
 /term/cross-attention
 /term/cross-correlation
@@ -191,6 +194,7 @@
 /term/data-poisoning
 /term/data-science
 /term/dataset
+/term/debate
 /term/decision-boundary
 /term/decision-model
 /term/decision-support-system
@@ -224,6 +228,8 @@
 /term/discrete-feature
 /term/discrete-fourier-transform
 /term/discriminator
+/term/disparate-impact
+/term/disparate-treatment
 /term/distillation
 /term/distributed-alignment-search
 /term/distribution-shift
@@ -250,10 +256,12 @@
 /term/ensemble-learning
 /term/entanglement
 /term/entropy
+/term/enumerative-safety
 /term/environment
 /term/episode
 /term/episodic-memory
 /term/epoch
+/term/equality-of-opportunity
 /term/equivariance
 /term/eval
 /term/evidence-lower-bound
@@ -271,6 +279,8 @@
 /term/factor-graph
 /term/factorization-machine
 /term/factuality
+/term/fairness
+/term/fairness-metric
 /term/false-negative
 /term/false-negative-rate
 /term/false-positive
@@ -356,6 +366,7 @@
 /term/in-context-learning
 /term/independent-component-analysis
 /term/indirect-prompt-injection
+/term/individual-fairness
 /term/induction-head
 /term/inference
 /term/influence-function
@@ -374,6 +385,7 @@
 /term/inverse-kinematics
 /term/inverse-reinforcement-learning
 /term/inverted-index
+/term/iterated-amplification
 /term/jailbreak
 /term/joint-distribution
 /term/junction-tree-algorithm
@@ -428,6 +440,7 @@
 /term/loss-function
 /term/loss-landscape
 /term/low-rank-adaptation
+/term/machine-ethics
 /term/machine-learning
 /term/machine-learning-operations
 /term/machine-translation
@@ -451,11 +464,13 @@
 /term/membership-inference-attack
 /term/memory-reflection
 /term/memory-summarization
+/term/mesa-optimization
 /term/message-passing
 /term/meta-learning
 /term/metagaming
 /term/metric
 /term/microscope-ai
+/term/misinformation
 /term/mixed-precision-training
 /term/mixture-model
 /term/mixture-of-experts
@@ -563,6 +578,7 @@
 /term/pooling
 /term/positional-encoding
 /term/post-hoc-interpretability
+/term/post-processing
 /term/post-quantum-cryptography
 /term/post-training
 /term/precision
@@ -686,6 +702,7 @@
 /term/sim-to-real-transfer
 /term/simulated-annealing
 /term/singular-value-decomposition
+/term/situational-awareness
 /term/skeleton-of-thought
 /term/skip-gram
 /term/small-language-model
@@ -742,6 +759,7 @@
 /term/top-k-sampling
 /term/top-p-sampling
 /term/topic-model
+/term/toxicity
 /term/training
 /term/training-set
 /term/transcoder
