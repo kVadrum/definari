@@ -7,7 +7,7 @@
   "section": "interpretability",
   "subsection": "mechanistic",
   "status": "established",
-  "definition": "an interpretability technique that measures how much one component of a transformer, such as an attention head, contributes directly to a token's logit, or raw score, by applying the model's final unembedding matrix to that component's output.",
+  "definition": "an interpretability technique that splits a token's logit, or raw score, into the direct contributions of a transformer's components, such as attention heads. It works because the logit is close to a linear function of the sum of their outputs.",
   "note": null,
   "origin": null,
   "sources": [

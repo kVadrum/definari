@@ -5,7 +5,7 @@
   "section": "interpretability",
   "subsection": "mechanistic",
   "status": "established",
-  "definition": "an interpretability framework that uses a language model to explain internal representations in words: a hidden vector computed for one prompt is inserted into a run on a second prompt, written to draw out what the vector encodes.",
+  "definition": "an interpretability framework that examines a language model's internal representations by inserting a hidden vector from one run into another, set up to reveal what the vector encodes, for example by prompting the model to explain it in words.",
   "note": null,
   "origin": "Ghandeharioun et al., 2024",
   "sources": [

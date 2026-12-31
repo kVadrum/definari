@@ -7,7 +7,7 @@
   "section": "interpretability",
   "subsection": "probing",
   "status": "established",
-  "definition": "a method that finds, without labels, a direction in a language model's internal activations along which a statement and its negation get opposite truth values. It aims to reveal what the model treats as true, but can find other features.",
+  "definition": "a method that searches a language model's activations, without labels, for a direction along which a statement and its negation get confident, opposite truth scores. It aims to reveal what the model treats as true, but can find other features.",
   "note": null,
   "origin": "Burns, Ye, Klein and Steinhardt, 2022",
   "sources": [

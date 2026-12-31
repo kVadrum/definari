@@ -5,16 +5,25 @@
   "section": "interpretability",
   "subsection": "mechanistic",
   "status": "established",
-  "definition": "in a neural network layer, a set of directions, one per neuron, which the architecture treats differently from others, such as by applying an activation function to each neuron. This can encourage learned features to line up with single neurons.",
+  "definition": "a set of axes for a neural network's internal vectors that the architecture sets apart from other directions, for example by applying an activation function to each value separately. This can encourage learned features to line up with single axes.",
   "note": null,
   "origin": null,
   "sources": [
+    {
+      "url": "https://transformer-circuits.pub/2021/framework/index.html",
+      "title": "A Mathematical Framework for Transformer Circuits",
+      "publisher": "Transformer Circuits Thread (Elhage, Nanda, Olsson, et al.)",
+      "year": 2021,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
     {
       "url": "https://arxiv.org/pdf/2209.10652",
       "title": "Toy Models of Superposition",
       "publisher": "arXiv (Elhage, Hume, Olsson, Schiefer, and others; Anthropic, Harvard)",
       "year": 2022,
-      "kind": "primary",
+      "kind": "secondary",
       "opened": "2026-12-30",
       "archived": null
     },
@@ -40,5 +49,5 @@
   "related": [],
   "distinct_from": [],
   "added": "2026-12-30",
-  "verified": "2026-12-30"
+  "verified": "2026-12-31"
 }

@@ -10,11 +10,20 @@
   "origin": "term first used in Olah et al., 2020, according to Bereska and Gavves, 2024",
   "sources": [
     {
+      "url": "https://distill.pub/2020/circuits/zoom-in/",
+      "title": "Zoom In: An Introduction to Circuits",
+      "publisher": "Distill (Olah, Cammarata, Schubert, Goh, Petrov, Carter)",
+      "year": 2020,
+      "kind": "primary",
+      "opened": "2026-12-31",
+      "archived": null
+    },
+    {
       "url": "https://arxiv.org/pdf/2209.10652",
       "title": "Toy Models of Superposition",
       "publisher": "arXiv (Elhage, Hume, Olsson, Schiefer, and others; Anthropic, Harvard)",
       "year": 2022,
-      "kind": "primary",
+      "kind": "secondary",
       "opened": "2026-12-30",
       "archived": null
     },
@@ -40,5 +49,5 @@
   "related": [],
   "distinct_from": [],
   "added": "2026-12-30",
-  "verified": "2026-12-30"
+  "verified": "2026-12-31"
 }
