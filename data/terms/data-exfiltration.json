@@ -1,0 +1,46 @@
+{
+  "term": "data exfiltration",
+  "aliases": [
+    "exfiltration"
+  ],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": null,
+  "status": "established",
+  "definition": "the unauthorized copying or transfer of data out of a computer or system. Against an AI agent, for example, instructions hidden in content it reads can trick it into sending private data to an attacker.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/glossary/term/exfiltration",
+      "title": "NIST Computer Security Resource Center Glossary: exfiltration",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2012.09344",
+      "title": "Machine Learning for Detecting Data Exfiltration: A Review",
+      "publisher": "arXiv (Sabir, Ullah, Babar, Gaire)",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025)",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

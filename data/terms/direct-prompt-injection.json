@@ -1,0 +1,35 @@
+{
+  "term": "direct prompt injection",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "llm-security",
+  "status": "established",
+  "definition": "an attack in which someone using an AI system enters instructions crafted to change the model's behavior in ways its developer did not intend, rather than hiding them in content, such as a web page, that the model reads.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025)",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+      "title": "LLM01:2025 Prompt Injection",
+      "publisher": "OWASP Gen AI Security Project",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

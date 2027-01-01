@@ -1,0 +1,35 @@
+{
+  "term": "profiling",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": null,
+  "status": "established",
+  "definition": "automated processing of personal data to evaluate aspects of a person, in particular to analyze or predict things such as their work performance, economic situation, health, preferences, behavior or location.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng",
+      "title": "Regulation (EU) 2016/679 (General Data Protection Regulation), Article 4(4)",
+      "publisher": "European Union (EUR-Lex)",
+      "year": 2016,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://cppa.ca.gov/regulations/pdf/ccpa_statute.pdf",
+      "title": "California Consumer Privacy Act of 2018, Civil Code section 1798.140(z)",
+      "publisher": "California Privacy Protection Agency",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

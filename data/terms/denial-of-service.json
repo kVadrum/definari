@@ -1,0 +1,38 @@
+{
+  "term": "denial of service",
+  "aliases": [
+    "DoS",
+    "denial-of-service attack"
+  ],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": null,
+  "status": "established",
+  "definition": "preventing authorized access to a computing resource, or delaying its operation. An attacker might, for example, use one or more machines to exhaust a server's memory or processing capacity so that it can do no useful work.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/glossary/term/denial_of_service",
+      "title": "NIST Computer Security Resource Center Glossary: denial of service (DoS)",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc4732",
+      "title": "RFC 4732: Internet Denial-of-Service Considerations",
+      "publisher": "Internet Architecture Board (Handley, Rescorla)",
+      "year": 2006,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

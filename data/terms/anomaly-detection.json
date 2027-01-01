@@ -1,0 +1,35 @@
+{
+  "term": "anomaly detection",
+  "aliases": [],
+  "scope": null,
+  "section": "classical-ml",
+  "subsection": "unsupervised-methods",
+  "status": "established",
+  "definition": "finding observations that deviate considerably from what is considered normal, such as faulty or fraudulent ones. The term is sometimes used interchangeably with outlier detection, and also covers novelty detection, which checks fresh observations against normal training data.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://scikit-learn.org/stable/modules/outlier_detection.html",
+      "title": "2.7. Novelty and Outlier Detection (scikit-learn User Guide)",
+      "publisher": "scikit-learn project",
+      "year": null,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2009.11732",
+      "title": "A Unifying Review of Deep and Shallow Anomaly Detection",
+      "publisher": "arXiv (Ruff, Kauffmann, Vandermeulen, Montavon and others)",
+      "year": 2021,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

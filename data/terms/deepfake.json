@@ -1,0 +1,37 @@
+{
+  "term": "deepfake",
+  "aliases": [
+    "deep fake"
+  ],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": "image-video",
+  "status": "established",
+  "definition": "an image, video or audio recording generated or altered with AI so that it resembles real people, places or events and falsely appears authentic. The word is also used more narrowly, for videos in which one person's face replaces another's.",
+  "note": null,
+  "origin": "from the username of a Reddit user who claimed in late 2017 to have built a face-swapping algorithm",
+  "sources": [
+    {
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-3",
+      "title": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 3: Definitions",
+      "publisher": "European Commission (AI Act Service Desk)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2001.00179",
+      "title": "DeepFakes and Beyond: A Survey of Face Manipulation and Fake Detection",
+      "publisher": "arXiv (Tolosana, Vera-Rodriguez, Fierrez, Morales, Ortega-Garcia)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

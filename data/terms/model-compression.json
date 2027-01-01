@@ -1,0 +1,44 @@
+{
+  "term": "model compression",
+  "aliases": [],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "compression",
+  "status": "established",
+  "definition": "a family of techniques that reduce the size and computation a model needs while trying to preserve its accuracy, such as quantization, pruning and distillation, so it can run faster or on limited hardware.",
+  "note": null,
+  "origin": "Bucilă, Caruana and Niculescu-Mizil (Cornell University, 2006) used the term for training a small, fast model to mimic a larger one",
+  "sources": [
+    {
+      "url": "https://mlsysbook.ai/vol1/backmatter/glossary/glossary.html",
+      "title": "Introduction to Machine Learning Systems, glossary",
+      "publisher": "Machine Learning Systems textbook (Vijay Janapa Reddi, Harvard University)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://cs.cornell.edu/~caruana/compression.kdd06.pdf",
+      "title": "Model Compression",
+      "publisher": "ACM SIGKDD 2006 (Bucilă, Caruana, Niculescu-Mizil; Cornell University)",
+      "year": 2006,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2404.14294",
+      "title": "A Survey on Efficient Inference for Large Language Models, section 5.2 Model Compression",
+      "publisher": "arXiv (Zhou, Ning, Hong, and others; mostly Tsinghua University)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

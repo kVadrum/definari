@@ -1,0 +1,38 @@
+{
+  "term": "trojan",
+  "aliases": [
+    "neural trojan",
+    "backdoor"
+  ],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "adversarial-ml",
+  "status": "established",
+  "definition": "in machine learning, a hidden, malicious modification to a model that leaves it behaving normally until an input contains a trigger, a signal chosen by the attacker, which makes it misbehave as the attacker intends.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025), glossary",
+      "publisher": "National Institute of Standards and Technology",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.07183",
+      "title": "A Survey of Neural Trojan Attacks and Defenses in Deep Learning",
+      "publisher": "arXiv (Wang, Hassan, Akhtar)",
+      "year": 2022,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

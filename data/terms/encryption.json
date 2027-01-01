@@ -1,0 +1,35 @@
+{
+  "term": "encryption",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "defenses",
+  "status": "established",
+  "definition": "transforming readable data, called plaintext, into an unreadable form, called ciphertext, using a cryptographic algorithm and a key, to conceal its meaning. The reverse process, which restores the original data, is decryption.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/glossary/term/encryption",
+      "title": "NIST Computer Security Resource Center Glossary: encryption",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://www.rfc-editor.org/rfc/rfc4949.txt",
+      "title": "RFC 4949: Internet Security Glossary, Version 2",
+      "publisher": "RFC Editor (Shirey)",
+      "year": 2007,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

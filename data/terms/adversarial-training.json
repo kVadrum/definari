@@ -1,0 +1,35 @@
+{
+  "term": "adversarial training",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "defenses",
+  "status": "established",
+  "definition": "a defense that trains a model on adversarial examples, inputs deliberately altered to fool it, paired with their correct labels and regenerated as training goes on, so that it learns to resist them. It often lowers accuracy on ordinary inputs.",
+  "note": null,
+  "origin": "introduced by Goodfellow et al., 2015, and further developed by Madry et al.",
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1412.6572",
+      "title": "Explaining and Harnessing Adversarial Examples (ICLR 2015)",
+      "publisher": "arXiv (Goodfellow, Shlens, Szegedy)",
+      "year": 2015,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025)",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

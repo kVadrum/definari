@@ -1,0 +1,35 @@
+{
+  "term": "host",
+  "aliases": [],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "hardware",
+  "status": "established",
+  "definition": "in computing with accelerators such as graphics processing units (GPUs), the main processor (CPU) and its memory, which run the overall program, prepare the data and send work to the attached accelerators, called devices.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.cs.utexas.edu/~rossbach/cs380p/lectures/15-CUDA-1.pdf",
+      "title": "CS380P: CUDA Part I (lecture slides)",
+      "publisher": "University of Texas at Austin (Chris Rossbach, Calvin Lin)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary: host",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

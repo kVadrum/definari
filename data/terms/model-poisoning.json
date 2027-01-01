@@ -1,0 +1,35 @@
+{
+  "term": "model poisoning",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "adversarial-ml",
+  "status": "established",
+  "definition": "an attack in which the attacker manipulates a model's parameters, or the updates made to them, to degrade it or make it misbehave. In federated learning, for example, a compromised participant can send the server malicious updates.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf",
+      "title": "Adversarial Machine Learning: A Taxonomy and Terminology of Attacks and Mitigations (NIST AI 100-2e2025)",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2025,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/1811.12470",
+      "title": "Analyzing Federated Learning through an Adversarial Lens",
+      "publisher": "arXiv (Bhagoji, Chakraborty, Mittal, Calo)",
+      "year": 2019,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

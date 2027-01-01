@@ -38,6 +38,8 @@
 /term/advanced-rag
 /term/adversarial-example
 /term/adversarial-loss
+/term/adversarial-robustness
+/term/adversarial-training
 /term/agent
 /term/agent-architecture
 /term/agent-harness
@@ -59,6 +61,8 @@
 /term/analytics
 /term/annealed-importance-sampling
 /term/annotation
+/term/anomaly-detection
+/term/application-programming-interface
 /term/approximate-inference
 /term/approximate-nearest-neighbor-search
 /term/area-under-the-roc-curve
@@ -87,6 +91,7 @@
 /term/base-model
 /term/baseline
 /term/batch
+/term/batch-inference
 /term/batch-normalization
 /term/bayes-theorem
 /term/bayesian-inference
@@ -105,6 +110,7 @@
 /term/big-data
 /term/bigram
 /term/binning
+/term/biometric-data
 /term/bleu
 /term/bm25
 /term/boltzmann-machine
@@ -139,6 +145,7 @@
 /term/communication-topology
 /term/computation-graph
 /term/computational-linguistics
+/term/compute
 /term/computer-use-agent
 /term/computer-vision
 /term/concept-based-explanation
@@ -188,6 +195,7 @@
 /term/data-augmentation
 /term/data-cleaning
 /term/data-contamination
+/term/data-exfiltration
 /term/data-fusion
 /term/data-mining
 /term/data-parallelism
@@ -206,6 +214,8 @@
 /term/deep-neural-network
 /term/deep-q-network
 /term/deep-research-agent
+/term/deepfake
+/term/denial-of-service
 /term/denoising
 /term/denoising-autoencoder
 /term/denoising-score-matching
@@ -222,6 +232,7 @@
 /term/dirac-delta-function
 /term/direct-logit-attribution
 /term/direct-preference-optimization
+/term/direct-prompt-injection
 /term/directed-graphical-model
 /term/directional-derivative
 /term/discrete-diffusion
@@ -232,6 +243,7 @@
 /term/disparate-treatment
 /term/distillation
 /term/distributed-alignment-search
+/term/distributed-training
 /term/distribution-shift
 /term/distributionally-robust-optimization
 /term/domain-adaptation
@@ -252,6 +264,7 @@
 /term/empirical-risk-minimization
 /term/encoder
 /term/encoder-decoder-architecture
+/term/encryption
 /term/energy-based-model
 /term/ensemble-learning
 /term/entanglement
@@ -351,6 +364,7 @@
 /term/hidden-layer
 /term/hidden-markov-model
 /term/hill-climbing
+/term/host
 /term/human-evaluation
 /term/human-in-the-loop
 /term/hybrid-search
@@ -369,6 +383,7 @@
 /term/individual-fairness
 /term/induction-head
 /term/inference
+/term/inference-engine
 /term/influence-function
 /term/information-gain
 /term/information-integration
@@ -479,6 +494,7 @@
 /term/model-based-reinforcement-learning
 /term/model-checking
 /term/model-collapse
+/term/model-compression
 /term/model-context-protocol
 /term/model-editing
 /term/model-evaluation
@@ -486,6 +502,7 @@
 /term/model-inversion-attack
 /term/model-merging
 /term/model-parallelism
+/term/model-poisoning
 /term/model-predictive-control
 /term/model-routing
 /term/model-selection
@@ -535,9 +552,11 @@
 /term/object-detection
 /term/objective-function
 /term/occams-razor
+/term/offloading
 /term/on-device-ai
 /term/on-policy-self-distillation
 /term/one-shot-learning
+/term/online-inference
 /term/online-learning
 /term/ontology
 /term/open-weight-model
@@ -568,6 +587,7 @@
 /term/path-patching
 /term/perceptron
 /term/perplexity
+/term/personal-data
 /term/photonic-computing
 /term/planning
 /term/policy
@@ -585,11 +605,13 @@
 /term/precision-recall-curve
 /term/prediction
 /term/predictive-analytics
+/term/prefill-decode-disaggregation
 /term/preprocessing
 /term/pretext-task
 /term/pretraining
 /term/principal-component-analysis
 /term/principle-of-maximum-entropy
+/term/privacy
 /term/privileged-basis
 /term/probabilistic-principal-component-analysis
 /term/probabilistic-programming
@@ -598,6 +620,7 @@
 /term/probability-distribution
 /term/probing
 /term/procedural-memory
+/term/profiling
 /term/program-aided-language-model
 /term/program-synthesis
 /term/prompt
@@ -771,6 +794,7 @@
 /term/trapped-ion-quantum-computing
 /term/tree-of-thoughts
 /term/trigram
+/term/trojan
 /term/true-negative
 /term/true-positive
 /term/trustworthiness

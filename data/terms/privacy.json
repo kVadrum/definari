@@ -1,0 +1,35 @@
+{
+  "term": "privacy",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": null,
+  "status": "contested",
+  "definition": "broadly, a person's freedom from intrusion, limits on how they are observed, or their control over information about themselves, though no single definition is agreed. AI systems can threaten it, for example by inferring private facts about people.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf",
+      "title": "Artificial Intelligence Risk Management Framework (AI RMF 1.0), section 3.6",
+      "publisher": "National Institute of Standards and Technology (NIST)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://plato.stanford.edu/entries/privacy/",
+      "title": "Privacy",
+      "publisher": "Stanford Encyclopedia of Philosophy",
+      "year": 2023,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

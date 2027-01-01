@@ -1,0 +1,35 @@
+{
+  "term": "adversarial robustness",
+  "aliases": [],
+  "scope": null,
+  "section": "security-privacy",
+  "subsection": "adversarial-ml",
+  "status": "established",
+  "definition": "how well a model keeps performing when its inputs are deliberately altered to mislead it, often measured as its worst-case loss, or its accuracy on such inputs, when the size of the alteration is limited.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://arxiv.org/pdf/1902.06705",
+      "title": "On Evaluating Adversarial Robustness",
+      "publisher": "arXiv (Carlini, Athalye, Papernot, Brendel and others)",
+      "year": 2019,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/pdf/2011.01539",
+      "title": "Recent Advances in Understanding Adversarial Robustness of Deep Neural Networks",
+      "publisher": "arXiv (Bai, Luo, Zhao)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

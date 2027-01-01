@@ -1,0 +1,46 @@
+{
+  "term": "compute",
+  "aliases": [
+    "computing power"
+  ],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "compute-scaling",
+  "status": "established",
+  "definition": "the computing resources, such as processing power, memory and data storage, used to run a model or other computational task. Some sources reserve the word for computer systems assembled at large scale.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://www.gov.uk/government/publications/future-of-compute-review/the-future-of-compute-report-of-the-review-of-independent-panel-of-experts",
+      "title": "The Future of Compute: Report of the Review of Independent Panel of Experts, section 1.2 and glossary",
+      "publisher": "UK Government (independent expert panel)",
+      "year": 2023,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://developers.google.com/machine-learning/glossary",
+      "title": "Machine Learning Glossary: compute",
+      "publisher": "Google for Developers",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2402.08797",
+      "title": "Computing Power and the Governance of Artificial Intelligence",
+      "publisher": "arXiv (Sastry, Heim, Belfield, Anderljung, Brundage, and others)",
+      "year": 2024,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

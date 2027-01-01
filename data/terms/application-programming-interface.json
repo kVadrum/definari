@@ -1,0 +1,37 @@
+{
+  "term": "application programming interface",
+  "aliases": [
+    "API"
+  ],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": null,
+  "status": "established",
+  "definition": "a set of functions and rules, with a defined syntax, through which other programs can use a piece of software's features, as opposed to the interface a person uses.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/glossary/term/api",
+      "title": "CSRC Glossary: API (definition from NISTIR 5153)",
+      "publisher": "National Institute of Standards and Technology",
+      "year": null,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://developer.mozilla.org/en-US/docs/Glossary/API",
+      "title": "MDN Web Docs Glossary: API",
+      "publisher": "Mozilla",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}

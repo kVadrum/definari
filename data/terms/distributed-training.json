@@ -1,0 +1,44 @@
+{
+  "term": "distributed training",
+  "aliases": [],
+  "scope": null,
+  "section": "infrastructure",
+  "subsection": "compute-scaling",
+  "status": "established",
+  "definition": "training one model across multiple devices or machines that share the work, so that it can use more data, or a larger model, than a single device could handle. Common approaches divide the data, the model or both.",
+  "note": null,
+  "origin": null,
+  "sources": [
+    {
+      "url": "https://mlsysbook.ai/vol1/backmatter/glossary/glossary.html",
+      "title": "Introduction to Machine Learning Systems, glossary",
+      "publisher": "Machine Learning Systems textbook (Vijay Janapa Reddi, Harvard University)",
+      "year": null,
+      "kind": "primary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2007.03970",
+      "title": "Distributed Training of Deep Learning Models: A Taxonomic Perspective",
+      "publisher": "arXiv / IEEE Transactions on Parallel and Distributed Systems (Langer, He, Rahayu, Xue)",
+      "year": 2020,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    },
+    {
+      "url": "https://cs231n.stanford.edu/slides/2025/lecture_11.pdf",
+      "title": "CS231n Lecture 11: Large-Scale Distributed Training",
+      "publisher": "Stanford University",
+      "year": 2025,
+      "kind": "secondary",
+      "opened": "2027-01-01",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-01",
+  "verified": "2027-01-01"
+}
