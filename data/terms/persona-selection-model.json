@@ -1,0 +1,46 @@
+{
+  "term": "persona selection model",
+  "aliases": [
+    "PSM"
+  ],
+  "scope": null,
+  "section": "safety-alignment",
+  "subsection": "alignment-concepts",
+  "status": "emerging",
+  "definition": "a hypothesis about AI assistants built on language models: pretraining teaches the model to simulate many characters, and later training selects and refines one, the assistant, whose traits largely account for how the system behaves.",
+  "note": null,
+  "origin": "Marks, Lindsey and Olah, 2026",
+  "sources": [
+    {
+      "url": "https://alignment.anthropic.com/2026/psm",
+      "title": "The Persona Selection Model",
+      "publisher": "Anthropic Alignment Science Blog (Marks, Lindsey, Olah)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.35118",
+      "title": "Persona as a Construct-Indexed Basis: A Conceptual Framework and a Scoping Review for the Interpretability and Safety of Large Language Models",
+      "publisher": "arXiv (Akman, Schwarz)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.29798",
+      "title": "R2A: Learning Persona Policies Through Persona Representation Learning and Runtime Alignment",
+      "publisher": "arXiv (Zhang, You, Cao, et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-02",
+  "verified": "2027-01-02"
+}

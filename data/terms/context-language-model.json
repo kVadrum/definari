@@ -1,0 +1,37 @@
+{
+  "term": "context language model",
+  "aliases": [
+    "CLM"
+  ],
+  "scope": null,
+  "section": "language-models",
+  "subsection": "model-classes",
+  "status": "emerging",
+  "definition": "a language model that manages its own context, the text it works from: it can delete or rewrite earlier parts as it goes, instead of only adding to the end or relying on outside software to trim it.",
+  "note": null,
+  "origin": "Shao and collaborators, 2026",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2609.37725",
+      "title": "Context Language Models",
+      "publisher": "arXiv (Shao et al.)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.36131",
+      "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+      "publisher": "arXiv (Politis, Pappas)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-02",
+  "verified": "2027-01-02"
+}

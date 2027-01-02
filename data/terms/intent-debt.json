@@ -1,0 +1,44 @@
+{
+  "term": "intent debt",
+  "aliases": [],
+  "scope": null,
+  "section": "agentic-engineering",
+  "subsection": "practice",
+  "status": "emerging",
+  "definition": "the loss or absence of recorded goals, constraints and reasons behind a software system, which leaves people and AI agents unsure what it is meant to do and makes it harder to change safely.",
+  "note": null,
+  "origin": "Margaret-Anne Storey, 2026, as part of a model that also covers technical debt and cognitive debt",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2603.22106",
+      "title": "From Technical Debt to Cognitive and Intent Debt: Rethinking Software Health in the Age of AI",
+      "publisher": "arXiv (Storey; University of Victoria)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.41683",
+      "title": "Intent Debt Paid, Cognitive Debt Remains: An Empirical Study of Developer Understanding and Intent Traceability in Pre-Coding Review for LLM Coding Agents",
+      "publisher": "arXiv (Liu, Zhang, Li, Li; Xiamen University, Southwest University, Zhongguancun Lab, Waseda University)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://addyosmani.com/blog/intent-debt/",
+      "title": "The Intent Debt",
+      "publisher": "Addy Osmani (personal blog)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-02",
+  "verified": "2027-01-02"
+}

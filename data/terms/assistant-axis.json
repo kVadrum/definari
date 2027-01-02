@@ -1,0 +1,44 @@
+{
+  "term": "assistant axis",
+  "aliases": [],
+  "scope": null,
+  "section": "interpretability",
+  "subsection": "mechanistic",
+  "status": "emerging",
+  "definition": "a direction in a language model's internal activations that tracks how far the model is acting as its default assistant character rather than as some other persona. Shifting activations along it can strengthen or weaken that character.",
+  "note": null,
+  "origin": "Lu and collaborators, 2026",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2601.10387",
+      "title": "The Assistant Axis: Situating and Stabilizing the Default Persona of Language Models",
+      "publisher": "arXiv (Lu, Gallagher, Michala, Fish, Lindsey)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.09633",
+      "title": "Geometry Is Not Control: No-Task States and the Assistant Axis",
+      "publisher": "arXiv (Han)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.27504",
+      "title": "The Assistant Persona Differs Across Languages in Activation Space",
+      "publisher": "arXiv (Yoo, Rozen, Harris)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-02",
+  "verified": "2027-01-02"
+}

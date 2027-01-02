@@ -1,0 +1,53 @@
+{
+  "term": "interaction model",
+  "aliases": [],
+  "scope": null,
+  "section": "multimodal",
+  "subsection": null,
+  "status": "emerging",
+  "definition": "in conversational AI, a model that keeps taking in audio, video or text while it responds, and decides for itself when to speak or stay silent. Some authors also count systems whose turn-taking a separate module controls.",
+  "note": null,
+  "origin": "Thinking Machines Lab, 2026",
+  "sources": [
+    {
+      "url": "https://thinkingmachines.ai/blog/interaction-models/",
+      "title": "Interaction Models: A Scalable Approach to Human-AI Collaboration",
+      "publisher": "Thinking Machines Lab",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.05121",
+      "title": "Audio Interaction Model",
+      "publisher": "arXiv (Xie et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.14777",
+      "title": "JoyAI-VL-Interaction: Real-Time Vision-Language Interaction Intelligence",
+      "publisher": "arXiv (Yao et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.51085",
+      "title": "Interaction Models: Foundations, Advances, and Opportunities",
+      "publisher": "arXiv (Liang et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-02",
+  "verified": "2027-01-02"
+}

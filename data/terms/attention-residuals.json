@@ -1,0 +1,46 @@
+{
+  "term": "attention residuals",
+  "aliases": [
+    "AttnRes"
+  ],
+  "scope": null,
+  "section": "neural-networks",
+  "subsection": "attention-transformers",
+  "status": "emerging",
+  "definition": "a replacement for the residual connections in a transformer: instead of adding up earlier layers' outputs with equal weight, each layer uses attention over those outputs, or over blocks of them, to decide how much of each to take in.",
+  "note": null,
+  "origin": "Kimi Team, 2026",
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2603.15031",
+      "title": "Attention Residuals",
+      "publisher": "arXiv (Kimi Team)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.47402",
+      "title": "Attention Residuals Work Better with Whole Transformer Blocks",
+      "publisher": "arXiv (Yuan, Du, Cao, et al.)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/attention-residuals/",
+      "title": "Attention Residuals",
+      "publisher": "Sebastian Raschka",
+      "year": null,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-02",
+  "verified": "2027-01-02"
+}

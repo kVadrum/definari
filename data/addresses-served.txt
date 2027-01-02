@@ -68,9 +68,11 @@
 /term/area-under-the-roc-curve
 /term/artificial-general-intelligence
 /term/artificial-intelligence
+/term/assistant-axis
 /term/attention
 /term/attention-head
 /term/attention-mask
+/term/attention-residuals
 /term/attention-sink
 /term/attribution-patching
 /term/augmented-reality
@@ -164,6 +166,7 @@
 /term/context
 /term/context-compression
 /term/context-engineering
+/term/context-language-model
 /term/context-window
 /term/contextual-bandit
 /term/continual-learning
@@ -394,6 +397,8 @@
 /term/instruction-tuning
 /term/instrumental-variable
 /term/integrated-gradients
+/term/intent-debt
+/term/interaction-model
 /term/interpretability
 /term/intrinsic-interpretability
 /term/invariant-risk-minimization
@@ -445,6 +450,7 @@
 /term/linear-regression
 /term/linear-representation-hypothesis
 /term/llm-as-a-judge
+/term/llm-wiki
 /term/logistic-regression
 /term/logit-lens
 /term/logits
@@ -587,6 +593,7 @@
 /term/path-patching
 /term/perceptron
 /term/perplexity
+/term/persona-selection-model
 /term/personal-data
 /term/photonic-computing
 /term/planning

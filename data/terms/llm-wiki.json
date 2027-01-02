@@ -1,0 +1,44 @@
+{
+  "term": "LLM wiki",
+  "aliases": [],
+  "scope": null,
+  "section": "retrieval-memory",
+  "subsection": "agent-memory",
+  "status": "emerging",
+  "definition": "a set of interlinked topic pages that a language model writes and maintains from source documents, so that questions can be answered from knowledge already compiled instead of being worked out from the raw documents each time.",
+  "note": null,
+  "origin": "Karpathy, 2026",
+  "sources": [
+    {
+      "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+      "title": "LLM Wiki",
+      "publisher": "Andrej Karpathy (GitHub Gist)",
+      "year": 2026,
+      "kind": "primary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.35420",
+      "title": "RAG over Compiled LLM-Wikis vs. Raw Documents: Per-Stage Failure Attribution and Cost-Scaling",
+      "publisher": "arXiv (Switzer, De la Cruz Weinstein)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    },
+    {
+      "url": "https://arxiv.org/abs/2604.11243",
+      "title": "Knowledge Compounding: An Empirical Economic Analysis of Self-Evolving Knowledge Wikis under the Agentic ROI Framework",
+      "publisher": "arXiv (Wen, Ku)",
+      "year": 2026,
+      "kind": "secondary",
+      "opened": "2027-01-02",
+      "archived": null
+    }
+  ],
+  "related": [],
+  "distinct_from": [],
+  "added": "2027-01-02",
+  "verified": "2027-01-02"
+}
